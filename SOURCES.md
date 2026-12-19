@@ -927,3 +927,23 @@
 | [Network/Quad9](Surge/Network/Quad9.list) | `dns12.quad9.net` | [docs.quad9.net](https://docs.quad9.net/services/) |
 | [Network/UbuntuTime](Surge/Network/UbuntuTime.list) | `ntp.ubuntu.com`、`1.ntp.ubuntu.com`、`2.ntp.ubuntu.com`、`3.ntp.ubuntu.com`、`4.ntp.ubuntu.com`、`ntp-bootstrap.ubuntu.com`、`ipv6.ntp.ubuntu.com` | [documentation.ubuntu.com](https://documentation.ubuntu.com/server/how-to/networking/chrony-client/) |
 | [Network/WindowsTime](Surge/Network/WindowsTime.list) | `time.windows.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/windows-time-service-tools-and-settings) |
+
+## 第五阶段复核
+
+以下依据只证明记录中的关联。对照资源通过逐字节比较。播放器脚本的版本路径和页面响应头可能变化，后续复查可从入口重新定位。DNS 别名记录来自域名管理方，经 Google Public DNS 查询。详见[复核结果](AUDIT.md)。
+
+| 规则文件 | 匹配范围 | 依据 | 核对结果 |
+| --- | --- | --- | --- |
+| [Productivity/BaiduPan](Surge/Productivity/BaiduPan.list) | `d.pcs.baidu.com` | [百度网盘开放平台](https://yun.baidu.com/union/) | 页面通过 dns-prefetch 引用该主机，不能据此确认全部下载路径。 |
+| [Media/Bilibili](Surge/Media/Bilibili.list) | `*.bilivideo.com` | [哔哩哔哩外链播放器](https://player.bilibili.com/player.html?bvid=BV1xx411c7mD)、[播放器脚本](https://s1.hdslb.com/bfs/static/player/main/core.6dcbfdb4.js) | 脚本引用 bvc-drm.bilivideo.com，确认播放授权服务，不代表所有视频分片都在该域。 |
+| [Media/Douyin](Surge/Media/Douyin.list) | `*.douyincdn.com` | [抖音直播](https://live.douyin.com/)、[抖音开放平台](https://developer.open-douyin.com/) | 响应头 Content-Security-Policy 的 connect-src 明列允许访问的通配域。 |
+| [Media/Douyin](Surge/Media/Douyin.list) | `*.douyinvod.com` | [抖音直播](https://live.douyin.com/)、[抖音开放平台](https://open.douyin.com/) | 响应头 connect-src 明列该通配域，另有独立的 idouyinvod.com。许可范围不说明实际请求频率。 |
+| [Game/SteamCommunity](Surge/Game/SteamCommunity.list) | `avatars.steamstatic.com` | [原主机](https://avatars.steamstatic.com/1d0167575d746dadea7706685c0f3c01c8aeb6d8_full.jpg)、[对照资源](https://avatars.fastly.steamstatic.com/1d0167575d746dadea7706685c0f3c01c8aeb6d8_full.jpg) | Steam 社区头像与 avatars.fastly.steamstatic.com 的同路径内容一致。 |
+| [Game/SteamCommunity](Surge/Game/SteamCommunity.list) | `community.steamstatic.com` | [原主机](https://community.steamstatic.com/public/javascript/global.js)、[对照资源](https://community.fastly.steamstatic.com/public/javascript/global.js) | Steam 社区公共脚本与 community.fastly.steamstatic.com 的同路径内容一致。 |
+| [Game/SteamShared](Surge/Game/SteamShared.list) | `steamcdn-a.akamaihd.net` | [Steamworks 用户接口](https://partner.steamgames.com/doc/webapi/ISteamUser)、[原主机](https://steamcdn-a.akamaihd.net/steam/apps/570/header.jpg)、[对照资源](https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/570/header.jpg) | 官方接口示例列出该主机，应用 570 的图片与 Steam 当前分发文件一致。 |
+| [Game/SteamStore](Surge/Game/SteamStore.list) | `store.steamstatic.com` | [原主机](https://store.steamstatic.com/public/images/v6/logo_steam_footer.png)、[对照资源](https://store.fastly.steamstatic.com/public/images/v6/logo_steam_footer.png) | Steam 商店页脚图标与 store.fastly.steamstatic.com 的同路径内容一致。 |
+| [Google/Search](Surge/Google/Search.list) | `suggestqueries.google.com` | [Google 自动补全响应](https://suggestqueries.google.com/complete/search?client=firefox&q=google) | 返回查询词和建议列表。其他产品也可能使用该主机。 |
+| [Media/YouTube](Surge/Media/YouTube.list) | `yt3.ggpht.com` | [YouTube 官方播放器](https://www.youtube-nocookie.com/s/player/32ecd6ef/player_embed_tcl.vflset/en_US/base.js) | 图片地址匹配表达式包含 yt[3-4] 与 ggpht.com 的组合，仅确认已有的 yt3 主机。 |
+| [Media/YouTube](Surge/Media/YouTube.list) | `*.googlevideo.com` | [YouTube 嵌入页](https://www.youtube-nocookie.com/embed/jNQXAC9IVRw)、[官方播放器](https://www.youtube-nocookie.com/s/player/32ecd6ef/player_embed_tcl.vflset/en_US/base.js)、[官方博客](https://blog.youtube/) | 播放器明确匹配该后缀并使用 redirector.googlevideo.com。官方博客的内容安全策略也列出通配域。 |
+| [Media/QQMusic](Surge/Media/QQMusic.list) | `qqmusic.qq.com` | [腾讯域名的公开 CNAME 记录](https://dns.google/resolve?name=qqmusic.qq.com&type=CNAME)、[QQ 音乐](https://y.qq.com/portal/player.html) | 该主机指向 common.y.qq.com。只保留这一别名，未推断其子域用途。 |
+| [Productivity/Slack](Surge/Productivity/Slack.list) | `slack-imgs.com` | [原主机](https://slack-imgs.com/?url=https%3A%2F%2Fslack.com%2Ffavicon.ico)、[对照资源](https://slack.com/favicon.ico) | Slack 图片服务与官网图标内容一致。仅保留已核实的主机。 |

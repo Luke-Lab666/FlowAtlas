@@ -39,7 +39,9 @@
 
 第一阶段的 33 条记录中，b23.tv 的应用关联文件、www.jetbrains.net 和 tidalhifi.com 的跳转补充了三条依据。已改为精确主机匹配，详见[第三阶段复核](SOURCES.md#第三阶段复核)。上表保留第一阶段结束时的统计。
 
-上轮两处 DNS 都未返回地址的四个精确主机中，Apple 仍列出两条 Swift Playgrounds 主机，OpenAI 仍列出 desktop.chat.openai.com，accounts.google.cn 继续待补证。单次 DNS 失败不能确认主机停用。
+第三阶段两处 DNS 都未返回地址的四个精确主机中，Apple 仍列出两条 Swift Playgrounds 主机，OpenAI 仍列出 desktop.chat.openai.com，accounts.google.cn 继续待补证。单次 DNS 失败不能确认主机停用。
+
+第五阶段逐条复核了余下 30 条。13 条已补充依据，其中 2 条收窄到精确主机。另有 2 条移出，保留历史记录。详见[第五阶段复核](AUDIT.md)。
 
 ## 待补证
 
@@ -51,29 +53,14 @@
 | B | [Apple/AppleMaps](Surge/Apple/AppleMaps.list) | `DOMAIN,gsp-ssl.ls.apple.com` | [maps.apple.com](https://maps.apple.com) | 地图网页未列出这两个位置服务主机，需区分地图和系统定位。 |
 | B | [Apple/AppleMaps](Surge/Apple/AppleMaps.list) | `DOMAIN,gspe35-ssl.ls.apple.com` | [maps.apple.com](https://maps.apple.com) | 地图网页未列出这两个位置服务主机，需区分地图和系统定位。 |
 | B | [Apple/AppleMusic](Surge/Apple/AppleMusic.list) | `DOMAIN,audio-ssl.itunes.apple.com` | [music.apple.com](https://music.apple.com) | Apple 列出了共享的 iTunes 域，未确认这个音频主机当前的业务范围。 |
-| B | [Apple/iCloud](Surge/Apple/iCloud.list) | `DOMAIN-SUFFIX,icloud.net` | [www.icloud.com](https://www.icloud.com/) | iCloud 企业网络清单未列出该后缀，不能仅凭名称判断。 |
-| B | [Google/Accounts](Surge/Google/Accounts.list) | `DOMAIN,accounts.google.cn` | [developers.google.com](https://developers.google.com/identity/protocols/oauth2/web-server) | 身份文档没有确认该地区主机。 |
+| B | [Apple/iCloud](Surge/Apple/iCloud.list) | `DOMAIN-SUFFIX,icloud.net` | [www.icloud.com](https://www.icloud.com/) | [SOA](https://dns.google/resolve?name=icloud.net&type=SOA) 指向 Apple 的域名管理系统，尚缺 iCloud 业务请求依据。 |
 | B | [Google/Drive](Surge/Google/Drive.list) | `DOMAIN,drive.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis/drive/v3/rest) | 控制台使用同名服务标识，但 Drive v3 发现文档指向共享的 www.googleapis.com。 |
-| B | [Google/Search](Surge/Google/Search.list) | `DOMAIN,suggestqueries.google.com` | [support.google.com](https://support.google.com/websearch/answer/7368877?hl=en) | 自动补全文档未指定此主机，且可能跨产品使用。 |
 | B | [Google/Translate](Surge/Google/Translate.list) | `DOMAIN,translate.googleusercontent.com` | [docs.cloud.google.com](https://docs.cloud.google.com/translate/docs/reference/rest) | 翻译 API 文档未确认此内容主机。 |
-| C | [Productivity/BaiduPan](Surge/Productivity/BaiduPan.list) | `DOMAIN,d.pcs.baidu.com` | [yun.baidu.com](https://yun.baidu.com) | 网盘主页未确认这个下载主机。 |
-| C | [Productivity/Figma](Surge/Productivity/Figma.list) | `DOMAIN-SUFFIX,figmausercontent.com` | [apps.apple.com](https://apps.apple.com/us/app/figma/id1152747299) | 应用商店中的官网链接不足以确认用户内容域。 |
-| C | [Productivity/Slack](Surge/Productivity/Slack.list) | `DOMAIN-SUFFIX,slack-imgs.com` | [docs.slack.dev](https://docs.slack.dev/reference/objects/file-object/) | 文件文档未明确图片代理后缀。 |
 | C | [Productivity/Zoom](Surge/Productivity/Zoom.list) | `DOMAIN-SUFFIX,zoomcdn.net` | [support.zoom.com](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060548) | 官方防火墙说明中的同名地址清单文件并不能证明域名归属。 |
-| D | [Media/Bilibili](Surge/Media/Bilibili.list) | `DOMAIN-SUFFIX,bilivideo.cn` | [www.bilibili.tv](https://www.bilibili.tv) | 已找到静态资源域，尚缺这两个视频分发后缀的播放证据。 |
-| D | [Media/Bilibili](Surge/Media/Bilibili.list) | `DOMAIN-SUFFIX,bilivideo.com` | [www.bilibili.tv](https://www.bilibili.tv) | 已找到静态资源域，尚缺这两个视频分发后缀的播放证据。 |
-| D | [Media/Douyin](Surge/Media/Douyin.list) | `DOMAIN-SUFFIX,douyincdn.com` | [open.douyin.com](https://open.douyin.com/) | 开放平台未确认这两个媒体后缀，需要实际播放记录或官方资料。 |
-| D | [Media/Douyin](Surge/Media/Douyin.list) | `DOMAIN-SUFFIX,douyinvod.com` | [open.douyin.com](https://open.douyin.com/) | 开放平台未确认这两个媒体后缀，需要实际播放记录或官方资料。 |
-| D | [Media/Hulu](Surge/Media/Hulu.list) | `DOMAIN-SUFFIX,huluim.com` | [help.hulu.com](https://help.hulu.com/) | 帮助页引用共享资源，未确认此图片后缀。 |
-| D | [Media/Netflix](Surge/Media/Netflix.list) | `DOMAIN-SUFFIX,nflximg.com` | [www.netflix.com](https://www.netflix.com) | 页面引用的其他资源后缀不足以证明这两个后缀，需核对播放及图片请求。 |
-| D | [Media/Netflix](Surge/Media/Netflix.list) | `DOMAIN-SUFFIX,nflxvideo.net` | [www.netflix.com](https://www.netflix.com) | 页面引用的其他资源后缀不足以证明这两个后缀，需核对播放及图片请求。 |
-| D | [Media/QQMusic](Surge/Media/QQMusic.list) | `DOMAIN-SUFFIX,qqmusic.qq.com` | [y.qq.com](https://y.qq.com/portal/player.html) | QQ 音乐播放器网页未确认此后缀。 |
+| D | [Media/Bilibili](Surge/Media/Bilibili.list) | `DOMAIN-SUFFIX,bilivideo.cn` | [www.bilibili.tv](https://www.bilibili.tv) | 已找到静态资源域，尚缺 bilivideo.cn 的播放证据，播放器引用的是另一个后缀 bilivideo.com。 |
+| D | [Media/Hulu](Surge/Media/Hulu.list) | `DOMAIN-SUFFIX,huluim.com` | [help.hulu.com](https://help.hulu.com/) | [SOA](https://dns.google/resolve?name=huluim.com&type=SOA) 列出 Hulu 管理联系域，尚缺当前页面或应用的实际资源引用。 |
+| D | [Media/Netflix](Surge/Media/Netflix.list) | `DOMAIN-SUFFIX,nflximg.com` | [www.netflix.com](https://www.netflix.com) | [cdn-0 的别名](https://dns.google/resolve?name=cdn-0.nflximg.com&type=A) 含 Netflix 名称，仍缺当前图片引用。 |
+| D | [Media/Netflix](Surge/Media/Netflix.list) | `DOMAIN-SUFFIX,nflxvideo.net` | [www.netflix.com](https://www.netflix.com) | 需确认 Netflix 播放器或官方网络资料中的视频请求主机。 |
 | D | [Media/Twitch](Surge/Media/Twitch.list) | `DOMAIN-SUFFIX,twitchcdn.net` | [www.twitch.tv](https://www.twitch.tv) | 已核对其他流媒体及资源域，未找到该后缀的直接材料。 |
-| D | [Media/YouTube](Surge/Media/YouTube.list) | `DOMAIN-SUFFIX,googlevideo.com` | [support.google.com](https://support.google.com/a/answer/6214622?hl=en) | 管理员清单只覆盖部分入口，视频播放和头像请求需要进一步核对。 |
-| D | [Media/YouTube](Surge/Media/YouTube.list) | `DOMAIN,yt3.ggpht.com` | [support.google.com](https://support.google.com/a/answer/6214622?hl=en) | 管理员清单只覆盖部分入口，视频播放和头像请求需要进一步核对。 |
 | E | [Social/Discord](Surge/Social/Discord.list) | `DOMAIN-SUFFIX,discordcdn.com` | [docs.discord.com](https://docs.discord.com/developers/reference) | 官方文档列出 cdn.discordapp.com，未确认另一个独立后缀。 |
 | F | [Game/Blizzard](Surge/Game/Blizzard.list) | `DOMAIN-SUFFIX,blzstatic.com` | [www.blizzard.com](https://www.blizzard.com) | 暴雪首页使用多种资源域，未确认这一后缀仍在使用。 |
-| F | [Game/SteamCommunity](Surge/Game/SteamCommunity.list) | `DOMAIN,avatars.steamstatic.com` | [steamcommunity.com](https://steamcommunity.com) | 已见带 fastly 的主机，不能据此推定无 fastly 的旧名称仍在用。 |
-| F | [Game/SteamCommunity](Surge/Game/SteamCommunity.list) | `DOMAIN,community.steamstatic.com` | [steamcommunity.com](https://steamcommunity.com) | 已见带 fastly 的主机，不能据此推定无 fastly 的旧名称仍在用。 |
-| F | [Game/SteamShared](Surge/Game/SteamShared.list) | `DOMAIN,steamcdn-a.akamaihd.net` | [help.steampowered.com](https://help.steampowered.com/en/faqs/view/2EA8-4D75-DA21-31EB) | 官方材料提及共享 CDN，不能推断具体主机的现行用途。 |
-| F | [Game/SteamStore](Surge/Game/SteamStore.list) | `DOMAIN,store.steamstatic.com` | [store.steampowered.com](https://store.steampowered.com) | 商店已见 store.fastly.steamstatic.com，未找到旧主机的独立依据。 |

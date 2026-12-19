@@ -55,10 +55,18 @@ class DomainTests(unittest.TestCase):
             "prod-static.disney-plus.net": "Media/DisneyShared",
             "checkout.steampowered.com": "Game/SteamStore",
             "avatars.fastly.steamstatic.com": "Game/SteamCommunity",
+            "avatars.steamstatic.com": "Game/SteamCommunity",
+            "bvc-drm.bilivideo.com": "Media/Bilibili",
+            "qqmusic.qq.com": "Media/QQMusic",
+            "slack-imgs.com": "Productivity/Slack",
+            "accounts.google.com": "Google/Accounts",
+            "www.figma.com": "Productivity/Figma",
         }
         for name, path in cases.items():
             self.assertEqual(match(name), ["Surge/" + path + ".list"])
         for name in ("www.icbc.com", "www.pdd.com", "tenant.amazonaws.com",
+                     "accounts.google.cn", "figmausercontent.com", "x.figmausercontent.com",
+                     "x.qqmusic.qq.com", "x.slack-imgs.com",
                      "x.music.amazon.com", "test.dashscope.aliyuncs.com",
                      "cdn.gog-statics.com", "x.time.google.com", "examplehuya.com",
                      "test.b23.tv", "test.jetbrains.net", "test.tidalhifi.com",
@@ -118,6 +126,40 @@ class DomainTests(unittest.TestCase):
                 patch("time.sleep"):
             for kind, expected in (("DOMAIN", "主机无记录"), ("DOMAIN-SUFFIX", "根域无记录")):
                 self.assertEqual(dns_report.lookup(("example.org", (kind, "test")))[-1], expected)
+
+    def test_validate_samples(self):
+        rules = {"example.org": ("DOMAIN-SUFFIX", "test"), "other.org": ("DOMAIN", "test")}
+        header = "suffix,sample,reference\n"
+        row = "example.org,cdn.example.org,https://example.org/\n"
+        with tempfile.TemporaryDirectory() as tmp, patch.object(check, "ROOT", Path(tmp)):
+            path = Path(tmp) / "tools/dns_samples.csv"
+            path.parent.mkdir()
+            path.write_text(header + row)
+            self.assertEqual(check.load_samples(rules), {"example.org": "cdn.example.org"})
+            for sample in ("", row + row, row.replace("cdn.", ""), row.replace("cdn.", "bad"),
+                           row.replace("example.org", "other.org"), row.replace("https://", "")):
+                path.write_text(header + sample)
+                with self.assertRaises(ValueError):
+                    check.load_samples(rules)
+
+    def test_samples_are_counted_separately(self):
+        def fake_lookup(item):
+            host, (kind, path) = item
+            return path, kind, host, "已解析" if host.startswith("cdn.") else "根域无记录"
+
+        rules = {"example.org": ("DOMAIN-SUFFIX", "base")}
+        samples = {"example.org": "cdn.example.org"}
+        with patch.object(dns_report, "lookup", side_effect=fake_lookup) as lookup:
+            rows, probes = dns_report.observe(rules, samples)
+            self.assertEqual(len(rows), 1)
+            self.assertEqual(probes, [("example.org", "根域无记录", "cdn.example.org", "已解析")])
+            self.assertEqual(lookup.call_count, 2)
+            lookup.reset_mock()
+            rules["cdn.example.org"] = ("DOMAIN", "specific")
+            rows, probes = dns_report.observe(rules, samples)
+            self.assertEqual(lookup.call_count, 2)
+            self.assertEqual(len(rows), 2)
+            self.assertIn(("specific", "DOMAIN", "cdn.example.org", "已解析"), rows)
 
     def test_catalog_links(self):
         text = (check.ROOT / "CATALOG.md").read_text(encoding="utf-8")

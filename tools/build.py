@@ -7,7 +7,7 @@ from pathlib import Path
 from urllib.parse import quote
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
-from check import RAW, ROOT, load_rules, check_sources, check_pending, check_specific
+from check import RAW, ROOT, load_rules, load_samples, check_sources, check_pending, check_specific
 import regions
 
 
@@ -117,6 +117,7 @@ def main():
     docs = check_sources(rules)
     pending = check_pending(rules, docs)
     details = check_specific(rules)
+    load_samples(rules)
     print(f"{len(rules)} 条域名规则，{len(docs)} 条有出处，{len(pending)} 条待补证")
     print(f"另有 {len(details)} 条可选细分规则")
     meta = regions.check()

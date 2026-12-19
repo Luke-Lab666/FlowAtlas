@@ -1,4 +1,5 @@
 """在本地检查 Surge 规则及来源索引。仅使用 Python 标准库。"""
+import csv
 import re
 from collections import defaultdict
 from pathlib import Path
@@ -67,6 +68,25 @@ def check_specific(rules):
     return details
 
 
+def load_samples(rules):
+    """Only probe documented, strict subdomains of base suffix rules."""
+    samples = {}
+    with (ROOT / "tools/dns_samples.csv").open(encoding="utf-8", newline="") as stream:
+        rows = csv.reader(stream)
+        if next(rows, None) != ["suffix", "sample", "reference"]:
+            raise ValueError("DNS 样本表头错误")
+        for suffix, host, ref in rows:
+            if (suffix in samples or rules.get(suffix, (None,))[0] != "DOMAIN-SUFFIX"
+                    or not host.endswith("." + suffix) or len(host) > 253
+                    or not RULE.fullmatch("DOMAIN," + host)
+                    or not re.fullmatch(r"https://[^/\s]+(?:/\S*)?", ref)):
+                raise ValueError(f"DNS 样本重复、引用缺失或归属错误 {suffix} {host}")
+            samples[suffix] = host
+    if not samples:
+        raise ValueError("DNS 样本为空")
+    return samples
+
+
 def check_sources(rules):
     documented = set()
     for line in (ROOT / "SOURCES.md").read_text(encoding="utf-8").splitlines():
@@ -116,6 +136,7 @@ if __name__ == "__main__":
     documented = check_sources(rules)
     pending = check_pending(rules, documented)
     details = check_specific(rules)
+    print(f"{len(load_samples(rules))} 个 DNS 子域样本")
     print(f"{len({name for _, name in rules.values()})} 份文件，{len(rules)} 条规则，"
           f"{len(documented)} 条有出处，{len(pending)} 条待补证")
     print(f"另有 {len(details)} 条可选细分规则")

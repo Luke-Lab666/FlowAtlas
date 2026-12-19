@@ -4,20 +4,20 @@ Surge 分流规则库，包含按服务划分的域名规则和独立的[地区 
 
 ## 域名规则
 
-**395 份文件 · 1218 条规则**　[主库目录与原文链接](CATALOG.md) · [可选细分目录](SPECIFIC.md) · [第一阶段核对记录](REVIEW.md) · [查看域名依据](SOURCES.md) · [下载 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
+**395 份文件 · 1216 条规则**　[主库目录与原文链接](CATALOG.md) · [可选细分目录](SPECIFIC.md) · [第五阶段复核](AUDIT.md) · [查看域名依据](SOURCES.md) · [下载 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
 
 | 分类 | 文件 | 规则 | 示例 |
 | --- | ---: | ---: | --- |
 | [AI](Surge/AI) | 43 | 119 | [ChatGPT](Surge/AI/ChatGPT.list)、[Claude](Surge/AI/Claude.list)、[GitHub Copilot](Surge/AI/GitHubCopilot.list) |
 | [Apple](Surge/Apple) | 26 | 102 | [Apple Intelligence](Surge/Apple/AppleIntelligence.list)、[Siri](Surge/Apple/Siri.list)、[系统更新](Surge/Apple/SoftwareUpdate.list) |
-| [Google](Surge/Google) | 18 | 67 | [Drive](Surge/Google/Drive.list)、[Meet](Surge/Google/Meet.list)、[FCM](Surge/Google/FCM.list) |
+| [Google](Surge/Google) | 18 | 66 | [Drive](Surge/Google/Drive.list)、[Meet](Surge/Google/Meet.list)、[FCM](Surge/Google/FCM.list) |
 | [Microsoft](Surge/Microsoft) | 15 | 78 | [OneDrive](Surge/Microsoft/OneDrive.list)、[Teams](Surge/Microsoft/Teams.list)、[SharePoint](Surge/Microsoft/SharePoint.list) |
 | [流媒体](Surge/Media) | 56 | 146 | [YouTube](Surge/Media/YouTube.list)、[Netflix](Surge/Media/Netflix.list) |
 | [音乐与音频](Surge/Music) | 20 | 57 | [酷狗](Surge/Music/Kugou.list)、[喜马拉雅](Surge/Music/Ximalaya.list)、[Bandcamp](Surge/Music/Bandcamp.list) |
 | [社交](Surge/Social) | 17 | 57 | [Discord](Surge/Social/Discord.list)、[Telegram](Surge/Social/Telegram.list) |
 | [开发](Surge/Developer) | 19 | 55 | [GitHub](Surge/Developer/GitHub.list)、[Docker](Surge/Developer/Docker.list) |
 | [游戏](Surge/Game) | 39 | 92 | [Steam 商店](Surge/Game/SteamStore.list)、[Steam 社区](Surge/Game/SteamCommunity.list) |
-| [办公](Surge/Productivity) | 12 | 32 | [Notion](Surge/Productivity/Notion.list)、[Slack](Surge/Productivity/Slack.list) |
+| [办公](Surge/Productivity) | 12 | 31 | [Notion](Surge/Productivity/Notion.list)、[Slack](Surge/Productivity/Slack.list) |
 | [知识与教育](Surge/Knowledge) | 8 | 11 | [Wikipedia](Surge/Knowledge/Wikipedia.list)、[arXiv](Surge/Knowledge/Arxiv.list) |
 | [国内服务](Surge/China) | 27 | 80 | [Baidu](Surge/China/Baidu.list)、[ChinaRail](Surge/China/ChinaRail.list)、[AMap](Surge/China/AMap.list) |
 | [金融与支付](Surge/Finance) | 26 | 84 | [Alipay](Surge/Finance/Alipay.list)、[WeChatPay](Surge/Finance/WeChatPay.list)、[Stripe](Surge/Finance/Stripe.list) |
@@ -32,7 +32,7 @@ Surge 分流规则库，包含按服务划分的域名规则和独立的[地区 
 
 [服务细分目录](SPECIFIC.md)列出主库后缀下可单独匹配的主机，包括 [Spotify 登录](Specific/Music/SpotifyAuth.list)、[Xbox 多人会话](Specific/Game/XboxSessions.list)、[英雄联盟下载](Specific/Game/LeagueDownload.list)、[Twitch 播放列表](Specific/Media/TwitchPlayback.list) 和 [DeepSeek API](Specific/AI/DeepSeekAPI.list)。细分目录共 42 份文件、58 条精确规则，独立打包，不计入主库总数。
 
-Surge 按顺序匹配。若主库后缀排在对应的细分规则之前，该后缀会先命中。仅使用原文件时，原有覆盖范围不变。
+Surge 按顺序匹配。若主库后缀排在对应的细分规则之前，该后缀会先命中。细分文件不改变主库的匹配范围。
 
 ## 地区 IP 规则
 
@@ -56,6 +56,8 @@ Surge 按顺序匹配。若主库后缀排在对应的细分规则之前，该�
 
 ## 匹配范围
 
+第五阶段移出 accounts.google.cn 和 figmausercontent.com，将 slack-imgs.com 和 qqmusic.qq.com 收窄为精确匹配。[调整依据及 DNS 核对结果](AUDIT.md)
+
 - DNS 和时间服务文件只匹配可见的主机名。直接使用 IP 地址的请求可能无法命中。游戏会话、启动器、下载和播放器入口只覆盖列出的主机，无法据此识别所有对局、动态下载节点或音视频流。
 - 国内服务、金融与支付、购物、云计算和网络测速按精确主机匹配。比如 www.amazon.com 属于购物，aws.amazon.com 属于云计算。测速文件覆盖已核对的入口和接口，动态分配的测速节点可能不在其中。
 - 微信支付文件收录 pay.wechatpay.cn 和 gtimg.wechatpay.cn。pay.weixin.qq.com 仍由既有的微信后缀覆盖。金融文件只按主机名分类，不能识别交易内容。
@@ -66,7 +68,7 @@ Surge 按顺序匹配。若主库后缀排在对应的细分规则之前，该�
 
 ## 来源与验证
 
-首版依据模型已有知识整理，后续按服务商官方资料逐条核对。未导入或转换第三方分流规则库。主库当前 1188 条规则有[来源记录](SOURCES.md)，包括官方文档、服务入口、页面引用和跳转。另有 [30 条待补证规则](REVIEW.md#待补证)仍保留在原文件中。来源能说明主机与服务有关，不能证明后缀下所有子域都属于同一业务。尚未在 Surge 真机逐项验证。
+首版依据模型已有知识整理，后续按服务商官方资料逐条核对。未导入或转换第三方分流规则库。主库当前 1201 条规则有[来源记录](SOURCES.md)，包括官方文档、服务入口、页面引用、跳转、资源对照及公开 DNS 别名。另有 [15 条待补证规则](REVIEW.md#待补证)仍保留在原文件中。来源能说明主机与服务有关，不能证明后缀下所有子域都属于同一业务。尚未在 Surge 真机逐项验证。
 
 在仓库根目录运行 `python3 tools/check.py` 可离线检查格式、重复项、父域覆盖，以及来源索引、待补证清单与规则文件的一致性。检查不访问网络，无法判断域名是否仍在使用。
 

@@ -87,7 +87,7 @@
 
 | Google | 规则 | 待补证 | 文件 |
 | --- | ---: | ---: | --- |
-| [Accounts](Surge/Google/Accounts.list) | 3 | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Accounts.list) |
+| [Accounts](Surge/Google/Accounts.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Accounts.list) |
 | [AppsScript](Surge/Google/AppsScript.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/AppsScript.list) |
 | [Calendar](Surge/Google/Calendar.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Calendar.list) |
 | [Cloud](Surge/Google/Cloud.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Cloud.list) |
@@ -101,7 +101,7 @@
 | [Photos](Surge/Google/Photos.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Photos.list) |
 | [Play](Surge/Google/Play.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Play.list) |
 | [Scholar](Surge/Google/Scholar.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Scholar.list) |
-| [Search](Surge/Google/Search.list) | 5 | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Search.list) |
+| [Search](Surge/Google/Search.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Search.list) |
 | [Sites](Surge/Google/Sites.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Sites.list) |
 | [Takeout](Surge/Google/Takeout.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Takeout.list) |
 | [Translate](Surge/Google/Translate.list) | 3 | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Translate.list) |
@@ -133,7 +133,7 @@
 | [Abema](Surge/Media/Abema.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Abema.list) |
 | [AcFun](Surge/Media/AcFun.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/AcFun.list) |
 | [BBCiPlayer](Surge/Media/BBCiPlayer.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/BBCiPlayer.list) |
-| [Bilibili](Surge/Media/Bilibili.list) | 8 | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Bilibili.list) |
+| [Bilibili](Surge/Media/Bilibili.list) | 8 | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Bilibili.list) |
 | [BritBox](Surge/Media/BritBox.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/BritBox.list) |
 | [Catchplay](Surge/Media/Catchplay.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Catchplay.list) |
 | [CCTV](Surge/Media/CCTV.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/CCTV.list) |
@@ -145,7 +145,7 @@
 | [DisneyPlayback](Surge/Media/DisneyPlayback.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/DisneyPlayback.list) |
 | [DisneyPlus](Surge/Media/DisneyPlus.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/DisneyPlus.list) |
 | [DisneyShared](Surge/Media/DisneyShared.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/DisneyShared.list) |
-| [Douyin](Surge/Media/Douyin.list) | 3 | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Douyin.list) |
+| [Douyin](Surge/Media/Douyin.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Douyin.list) |
 | [Douyu](Surge/Media/Douyu.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Douyu.list) |
 | [FOD](Surge/Media/FOD.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/FOD.list) |
 | [HBO](Surge/Media/HBO.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/HBO.list) |
@@ -168,7 +168,7 @@
 | [Plex](Surge/Media/Plex.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Plex.list) |
 | [Pluto](Surge/Media/Pluto.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Pluto.list) |
 | [PrimeVideo](Surge/Media/PrimeVideo.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/PrimeVideo.list) |
-| [QQMusic](Surge/Media/QQMusic.list) | 3 | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/QQMusic.list) |
+| [QQMusic](Surge/Media/QQMusic.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/QQMusic.list) |
 | [Roku](Surge/Media/Roku.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Roku.list) |
 | [SoundCloud](Surge/Media/SoundCloud.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/SoundCloud.list) |
 | [Spotify](Surge/Media/Spotify.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Spotify.list) |
@@ -185,7 +185,7 @@
 | [Wowow](Surge/Media/Wowow.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Wowow.list) |
 | [Yangshipin](Surge/Media/Yangshipin.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Yangshipin.list) |
 | [Youku](Surge/Media/Youku.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Youku.list) |
-| [YouTube](Surge/Media/YouTube.list) | 8 | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/YouTube.list) |
+| [YouTube](Surge/Media/YouTube.list) | 8 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/YouTube.list) |
 
 ## Music
 
@@ -289,10 +289,10 @@
 | [Rockstar](Surge/Game/Rockstar.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Game/Rockstar.list) |
 | [SquareEnix](Surge/Game/SquareEnix.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Game/SquareEnix.list) |
 | [StarRail](Surge/Game/StarRail.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Game/StarRail.list) |
-| [SteamCommunity](Surge/Game/SteamCommunity.list) | 6 | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Game/SteamCommunity.list) |
+| [SteamCommunity](Surge/Game/SteamCommunity.list) | 6 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Game/SteamCommunity.list) |
 | [SteamDownload](Surge/Game/SteamDownload.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Game/SteamDownload.list) |
-| [SteamShared](Surge/Game/SteamShared.list) | 7 | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Game/SteamShared.list) |
-| [SteamStore](Surge/Game/SteamStore.list) | 4 | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Game/SteamStore.list) |
+| [SteamShared](Surge/Game/SteamShared.list) | 7 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Game/SteamShared.list) |
+| [SteamStore](Surge/Game/SteamStore.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Game/SteamStore.list) |
 | [TencentGames](Surge/Game/TencentGames.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Game/TencentGames.list) |
 | [Ubisoft](Surge/Game/Ubisoft.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Game/Ubisoft.list) |
 | [ValorantCN](Surge/Game/ValorantCN.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Game/ValorantCN.list) |
@@ -307,15 +307,15 @@
 | 办公 | 规则 | 待补证 | 文件 |
 | --- | ---: | ---: | --- |
 | [AliyunDrive](Surge/Productivity/AliyunDrive.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Productivity/AliyunDrive.list) |
-| [BaiduPan](Surge/Productivity/BaiduPan.list) | 3 | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Productivity/BaiduPan.list) |
+| [BaiduPan](Surge/Productivity/BaiduPan.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Productivity/BaiduPan.list) |
 | [Canva](Surge/Productivity/Canva.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Productivity/Canva.list) |
 | [DingTalk](Surge/Productivity/DingTalk.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Productivity/DingTalk.list) |
 | [Dropbox](Surge/Productivity/Dropbox.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Productivity/Dropbox.list) |
 | [Feishu](Surge/Productivity/Feishu.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Productivity/Feishu.list) |
-| [Figma](Surge/Productivity/Figma.list) | 2 | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Productivity/Figma.list) |
+| [Figma](Surge/Productivity/Figma.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Productivity/Figma.list) |
 | [Notion](Surge/Productivity/Notion.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Productivity/Notion.list) |
 | [ProtonMail](Surge/Productivity/ProtonMail.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Productivity/ProtonMail.list) |
-| [Slack](Surge/Productivity/Slack.list) | 4 | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Productivity/Slack.list) |
+| [Slack](Surge/Productivity/Slack.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Productivity/Slack.list) |
 | [TencentMeeting](Surge/Productivity/TencentMeeting.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Productivity/TencentMeeting.list) |
 | [Zoom](Surge/Productivity/Zoom.list) | 3 | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Productivity/Zoom.list) |
 
