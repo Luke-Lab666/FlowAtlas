@@ -4,3 +4,6 @@ DOMAIN,outlook.office.com
 DOMAIN,outlook.office365.com
 DOMAIN,smtp.office365.com
 DOMAIN,smtp-mail.outlook.com
+DOMAIN,outlook.cloud.microsoft
+DOMAIN,www.outlook.com
+DOMAIN-SUFFIX,outlookmobile.com

@@ -1,2 +1,4 @@
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN,mcp-proxy.anthropic.com
+DOMAIN,assets-proxy.anthropic.com

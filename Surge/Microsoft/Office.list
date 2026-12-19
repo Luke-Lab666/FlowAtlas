@@ -3,3 +3,9 @@ DOMAIN,www.office.com
 DOMAIN,www.microsoft365.com
 DOMAIN,officecdn.microsoft.com
 DOMAIN,config.office.com
+DOMAIN-SUFFIX,officeapps.live.com
+DOMAIN-SUFFIX,online.office.com
+DOMAIN,office.live.com
+DOMAIN,officeclient.microsoft.com
+DOMAIN,office15client.microsoft.com
+DOMAIN,appsforoffice.microsoft.com
