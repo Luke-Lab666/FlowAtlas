@@ -1,0 +1,33 @@
+name: FlowAtlas checks
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 4 * * 1'
+
+permissions: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Fetch this public repository
+        run: |
+          git init -q
+          git fetch --depth=1 --no-tags "https://github.com/${GITHUB_REPOSITORY}.git" "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+      - name: Validate and rebuild archives
+        run: |
+          python3 -m unittest discover -s tools -v
+          python3 tools/build.py --output dist
+          (cd dist && sha256sum --check SHA256SUMS)
+      - name: Report DNS observations
+        if: github.event_name != 'push'
+        run: python3 tools/dns_report.py
+      - name: Compare latest APNIC report
+        if: github.event_name != 'push'
+        run: python3 tools/regions.py --latest
