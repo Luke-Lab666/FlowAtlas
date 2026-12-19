@@ -1,0 +1,10 @@
+DOMAIN-SUFFIX,github.com
+DOMAIN-SUFFIX,githubassets.com
+DOMAIN,raw.githubusercontent.com
+DOMAIN,objects.githubusercontent.com
+DOMAIN,avatars.githubusercontent.com
+DOMAIN,user-images.githubusercontent.com
+DOMAIN,release-assets.githubusercontent.com
+DOMAIN,camo.githubusercontent.com
+DOMAIN-SUFFIX,github.dev
+DOMAIN-SUFFIX,ghcr.io
