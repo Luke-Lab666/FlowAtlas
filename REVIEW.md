@@ -35,6 +35,12 @@
 | [Media/Bilibili](Surge/Media/Bilibili.list) | `p.bstarstatic.com`、`pic.bstarstatic.com` |
 | [Microsoft/Copilot](Surge/Microsoft/Copilot.list) | `copilot.com` |
 
+## 后续复核
+
+第一阶段的 33 条记录中，b23.tv 的应用关联文件、www.jetbrains.net 和 tidalhifi.com 的跳转补充了三条依据。已改为精确主机匹配，详见[第三阶段复核](SOURCES.md#第三阶段复核)。上表保留第一阶段结束时的统计。
+
+上轮两处 DNS 都未返回地址的四个精确主机中，Apple 仍列出两条 Swift Playgrounds 主机，OpenAI 仍列出 desktop.chat.openai.com，accounts.google.cn 继续待补证。单次 DNS 失败不能确认主机停用。
+
 ## 待补证
 
 以下规则仍在对应文件中，保持原有匹配。所列链接是已经检查过的资料，不足以确认目标主机。无法从一个首页或一次请求推断域名已停用。后续可依据新的官方说明或经授权的实际请求复核。
@@ -42,7 +48,6 @@
 | 组别 | 规则文件 | 待查规则 | 查阅资料 | 尚缺依据 |
 | --- | --- | --- | --- | --- |
 | A | [Developer/Gitee](Surge/Developer/Gitee.list) | `DOMAIN-SUFFIX,gitee.io` | [gitee.com](https://gitee.com) | 需核对 Pages 业务当前的自定义站点与托管后缀。 |
-| A | [Developer/JetBrains](Surge/Developer/JetBrains.list) | `DOMAIN-SUFFIX,jetbrains.net` | [www.jetbrains.com](https://www.jetbrains.com) | 尚无材料说明该后缀下的产品范围。 |
 | B | [Apple/AppleMaps](Surge/Apple/AppleMaps.list) | `DOMAIN,gsp-ssl.ls.apple.com` | [maps.apple.com](https://maps.apple.com) | 地图网页未列出这两个位置服务主机，需区分地图和系统定位。 |
 | B | [Apple/AppleMaps](Surge/Apple/AppleMaps.list) | `DOMAIN,gspe35-ssl.ls.apple.com` | [maps.apple.com](https://maps.apple.com) | 地图网页未列出这两个位置服务主机，需区分地图和系统定位。 |
 | B | [Apple/AppleMusic](Surge/Apple/AppleMusic.list) | `DOMAIN,audio-ssl.itunes.apple.com` | [music.apple.com](https://music.apple.com) | Apple 列出了共享的 iTunes 域，未确认这个音频主机当前的业务范围。 |
@@ -55,7 +60,6 @@
 | C | [Productivity/Figma](Surge/Productivity/Figma.list) | `DOMAIN-SUFFIX,figmausercontent.com` | [apps.apple.com](https://apps.apple.com/us/app/figma/id1152747299) | 应用商店中的官网链接不足以确认用户内容域。 |
 | C | [Productivity/Slack](Surge/Productivity/Slack.list) | `DOMAIN-SUFFIX,slack-imgs.com` | [docs.slack.dev](https://docs.slack.dev/reference/objects/file-object/) | 文件文档未明确图片代理后缀。 |
 | C | [Productivity/Zoom](Surge/Productivity/Zoom.list) | `DOMAIN-SUFFIX,zoomcdn.net` | [support.zoom.com](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060548) | 官方防火墙说明中的同名地址清单文件并不能证明域名归属。 |
-| D | [Media/Bilibili](Surge/Media/Bilibili.list) | `DOMAIN-SUFFIX,b23.tv` | [openhome.bilibili.com](https://openhome.bilibili.com/) | 短链根路径没有显示有效目标，需带有效内容标识的官方分享链接。 |
 | D | [Media/Bilibili](Surge/Media/Bilibili.list) | `DOMAIN-SUFFIX,bilivideo.cn` | [www.bilibili.tv](https://www.bilibili.tv) | 已找到静态资源域，尚缺这两个视频分发后缀的播放证据。 |
 | D | [Media/Bilibili](Surge/Media/Bilibili.list) | `DOMAIN-SUFFIX,bilivideo.com` | [www.bilibili.tv](https://www.bilibili.tv) | 已找到静态资源域，尚缺这两个视频分发后缀的播放证据。 |
 | D | [Media/Douyin](Surge/Media/Douyin.list) | `DOMAIN-SUFFIX,douyincdn.com` | [open.douyin.com](https://open.douyin.com/) | 开放平台未确认这两个媒体后缀，需要实际播放记录或官方资料。 |
@@ -64,7 +68,6 @@
 | D | [Media/Netflix](Surge/Media/Netflix.list) | `DOMAIN-SUFFIX,nflximg.com` | [www.netflix.com](https://www.netflix.com) | 页面引用的其他资源后缀不足以证明这两个后缀，需核对播放及图片请求。 |
 | D | [Media/Netflix](Surge/Media/Netflix.list) | `DOMAIN-SUFFIX,nflxvideo.net` | [www.netflix.com](https://www.netflix.com) | 页面引用的其他资源后缀不足以证明这两个后缀，需核对播放及图片请求。 |
 | D | [Media/QQMusic](Surge/Media/QQMusic.list) | `DOMAIN-SUFFIX,qqmusic.qq.com` | [y.qq.com](https://y.qq.com/portal/player.html) | QQ 音乐播放器网页未确认此后缀。 |
-| D | [Media/Tidal](Surge/Media/Tidal.list) | `DOMAIN-SUFFIX,tidalhifi.com` | [listen.tidal.com](https://listen.tidal.com/) | 未确认旧品牌后缀是否仍承载当前服务。 |
 | D | [Media/Twitch](Surge/Media/Twitch.list) | `DOMAIN-SUFFIX,twitchcdn.net` | [www.twitch.tv](https://www.twitch.tv) | 已核对其他流媒体及资源域，未找到该后缀的直接材料。 |
 | D | [Media/YouTube](Surge/Media/YouTube.list) | `DOMAIN-SUFFIX,googlevideo.com` | [support.google.com](https://support.google.com/a/answer/6214622?hl=en) | 管理员清单只覆盖部分入口，视频播放和头像请求需要进一步核对。 |
 | D | [Media/YouTube](Surge/Media/YouTube.list) | `DOMAIN,yt3.ggpht.com` | [support.google.com](https://support.google.com/a/answer/6214622?hl=en) | 管理员清单只覆盖部分入口，视频播放和头像请求需要进一步核对。 |

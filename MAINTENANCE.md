@@ -23,7 +23,7 @@ python3 tools/build.py --output dist
 | Surge-Sourced.zip | 仅包含来源索引覆盖的域名规则 |
 | Surge-APNIC.zip | 分地区、分地址族的 IP 规则 |
 
-修改域名规则时，同步维护 [来源索引](SOURCES.md) 或 [待补证清单](REVIEW.md#待补证)。运行 `python3 tools/build.py --refresh` 更新 README 数量。新增分类时先在 README 增加分类示例行。
+修改域名规则时，同步维护 [来源索引](SOURCES.md) 或 [待补证清单](REVIEW.md#待补证)。运行 `python3 tools/build.py --refresh` 更新 README 数量和 [规则文件目录](CATALOG.md)。新增分类时先在 README 增加分类示例行。
 
 ## 在线复核
 

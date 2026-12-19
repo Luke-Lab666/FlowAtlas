@@ -497,3 +497,254 @@
 | [Social/Xiaohongshu](Surge/Social/Xiaohongshu.list) | `*.xiaohongshu.com` | [open.xiaohongshu.com](https://open.xiaohongshu.com/) | 官方入口 open.xiaohongshu.com |
 | [Social/Zhihu](Surge/Social/Zhihu.list) | `*.zhihu.com` | [www.zhihu.com](https://www.zhihu.com) | 官方入口 www.zhihu.com |
 | [Social/Zhihu](Surge/Social/Zhihu.list) | `*.zhimg.com` | [www.zhihu.com](https://www.zhihu.com) | 资料或网页引用 pic1.zhimg.com |
+
+## 第三阶段复核
+
+| 规则文件 | 精确主机 | 依据 | 处理说明 |
+| --- | --- | --- | --- |
+| [Developer/JetBrains](Surge/Developer/JetBrains.list) | `www.jetbrains.net` | [www.jetbrains.net](https://www.jetbrains.net/) | www.jetbrains.net 跳转到 www.jetbrains.com。只匹配已观察到的入口。 |
+| [Media/Tidal](Surge/Media/Tidal.list) | `tidalhifi.com` | [tidalhifi.com](https://tidalhifi.com/) | 旧站跳转至 tidal.com。未确认所有子域的用途。 |
+| [Media/Bilibili](Surge/Media/Bilibili.list) | `b23.tv` | [b23.tv](https://b23.tv/.well-known/assetlinks.json) | Android 应用关联文件声明 tv.danmaku.bili。另见 [Apple 应用关联](https://b23.tv/.well-known/apple-app-site-association)。 |
+
+## 第三阶段扩充
+
+以下主机均使用精确匹配。引用来源可为官网入口、厂商文档、应用商店开发者链接或官网引用的资源。部分链接会随地区或客户端版本跳转。
+
+### 国内服务
+
+| 规则文件 | 精确主机 | 来源 | 核对方式 |
+| --- | --- | --- | --- |
+| [China/AMap](Surge/China/AMap.list) | `webapi.amap.com` | [lbs.amap.com](https://lbs.amap.com/api/javascript-api-v2/guide/abc/load) | 官网或文档列出的主机 |
+| [China/AMap](Surge/China/AMap.list) | `restapi.amap.com` | [lbs.amap.com](https://lbs.amap.com/api/webservice/guide/api/georegeo) | 官网或文档列出的主机 |
+| [China/AMap](Surge/China/AMap.list) | `lbs.amap.com` | [lbs.amap.com](https://lbs.amap.com) | 官网入口 |
+| [China/AMap](Surge/China/AMap.list) | `uri.amap.com`、`ditu.amap.com` | [uri.amap.com](https://uri.amap.com) | 官网或文档列出的主机 |
+| [China/AMap](Surge/China/AMap.list) | `www.amap.com` | [www.amap.com](https://www.amap.com) | 官网入口 |
+| [China/Baidu](Surge/China/Baidu.list) | `baike.baidu.com` | [baike.baidu.com](https://baike.baidu.com) | 官网入口 |
+| [China/Baidu](Surge/China/Baidu.list) | `fanyi.baidu.com` | [fanyi.baidu.com](https://fanyi.baidu.com) | 官网入口 |
+| [China/Baidu](Surge/China/Baidu.list) | `image.baidu.com` | [image.baidu.com](https://image.baidu.com) | 官网入口 |
+| [China/Baidu](Surge/China/Baidu.list) | `m.baidu.com` | [m.baidu.com](https://m.baidu.com) | 官网入口 |
+| [China/Baidu](Surge/China/Baidu.list) | `news.baidu.com` | [news.baidu.com](https://news.baidu.com) | 官网入口 |
+| [China/Baidu](Surge/China/Baidu.list) | `api.fanyi.baidu.com` | [developer.baidu.com](https://developer.baidu.com/) | 官网或文档列出的主机 |
+| [China/Baidu](Surge/China/Baidu.list) | `wenku.baidu.com` | [wenku.baidu.com](https://wenku.baidu.com) | 官网入口 |
+| [China/Baidu](Surge/China/Baidu.list) | `www.baidu.com`、`tieba.baidu.com` | [www.baidu.com](https://www.baidu.com) | 官网或文档列出的主机 |
+| [China/Baidu](Surge/China/Baidu.list) | `zhidao.baidu.com` | [zhidao.baidu.com](https://zhidao.baidu.com) | 官网入口 |
+| [China/BaiduMaps](Surge/China/BaiduMaps.list) | `lbsyun.baidu.com` | [lbsyun.baidu.com](https://lbsyun.baidu.com) | 官网入口 |
+| [China/BaiduMaps](Surge/China/BaiduMaps.list) | `map.baidu.com` | [map.baidu.com](https://map.baidu.com) | 官网入口 |
+| [China/Cainiao](Surge/China/Cainiao.list) | `www.cainiao.com` | [www.cainiao.com](https://www.cainiao.com) | 官网入口 |
+| [China/ChinaMobile](Surge/China/ChinaMobile.list) | `www.10086.cn`、`shop.10086.cn` | [www.10086.cn](https://www.10086.cn) | 官网或文档列出的主机 |
+| [China/ChinaRail](Surge/China/ChinaRail.list) | `kyfw.12306.cn` | [kyfw.12306.cn](https://kyfw.12306.cn) | 官网入口 |
+| [China/ChinaRail](Surge/China/ChinaRail.list) | `mobile.12306.cn` | [mobile.12306.cn](https://mobile.12306.cn) | 官网入口 |
+| [China/ChinaRail](Surge/China/ChinaRail.list) | `www.12306.cn` | [www.12306.cn](https://www.12306.cn) | 官网入口 |
+| [China/ChinaUnicom](Surge/China/ChinaUnicom.list) | `m.10010.com` | [m.10010.com](https://m.10010.com/) | 官网入口 |
+| [China/ChinaUnicom](Surge/China/ChinaUnicom.list) | `www.10010.com`、`m.client.10010.com` | [apps.apple.com](https://apps.apple.com/cn/app/id416457422) | 开发者提供的链接 |
+| [China/Ctrip](Surge/China/Ctrip.list) | `hotels.ctrip.com` | [hotels.ctrip.com](https://hotels.ctrip.com) | 官网入口 |
+| [China/Ctrip](Surge/China/Ctrip.list) | `m.ctrip.com` | [m.ctrip.com](https://m.ctrip.com) | 官网入口 |
+| [China/Ctrip](Surge/China/Ctrip.list) | `www.ctrip.com`、`flights.ctrip.com`、`trains.ctrip.com`、`bus.ctrip.com`、`car.ctrip.com`、`my.ctrip.com` | [www.ctrip.com](https://www.ctrip.com) | 官网或文档列出的主机 |
+| [China/DiDi](Surge/China/DiDi.list) | `www.didiglobal.com` | [www.didiglobal.com](https://www.didiglobal.com) | 官网入口 |
+| [China/Dianping](Surge/China/Dianping.list) | `www.dianping.com` | [apps.apple.com](https://apps.apple.com/cn/app/id351091731) | 开发者提供的链接 |
+| [China/Dianping](Surge/China/Dianping.list) | `w.dianping.com` | [www.meituan.com](https://www.meituan.com) | 官网或文档列出的主机 |
+| [China/Douban](Surge/China/Douban.list) | `book.douban.com` | [book.douban.com](https://book.douban.com) | 官网入口 |
+| [China/Douban](Surge/China/Douban.list) | `movie.douban.com` | [movie.douban.com](https://movie.douban.com) | 官网入口 |
+| [China/Douban](Surge/China/Douban.list) | `music.douban.com` | [music.douban.com](https://music.douban.com) | 官网入口 |
+| [China/Douban](Surge/China/Douban.list) | `www.douban.com`、`asset.doubanio.com`、`img2.doubanio.com`、`img3.doubanio.com`、`img9.doubanio.com` | [www.douban.com](https://www.douban.com) | 官网或文档列出的主机 |
+| [China/Eleme](Surge/China/Eleme.list) | `h5.ele.me` | [h5.ele.me](https://h5.ele.me) | 官网入口 |
+| [China/Eleme](Surge/China/Eleme.list) | `www.ele.me`、`taobaoshangou.ele.me` | [www.ele.me](https://www.ele.me) | 官网或文档列出的主机 |
+| [China/HuaweiCloudDrive](Surge/China/HuaweiCloudDrive.list) | `cloud.huawei.com` | [cloud.huawei.com](https://cloud.huawei.com) | 官网入口 |
+| [China/Kuaishou](Surge/China/Kuaishou.list) | `live.kuaishou.com` | [live.kuaishou.com](https://live.kuaishou.com) | 官网入口 |
+| [China/Kuaishou](Surge/China/Kuaishou.list) | `www.kuaishou.com` | [www.kuaishou.com](https://www.kuaishou.com) | 官网入口 |
+| [China/Meituan](Surge/China/Meituan.list) | `waimai.meituan.com` | [waimai.meituan.com](https://waimai.meituan.com) | 官网入口 |
+| [China/Meituan](Surge/China/Meituan.list) | `www.meituan.com`、`i.meituan.com` | [www.meituan.com](https://www.meituan.com) | 官网或文档列出的主机 |
+| [China/NetEaseMail](Surge/China/NetEaseMail.list) | `email.163.com` | [email.163.com](https://email.163.com) | 官网入口 |
+| [China/NetEaseMail](Surge/China/NetEaseMail.list) | `mail.126.com` | [mail.126.com](https://mail.126.com) | 官网入口 |
+| [China/NetEaseMail](Surge/China/NetEaseMail.list) | `mail.163.com` | [mail.163.com](https://mail.163.com) | 官网入口 |
+| [China/NetEaseMail](Surge/China/NetEaseMail.list) | `mail.yeah.net` | [mail.yeah.net](https://mail.yeah.net) | 官网入口 |
+| [China/NetEaseNews](Surge/China/NetEaseNews.list) | `m.163.com`、`3g.163.com`、`channel.m.163.com` | [m.163.com](https://m.163.com/) | 官网或文档列出的主机 |
+| [China/QQ](Surge/China/QQ.list) | `im.qq.com` | [im.qq.com](https://im.qq.com/index) | 官网入口 |
+| [China/QQ](Surge/China/QQ.list) | `qzone.qq.com` | [qzone.qq.com](https://qzone.qq.com) | 官网入口 |
+| [China/QQMail](Surge/China/QQMail.list) | `exmail.qq.com` | [exmail.qq.com](https://exmail.qq.com) | 官网入口 |
+| [China/QQMail](Surge/China/QQMail.list) | `mail.qq.com` | [mail.qq.com](https://mail.qq.com) | 官网入口 |
+| [China/SFExpress](Surge/China/SFExpress.list) | `www.sf-express.com` | [www.sf-express.com](https://www.sf-express.com/chn/sc) | 官网入口 |
+| [China/SinaNews](Surge/China/SinaNews.list) | `finance.sina.com.cn` | [finance.sina.com.cn](https://finance.sina.com.cn) | 官网入口 |
+| [China/SinaNews](Surge/China/SinaNews.list) | `news.sina.com.cn` | [news.sina.com.cn](https://news.sina.com.cn) | 官网入口 |
+| [China/SinaNews](Surge/China/SinaNews.list) | `sports.sina.com.cn` | [sports.sina.com.cn](https://sports.sina.com.cn) | 官网入口 |
+| [China/TencentDocs](Surge/China/TencentDocs.list) | `docs.qq.com` | [docs.qq.com](https://docs.qq.com/) | 官网入口 |
+| [China/TencentMaps](Surge/China/TencentMaps.list) | `lbs.qq.com` | [lbs.qq.com](https://lbs.qq.com) | 官网入口 |
+| [China/TencentMaps](Surge/China/TencentMaps.list) | `map.qq.com`、`apis.map.qq.com` | [map.qq.com](https://map.qq.com) | 官网或文档列出的主机 |
+| [China/TencentMaps](Surge/China/TencentMaps.list) | `mapapi.qq.com` | [lbs.qq.com](https://lbs.qq.com/webApi/javascriptGL/glGuide/glBasic) | 官网或文档列出的主机 |
+| [China/TencentNews](Surge/China/TencentNews.list) | `news.qq.com` | [apps.apple.com](https://apps.apple.com/cn/app/id399363156) | 开发者提供的链接 |
+| [China/Toutiao](Surge/China/Toutiao.list) | `m.toutiao.com` | [m.toutiao.com](https://m.toutiao.com) | 入口跳转至 www.toutiao.com |
+| [China/Toutiao](Surge/China/Toutiao.list) | `www.toutiao.com` | [www.toutiao.com](https://www.toutiao.com) | 官网入口 |
+| [China/XiaomiCloud](Surge/China/XiaomiCloud.list) | `i.mi.com` | [i.mi.com](https://i.mi.com) | 官网入口 |
+| [China/Xunlei](Surge/China/Xunlei.list) | `www.xunlei.com` | [www.xunlei.com](https://www.xunlei.com/) | 官网入口 |
+
+### 金融与支付
+
+| 规则文件 | 精确主机 | 来源 | 核对方式 |
+| --- | --- | --- | --- |
+| [Finance/ABC](Surge/Finance/ABC.list) | `www.abchina.com`、`app.abchina.com`、`ebank.abchina.com.cn` | [www.abchina.com](https://www.abchina.com/cn/) | 官网或文档列出的主机 |
+| [Finance/Adyen](Surge/Finance/Adyen.list) | `ca-live.adyen.com`、`ca-test.adyen.com` | [docs.adyen.com](https://docs.adyen.com/development-resources/live-endpoints/) | 官网或文档列出的主机 |
+| [Finance/Adyen](Surge/Finance/Adyen.list) | `docs.adyen.com` | [docs.adyen.com](https://docs.adyen.com) | 官网入口 |
+| [Finance/Adyen](Surge/Finance/Adyen.list) | `www.adyen.com` | [www.adyen.com](https://www.adyen.com) | 官网入口 |
+| [Finance/Airwallex](Surge/Finance/Airwallex.list) | `www.airwallex.com`、`help.airwallex.com`、`status.airwallex.com` | [www.airwallex.com](https://www.airwallex.com) | 官网或文档列出的主机 |
+| [Finance/Alipay](Surge/Finance/Alipay.list) | `opendocs.alipay.com` | [opendocs.alipay.com](https://opendocs.alipay.com/) | 官网入口 |
+| [Finance/Alipay](Surge/Finance/Alipay.list) | `b.alipay.com` | [b.alipay.com](https://b.alipay.com) | 官网入口 |
+| [Finance/Alipay](Surge/Finance/Alipay.list) | `open.alipay.com` | [open.alipay.com](https://open.alipay.com) | 官网入口 |
+| [Finance/Alipay](Surge/Finance/Alipay.list) | `www.alipay.com`、`render.alipay.com`、`webgw-internet.alipay.com`、`gw.alipayobjects.com`、`i.alipayobjects.com`、`mdn.alipayobjects.com` | [www.alipay.com](https://www.alipay.com) | 官网或文档列出的主机 |
+| [Finance/AlipayHK](Surge/Finance/AlipayHK.list) | `www.alipayhk.com`、`docs.alipay.hk`、`render.alipay.hk` | [www.alipayhk.com](https://www.alipayhk.com) | 官网或文档列出的主机 |
+| [Finance/AlipayPlus](Surge/Finance/AlipayPlus.list) | `www.alipayplus.com` | [www.alipayplus.com](https://www.alipayplus.com/) | 官网入口 |
+| [Finance/Amex](Surge/Finance/Amex.list) | `www.americanexpress.com` | [www.americanexpress.com](https://www.americanexpress.com) | 官网入口 |
+| [Finance/BankOfChina](Surge/Finance/BankOfChina.list) | `www.bankofchina.com` | [www.bankofchina.com](https://www.bankofchina.com) | 官网入口 |
+| [Finance/BankOfChina](Surge/Finance/BankOfChina.list) | `www.boc.cn`、`95566.boc.cn` | [www.boc.cn](https://www.boc.cn) | 官网或文档列出的主机 |
+| [Finance/BankOfCommunications](Surge/Finance/BankOfCommunications.list) | `www.bankcomm.com`、`m.bankcomm.com`、`ebank.bankcomm.cn`、`pbank.bankcomm.cn`、`pbank.95559.com.cn`、`ebank.95559.com.cn` | [www.bankcomm.com](https://www.bankcomm.com/BankCommSite/default.shtml) | 官网或文档列出的主机 |
+| [Finance/CCB](Surge/Finance/CCB.list) | `www.ccb.com`、`ebank.ccb.com`、`ibsbjstar.ccb.com.cn`、`ebanking1.ccb.com.cn` | [www.ccb.com](https://www.ccb.com/cn/home/indexv3.html) | 官网或文档列出的主机 |
+| [Finance/CITIC](Surge/Finance/CITIC.list) | `www.citicbank.com` | [www.citicbank.com](https://www.citicbank.com/) | 官网入口 |
+| [Finance/CMBC](Surge/Finance/CMBC.list) | `www.cmbc.com.cn` | [www.cmbc.com.cn](https://www.cmbc.com.cn/) | 官网入口 |
+| [Finance/ChinaMerchantsBank](Surge/Finance/ChinaMerchantsBank.list) | `www.cmbchina.com`、`m.cmbchina.com`、`pbsz.ebank.cmbchina.com`、`cc.cmbchina.com` | [www.cmbchina.com](https://www.cmbchina.com) | 官网或文档列出的主机 |
+| [Finance/ICBC](Surge/Finance/ICBC.list) | `www.icbc.com.cn`、`mybank.icbc.com.cn` | [www.icbc.com.cn](https://www.icbc.com.cn) | 官网或文档列出的主机 |
+| [Finance/JDPay](Surge/Finance/JDPay.list) | `m.jr.jd.com` | [www.jd.com](https://www.jd.com/allSort.aspx) | 官网或文档列出的主机 |
+| [Finance/JDPay](Surge/Finance/JDPay.list) | `www.jdpay.com` | [www.jdpay.com](https://www.jdpay.com/) | 官网入口 |
+| [Finance/JDPay](Surge/Finance/JDPay.list) | `jr.jd.com` | [jr.jd.com](https://jr.jd.com/) | 官网入口 |
+| [Finance/Mastercard](Surge/Finance/Mastercard.list) | `www.mastercard.com` | [www.mastercard.com](https://www.mastercard.com) | 官网入口 |
+| [Finance/PSBC](Surge/Finance/PSBC.list) | `www.psbc.com` | [www.psbc.com](https://www.psbc.com/cn/) | 官网入口 |
+| [Finance/PayPal](Surge/Finance/PayPal.list) | `developer.paypal.com` | [developer.paypal.com](https://developer.paypal.com) | 官网入口 |
+| [Finance/PayPal](Surge/Finance/PayPal.list) | `api-m.paypal.com`、`api-m.sandbox.paypal.com` | [developer.paypal.com](https://developer.paypal.com/api/rest/requests/) | 官网或文档列出的主机 |
+| [Finance/PayPal](Surge/Finance/PayPal.list) | `paypal.me` | [paypal.me](https://paypal.me/) | 入口跳转至 www.paypal.com |
+| [Finance/PayPal](Surge/Finance/PayPal.list) | `www.paypal.com` | [www.paypal.com](https://www.paypal.com) | 官网入口 |
+| [Finance/PayPal](Surge/Finance/PayPal.list) | `www.paypal.me` | [www.paypal.me](https://www.paypal.me) | 入口跳转至 www.paypal.com |
+| [Finance/Payoneer](Surge/Finance/Payoneer.list) | `www.payoneer.com` | [www.payoneer.com](https://www.payoneer.com) | 官网入口 |
+| [Finance/SPDB](Surge/Finance/SPDB.list) | `www.spdb.com.cn` | [www.spdb.com.cn](https://www.spdb.com.cn/) | 官网入口 |
+| [Finance/Stripe](Surge/Finance/Stripe.list) | `dashboard.stripe.com` | [dashboard.stripe.com](https://dashboard.stripe.com) | 官网入口 |
+| [Finance/Stripe](Surge/Finance/Stripe.list) | `docs.stripe.com` | [docs.stripe.com](https://docs.stripe.com) | 官网入口 |
+| [Finance/Stripe](Surge/Finance/Stripe.list) | `api.stripe.com`、`js.stripe.com`、`checkout.stripe.com`、`buy.stripe.com`、`connect.stripe.com`、`billing.stripe.com`、`invoice.stripe.com`、`hooks.stripe.com`、`files.stripe.com` | [docs.stripe.com](https://docs.stripe.com/ips) | 官网或文档列出的主机 |
+| [Finance/Stripe](Surge/Finance/Stripe.list) | `stripe.com` | [stripe.com](https://stripe.com) | 官网入口 |
+| [Finance/Tenpay](Surge/Finance/Tenpay.list) | `www.tenpay.com` | [www.tenpay.com](https://www.tenpay.com/v4/index.html) | 官网入口 |
+| [Finance/UnionPay](Surge/Finance/UnionPay.list) | `www.unionpay.com`、`cn.unionpay.com` | [www.unionpay.com](https://www.unionpay.com) | 官网或文档列出的主机 |
+| [Finance/UnionPay](Surge/Finance/UnionPay.list) | `www.unionpayintl.com`、`m.unionpayintl.com` | [www.unionpayintl.com](https://www.unionpayintl.com) | 官网或文档列出的主机 |
+| [Finance/Visa](Surge/Finance/Visa.list) | `usa.visa.com` | [usa.visa.com](https://usa.visa.com) | 入口跳转至 www.visa.com |
+| [Finance/Visa](Surge/Finance/Visa.list) | `www.visa.com` | [www.visa.com](https://www.visa.com) | 官网入口 |
+| [Finance/Visa](Surge/Finance/Visa.list) | `www.visa.com.cn`、`www.visa.cn` | [www.visa.com.cn](https://www.visa.com.cn) | 官网或文档列出的主机 |
+| [Finance/WeChatPay](Surge/Finance/WeChatPay.list) | `pay.wechatpay.cn`、`gtimg.wechatpay.cn` | [pay.wechatpay.cn](https://pay.wechatpay.cn/) | 官网或文档列出的主机 |
+| [Finance/Wise](Surge/Finance/Wise.list) | `api.wise.com`、`api.wise-sandbox.com` | [docs.wise.com](https://docs.wise.com/api-reference) | 官网或文档列出的主机 |
+| [Finance/Wise](Surge/Finance/Wise.list) | `wise.com` | [wise.com](https://wise.com) | 官网入口 |
+
+### 购物
+
+| 规则文件 | 精确主机 | 来源 | 核对方式 |
+| --- | --- | --- | --- |
+| [Shopping/1688](Surge/Shopping/1688.list) | `www.1688.com`、`cart.1688.com`、`m.1688.com`、`trade.1688.com` | [www.1688.com](https://www.1688.com) | 官网或文档列出的主机 |
+| [Shopping/AliExpress](Surge/Shopping/AliExpress.list) | `www.aliexpress.com` | [help.aliyun.com](https://help.aliyun.com) | 官网或文档列出的主机 |
+| [Shopping/Amazon](Surge/Shopping/Amazon.list) | `www.amazon.com`、`www.amazon.co.jp`、`www.amazon.co.uk`、`www.amazon.ca`、`www.amazon.de`、`www.amazon.com.au`、`www.amazon.fr`、`www.amazon.in`、`www.amazon.sg`、`www.amazon.es`、`www.amazon.it` | [www.aboutamazon.ca](https://www.aboutamazon.ca/) | 官网或文档列出的主机 |
+| [Shopping/Amazon](Surge/Shopping/Amazon.list) | `m.media-amazon.com` | [www.amazon.cn](https://www.amazon.cn) | 官网或文档列出的主机 |
+| [Shopping/AppleStore](Surge/Shopping/AppleStore.list) | `store.apple.com`、`secure.store.apple.com`、`store.storeimages.cdn-apple.com`、`store.storevideos.cdn-apple.com` | [www.apple.com](https://www.apple.com/store) | 官网或文档列出的主机 |
+| [Shopping/BestBuy](Surge/Shopping/BestBuy.list) | `www.bestbuy.com` | [www.bestbuy.com](https://www.bestbuy.com) | 官网入口 |
+| [Shopping/Costco](Surge/Shopping/Costco.list) | `www.costco.com` | [www.costco.com](https://www.costco.com) | 官网入口 |
+| [Shopping/Dangdang](Surge/Shopping/Dangdang.list) | `www.dangdang.com`、`book.dangdang.com`、`login.dangdang.com`、`order.dangdang.com`、`search.dangdang.com`、`shopping.dangdang.com` | [www.dangdang.com](https://www.dangdang.com) | 官网或文档列出的主机 |
+| [Shopping/Etsy](Surge/Shopping/Etsy.list) | `www.etsy.com`、`img0.etsystatic.com`、`img1.etsystatic.com` | [www.etsy.com](https://www.etsy.com) | 官网或文档列出的主机 |
+| [Shopping/HuaweiStore](Surge/Shopping/HuaweiStore.list) | `www.vmall.com`、`m.vmall.com`、`openapi.vmall.com`、`res.vmallres.com` | [www.vmall.com](https://www.vmall.com) | 官网或文档列出的主机 |
+| [Shopping/JD](Surge/Shopping/JD.list) | `api.m.jd.com`、`cart.jd.com`、`myjd.jd.com`、`club.jd.com`、`h5.m.jd.com`、`app.jd.com` | [www.jd.com](https://www.jd.com/allSort.aspx) | 官网或文档列出的主机 |
+| [Shopping/JD](Surge/Shopping/JD.list) | `open.jd.com` | [open.jd.com](https://open.jd.com/) | 官网入口 |
+| [Shopping/JD](Surge/Shopping/JD.list) | `global.jd.com` | [global.jd.com](https://global.jd.com/) | 官网入口 |
+| [Shopping/JD](Surge/Shopping/JD.list) | `list.jd.com`、`item.jd.com` | [list.jd.com](https://list.jd.com/list.html?cat=9987,653,655) | 官网或文档列出的主机 |
+| [Shopping/JD](Surge/Shopping/JD.list) | `passport.jd.com` | [passport.jd.com](https://passport.jd.com/new/login.aspx) | 官网入口 |
+| [Shopping/JD](Surge/Shopping/JD.list) | `m.jd.com` | [m.jd.com](https://m.jd.com) | 官网入口 |
+| [Shopping/JD](Surge/Shopping/JD.list) | `search.jd.com` | [search.jd.com](https://search.jd.com) | 官网入口 |
+| [Shopping/JD](Surge/Shopping/JD.list) | `www.jd.com`、`img10.360buyimg.com`、`img12.360buyimg.com`、`misc.360buyimg.com` | [www.jd.com](https://www.jd.com) | 官网或文档列出的主机 |
+| [Shopping/Lazada](Surge/Shopping/Lazada.list) | `www.lazada.co.th` | [www.lazada.co.th](https://www.lazada.co.th) | 官网入口 |
+| [Shopping/Lazada](Surge/Shopping/Lazada.list) | `www.lazada.sg` | [www.lazada.sg](https://www.lazada.sg) | 官网入口 |
+| [Shopping/Mercari](Surge/Shopping/Mercari.list) | `www.mercari.com` | [www.mercari.com](https://www.mercari.com/) | 官网入口 |
+| [Shopping/Mercari](Surge/Shopping/Mercari.list) | `jp.mercari.com` | [jp.mercari.com](https://jp.mercari.com/) | 官网入口 |
+| [Shopping/Pinduoduo](Surge/Shopping/Pinduoduo.list) | `mobile.yangkeduo.com` | [mobile.yangkeduo.com](https://mobile.yangkeduo.com) | 官网入口 |
+| [Shopping/Pinduoduo](Surge/Shopping/Pinduoduo.list) | `www.pinduoduo.com` | [apps.apple.com](https://apps.apple.com/cn/app/id1044283059) | 开发者提供的链接 |
+| [Shopping/Rakuten](Surge/Shopping/Rakuten.list) | `www.rakuten.co.jp` | [www.rakuten.co.jp](https://www.rakuten.co.jp) | 官网入口 |
+| [Shopping/SMZDM](Surge/Shopping/SMZDM.list) | `www.smzdm.com` | [www.smzdm.com](https://www.smzdm.com) | 官网入口 |
+| [Shopping/Shein](Surge/Shopping/Shein.list) | `www.shein.com`、`us.shein.com` | [www.shein.com](https://www.shein.com) | 官网或文档列出的主机 |
+| [Shopping/Suning](Surge/Shopping/Suning.list) | `www.suning.com`、`m.suning.com`、`product.suning.com`、`list.suning.com`、`order.suning.com`、`passport.suning.com`、`my.suning.com` | [www.suning.com](https://www.suning.com) | 官网或文档列出的主机 |
+| [Shopping/Taobao](Surge/Shopping/Taobao.list) | `www.taobao.com`、`m.taobao.com` | [apps.apple.com](https://apps.apple.com/cn/app/id387682726) | 开发者提供的链接 |
+| [Shopping/Taobao](Surge/Shopping/Taobao.list) | `item.taobao.com`、`cart.taobao.com`、`s.taobao.com`、`favorite.taobao.com`、`pc.taobao.com`、`pcdetail.taobao.com`、`market.m.taobao.com` | [www.tmall.com](https://www.tmall.com) | 官网或文档列出的主机 |
+| [Shopping/Temu](Surge/Shopping/Temu.list) | `www.temu.com` | [www.temu.com](https://www.temu.com) | 官网入口 |
+| [Shopping/Tmall](Surge/Shopping/Tmall.list) | `www.tmall.com`、`detail.tmall.com`、`chaoshi.tmall.com` | [www.tmall.com](https://www.tmall.com) | 官网或文档列出的主机 |
+| [Shopping/Tmall](Surge/Shopping/Tmall.list) | `www.tmall.hk` | [www.tmall.hk](https://www.tmall.hk) | 官网入口 |
+| [Shopping/Vipshop](Surge/Shopping/Vipshop.list) | `m.vip.com` | [m.vip.com](https://m.vip.com) | 官网入口 |
+| [Shopping/Vipshop](Surge/Shopping/Vipshop.list) | `www.vip.com` | [www.vip.com](https://www.vip.com) | 官网入口 |
+| [Shopping/Walmart](Surge/Shopping/Walmart.list) | `www.walmart.com` | [www.walmart.com](https://www.walmart.com) | 官网入口 |
+| [Shopping/Xianyu](Surge/Shopping/Xianyu.list) | `www.goofish.com` | [www.goofish.com](https://www.goofish.com) | 官网入口 |
+| [Shopping/eBay](Surge/Shopping/eBay.list) | `www.ebay.co.uk` | [www.ebay.co.uk](https://www.ebay.co.uk) | 官网入口 |
+| [Shopping/eBay](Surge/Shopping/eBay.list) | `www.ebay.com`、`cart.ebay.com`、`signin.ebay.com`、`i.ebayimg.com` | [www.ebay.com](https://www.ebay.com) | 官网或文档列出的主机 |
+
+### 云计算
+
+| 规则文件 | 精确主机 | 来源 | 核对方式 |
+| --- | --- | --- | --- |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `aws.amazon.com`、`console.aws.amazon.com`、`docs.aws.amazon.com`、`signin.aws.amazon.com` | [aws.amazon.com](https://aws.amazon.com) | 官网或文档列出的主机 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `ec2.amazonaws.com`、`ec2.us-east-1.amazonaws.com`、`ec2.ap-northeast-1.amazonaws.com`、`ec2.ap-southeast-1.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/ec2-service.html) | 官网或文档列出的主机 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `iam.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/iam-service.html) | 官网或文档列出的主机 |
+| [Cloud/Aliyun](Surge/Cloud/Aliyun.list) | `ecs.aliyuncs.com`、`ecs.cn-hangzhou.aliyuncs.com`、`ecs.cn-shanghai.aliyuncs.com`、`ecs.cn-beijing.aliyuncs.com`、`ecs.cn-hongkong.aliyuncs.com`、`ecs.ap-southeast-1.aliyuncs.com` | [help.aliyun.com](https://help.aliyun.com/zh/ecs/developer-reference/api-ecs-2014-05-26-endpoint) | 官网或文档列出的主机 |
+| [Cloud/Aliyun](Surge/Cloud/Aliyun.list) | `api.aliyun.com` | [api.aliyun.com](https://api.aliyun.com) | 官网入口 |
+| [Cloud/Aliyun](Surge/Cloud/Aliyun.list) | `console.aliyun.com`、`account.aliyun.com` | [console.aliyun.com](https://console.aliyun.com) | 官网或文档列出的主机 |
+| [Cloud/Aliyun](Surge/Cloud/Aliyun.list) | `help.aliyun.com`、`www.aliyun.com` | [help.aliyun.com](https://help.aliyun.com) | 官网或文档列出的主机 |
+| [Cloud/Aliyun](Surge/Cloud/Aliyun.list) | `www.alibabacloud.com`、`account.alibabacloud.com`、`home.console.alibabacloud.com`、`status.alibabacloud.com` | [www.alibabacloud.com](https://www.alibabacloud.com) | 官网或文档列出的主机 |
+| [Cloud/BaiduCloud](Surge/Cloud/BaiduCloud.list) | `cloud.baidu.com` | [cloud.baidu.com](https://cloud.baidu.com) | 官网入口 |
+| [Cloud/BaiduCloud](Surge/Cloud/BaiduCloud.list) | `console.bce.baidu.com` | [console.bce.baidu.com](https://console.bce.baidu.com) | 官网入口 |
+| [Cloud/Cloudflare](Surge/Cloud/Cloudflare.list) | `api.cloudflare.com` | [developers.cloudflare.com](https://developers.cloudflare.com/api/) | 官网或文档列出的主机 |
+| [Cloud/Cloudflare](Surge/Cloud/Cloudflare.list) | `dash.cloudflare.com` | [dash.cloudflare.com](https://dash.cloudflare.com) | 官网入口 |
+| [Cloud/Cloudflare](Surge/Cloud/Cloudflare.list) | `developers.cloudflare.com` | [developers.cloudflare.com](https://developers.cloudflare.com) | 官网入口 |
+| [Cloud/Cloudflare](Surge/Cloud/Cloudflare.list) | `www.cloudflare.com` | [www.cloudflare.com](https://www.cloudflare.com) | 官网入口 |
+| [Cloud/DigitalOcean](Surge/Cloud/DigitalOcean.list) | `cloud.digitalocean.com` | [cloud.digitalocean.com](https://cloud.digitalocean.com) | 官网入口 |
+| [Cloud/DigitalOcean](Surge/Cloud/DigitalOcean.list) | `api.digitalocean.com` | [docs.digitalocean.com](https://docs.digitalocean.com/products/droplets/how-to/create/) | 官网或文档列出的主机 |
+| [Cloud/DigitalOcean](Surge/Cloud/DigitalOcean.list) | `docs.digitalocean.com` | [docs.digitalocean.com](https://docs.digitalocean.com) | 官网入口 |
+| [Cloud/DigitalOcean](Surge/Cloud/DigitalOcean.list) | `www.digitalocean.com` | [www.digitalocean.com](https://www.digitalocean.com) | 官网入口 |
+| [Cloud/Firebase](Surge/Cloud/Firebase.list) | `console.firebase.google.com` | [console.firebase.google.com](https://console.firebase.google.com) | 入口跳转至 accounts.google.com |
+| [Cloud/Firebase](Surge/Cloud/Firebase.list) | `firebase.google.com` | [firebase.google.com](https://firebase.google.com) | 官网入口 |
+| [Cloud/FlyIO](Surge/Cloud/FlyIO.list) | `fly.io` | [fly.io](https://fly.io) | 官网入口 |
+| [Cloud/Heroku](Surge/Cloud/Heroku.list) | `dashboard.heroku.com` | [dashboard.heroku.com](https://dashboard.heroku.com) | 官网入口 |
+| [Cloud/Heroku](Surge/Cloud/Heroku.list) | `devcenter.heroku.com` | [devcenter.heroku.com](https://devcenter.heroku.com) | 官网入口 |
+| [Cloud/Heroku](Surge/Cloud/Heroku.list) | `api.heroku.com` | [devcenter.heroku.com](https://devcenter.heroku.com/articles/platform-api-reference) | 官网或文档列出的主机 |
+| [Cloud/Heroku](Surge/Cloud/Heroku.list) | `www.heroku.com` | [www.heroku.com](https://www.heroku.com) | 官网入口 |
+| [Cloud/Hetzner](Surge/Cloud/Hetzner.list) | `console.hetzner.cloud` | [console.hetzner.cloud](https://console.hetzner.cloud) | 入口跳转至 console.hetzner.com |
+| [Cloud/Hetzner](Surge/Cloud/Hetzner.list) | `www.hetzner.com`、`console.hetzner.com`、`accounts.hetzner.com`、`docs.hetzner.cloud` | [www.hetzner.com](https://www.hetzner.com) | 官网或文档列出的主机 |
+| [Cloud/HuaweiCloud](Surge/Cloud/HuaweiCloud.list) | `support.huaweicloud.com` | [support.huaweicloud.com](https://support.huaweicloud.com) | 官网入口 |
+| [Cloud/HuaweiCloud](Surge/Cloud/HuaweiCloud.list) | `www.huaweicloud.com`、`console.huaweicloud.com`、`portal.huaweicloud.com` | [www.huaweicloud.com](https://www.huaweicloud.com) | 官网或文档列出的主机 |
+| [Cloud/Linode](Surge/Cloud/Linode.list) | `cloud.linode.com` | [cloud.linode.com](https://cloud.linode.com) | 官网入口 |
+| [Cloud/Linode](Surge/Cloud/Linode.list) | `api.linode.com` | [techdocs.akamai.com](https://techdocs.akamai.com/linode-api/reference/get-started) | 官网或文档列出的主机 |
+| [Cloud/Linode](Surge/Cloud/Linode.list) | `www.linode.com` | [www.linode.com](https://www.linode.com) | 官网入口 |
+| [Cloud/Netlify](Surge/Cloud/Netlify.list) | `app.netlify.com` | [app.netlify.com](https://app.netlify.com) | 官网入口 |
+| [Cloud/Netlify](Surge/Cloud/Netlify.list) | `docs.netlify.com` | [docs.netlify.com](https://docs.netlify.com) | 官网入口 |
+| [Cloud/Netlify](Surge/Cloud/Netlify.list) | `api.netlify.com` | [docs.netlify.com](https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/) | 官网或文档列出的主机 |
+| [Cloud/Netlify](Surge/Cloud/Netlify.list) | `www.netlify.com` | [www.netlify.com](https://www.netlify.com) | 官网入口 |
+| [Cloud/OVH](Surge/Cloud/OVH.list) | `www.ovhcloud.com`、`us.ovhcloud.com` | [www.ovhcloud.com](https://www.ovhcloud.com) | 官网或文档列出的主机 |
+| [Cloud/OracleCloud](Surge/Cloud/OracleCloud.list) | `cloud.oracle.com` | [cloud.oracle.com](https://cloud.oracle.com) | 官网入口 |
+| [Cloud/Qiniu](Surge/Cloud/Qiniu.list) | `api.qiniuapi.com` | [developer.qiniu.com](https://developer.qiniu.com/kodo/1671/region-endpoint-fq) | 官网或文档列出的主机 |
+| [Cloud/Qiniu](Surge/Cloud/Qiniu.list) | `www.qiniu.com`、`portal.qiniu.com`、`developer.qiniu.com`、`status.qiniu.com`、`sso.qiniu.com` | [www.qiniu.com](https://www.qiniu.com) | 官网或文档列出的主机 |
+| [Cloud/Railway](Surge/Cloud/Railway.list) | `railway.com` | [railway.com](https://railway.com) | 官网入口 |
+| [Cloud/Render](Surge/Cloud/Render.list) | `dashboard.render.com` | [dashboard.render.com](https://dashboard.render.com) | 官网入口 |
+| [Cloud/Render](Surge/Cloud/Render.list) | `api.render.com` | [render.com](https://render.com/docs/api) | 官网或文档列出的主机 |
+| [Cloud/Render](Surge/Cloud/Render.list) | `render.com` | [render.com](https://render.com) | 官网入口 |
+| [Cloud/Supabase](Surge/Cloud/Supabase.list) | `api.supabase.com` | [supabase.com](https://supabase.com/docs/reference/api/introduction) | 官网或文档列出的主机 |
+| [Cloud/Supabase](Surge/Cloud/Supabase.list) | `supabase.com` | [supabase.com](https://supabase.com) | 官网入口 |
+| [Cloud/TencentCloud](Surge/Cloud/TencentCloud.list) | `www.qcloud.com`、`cloud.tencent.com` | [www.qcloud.com](https://www.qcloud.com/) | www.qcloud.com 跳转至 cloud.tencent.com |
+| [Cloud/Upyun](Surge/Cloud/Upyun.list) | `console.upyun.com` | [console.upyun.com](https://console.upyun.com) | 官网入口 |
+| [Cloud/Upyun](Surge/Cloud/Upyun.list) | `www.upyun.com` | [www.upyun.com](https://www.upyun.com) | 官网入口 |
+| [Cloud/Vercel](Surge/Cloud/Vercel.list) | `vercel.com` | [vercel.com](https://vercel.com) | 官网入口 |
+| [Cloud/Vercel](Surge/Cloud/Vercel.list) | `api.vercel.com` | [vercel.com](https://vercel.com/docs/cli/api) | 官网或文档列出的主机 |
+| [Cloud/Volcengine](Surge/Cloud/Volcengine.list) | `www.volcengine.com`、`console.volcengine.com`、`portal.volccdn.com` | [www.volcengine.com](https://www.volcengine.com) | 官网或文档列出的主机 |
+
+### 网络测速
+
+| 规则文件 | 精确主机 | 来源 | 核对方式 |
+| --- | --- | --- | --- |
+| [SpeedTest/Cloudflare](Surge/SpeedTest/Cloudflare.list) | `speed.cloudflare.com` | [speed.cloudflare.com](https://speed.cloudflare.com) | 官网入口 |
+| [SpeedTest/Fast](Surge/SpeedTest/Fast.list) | `fast.com` | [fast.com](https://fast.com) | 官网入口 |
+| [SpeedTest/Fast](Surge/SpeedTest/Fast.list) | `api.fast.com` | [fast.com](https://fast.com/app-0bffe1.js) | 测速网页客户端引用 |
+| [SpeedTest/GoogleFiber](Surge/SpeedTest/GoogleFiber.list) | `speedtest.googlefiber.net` | [speedtest.googlefiber.net](https://speedtest.googlefiber.net) | 入口跳转至 gfiber.com |
+| [SpeedTest/LibreSpeed](Surge/SpeedTest/LibreSpeed.list) | `librespeed.org` | [librespeed.org](https://librespeed.org) | 官网入口 |
+| [SpeedTest/MLab](Surge/SpeedTest/MLab.list) | `locate.measurementlab.net` | [www.measurementlab.net](https://www.measurementlab.net/develop/locate-v2/) | 官网或文档列出的主机 |
+| [SpeedTest/MLab](Surge/SpeedTest/MLab.list) | `speed.measurementlab.net` | [speed.measurementlab.net](https://speed.measurementlab.net) | 官网入口 |
+| [SpeedTest/MSpeed](Surge/SpeedTest/MSpeed.list) | `speedtest.im` | [speedtest.im](https://speedtest.im) | 官网入口 |
+| [SpeedTest/Meter](Surge/SpeedTest/Meter.list) | `meter.net` | [meter.net](https://meter.net) | 入口跳转至 www.meter.net |
+| [SpeedTest/Meter](Surge/SpeedTest/Meter.list) | `www.meter.net` | [www.meter.net](https://www.meter.net) | 官网入口 |
+| [SpeedTest/NPerf](Surge/SpeedTest/NPerf.list) | `www.nperf.com`、`cdn.nperf.com`、`ws.nperf.com`、`stats.nperf.com` | [www.nperf.com](https://www.nperf.com) | 官网或文档列出的主机 |
+| [SpeedTest/Ookla](Surge/SpeedTest/Ookla.list) | `ipv6-api.speedtest.net` | [r.cdnst.net](https://r.cdnst.net/assets/index-CdAqUtCa.js) | 测速网页客户端引用 |
+| [SpeedTest/Ookla](Surge/SpeedTest/Ookla.list) | `speedtest.net`、`www.speedtest.net`、`results.speedtest.net`、`speedtest-univ-results-api.speedtest.net`、`r.cdnst.net` | [www.speedtest.net](https://www.speedtest.net) | 官网或文档列出的主机 |
+| [SpeedTest/SpeedOfMe](Surge/SpeedTest/SpeedOfMe.list) | `speedof.me`、`api.speedof.me`、`cdn3.speedof.me`、`s.speedof.me` | [speedof.me](https://speedof.me) | 官网或文档列出的主机 |
+| [SpeedTest/SpeedtestCN](Surge/SpeedTest/SpeedtestCN.list) | `www.speedtest.cn`、`speedtest.cn`、`m.speedtest.cn`、`api-v3.speedtest.cn`、`api-v3-ipv6.speedtest.cn`、`nodes-api.speedtest.cn`、`file2.speedtest.cn` | [www.speedtest.cn](https://www.speedtest.cn) | 官网或文档列出的主机 |
+| [SpeedTest/TestMy](Surge/SpeedTest/TestMy.list) | `testmy.net` | [testmy.net](https://testmy.net) | 官网入口 |

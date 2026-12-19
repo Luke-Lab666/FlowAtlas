@@ -2,8 +2,9 @@
 import argparse
 import hashlib
 import re
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
+from urllib.parse import quote
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 from check import ROOT, load_rules, check_sources, check_pending
@@ -47,6 +48,34 @@ def refresh(text, rules, documented, meta):
     return left + start + "\n" + "\n".join(table) + "\n" + end + right
 
 
+def catalog(readme, rules, documented, meta):
+    """List every rule file once, including the number of outstanding reviews."""
+    raw = "https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/"
+    counts = Counter(name for _, name in rules.values())
+    pending = Counter(name for host, (_, name) in rules.items() if host not in documented)
+    categories = re.findall(r"\[([^\]]+)\]\(Surge/(\w+)\) \|", readme)
+    if {key for _, key in categories} != {name.split("/")[1] for name in counts}:
+        raise ValueError("目录缺少分类")
+    lines = ["# 规则文件目录", "",
+             "文件名链接到仓库内的内容，原文链接指向 main 分支的纯文本文件。"
+             "待补证数量来自[复核清单](REVIEW.md#待补证)。", "",
+             " · ".join([f"[{title}](#{key.lower()})" for title, key in categories]
+                        + ["[地区 IP](#apnic)"])]
+    for title, key in categories:
+        lines += ["", f"## {key}", "", f"| {title} | 规则 | 待补证 | 文件 |",
+                  "| --- | ---: | ---: | --- |"]
+        for name in sorted(counts, key=str.casefold):
+            if name.split("/")[1] == key:
+                lines.append(f"| [{Path(name).stem}]({quote(name)}) | {counts[name]} | "
+                             f"{pending[name]} | [原文]({raw}{quote(name)}) |")
+    lines += ["", "## APNIC", "", "按登记分配地区划分，详见[生成说明](Regions/README.md)。", "",
+              "| 文件 | 网段 | 纯文本 |", "| --- | ---: | --- |"]
+    for name, data in meta["files"].items():
+        path = "Regions/APNIC/" + quote(name)
+        lines.append(f"| [{name}]({path}) | {data['prefixes']} | [原文]({raw}{path}) |")
+    return "\n".join(lines) + "\n"
+
+
 def archive(output, files):
     with ZipFile(output, "w") as stream:
         for name, data in sorted(files.items()):
@@ -77,7 +106,7 @@ def export(folder, rules, documented):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--refresh", action="store_true", help="Update README counts and region table")
+    parser.add_argument("--refresh", action="store_true", help="Update README and file catalog")
     parser.add_argument("--output", type=Path, help="Directory for ZIPs and SHA256SUMS")
     args = parser.parse_args()
     rules = load_rules()
@@ -88,10 +117,12 @@ def main():
     readme = ROOT / "README.md"
     text = readme.read_text(encoding="utf-8")
     updated = refresh(text, rules, docs, meta)
-    if updated != text:
-        if not args.refresh:
-            raise ValueError("统计已变化，请执行 python3 tools/build.py --refresh")
-        readme.write_text(updated, encoding="utf-8")
+    outputs = {readme: updated, ROOT / "CATALOG.md": catalog(updated, rules, docs, meta)}
+    for path, content in outputs.items():
+        if not path.exists() or path.read_text(encoding="utf-8") != content:
+            if not args.refresh:
+                raise ValueError(f"{path.name} 已变化，请执行 python3 tools/build.py --refresh")
+            path.write_text(content, encoding="utf-8")
     if args.output:
         export(args.output, rules, docs)
 

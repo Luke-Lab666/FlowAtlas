@@ -1,0 +1,9 @@
+DOMAIN,aws.amazon.com
+DOMAIN,console.aws.amazon.com
+DOMAIN,docs.aws.amazon.com
+DOMAIN,signin.aws.amazon.com
+DOMAIN,ec2.amazonaws.com
+DOMAIN,ec2.us-east-1.amazonaws.com
+DOMAIN,ec2.ap-northeast-1.amazonaws.com
+DOMAIN,ec2.ap-southeast-1.amazonaws.com
+DOMAIN,iam.amazonaws.com

@@ -1,9 +1,11 @@
 import ipaddress as ip
+import re
 import socket
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
+from urllib.parse import unquote
 from zipfile import ZipFile
 
 import build
@@ -21,6 +23,19 @@ class DomainTests(unittest.TestCase):
                     if name == host or (kind == "DOMAIN-SUFFIX" and name.endswith("." + host))]
 
         cases = {
+            "www.amazon.com": "Shopping/Amazon",
+            "aws.amazon.com": "Cloud/AWS",
+            "www.cloudflare.com": "Cloud/Cloudflare",
+            "speed.cloudflare.com": "SpeedTest/Cloudflare",
+            "cloud.baidu.com": "Cloud/BaiduCloud",
+            "map.baidu.com": "China/BaiduMaps",
+            "pay.wechatpay.cn": "Finance/WeChatPay",
+            "pay.weixin.qq.com": "Social/WeChat",
+            "www.icbc.com.cn": "Finance/ICBC",
+            "www.pinduoduo.com": "Shopping/Pinduoduo",
+            "www.jetbrains.net": "Developer/JetBrains",
+            "b23.tv": "Media/Bilibili",
+            "tidalhifi.com": "Media/Tidal",
             "chatgpt.com": "AI/ChatGPT",
             "ws.chatgpt.com": "AI/ChatGPT",
             "api.openai.com": "AI/OpenAI-API",
@@ -32,7 +47,9 @@ class DomainTests(unittest.TestCase):
         }
         for name, path in cases.items():
             self.assertEqual(match(name), ["Surge/" + path + ".list"])
-        for name in ("examplechatgpt.com", "chatgpt.com.example", "x.api.openai.com",
+        for name in ("www.icbc.com", "www.pdd.com", "tenant.amazonaws.com",
+                     "test.b23.tv", "test.jetbrains.net", "test.tidalhifi.com",
+                     "examplechatgpt.com", "chatgpt.com.example", "x.api.openai.com",
                      "example.1drv.com", "bsky.video", "unrelated.googleapis.com"):
             self.assertEqual(match(name), [])
 
@@ -52,6 +69,14 @@ class DomainTests(unittest.TestCase):
                 patch("time.sleep"):
             for kind, expected in (("DOMAIN", "主机无记录"), ("DOMAIN-SUFFIX", "根域无记录")):
                 self.assertEqual(dns_report.lookup(("example.org", (kind, "test")))[-1], expected)
+
+    def test_catalog_links(self):
+        text = (check.ROOT / "CATALOG.md").read_text(encoding="utf-8")
+        urls = re.findall(r"\[原文\]\(https://raw\.githubusercontent\.com/Luke-Lab666/FlowAtlas/main/([^)]+)\)", text)
+        expected = {p.relative_to(check.ROOT).as_posix()
+                    for folder in ("Surge", "Regions")
+                    for p in (check.ROOT / folder).rglob("*.list")}
+        self.assertCountEqual([unquote(url) for url in urls], expected)
 
     def test_archives(self):
         rules = check.load_rules()
