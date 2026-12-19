@@ -1,8 +1,8 @@
 # 域名依据
 
-下表只列出已对照服务商资料的规则。未列出的条目沿用首版草稿，仍待核对。链接指向服务商原文，规则文件不依赖这些链接。
+本页记录收录依据。厂商网络清单、官方入口、资源引用和跳转的证明范围不同。后两类只能说明服务使用过相应主机，不能证明整域专属或实时可用。未取得足够依据的条目列在[待复核清单](REVIEW.md)。
 
-带 `*.` 的条目采用 `DOMAIN-SUFFIX`，覆盖根域及其子域。官方通配符是归类依据，根域能否访问、所有子域是否专属以及实际业务覆盖率仍需实测。其余条目为 `DOMAIN` 精确匹配。
+带 `*.` 的条目表示本库使用 `DOMAIN-SUFFIX`，覆盖根域及所有子域。该标记不代表服务商公布了通配符。其余条目为 `DOMAIN` 精确匹配。链接仅供核对，规则运行时不依赖外部资料。
 
 ## [Apple · 企业网络主机清单](https://support.apple.com/en-us/101555)
 
@@ -107,3 +107,393 @@
 | [Microsoft/Graph](Surge/Microsoft/Graph.list) | `graph.microsoft.com`、`graph.windows.net` |
 | [Microsoft/PowerPlatform](Surge/Microsoft/PowerPlatform.list) | `*.flow.microsoft.com`、`*.powerapps.com`、`*.powerautomate.com` |
 | [Microsoft/Sway](Surge/Microsoft/Sway.list) | `sway.com`、`www.sway.com`、`eus-www.sway-cdn.com`、`wus-www.sway-cdn.com`、`eus-www.sway-extensions.com`、`wus-www.sway-extensions.com` |
+
+## 第一阶段补充依据
+
+一行对应一条匹配条件。部分页面因地区而异，客户端静态资源的版本链接可能随发布变更。
+
+### AI
+
+| 规则文件 | 匹配范围 | 出处 | 观察结果 |
+| --- | --- | --- | --- |
+| [AI/Anthropic](Surge/AI/Anthropic.list) | `anthropic.com` | [anthropic.com](https://anthropic.com) | anthropic.com → www.anthropic.com |
+| [AI/Anthropic](Surge/AI/Anthropic.list) | `docs.anthropic.com` | [docs.anthropic.com](https://docs.anthropic.com) | docs.anthropic.com → platform.claude.com |
+| [AI/Anthropic](Surge/AI/Anthropic.list) | `www.anthropic.com` | [www.anthropic.com](https://www.anthropic.com) | 官方入口 www.anthropic.com |
+| [AI/Anthropic-API](Surge/AI/Anthropic-API.list) | `console.anthropic.com` | [console.anthropic.com](https://console.anthropic.com) | console.anthropic.com → platform.claude.com |
+| [AI/Claude](Surge/AI/Claude.list) | `*.claude.ai` | [claude.ai](https://claude.ai) | 官方入口 claude.ai |
+| [AI/Claude](Surge/AI/Claude.list) | `*.claudeusercontent.com` | [docs.anthropic.com](https://docs.anthropic.com) | 资料或网页引用 www.claudeusercontent.com |
+| [AI/Cursor](Surge/AI/Cursor.list) | `*.cursor.com` | [cursor.com](https://cursor.com) | 官方入口 cursor.com |
+| [AI/Cursor](Surge/AI/Cursor.list) | `*.cursor.sh` | [cursor.sh](https://cursor.sh) | cursor.sh → cursor.com |
+| [AI/DeepSeek](Surge/AI/DeepSeek.list) | `*.deepseek.com` | [deepseek.com](https://deepseek.com) | 官方入口 deepseek.com |
+| [AI/Doubao](Surge/AI/Doubao.list) | `*.doubao.com` | [www.doubao.com](https://www.doubao.com) | 官方入口 www.doubao.com |
+| [AI/Gemini](Surge/AI/Gemini.list) | `aistudio.google.com` | [aistudio.google.com](https://aistudio.google.com) | 官方入口 aistudio.google.com |
+| [AI/Gemini](Surge/AI/Gemini.list) | `gemini.google.com` | [gemini.google.com](https://gemini.google.com) | 官方入口 gemini.google.com |
+| [AI/Gemini](Surge/AI/Gemini.list) | `generativelanguage.googleapis.com` | [generativelanguage.googleapis.com](https://generativelanguage.googleapis.com/$discovery/rest?version=v1beta) | 官方入口 generativelanguage.googleapis.com |
+| [AI/Grok](Surge/AI/Grok.list) | `*.grok.com` | [grok.com](https://grok.com) | 官方入口 grok.com |
+| [AI/HuggingFace](Surge/AI/HuggingFace.list) | `*.hf.co` | [hf.co](https://hf.co) | hf.co → huggingface.co |
+| [AI/HuggingFace](Surge/AI/HuggingFace.list) | `*.hf.space` | [huggingface.co](https://huggingface.co/docs/hub/spaces-embed) | 资料或网页引用 hf.space |
+| [AI/HuggingFace](Surge/AI/HuggingFace.list) | `*.huggingface.co` | [huggingface.co](https://huggingface.co) | 官方入口 huggingface.co |
+| [AI/Kimi](Surge/AI/Kimi.list) | `*.kimi.com` | [www.kimi.com](https://www.kimi.com) | 官方入口 www.kimi.com |
+| [AI/Kimi](Surge/AI/Kimi.list) | `kimi.moonshot.cn` | [kimi.moonshot.cn](https://kimi.moonshot.cn) | kimi.moonshot.cn → www.kimi.com |
+| [AI/Midjourney](Surge/AI/Midjourney.list) | `*.midjourney.com` | [www.midjourney.com](https://www.midjourney.com) | 官方入口 www.midjourney.com |
+| [AI/Mistral](Surge/AI/Mistral.list) | `*.mistral.ai` | [mistral.ai](https://mistral.ai) | 官方入口 mistral.ai |
+| [AI/OpenAI](Surge/AI/OpenAI.list) | `help.openai.com` | [help.openai.com](https://help.openai.com) | 官方入口 help.openai.com |
+| [AI/OpenAI](Surge/AI/OpenAI.list) | `openai.com` | [openai.com](https://openai.com) | 官方入口 openai.com |
+| [AI/OpenAI](Surge/AI/OpenAI.list) | `status.openai.com` | [status.openai.com](https://status.openai.com) | 官方入口 status.openai.com |
+| [AI/OpenAI](Surge/AI/OpenAI.list) | `www.openai.com` | [www.openai.com](https://www.openai.com) | www.openai.com → openai.com |
+| [AI/OpenAI-API](Surge/AI/OpenAI-API.list) | `platform.openai.com` | [platform.openai.com](https://platform.openai.com) | 官方入口 platform.openai.com |
+| [AI/Perplexity](Surge/AI/Perplexity.list) | `*.perplexity.ai` | [www.perplexity.ai](https://www.perplexity.ai) | 官方入口 www.perplexity.ai |
+| [AI/Poe](Surge/AI/Poe.list) | `*.poe.com` | [poe.com](https://poe.com) | 官方入口 poe.com |
+| [AI/Qwen](Surge/AI/Qwen.list) | `*.qwen.ai` | [qwen.ai](https://qwen.ai) | 官方入口 qwen.ai |
+| [AI/Qwen](Surge/AI/Qwen.list) | `tongyi.aliyun.com` | [tongyi.aliyun.com](https://tongyi.aliyun.com) | 仅确认跳转目标 qianwen.aliyun.com |
+
+### Apple
+
+| 规则文件 | 匹配范围 | 出处 | 观察结果 |
+| --- | --- | --- | --- |
+| [Apple/AppleAccount](Surge/Apple/AppleAccount.list) | `appleid.apple.com` | [developer.apple.com](https://developer.apple.com/tutorials/data/documentation/signinwithapplerestapi/generate-and-validate-tokens.json) | 资料或网页引用 appleid.apple.com |
+| [Apple/AppleMaps](Surge/Apple/AppleMaps.list) | `maps.apple.com` | [maps.apple.com](https://maps.apple.com) | 官方入口 maps.apple.com |
+| [Apple/AppleMusic](Surge/Apple/AppleMusic.list) | `api.music.apple.com` | [developer.apple.com](https://developer.apple.com/tutorials/data/documentation/applemusicapi/generating-developer-tokens.json) | 资料或网页引用 api.music.apple.com |
+| [Apple/AppleMusic](Surge/Apple/AppleMusic.list) | `music.apple.com` | [music.apple.com](https://music.apple.com) | 官方入口 music.apple.com |
+| [Apple/ApplePodcasts](Surge/Apple/ApplePodcasts.list) | `podcasts.apple.com` | [podcasts.apple.com](https://podcasts.apple.com) | 官方入口 podcasts.apple.com |
+| [Apple/ApplePodcasts](Surge/Apple/ApplePodcasts.list) | `podcastsconnect.apple.com` | [podcastsconnect.apple.com](https://podcastsconnect.apple.com) | podcastsconnect.apple.com → idmsa.apple.com |
+| [Apple/AppleSupport](Surge/Apple/AppleSupport.list) | `checkcoverage.apple.com` | [checkcoverage.apple.com](https://checkcoverage.apple.com) | 官方入口 checkcoverage.apple.com |
+| [Apple/AppleSupport](Surge/Apple/AppleSupport.list) | `getsupport.apple.com` | [getsupport.apple.com](https://getsupport.apple.com) | 官方入口 getsupport.apple.com |
+| [Apple/AppleSupport](Surge/Apple/AppleSupport.list) | `*.support.apple.com` | [support.apple.com](https://support.apple.com) | 官方入口 support.apple.com |
+| [Apple/AppleTV](Surge/Apple/AppleTV.list) | `tv.apple.com` | [tv.apple.com](https://tv.apple.com) | 官方入口 tv.apple.com |
+| [Apple/AppleTV](Surge/Apple/AppleTV.list) | `uts-api.itunes.apple.com` | [tv.apple.com](https://tv.apple.com) | 资料或网页引用 uts-api.itunes.apple.com |
+| [Apple/Developer](Surge/Apple/Developer.list) | `appstoreconnect.apple.com` | [appstoreconnect.apple.com](https://appstoreconnect.apple.com) | 官方入口 appstoreconnect.apple.com |
+| [Apple/Developer](Surge/Apple/Developer.list) | `*.developer.apple.com` | [developer.apple.com](https://developer.apple.com) | 官方入口 developer.apple.com |
+| [Apple/TestFlight](Surge/Apple/TestFlight.list) | `testflight.apple.com` | [testflight.apple.com](https://testflight.apple.com) | 官方入口 testflight.apple.com |
+
+### Developer
+
+| 规则文件 | 匹配范围 | 出处 | 观察结果 |
+| --- | --- | --- | --- |
+| [Developer/Bitbucket](Surge/Developer/Bitbucket.list) | `*.bitbucket.io` | [support.atlassian.com](https://support.atlassian.com/bitbucket-cloud/docs/publishing-a-website-on-bitbucket-cloud/) | 资料或网页引用 bitbucket.io |
+| [Developer/Bitbucket](Surge/Developer/Bitbucket.list) | `*.bitbucket.org` | [bitbucket.org](https://bitbucket.org) | 官方入口 bitbucket.org |
+| [Developer/Codeberg](Surge/Developer/Codeberg.list) | `*.codeberg.org` | [codeberg.org](https://codeberg.org) | 官方入口 codeberg.org |
+| [Developer/Crates](Surge/Developer/Crates.list) | `*.crates.io` | [doc.rust-lang.org](https://doc.rust-lang.org/cargo/guide/dependencies.html) | 资料或网页引用 crates.io |
+| [Developer/Docker](Surge/Developer/Docker.list) | `*.docker.com` | [www.docker.com](https://www.docker.com) | 官方入口 www.docker.com |
+| [Developer/Docker](Surge/Developer/Docker.list) | `*.docker.io` | [docs.docker.com](https://docs.docker.com/desktop/setup/allow-list/) | 资料或网页引用 auth.docker.io |
+| [Developer/GitHub](Surge/Developer/GitHub.list) | `camo.githubusercontent.com` | [docs.github.com](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-anonymized-urls) | 资料或网页引用 camo.githubusercontent.com |
+| [Developer/GitHub](Surge/Developer/GitHub.list) | `raw.githubusercontent.com` | [code.visualstudio.com](https://code.visualstudio.com/docs/setup/network) | VS Code 官方文档明确列为 GitHub 原始内容主机 |
+| [Developer/GitHub](Surge/Developer/GitHub.list) | `user-images.githubusercontent.com` | [docs.npmjs.com](https://docs.npmjs.com/cli/v11/using-npm/registry) | npm 官方文档引用 GitHub 用户图片，属于跨站引用 |
+| [Developer/GitLab](Surge/Developer/GitLab.list) | `*.gitlab-static.net` | [docs.gitlab.com](https://docs.gitlab.com/user/gitlab_com/) | 资料或网页引用 cdn.registry.gitlab-static.net |
+| [Developer/GitLab](Surge/Developer/GitLab.list) | `*.gitlab.com` | [www.gitlab.com](https://www.gitlab.com) | www.gitlab.com → about.gitlab.com |
+| [Developer/Gitee](Surge/Developer/Gitee.list) | `*.gitee.com` | [gitee.com](https://gitee.com) | 官方入口 gitee.com |
+| [Developer/Go](Surge/Developer/Go.list) | `*.go.dev` | [go.dev](https://go.dev) | 官方入口 go.dev |
+| [Developer/Go](Surge/Developer/Go.list) | `*.golang.org` | [golang.org](https://golang.org) | golang.org → go.dev |
+| [Developer/Homebrew](Surge/Developer/Homebrew.list) | `*.brew.sh` | [brew.sh](https://brew.sh) | 官方入口 brew.sh |
+| [Developer/JetBrains](Surge/Developer/JetBrains.list) | `*.jetbrains.com` | [www.jetbrains.com](https://www.jetbrains.com) | 官方入口 www.jetbrains.com |
+| [Developer/Maven](Surge/Developer/Maven.list) | `central.sonatype.com` | [central.sonatype.com](https://central.sonatype.com) | 官方入口 central.sonatype.com |
+| [Developer/Maven](Surge/Developer/Maven.list) | `repo.maven.apache.org` | [repo.maven.apache.org](https://repo.maven.apache.org/maven2/) | 官方入口 repo.maven.apache.org |
+| [Developer/Maven](Surge/Developer/Maven.list) | `repo1.maven.org` | [repo1.maven.org](https://repo1.maven.org/maven2/) | 官方入口 repo1.maven.org |
+| [Developer/Maven](Surge/Developer/Maven.list) | `search.maven.org` | [search.maven.org](https://search.maven.org) | 官方入口 search.maven.org |
+| [Developer/NPM](Surge/Developer/NPM.list) | `*.npmjs.com` | [docs.npmjs.com](https://docs.npmjs.com/cli/v11/using-npm/registry) | 官方入口 docs.npmjs.com |
+| [Developer/NPM](Surge/Developer/NPM.list) | `*.npmjs.org` | [docs.npmjs.com](https://docs.npmjs.com/cli/v11/using-npm/registry) | 资料或网页引用 registry.npmjs.org |
+| [Developer/NuGet](Surge/Developer/NuGet.list) | `*.nuget.org` | [www.nuget.org](https://www.nuget.org) | 官方入口 www.nuget.org |
+| [Developer/PyPI](Surge/Developer/PyPI.list) | `files.pythonhosted.org` | [pypi.org](https://pypi.org/simple/pip/) | 资料或网页引用 files.pythonhosted.org |
+| [Developer/PyPI](Surge/Developer/PyPI.list) | `*.pypi.org` | [pypi.org](https://pypi.org) | 官方入口 pypi.org |
+| [Developer/PyPI](Surge/Developer/PyPI.list) | `pypi.python.org` | [pypi.python.org](https://pypi.python.org) | pypi.python.org → pypi.org |
+| [Developer/Rust](Surge/Developer/Rust.list) | `*.rust-lang.org` | [www.rust-lang.org](https://www.rust-lang.org) | www.rust-lang.org → rust-lang.org |
+| [Developer/Rust](Surge/Developer/Rust.list) | `*.rustup.rs` | [rustup.rs](https://rustup.rs) | 官方入口 rustup.rs |
+| [Developer/StackOverflow](Surge/Developer/StackOverflow.list) | `*.stackoverflow.com` | [stackoverflow.com](https://stackoverflow.com) | 官方入口 stackoverflow.com |
+| [Developer/Unity](Surge/Developer/Unity.list) | `*.unity.com` | [unity.com](https://unity.com) | 官方入口 unity.com |
+| [Developer/Unity](Surge/Developer/Unity.list) | `*.unity3d.com` | [unity3d.com](https://unity3d.com) | unity3d.com → unity.com |
+| [Developer/UnrealEngine](Surge/Developer/UnrealEngine.list) | `*.unrealengine.com` | [www.unrealengine.com](https://www.unrealengine.com) | 官方入口 www.unrealengine.com |
+| [Developer/VSCode](Surge/Developer/VSCode.list) | `code.visualstudio.com` | [code.visualstudio.com](https://code.visualstudio.com) | 官方入口 code.visualstudio.com |
+| [Developer/VSCode](Surge/Developer/VSCode.list) | `update.code.visualstudio.com` | [code.visualstudio.com](https://code.visualstudio.com/docs/setup/network) | 资料或网页引用 update.code.visualstudio.com |
+| [Developer/VSCode](Surge/Developer/VSCode.list) | `*.vscode-cdn.net` | [vscode.dev](https://vscode.dev) | 资料或网页引用 main.vscode-cdn.net |
+| [Developer/VSCode](Surge/Developer/VSCode.list) | `vscode.dev` | [code.visualstudio.com](https://code.visualstudio.com/docs/setup/network) | 资料或网页引用 vscode.dev |
+
+### Game
+
+| 规则文件 | 匹配范围 | 出处 | 观察结果 |
+| --- | --- | --- | --- |
+| [Game/Blizzard](Surge/Game/Blizzard.list) | `*.battle.net` | [www.blizzard.com](https://www.blizzard.com) | 资料或网页引用 battle.net |
+| [Game/Blizzard](Surge/Game/Blizzard.list) | `*.blizzard.com` | [www.blizzard.com](https://www.blizzard.com) | 官方入口 www.blizzard.com |
+| [Game/EA](Surge/Game/EA.list) | `*.ea.com` | [www.ea.com](https://www.ea.com) | 官方入口 www.ea.com |
+| [Game/EpicGames](Surge/Game/EpicGames.list) | `*.epicgames.com` | [www.epicgames.com](https://www.epicgames.com) | www.epicgames.com → store.epicgames.com |
+| [Game/EpicGames](Surge/Game/EpicGames.list) | `*.epicgames.dev` | [dev.epicgames.com](https://dev.epicgames.com/docs/web-api-ref/authentication) | 资料或网页引用 api.epicgames.dev |
+| [Game/Minecraft](Surge/Game/Minecraft.list) | `*.minecraft.net` | [www.minecraft.net](https://www.minecraft.net) | 官方入口 www.minecraft.net |
+| [Game/Minecraft](Surge/Game/Minecraft.list) | `*.minecraftservices.com` | [www.minecraft.net](https://www.minecraft.net/etc.clientlibs/minecraftnet/clientlibs/clientlib-site.min.10102820261204114323000096736291796712607346.js) | 官网客户端引用 api.minecraftservices.com |
+| [Game/Minecraft](Surge/Game/Minecraft.list) | `*.mojang.com` | [mojang.com](https://mojang.com) | mojang.com → www.minecraft.net |
+| [Game/Nintendo](Surge/Game/Nintendo.list) | `*.nintendo.co.jp` | [www.nintendo.co.jp](https://www.nintendo.co.jp) | www.nintendo.co.jp → www.nintendo.com |
+| [Game/Nintendo](Surge/Game/Nintendo.list) | `*.nintendo.com` | [www.nintendo.com](https://www.nintendo.com) | 官方入口 www.nintendo.com |
+| [Game/Nintendo](Surge/Game/Nintendo.list) | `*.nintendo.net` | [www.nintendo.com](https://www.nintendo.com) | 资料或网页引用 atum-img-lp1.cdn.nintendo.net |
+| [Game/PlayStation](Surge/Game/PlayStation.list) | `*.playstation.com` | [www.playstation.com](https://www.playstation.com) | 官方入口 www.playstation.com |
+| [Game/PlayStation](Surge/Game/PlayStation.list) | `*.playstation.net` | [www.playstation.com](https://www.playstation.com) | 资料或网页引用 partners.playstation.net |
+| [Game/RiotGames](Surge/Game/RiotGames.list) | `*.leagueoflegends.com` | [www.leagueoflegends.com](https://www.leagueoflegends.com) | 官方入口 www.leagueoflegends.com |
+| [Game/RiotGames](Surge/Game/RiotGames.list) | `*.playvalorant.com` | [playvalorant.com](https://playvalorant.com) | 官方入口 playvalorant.com |
+| [Game/RiotGames](Surge/Game/RiotGames.list) | `*.riotcdn.net` | [playvalorant.com](https://playvalorant.com/en-us/download/) | 资料或网页引用 valorant.secure.dyn.riotcdn.net |
+| [Game/RiotGames](Surge/Game/RiotGames.list) | `*.riotgames.com` | [www.riotgames.com](https://www.riotgames.com) | 官方入口 www.riotgames.com |
+| [Game/Roblox](Surge/Game/Roblox.list) | `*.rbxcdn.com` | [www.roblox.com](https://www.roblox.com) | 资料或网页引用 js.rbxcdn.com |
+| [Game/Roblox](Surge/Game/Roblox.list) | `*.roblox.com` | [www.roblox.com](https://www.roblox.com) | 官方入口 www.roblox.com |
+| [Game/SteamCommunity](Surge/Game/SteamCommunity.list) | `avatars.fastly.steamstatic.com` | [steamcommunity.com](https://steamcommunity.com) | 资料或网页引用 avatars.fastly.steamstatic.com |
+| [Game/SteamCommunity](Surge/Game/SteamCommunity.list) | `clan.fastly.steamstatic.com` | [steamcommunity.com](https://steamcommunity.com) | 资料或网页引用 clan.fastly.steamstatic.com |
+| [Game/SteamCommunity](Surge/Game/SteamCommunity.list) | `community.fastly.steamstatic.com` | [steamcommunity.com](https://steamcommunity.com) | 资料或网页引用 community.fastly.steamstatic.com |
+| [Game/SteamCommunity](Surge/Game/SteamCommunity.list) | `*.steamcommunity.com` | [steamcommunity.com](https://steamcommunity.com) | 官方入口 steamcommunity.com |
+| [Game/SteamDownload](Surge/Game/SteamDownload.list) | `*.steamcontent.com` | [help.steampowered.com](https://help.steampowered.com/en/faqs/view/2EA8-4D75-DA21-31EB) | 资料或网页引用 steamcontent.com |
+| [Game/SteamShared](Surge/Game/SteamShared.list) | `api.steampowered.com` | [partner.steamgames.com](https://partner.steamgames.com/doc/webapi_overview) | 资料或网页引用 api.steampowered.com |
+| [Game/SteamShared](Surge/Game/SteamShared.list) | `cdn.fastly.steamstatic.com` | [steamcommunity.com](https://steamcommunity.com) | 资料或网页引用 cdn.fastly.steamstatic.com |
+| [Game/SteamShared](Surge/Game/SteamShared.list) | `help.steampowered.com` | [help.steampowered.com](https://help.steampowered.com) | 官方入口 help.steampowered.com |
+| [Game/SteamShared](Surge/Game/SteamShared.list) | `login.steampowered.com` | [store.steampowered.com](https://store.steampowered.com) | 资料或网页引用 login.steampowered.com |
+| [Game/SteamShared](Surge/Game/SteamShared.list) | `shared.fastly.steamstatic.com` | [steamcommunity.com](https://steamcommunity.com) | 资料或网页引用 shared.fastly.steamstatic.com |
+| [Game/SteamShared](Surge/Game/SteamShared.list) | `video.fastly.steamstatic.com` | [steamcommunity.com](https://steamcommunity.com) | 资料或网页引用 video.fastly.steamstatic.com |
+| [Game/SteamStore](Surge/Game/SteamStore.list) | `checkout.steampowered.com` | [store.steampowered.com](https://store.steampowered.com) | 资料或网页引用 checkout.steampowered.com |
+| [Game/SteamStore](Surge/Game/SteamStore.list) | `store.fastly.steamstatic.com` | [store.steampowered.com](https://store.steampowered.com) | 资料或网页引用 store.fastly.steamstatic.com |
+| [Game/SteamStore](Surge/Game/SteamStore.list) | `store.steampowered.com` | [store.steampowered.com](https://store.steampowered.com) | 官方入口 store.steampowered.com |
+| [Game/Ubisoft](Surge/Game/Ubisoft.list) | `*.ubi.com` | [www.ubi.com](https://www.ubi.com) | www.ubi.com → www.ubisoft.com |
+| [Game/Ubisoft](Surge/Game/Ubisoft.list) | `*.ubisoft.com` | [www.ubisoft.com](https://www.ubisoft.com) | 官方入口 www.ubisoft.com |
+| [Game/Ubisoft](Surge/Game/Ubisoft.list) | `*.ubisoftconnect.com` | [ubisoftconnect.com](https://ubisoftconnect.com) | ubisoftconnect.com → www.ubisoft.com |
+| [Game/Xbox](Surge/Game/Xbox.list) | `*.xbox.com` | [www.xbox.com](https://www.xbox.com) | 官方入口 www.xbox.com |
+| [Game/Xbox](Surge/Game/Xbox.list) | `*.xboxlive.com` | [www.minecraft.net](https://www.minecraft.net) | 资料或网页引用 sisu.xboxlive.com |
+| [Game/Xbox](Surge/Game/Xbox.list) | `*.xboxservices.com` | [www.xbox.com](https://www.xbox.com) | 资料或网页引用 assets.xboxservices.com |
+
+### Google
+
+| 规则文件 | 匹配范围 | 出处 | 观察结果 |
+| --- | --- | --- | --- |
+| [Google/Accounts](Surge/Google/Accounts.list) | `oauth2.googleapis.com` | [developers.google.com](https://developers.google.com/identity/protocols/oauth2/web-server) | 资料或网页引用 oauth2.googleapis.com |
+| [Google/Calendar](Surge/Google/Calendar.list) | `calendar-json.googleapis.com` | [calendar-json.googleapis.com](https://calendar-json.googleapis.com/$discovery/rest?version=v3) | 官方入口 calendar-json.googleapis.com |
+| [Google/Calendar](Surge/Google/Calendar.list) | `calendar.google.com` | [calendar.google.com](https://calendar.google.com) | 官方入口 calendar.google.com |
+| [Google/Cloud](Surge/Google/Cloud.list) | `cloud.google.com` | [cloud.google.com](https://cloud.google.com) | 官方入口 cloud.google.com |
+| [Google/Cloud](Surge/Google/Cloud.list) | `console.cloud.google.com` | [console.cloud.google.com](https://console.cloud.google.com) | console.cloud.google.com → accounts.google.com |
+| [Google/Docs](Surge/Google/Docs.list) | `docs.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 资料或网页引用 docs.googleapis.com |
+| [Google/Docs](Surge/Google/Docs.list) | `forms.gle` | [gemini.google.com](https://gemini.google.com) | Gemini 官网页面引用 Google 表单短链 |
+| [Google/Docs](Surge/Google/Docs.list) | `forms.google.com` | [forms.google.com](https://forms.google.com) | forms.google.com → accounts.google.com |
+| [Google/Docs](Surge/Google/Docs.list) | `sheets.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 资料或网页引用 sheets.googleapis.com |
+| [Google/Docs](Surge/Google/Docs.list) | `slides.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 资料或网页引用 slides.googleapis.com |
+| [Google/FCM](Surge/Google/FCM.list) | `fcmregistrations.googleapis.com` | [firebase.google.com](https://firebase.google.com/docs/cloud-messaging/js/client) | 资料或网页引用 fcmregistrations.googleapis.com |
+| [Google/Fonts](Surge/Google/Fonts.list) | `fonts.google.com` | [fonts.google.com](https://fonts.google.com) | 官方入口 fonts.google.com |
+| [Google/Fonts](Surge/Google/Fonts.list) | `fonts.googleapis.com` | [fonts.google.com](https://fonts.google.com) | 资料或网页引用 fonts.googleapis.com |
+| [Google/Fonts](Surge/Google/Fonts.list) | `fonts.gstatic.com` | [fonts.google.com](https://fonts.google.com) | 资料或网页引用 fonts.gstatic.com |
+| [Google/Gmail](Surge/Google/Gmail.list) | `*.gmail.com` | [gmail.com](https://gmail.com) | gmail.com → accounts.google.com |
+| [Google/Gmail](Surge/Google/Gmail.list) | `gmail.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 资料或网页引用 gmail.googleapis.com |
+| [Google/Gmail](Surge/Google/Gmail.list) | `mail.google.com` | [mail.google.com](https://mail.google.com) | mail.google.com → accounts.google.com |
+| [Google/Maps](Surge/Google/Maps.list) | `maps.app.goo.gl` | [about.google](https://about.google/company-info/locations/) | 资料或网页引用 maps.app.goo.gl |
+| [Google/Maps](Surge/Google/Maps.list) | `maps.google.com` | [support.google.com](https://support.google.com/maps/answer/144349?hl=en) | 资料或网页引用 maps.google.com |
+| [Google/Maps](Surge/Google/Maps.list) | `maps.googleapis.com` | [developers.google.com](https://developers.google.com/maps/documentation/javascript/load-maps-js-api) | 资料或网页引用 maps.googleapis.com |
+| [Google/Maps](Surge/Google/Maps.list) | `maps.gstatic.com` | [developers.google.com](https://developers.google.com/maps/domains) | 资料或网页引用 maps.gstatic.com |
+| [Google/Photos](Surge/Google/Photos.list) | `photos.app.goo.gl` | [photos.google.com](https://photos.google.com) | 资料或网页引用 photos.app.goo.gl |
+| [Google/Photos](Surge/Google/Photos.list) | `photos.google.com` | [photos.google.com](https://photos.google.com) | photos.google.com → www.google.com |
+| [Google/Photos](Surge/Google/Photos.list) | `photoslibrary.googleapis.com` | [developers.google.com](https://developers.google.com/photos/library/reference/rest) | 资料或网页引用 photoslibrary.googleapis.com |
+| [Google/Play](Surge/Google/Play.list) | `play-lh.googleusercontent.com` | [play.google.com](https://play.google.com) | 资料或网页引用 play-lh.googleusercontent.com |
+| [Google/Play](Surge/Google/Play.list) | `play.google.com` | [play.google.com](https://play.google.com) | 官方入口 play.google.com |
+| [Google/Play](Surge/Google/Play.list) | `play.googleapis.com` | [support.google.com](https://support.google.com/chrome/a/answer/6334001?hl=en) | Chrome 网络清单列出的连接检测端点，非 Play 独占 |
+| [Google/Scholar](Surge/Google/Scholar.list) | `scholar.google.com` | [scholar.google.com](https://scholar.google.com) | 官方入口 scholar.google.com |
+| [Google/Scholar](Surge/Google/Scholar.list) | `scholar.google.com.hk` | [scholar.google.com.hk](https://scholar.google.com.hk) | 官方入口 scholar.google.com.hk |
+| [Google/Search](Surge/Google/Search.list) | `www.google.co.jp` | [www.google.co.jp](https://www.google.co.jp) | www.google.co.jp → www.google.com |
+| [Google/Search](Surge/Google/Search.list) | `www.google.co.uk` | [www.google.co.uk](https://www.google.co.uk) | www.google.co.uk → www.google.com |
+| [Google/Search](Surge/Google/Search.list) | `www.google.com` | [www.google.com](https://www.google.com) | 搜索入口，亦承载其他产品路径 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.com.hk` | [www.google.com.hk](https://www.google.com.hk) | 官方入口 www.google.com.hk |
+| [Google/Translate](Surge/Google/Translate.list) | `translate.google.com` | [translate.google.com](https://translate.google.com) | 官方入口 translate.google.com |
+| [Google/Translate](Surge/Google/Translate.list) | `translate.googleapis.com` | [docs.cloud.google.com](https://docs.cloud.google.com/translate/docs/reference/rest) | 资料或网页引用 translate.googleapis.com |
+
+### Knowledge
+
+| 规则文件 | 匹配范围 | 出处 | 观察结果 |
+| --- | --- | --- | --- |
+| [Knowledge/Arxiv](Surge/Knowledge/Arxiv.list) | `*.arxiv.org` | [arxiv.org](https://arxiv.org) | 官方入口 arxiv.org |
+| [Knowledge/Coursera](Surge/Knowledge/Coursera.list) | `*.coursera.org` | [www.coursera.org](https://www.coursera.org) | 官方入口 www.coursera.org |
+| [Knowledge/Duolingo](Surge/Knowledge/Duolingo.list) | `*.duolingo.com` | [www.duolingo.com](https://www.duolingo.com) | 官方入口 www.duolingo.com |
+| [Knowledge/InternetArchive](Surge/Knowledge/InternetArchive.list) | `*.archive.org` | [archive.org](https://archive.org) | 官方入口 archive.org |
+| [Knowledge/KhanAcademy](Surge/Knowledge/KhanAcademy.list) | `*.kastatic.org` | [support.khanacademy.org](https://support.khanacademy.org/hc/en-us) | 资料或网页引用 cdn.kastatic.org |
+| [Knowledge/KhanAcademy](Surge/Knowledge/KhanAcademy.list) | `*.khanacademy.org` | [support.khanacademy.org](https://support.khanacademy.org/hc/en-us) | 官方入口 support.khanacademy.org |
+| [Knowledge/Wikimedia](Surge/Knowledge/Wikimedia.list) | `*.mediawiki.org` | [www.mediawiki.org](https://www.mediawiki.org) | 官方入口 www.mediawiki.org |
+| [Knowledge/Wikimedia](Surge/Knowledge/Wikimedia.list) | `*.wikidata.org` | [www.wikidata.org](https://www.wikidata.org) | 官方入口 www.wikidata.org |
+| [Knowledge/Wikimedia](Surge/Knowledge/Wikimedia.list) | `*.wikimedia.org` | [www.wikimedia.org](https://www.wikimedia.org) | 官方入口 www.wikimedia.org |
+| [Knowledge/Wikipedia](Surge/Knowledge/Wikipedia.list) | `*.wikipedia.org` | [www.wikipedia.org](https://www.wikipedia.org) | 官方入口 www.wikipedia.org |
+| [Knowledge/Wikisource](Surge/Knowledge/Wikisource.list) | `*.wikisource.org` | [www.wikisource.org](https://www.wikisource.org) | www.wikisource.org → wikisource.org |
+
+### Media
+
+| 规则文件 | 匹配范围 | 出处 | 观察结果 |
+| --- | --- | --- | --- |
+| [Media/Abema](Surge/Media/Abema.list) | `*.abema.tv` | [abema.tv](https://abema.tv) | 官方入口 abema.tv |
+| [Media/Abema](Surge/Media/Abema.list) | `api.p-c3-e.abema-tv.com` | [abema.tv](https://abema.tv) | 资料或网页引用 api.p-c3-e.abema-tv.com |
+| [Media/Abema](Surge/Media/Abema.list) | `image.p-c2-x.abema-tv.com` | [abema.tv](https://abema.tv) | 资料或网页引用 image.p-c2-x.abema-tv.com |
+| [Media/Abema](Surge/Media/Abema.list) | `upload.abema.io` | [abema.tv](https://abema.tv/assets/compat/de85a66f1d6676b3.6143.js) | 网页客户端引用上传主机 |
+| [Media/Bilibili](Surge/Media/Bilibili.list) | `*.bilibili.com` | [www.bilibili.com](https://www.bilibili.com/blackboard/aboutUs.html) | 官方入口 www.bilibili.com |
+| [Media/Bilibili](Surge/Media/Bilibili.list) | `*.bilibili.tv` | [www.bilibili.tv](https://www.bilibili.tv) | 官方入口 www.bilibili.tv |
+| [Media/Bilibili](Surge/Media/Bilibili.list) | `*.hdslb.com` | [www.bilibili.tv](https://www.bilibili.tv) | 资料或网页引用 s1.hdslb.com |
+| [Media/Bilibili](Surge/Media/Bilibili.list) | `p.bstarstatic.com` | [www.bilibili.tv](https://www.bilibili.tv) | 资料或网页引用 p.bstarstatic.com |
+| [Media/Bilibili](Surge/Media/Bilibili.list) | `pic.bstarstatic.com` | [www.bilibili.tv](https://www.bilibili.tv) | 资料或网页引用 pic.bstarstatic.com |
+| [Media/Crunchyroll](Surge/Media/Crunchyroll.list) | `*.crunchyroll.com` | [www.crunchyroll.com](https://www.crunchyroll.com) | 官方入口 www.crunchyroll.com |
+| [Media/Deezer](Surge/Media/Deezer.list) | `*.deezer.com` | [apps.apple.com](https://apps.apple.com/us/app/deezer-music-podcast-player/id292738169) | 应用商店内开发者提供的链接 |
+| [Media/Deezer](Surge/Media/Deezer.list) | `*.dzcdn.net` | [en.deezercommunity.com](https://en.deezercommunity.com/) | 资料或网页引用 cdn-files.dzcdn.net |
+| [Media/DisneyPlus](Surge/Media/DisneyPlus.list) | `*.disneyplus.com` | [www.disneyplus.com](https://www.disneyplus.com) | 官方入口 www.disneyplus.com |
+| [Media/DisneyShared](Surge/Media/DisneyShared.list) | `*.disney-plus.net` | [help.hulu.com](https://help.hulu.com/) | Hulu 引用 prod-static.disney-plus.net，跨服务共享 |
+| [Media/Douyin](Surge/Media/Douyin.list) | `*.douyin.com` | [open.douyin.com](https://open.douyin.com/) | 官方入口 open.douyin.com |
+| [Media/HBO](Surge/Media/HBO.list) | `*.hbomax.com` | [apps.apple.com](https://apps.apple.com/us/app/hbo-max-stream-tv-movies/id1666653815) | 应用商店内开发者提供的链接 |
+| [Media/HBO](Surge/Media/HBO.list) | `*.max.com` | [play.google.com](https://play.google.com/store/apps/details?id=com.wbd.stream) | 应用商店内开发者提供的链接 |
+| [Media/Hulu](Surge/Media/Hulu.list) | `*.hulu.com` | [help.hulu.com](https://help.hulu.com/) | 官方入口 help.hulu.com |
+| [Media/IQIYI](Surge/Media/IQIYI.list) | `*.iq.com` | [www.iq.com](https://www.iq.com) | 官方入口 www.iq.com |
+| [Media/IQIYI](Surge/Media/IQIYI.list) | `*.iqiyi.com` | [www.iqiyi.com](https://www.iqiyi.com) | 官方入口 www.iqiyi.com |
+| [Media/IQIYI](Surge/Media/IQIYI.list) | `*.iqiyipic.com` | [www.iq.com](https://www.iq.com) | 资料或网页引用 u0.iqiyipic.com |
+| [Media/IQIYI](Surge/Media/IQIYI.list) | `*.qiyi.com` | [www.qiyi.com](https://www.qiyi.com/) | 仅确认跳转目标 www.iqiyi.com |
+| [Media/MangoTV](Surge/Media/MangoTV.list) | `*.hitv.com` | [www.mgtv.com](https://www.mgtv.com) | 资料或网页引用 s1.hitv.com |
+| [Media/MangoTV](Surge/Media/MangoTV.list) | `*.mgtv.com` | [www.mgtv.com](https://www.mgtv.com) | 官方入口 www.mgtv.com |
+| [Media/NetEaseMusic](Surge/Media/NetEaseMusic.list) | `*.music.126.net` | [music.163.com](https://music.163.com) | 资料或网页引用 p1.music.126.net |
+| [Media/NetEaseMusic](Surge/Media/NetEaseMusic.list) | `*.music.163.com` | [music.163.com](https://music.163.com) | 官方入口 music.163.com |
+| [Media/Netflix](Surge/Media/Netflix.list) | `*.netflix.com` | [www.netflix.com](https://www.netflix.com) | 官方入口 www.netflix.com |
+| [Media/Netflix](Surge/Media/Netflix.list) | `*.netflix.net` | [partnerhelp.netflixstudios.com](https://partnerhelp.netflixstudios.com/hc/en-us) | 资料或网页引用 knowledge.netflix.net |
+| [Media/Netflix](Surge/Media/Netflix.list) | `*.nflxext.com` | [www.netflix.com](https://www.netflix.com) | 资料或网页引用 help.nflxext.com |
+| [Media/Netflix](Surge/Media/Netflix.list) | `*.nflximg.net` | [www.netflix.com](https://www.netflix.com) | 页面引用 ae.nflximg.net，未验证全部子域用途 |
+| [Media/Netflix](Surge/Media/Netflix.list) | `*.nflxso.net` | [www.netflix.com](https://www.netflix.com) | 资料或网页引用 occ.a.nflxso.net |
+| [Media/Niconico](Surge/Media/Niconico.list) | `*.nicovideo.jp` | [www.nicovideo.jp](https://www.nicovideo.jp) | 官方入口 www.nicovideo.jp |
+| [Media/Niconico](Surge/Media/Niconico.list) | `*.nimg.jp` | [www.nicovideo.jp](https://www.nicovideo.jp) | 资料或网页引用 wktk.nimg.jp |
+| [Media/PrimeVideo](Surge/Media/PrimeVideo.list) | `*.primevideo.com` | [www.primevideo.com](https://www.primevideo.com) | 官方入口 www.primevideo.com |
+| [Media/QQMusic](Surge/Media/QQMusic.list) | `*.music.qq.com` | [music.qq.com](https://music.qq.com) | 页面跳转至 y.qq.com |
+| [Media/QQMusic](Surge/Media/QQMusic.list) | `*.y.qq.com` | [y.qq.com](https://y.qq.com/portal/player.html) | 官方入口 y.qq.com |
+| [Media/SoundCloud](Surge/Media/SoundCloud.list) | `*.sndcdn.com` | [soundcloud.com](https://soundcloud.com) | 资料或网页引用 i1.sndcdn.com |
+| [Media/SoundCloud](Surge/Media/SoundCloud.list) | `*.soundcloud.com` | [soundcloud.com](https://soundcloud.com) | 官方入口 soundcloud.com |
+| [Media/Spotify](Surge/Media/Spotify.list) | `*.scdn.co` | [open.spotify.com](https://open.spotify.com) | 资料或网页引用 i.scdn.co |
+| [Media/Spotify](Surge/Media/Spotify.list) | `*.spotify.com` | [www.spotify.com](https://www.spotify.com) | www.spotify.com → open.spotify.com |
+| [Media/Spotify](Surge/Media/Spotify.list) | `*.spotify.link` | [spotify.link](https://spotify.link/) | 应用链接指向 com.spotify.music |
+| [Media/Spotify](Surge/Media/Spotify.list) | `*.spotifycdn.com` | [open.spotify.com](https://open.spotify.com) | 资料或网页引用 open.spotifycdn.com |
+| [Media/TencentVideo](Surge/Media/TencentVideo.list) | `*.v.qq.com` | [v.qq.com](https://v.qq.com) | 官方入口 v.qq.com |
+| [Media/TencentVideo](Surge/Media/TencentVideo.list) | `*.video.qq.com` | [video.qq.com](https://video.qq.com) | video.qq.com → v.qq.com |
+| [Media/Tidal](Surge/Media/Tidal.list) | `*.tidal.com` | [tidal.com](https://tidal.com) | 官方入口 tidal.com |
+| [Media/TikTok](Surge/Media/TikTok.list) | `*.tiktok.com` | [www.tiktok.com](https://www.tiktok.com) | 官方入口 www.tiktok.com |
+| [Media/TikTok](Surge/Media/TikTok.list) | `*.tiktokcdn-us.com` | [www.tiktok.com](https://www.tiktok.com) | 资料或网页引用 lf16-config.tiktokcdn-us.com |
+| [Media/TikTok](Surge/Media/TikTok.list) | `*.tiktokcdn.com` | [www.tiktok.com](https://www.tiktok.com) | 资料或网页引用 sf16-sg.tiktokcdn.com |
+| [Media/TikTok](Surge/Media/TikTok.list) | `*.tiktokv.com` | [developers.tiktok.com](https://developers.tiktok.com/doc/display-api-overview/) | 开发者页面引用 mon-sg.tiktokv.com，未验证视频播放 |
+| [Media/Twitch](Surge/Media/Twitch.list) | `*.jtvnw.net` | [www.twitch.tv](https://www.twitch.tv) | 资料或网页引用 static-cdn.jtvnw.net |
+| [Media/Twitch](Surge/Media/Twitch.list) | `*.ttvnw.net` | [www.twitch.tv](https://www.twitch.tv) | 资料或网页引用 usher.ttvnw.net |
+| [Media/Twitch](Surge/Media/Twitch.list) | `*.twitch.tv` | [www.twitch.tv](https://www.twitch.tv) | 官方入口 www.twitch.tv |
+| [Media/YouTube](Surge/Media/YouTube.list) | `*.youtu.be` | [support.google.com](https://support.google.com/a/answer/6214622?hl=en) | 资料或网页引用 youtu.be |
+| [Media/YouTube](Surge/Media/YouTube.list) | `*.youtube-nocookie.com` | [support.google.com](https://support.google.com/youtube/answer/171780?hl=en) | 资料或网页引用 youtube-nocookie.com |
+| [Media/YouTube](Surge/Media/YouTube.list) | `*.youtube.com` | [support.google.com](https://support.google.com/a/answer/6214622?hl=en) | 资料或网页引用 youtube.com |
+| [Media/YouTube](Surge/Media/YouTube.list) | `youtube.googleapis.com` | [developers.google.com](https://developers.google.com/youtube/v3/docs/videos/list) | 资料或网页引用 youtube.googleapis.com |
+| [Media/YouTube](Surge/Media/YouTube.list) | `youtubei.googleapis.com` | [support.google.com](https://support.google.com/a/answer/6214622?hl=en) | 资料或网页引用 youtubei.googleapis.com |
+| [Media/YouTube](Surge/Media/YouTube.list) | `*.ytimg.com` | [support.google.com](https://support.google.com/youtube/answer/171780?hl=en) | 资料或网页引用 i.ytimg.com |
+| [Media/Youku](Surge/Media/Youku.list) | `*.ykimg.com` | [www.youku.com](https://www.youku.com) | 资料或网页引用 m.ykimg.com |
+| [Media/Youku](Surge/Media/Youku.list) | `*.youku.com` | [www.youku.com](https://www.youku.com) | 官方入口 www.youku.com |
+
+### Microsoft
+
+| 规则文件 | 匹配范围 | 出处 | 观察结果 |
+| --- | --- | --- | --- |
+| [Microsoft/Account](Surge/Microsoft/Account.list) | `account.microsoft.com` | [account.microsoft.com](https://account.microsoft.com) | 官方入口 account.microsoft.com |
+| [Microsoft/Azure](Surge/Microsoft/Azure.list) | `azure.microsoft.com` | [azure.microsoft.com](https://azure.microsoft.com) | 官方入口 azure.microsoft.com |
+| [Microsoft/Azure](Surge/Microsoft/Azure.list) | `management.azure.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/rest/api/resources/subscriptions/list) | 资料或网页引用 management.azure.com |
+| [Microsoft/Azure](Surge/Microsoft/Azure.list) | `portal.azure.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/azure/azure-portal/azure-portal-overview) | 资料或网页引用 portal.azure.com |
+| [Microsoft/Bing](Surge/Microsoft/Bing.list) | `bing.com` | [bing.com](https://bing.com) | bing.com → www.bing.com |
+| [Microsoft/Bing](Surge/Microsoft/Bing.list) | `cn.bing.com` | [cn.bing.com](https://cn.bing.com) | cn.bing.com → www.bing.com |
+| [Microsoft/Bing](Surge/Microsoft/Bing.list) | `images.bing.com` | [images.bing.com](https://images.bing.com) | images.bing.com → www.bing.com |
+| [Microsoft/Bing](Surge/Microsoft/Bing.list) | `www.bing.com` | [www.bing.com](https://www.bing.com) | 官方入口 www.bing.com |
+| [Microsoft/Copilot](Surge/Microsoft/Copilot.list) | `copilot.cloud.microsoft` | [copilot.cloud.microsoft](https://copilot.cloud.microsoft) | 官方入口 copilot.cloud.microsoft |
+| [Microsoft/Copilot](Surge/Microsoft/Copilot.list) | `copilot.com` | [copilot.microsoft.com](https://copilot.microsoft.com) | 微软 Copilot 入口跳转目标 |
+| [Microsoft/Copilot](Surge/Microsoft/Copilot.list) | `copilot.microsoft.com` | [copilot.microsoft.com](https://copilot.microsoft.com) | copilot.microsoft.com → copilot.com |
+| [Microsoft/Edge](Surge/Microsoft/Edge.list) | `edge.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-security-endpoints) | 资料或网页引用 edge.microsoft.com |
+| [Microsoft/Office](Surge/Microsoft/Office.list) | `config.office.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/microsoft-365-apps/admin-center/overview) | 资料或网页引用 config.office.com |
+| [Microsoft/Office](Surge/Microsoft/Office.list) | `office.com` | [office.com](https://office.com) | office.com → m365.cloud.microsoft |
+| [Microsoft/Office](Surge/Microsoft/Office.list) | `www.office.com` | [www.office.com](https://www.office.com) | www.office.com → m365.cloud.microsoft |
+| [Microsoft/OneDrive](Surge/Microsoft/OneDrive.list) | `*.1drv.ms` | [support.microsoft.com](https://support.microsoft.com/en-us/office/share-onedrive-files-and-folders-9fcc2f7d-de0c-4cec-93b0-a82024800c07) | 微软支持文档明确列为 OneDrive 短链 |
+| [Microsoft/OneDrive](Surge/Microsoft/OneDrive.list) | `*.files.1drv.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/sharepoint/required-urls-and-ports) | 微软文档列出 *.files.1drv.com |
+| [Microsoft/OneDrive](Surge/Microsoft/OneDrive.list) | `*.onedrive.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/sharepoint/required-urls-and-ports) | 资料或网页引用 onedrive.com |
+| [Microsoft/OneDrive](Surge/Microsoft/OneDrive.list) | `onedrive.live.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/sharepoint/required-urls-and-ports) | 资料或网页引用 onedrive.live.com |
+| [Microsoft/Outlook](Surge/Microsoft/Outlook.list) | `outlook.com` | [outlook.com](https://outlook.com) | outlook.com → outlook.live.com |
+| [Microsoft/Outlook](Surge/Microsoft/Outlook.list) | `outlook.live.com` | [outlook.live.com](https://outlook.live.com) | 官方入口 outlook.live.com |
+| [Microsoft/Outlook](Surge/Microsoft/Outlook.list) | `smtp-mail.outlook.com` | [support.microsoft.com](https://support.microsoft.com/en-us/office/pop-imap-and-smtp-settings-for-outlook-com-d088b986-291d-42b8-9564-9c414e2aa040) | 资料或网页引用 smtp-mail.outlook.com |
+| [Microsoft/Teams](Surge/Microsoft/Teams.list) | `*.teams.live.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 资料或网页引用 teams.live.com |
+| [Microsoft/WindowsUpdate](Surge/Microsoft/WindowsUpdate.list) | `*.delivery.mp.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/deployment/update/windows-update-troubleshooting) | 更新分发域，Edge 等软件也可能使用 |
+| [Microsoft/WindowsUpdate](Surge/Microsoft/WindowsUpdate.list) | `*.update.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 资料或网页引用 update.microsoft.com |
+| [Microsoft/WindowsUpdate](Surge/Microsoft/WindowsUpdate.list) | `*.windowsupdate.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 资料或网页引用 ctldl.windowsupdate.com |
+| [Microsoft/WindowsUpdate](Surge/Microsoft/WindowsUpdate.list) | `*.windowsupdate.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows-server/administration/windows-server-update-services/deploy/2-configure-wsus) | 资料或网页引用 windowsupdate.microsoft.com |
+
+### Productivity
+
+| 规则文件 | 匹配范围 | 出处 | 观察结果 |
+| --- | --- | --- | --- |
+| [Productivity/AliyunDrive](Surge/Productivity/AliyunDrive.list) | `*.alipan.com` | [www.alipan.com](https://www.alipan.com) | 官方入口 www.alipan.com |
+| [Productivity/AliyunDrive](Surge/Productivity/AliyunDrive.list) | `*.aliyundrive.com` | [www.aliyundrive.com](https://www.aliyundrive.com) | 官方入口 www.aliyundrive.com |
+| [Productivity/BaiduPan](Surge/Productivity/BaiduPan.list) | `pan.baidu.com` | [yun.baidu.com](https://yun.baidu.com) | 资料或网页引用 pan.baidu.com |
+| [Productivity/BaiduPan](Surge/Productivity/BaiduPan.list) | `yun.baidu.com` | [yun.baidu.com](https://yun.baidu.com) | 官方入口 yun.baidu.com |
+| [Productivity/Canva](Surge/Productivity/Canva.list) | `*.canva.com` | [www.canva.com](https://www.canva.com) | 官方入口 www.canva.com |
+| [Productivity/Canva](Surge/Productivity/Canva.list) | `*.canva.site` | [www.canva.com](https://www.canva.com/newsroom/news/canva-websites/) | 资料或网页引用 public.canva.site |
+| [Productivity/DingTalk](Surge/Productivity/DingTalk.list) | `*.dingtalk.com` | [www.dingtalk.com](https://www.dingtalk.com) | 官方入口 www.dingtalk.com |
+| [Productivity/Dropbox](Surge/Productivity/Dropbox.list) | `*.dropbox.com` | [www.dropbox.com](https://www.dropbox.com) | 官方入口 www.dropbox.com |
+| [Productivity/Dropbox](Surge/Productivity/Dropbox.list) | `*.dropboxapi.com` | [help.dropbox.com](https://help.dropbox.com/security/official-domains) | 资料或网页引用 dropboxapi.com |
+| [Productivity/Dropbox](Surge/Productivity/Dropbox.list) | `*.dropboxstatic.com` | [help.dropbox.com](https://help.dropbox.com/security/official-domains) | 资料或网页引用 dropboxstatic.com |
+| [Productivity/Dropbox](Surge/Productivity/Dropbox.list) | `*.dropboxusercontent.com` | [help.dropbox.com](https://help.dropbox.com/security/official-domains) | 资料或网页引用 dl.dropboxusercontent.com |
+| [Productivity/Feishu](Surge/Productivity/Feishu.list) | `*.feishu.cn` | [www.feishu.cn](https://www.feishu.cn/hc/zh-CN/) | 官方入口 www.feishu.cn |
+| [Productivity/Feishu](Surge/Productivity/Feishu.list) | `*.feishucdn.com` | [www.feishu.cn](https://www.feishu.cn/hc/zh-CN/) | 资料或网页引用 sf3-cn.feishucdn.com |
+| [Productivity/Figma](Surge/Productivity/Figma.list) | `*.figma.com` | [apps.apple.com](https://apps.apple.com/us/app/figma/id1152747299) | 应用商店内开发者提供的链接 |
+| [Productivity/Notion](Surge/Productivity/Notion.list) | `*.notion-static.com` | [www.notion.com](https://www.notion.com/help/allowlist-ip) | 资料或网页引用 secure.notion-static.com |
+| [Productivity/Notion](Surge/Productivity/Notion.list) | `*.notion.com` | [www.notion.com](https://www.notion.com) | 官方入口 www.notion.com |
+| [Productivity/Notion](Surge/Productivity/Notion.list) | `*.notion.site` | [www.notion.com](https://www.notion.com/help/allowlist-ip) | 资料或网页引用 notion.site |
+| [Productivity/Notion](Surge/Productivity/Notion.list) | `*.notion.so` | [www.notion.so](https://www.notion.so) | www.notion.so → www.notion.com |
+| [Productivity/ProtonMail](Surge/Productivity/ProtonMail.list) | `mail.proton.me` | [mail.proton.me](https://mail.proton.me) | 官方入口 mail.proton.me |
+| [Productivity/ProtonMail](Surge/Productivity/ProtonMail.list) | `mail.protonmail.com` | [mail.protonmail.com](https://mail.protonmail.com) | mail.protonmail.com → mail.proton.me |
+| [Productivity/ProtonMail](Surge/Productivity/ProtonMail.list) | `*.protonmail.ch` | [proton.me](https://proton.me/support/what-is-difference-between-proton-domains) | 资料或网页引用 protonmail.ch |
+| [Productivity/Slack](Surge/Productivity/Slack.list) | `*.slack-edge.com` | [slack.com](https://slack.com) | 资料或网页引用 a.slack-edge.com |
+| [Productivity/Slack](Surge/Productivity/Slack.list) | `*.slack-files.com` | [docs.slack.dev](https://docs.slack.dev/reference/methods/files.sharedPublicURL/) | 资料或网页引用 slack-files.com |
+| [Productivity/Slack](Surge/Productivity/Slack.list) | `*.slack.com` | [slack.com](https://slack.com) | 官方入口 slack.com |
+| [Productivity/TencentMeeting](Surge/Productivity/TencentMeeting.list) | `meeting.tencent.com` | [meeting.tencent.com](https://meeting.tencent.com) | 官方入口 meeting.tencent.com |
+| [Productivity/TencentMeeting](Surge/Productivity/TencentMeeting.list) | `voovmeeting.com` | [voovmeeting.com](https://voovmeeting.com) | 官方入口 voovmeeting.com |
+| [Productivity/Zoom](Surge/Productivity/Zoom.list) | `*.zoom.com` | [www.zoom.com](https://www.zoom.com) | 官方入口 www.zoom.com |
+| [Productivity/Zoom](Surge/Productivity/Zoom.list) | `*.zoom.us` | [zoom.us](https://zoom.us) | zoom.us → www.zoom.com |
+
+### Social
+
+| 规则文件 | 匹配范围 | 出处 | 观察结果 |
+| --- | --- | --- | --- |
+| [Social/Bluesky](Surge/Social/Bluesky.list) | `*.bsky.app` | [bsky.app](https://bsky.app) | 官方入口 bsky.app |
+| [Social/Bluesky](Surge/Social/Bluesky.list) | `*.bsky.network` | [bsky.network](https://bsky.network/docs/api-directory) | 官方入口 bsky.network |
+| [Social/Bluesky](Surge/Social/Bluesky.list) | `*.bsky.social` | [bsky.social](https://bsky.social) | 官方入口 bsky.social |
+| [Social/Discord](Surge/Social/Discord.list) | `*.discord.com` | [discord.com](https://discord.com) | 官方入口 discord.com |
+| [Social/Discord](Surge/Social/Discord.list) | `*.discord.gg` | [discord.gg](https://discord.gg) | discord.gg → discord.com |
+| [Social/Discord](Surge/Social/Discord.list) | `*.discord.media` | [docs.discord.com](https://docs.discord.com/developers/topics/voice-connections) | 资料或网页引用 sweetwater-12345.discord.media |
+| [Social/Discord](Surge/Social/Discord.list) | `*.discordapp.com` | [discordapp.com](https://discordapp.com) | discordapp.com → discord.com |
+| [Social/Discord](Surge/Social/Discord.list) | `*.discordapp.net` | [docs.discord.com](https://docs.discord.com/developers/reference) | 资料或网页引用 media.discordapp.net |
+| [Social/Facebook](Surge/Social/Facebook.list) | `*.facebook.com` | [www.facebook.com](https://www.facebook.com) | 官方入口 www.facebook.com |
+| [Social/Facebook](Surge/Social/Facebook.list) | `*.facebook.net` | [connect.facebook.net](https://connect.facebook.net/en_US/sdk.js) | 官方 SDK 主机 connect.facebook.net |
+| [Social/Facebook](Surge/Social/Facebook.list) | `*.fb.com` | [fb.com](https://fb.com) | fb.com → www.facebook.com |
+| [Social/Facebook](Surge/Social/Facebook.list) | `*.fb.me` | [fb.me](https://fb.me) | fb.me → www.facebook.com |
+| [Social/Facebook](Surge/Social/Facebook.list) | `*.fbcdn.net` | [www.facebook.com](https://www.facebook.com) | 资料或网页引用 static.xx.fbcdn.net |
+| [Social/Instagram](Surge/Social/Instagram.list) | `*.cdninstagram.com` | [www.instagram.com](https://www.instagram.com) | 资料或网页引用 static.cdninstagram.com |
+| [Social/Instagram](Surge/Social/Instagram.list) | `*.instagr.am` | [instagr.am](https://instagr.am) | instagr.am → www.instagram.com |
+| [Social/Instagram](Surge/Social/Instagram.list) | `*.instagram.com` | [www.instagram.com](https://www.instagram.com) | 官方入口 www.instagram.com |
+| [Social/LinkedIn](Surge/Social/LinkedIn.list) | `*.licdn.com` | [www.linkedin.com](https://www.linkedin.com) | 资料或网页引用 static.licdn.com |
+| [Social/LinkedIn](Surge/Social/LinkedIn.list) | `*.linkedin.com` | [www.linkedin.com](https://www.linkedin.com) | 官方入口 www.linkedin.com |
+| [Social/LinkedIn](Surge/Social/LinkedIn.list) | `*.lnkd.in` | [lnkd.in](https://lnkd.in/) | lnkd.in → www.linkedin.com |
+| [Social/Messenger](Surge/Social/Messenger.list) | `*.m.me` | [m.me](https://m.me) | m.me → www.messenger.com |
+| [Social/Messenger](Surge/Social/Messenger.list) | `*.messenger.com` | [www.messenger.com](https://www.messenger.com) | 官方入口 www.messenger.com |
+| [Social/Pinterest](Surge/Social/Pinterest.list) | `*.pin.it` | [pin.it](https://pin.it/) | pin.it → www.pinterest.com |
+| [Social/Pinterest](Surge/Social/Pinterest.list) | `*.pinimg.com` | [www.pinterest.com](https://www.pinterest.com) | 资料或网页引用 i.pinimg.com |
+| [Social/Pinterest](Surge/Social/Pinterest.list) | `*.pinterest.com` | [www.pinterest.com](https://www.pinterest.com) | 官方入口 www.pinterest.com |
+| [Social/Reddit](Surge/Social/Reddit.list) | `*.redd.it` | [redd.it](https://redd.it) | redd.it → www.reddit.com |
+| [Social/Reddit](Surge/Social/Reddit.list) | `*.reddit.com` | [www.reddit.com](https://www.reddit.com) | 官方入口 www.reddit.com |
+| [Social/Reddit](Surge/Social/Reddit.list) | `*.redditmedia.com` | [www.reddit.com](https://www.reddit.com/dev/api/) | 资料或网页引用 www.redditmedia.com |
+| [Social/Reddit](Surge/Social/Reddit.list) | `*.redditstatic.com` | [www.reddit.com](https://www.reddit.com) | 资料或网页引用 www.redditstatic.com |
+| [Social/Signal](Surge/Social/Signal.list) | `*.signal.art` | [support.signal.org](https://support.signal.org/hc/en-us/articles/360007320291-Firewall-and-Internet-settings) | 资料或网页引用 signal.art |
+| [Social/Signal](Surge/Social/Signal.list) | `*.signal.group` | [support.signal.org](https://support.signal.org/hc/en-us/articles/360007320291-Firewall-and-Internet-settings) | 资料或网页引用 signal.group |
+| [Social/Signal](Surge/Social/Signal.list) | `*.signal.me` | [support.signal.org](https://support.signal.org/hc/en-us/articles/360007320291-Firewall-and-Internet-settings) | 资料或网页引用 signal.me |
+| [Social/Signal](Surge/Social/Signal.list) | `*.signal.org` | [signal.org](https://signal.org) | 官方入口 signal.org |
+| [Social/Telegram](Surge/Social/Telegram.list) | `*.t.me` | [t.me](https://t.me) | t.me → telegram.org |
+| [Social/Telegram](Surge/Social/Telegram.list) | `*.telegra.ph` | [telegra.ph](https://telegra.ph) | 官方入口 telegra.ph |
+| [Social/Telegram](Surge/Social/Telegram.list) | `*.telegram.me` | [telegram.me](https://telegram.me) | telegram.me → telegram.org |
+| [Social/Telegram](Surge/Social/Telegram.list) | `*.telegram.org` | [telegram.org](https://telegram.org) | 官方入口 telegram.org |
+| [Social/Threads](Surge/Social/Threads.list) | `*.threads.com` | [www.threads.com](https://www.threads.com) | 官方入口 www.threads.com |
+| [Social/Threads](Surge/Social/Threads.list) | `*.threads.net` | [www.threads.net](https://www.threads.net) | www.threads.net → www.threads.com |
+| [Social/WeChat](Surge/Social/WeChat.list) | `*.wechat.com` | [apps.apple.com](https://apps.apple.com/us/app/wechat/id414478124) | 应用商店内开发者提供的链接 |
+| [Social/WeChat](Surge/Social/WeChat.list) | `*.weixin.com` | [weixin.com](https://weixin.com) | 仅确认跳转目标 weixin.qq.com |
+| [Social/WeChat](Surge/Social/WeChat.list) | `*.weixin.qq.com` | [meeting.tencent.com](https://meeting.tencent.com) | 资料或网页引用 doc.weixin.qq.com |
+| [Social/WeChat](Surge/Social/WeChat.list) | `*.wx.qq.com` | [www.feishu.cn](https://www.feishu.cn/hc/zh-CN/) | 飞书帮助页使用微信 JS SDK，引用 res.wx.qq.com |
+| [Social/Weibo](Surge/Social/Weibo.list) | `*.weibo.cn` | [weibo.cn](https://weibo.cn) | 官方入口 weibo.cn |
+| [Social/Weibo](Surge/Social/Weibo.list) | `*.weibo.com` | [weibo.cn](https://weibo.cn) | 资料或网页引用 kf.weibo.com |
+| [Social/WhatsApp](Surge/Social/WhatsApp.list) | `*.wa.me` | [wa.me](https://wa.me) | wa.me → api.whatsapp.com |
+| [Social/WhatsApp](Surge/Social/WhatsApp.list) | `*.whatsapp.com` | [www.whatsapp.com](https://www.whatsapp.com) | 官方入口 www.whatsapp.com |
+| [Social/WhatsApp](Surge/Social/WhatsApp.list) | `*.whatsapp.net` | [www.whatsapp.com](https://www.whatsapp.com) | 资料或网页引用 static.whatsapp.net |
+| [Social/X](Surge/Social/X.list) | `*.t.co` | [t.co](https://t.co) | 官方入口 t.co |
+| [Social/X](Surge/Social/X.list) | `*.twimg.com` | [help.x.com](https://help.x.com/en/using-x/url-shortener) | 资料或网页引用 ton.twimg.com |
+| [Social/X](Surge/Social/X.list) | `*.twitter.com` | [about.x.com](https://about.x.com/en) | X 官网引用 careers.twitter.com，旧入口也指向 x.com |
+| [Social/X](Surge/Social/X.list) | `*.x.com` | [about.x.com](https://about.x.com/en) | 官方入口 about.x.com |
+| [Social/Xiaohongshu](Surge/Social/Xiaohongshu.list) | `*.xhscdn.com` | [creator.xiaohongshu.com](https://creator.xiaohongshu.com/) | 资料或网页引用 fe-static.xhscdn.com |
+| [Social/Xiaohongshu](Surge/Social/Xiaohongshu.list) | `*.xhslink.com` | [xhslink.com](https://xhslink.com/) | 仅确认跳转目标 www.xiaohongshu.com |
+| [Social/Xiaohongshu](Surge/Social/Xiaohongshu.list) | `*.xiaohongshu.com` | [open.xiaohongshu.com](https://open.xiaohongshu.com/) | 官方入口 open.xiaohongshu.com |
+| [Social/Zhihu](Surge/Social/Zhihu.list) | `*.zhihu.com` | [www.zhihu.com](https://www.zhihu.com) | 官方入口 www.zhihu.com |
+| [Social/Zhihu](Surge/Social/Zhihu.list) | `*.zhimg.com` | [www.zhihu.com](https://www.zhihu.com) | 资料或网页引用 pic1.zhimg.com |

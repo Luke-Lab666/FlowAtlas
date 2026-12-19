@@ -54,8 +54,32 @@ def check_sources(rules):
     return documented
 
 
+def check_pending(rules, documented):
+    """每条未收录来源的规则都应有一条可追溯的复核记录。"""
+    pending = set()
+    review = (ROOT / "REVIEW.md").read_text(encoding="utf-8")
+    for line in review.splitlines():
+        if "`DOMAIN" not in line:
+            continue
+        link = re.search(r"\]\((Surge/[^)]+\.list)\)", line)
+        entry = re.search(r"`(DOMAIN(?:-SUFFIX)?),([^`]+)`", line)
+        if not link or not entry:
+            raise ValueError(f"待补证记录格式错误 {line}")
+        kind, host = entry.groups()
+        if rules.get(host) != (kind, link[1]):
+            raise ValueError(f"待补证记录与文件不一致 {link[1]} {host}")
+        if host in documented or host in pending:
+            raise ValueError(f"来源或待补证状态重复 {host}")
+        pending.add(host)
+    missing = rules.keys() - documented - pending
+    if missing:
+        raise ValueError(f"缺少来源或待补证记录 {sorted(missing)}")
+    return pending
+
+
 if __name__ == "__main__":
     rules = load_rules()
     documented = check_sources(rules)
+    pending = check_pending(rules, documented)
     print(f"{len({name for _, name in rules.values()})} 份文件，{len(rules)} 条规则，"
-          f"{len(documented)} 条有出处，{len(rules) - len(documented)} 条待核对")
+          f"{len(documented)} 条有出处，{len(pending)} 条待补证")
