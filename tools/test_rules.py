@@ -24,6 +24,17 @@ class DomainTests(unittest.TestCase):
 
         cases = {
             "www.amazon.com": "Shopping/Amazon",
+            "music.amazon.com": "Music/AmazonMusic",
+            "play.qobuz.com": "Music/Qobuz",
+            "luna.amazon.com": "Game/Luna",
+            "gamejoin.roblox.com": "Game/Roblox",
+            "webinstallers.gog-statics.com": "Game/GOGDownload",
+            "dashscope.aliyuncs.com": "AI/Qwen-API",
+            "api.moonshot.cn": "AI/Kimi-API",
+            "al.hls.huya.com": "Media/HuyaLive",
+            "player-services.paramountplus.com": "Media/ParamountPlus",
+            "time.google.com": "Network/GoogleTime",
+            "cloudflare-dns.com": "Network/CloudflareDNS",
             "aws.amazon.com": "Cloud/AWS",
             "www.cloudflare.com": "Cloud/Cloudflare",
             "speed.cloudflare.com": "SpeedTest/Cloudflare",
@@ -48,6 +59,8 @@ class DomainTests(unittest.TestCase):
         for name, path in cases.items():
             self.assertEqual(match(name), ["Surge/" + path + ".list"])
         for name in ("www.icbc.com", "www.pdd.com", "tenant.amazonaws.com",
+                     "x.music.amazon.com", "test.dashscope.aliyuncs.com",
+                     "cdn.gog-statics.com", "x.time.google.com", "examplehuya.com",
                      "test.b23.tv", "test.jetbrains.net", "test.tidalhifi.com",
                      "examplechatgpt.com", "chatgpt.com.example", "x.api.openai.com",
                      "example.1drv.com", "bsky.video", "unrelated.googleapis.com"):
@@ -63,6 +76,42 @@ class DomainTests(unittest.TestCase):
                 (folder / "B.list").write_text(bad)
                 with self.assertRaises(ValueError):
                     check.load_rules()
+
+    def test_specific_hosts(self):
+        details = check.check_specific(check.load_rules())
+        for host, target in (("gamejoin.roblox.com", "Game/RobloxJoin"),
+                             ("sessiondirectory.xboxlive.com", "Game/XboxSessions"),
+                             ("accounts.spotify.com", "Music/SpotifyAuth"),
+                             ("api.deepseek.com", "AI/DeepSeekAPI"),
+                             ("usher.ttvnw.net", "Media/TwitchPlayback")):
+            self.assertEqual(details[host], ("DOMAIN", f"Specific/{target}.list"))
+        self.assertNotIn("www.roblox.com", details)
+
+    def test_specific_index_validation(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(check, "ROOT", Path(tmp)):
+            folder = Path(tmp) / "Specific"
+            folder.mkdir()
+            item = folder / "Test.list"
+            index = Path(tmp) / "SPECIFIC.md"
+            host = "play.svc.example.org"
+            row = (f"| [Test](Specific/Test.list) | [Base](Surge/Base.list) | `{host}` | "
+                   f"[Docs](https://example.org) | [原文]({check.RAW}Specific/Test.list) |")
+            rules = {"example.org": ("DOMAIN-SUFFIX", "Surge/Base.list")}
+            item.write_text(f"DOMAIN,{host}\n")
+            index.write_text(row)
+            self.assertIn(host, check.check_specific(rules))
+            for invalid in ("", row + "\n" + row, row.replace("Base.list", "Other.list"),
+                            row.replace(host, "other.example.org"), row.replace(check.RAW, ""),
+                            row.replace("[Docs](https://example.org)", "")):
+                index.write_text(invalid)
+                with self.assertRaises(ValueError):
+                    check.check_specific(rules)
+            for kind, name in (("DOMAIN-SUFFIX", host), ("DOMAIN", "example.org"),
+                               ("DOMAIN", "play.badexample.org")):
+                item.write_text(f"{kind},{name}\n")
+                index.write_text(row.replace(host, name))
+                with self.assertRaises(ValueError):
+                    check.check_specific(rules)
 
     def test_no_address_does_not_mean_dead_suffix(self):
         with patch.object(socket, "getaddrinfo", side_effect=socket.gaierror(socket.EAI_NONAME, "")), \
@@ -84,8 +133,9 @@ class DomainTests(unittest.TestCase):
         pending = check.check_pending(rules, docs)
         with tempfile.TemporaryDirectory() as tmp:
             dest = Path(tmp)
-            build.export(dest, rules, docs)
-            for name, hosts in (("Rules", set(rules)), ("Sourced", docs)):
+            details = check.check_specific(rules)
+            build.export(dest, rules, docs, details)
+            for name, hosts in (("Rules", set(rules)), ("Sourced", docs), ("Specific", set(details))):
                 with ZipFile(dest / f"Surge-{name}.zip") as z:
                     actual = {line.split(",")[1] for p in z.namelist()
                               for line in z.read(p).decode().splitlines()}

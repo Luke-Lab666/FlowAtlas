@@ -19,11 +19,14 @@ python3 tools/build.py --output dist
 
 | 文件 | 内容 |
 | --- | --- |
-| Surge-Rules.zip | 全部域名规则，含待补证项 |
-| Surge-Sourced.zip | 仅包含来源索引覆盖的域名规则 |
+| Surge-Rules.zip | 主库域名规则，含待补证项 |
+| Surge-Sourced.zip | 主库中有来源记录的域名规则 |
+| Surge-Specific.zip | 可选的精确主机规则，独立于上述两个包 |
 | Surge-APNIC.zip | 分地区、分地址族的 IP 规则 |
 
 修改域名规则时，同步维护 [来源索引](SOURCES.md) 或 [待补证清单](REVIEW.md#待补证)。运行 `python3 tools/build.py --refresh` 更新 README 数量和 [规则文件目录](CATALOG.md)。新增分类时先在 README 增加分类示例行。
+
+新增细分文件时，同步更新 [细分目录](SPECIFIC.md)。每份文件在表中占一行，依次填写细分文件、主库原文件、按文件顺序列出的主机、官方依据和原文链接。检查会核对每个主机是否属于所列原文件的后缀，并拒绝细分文件之间的重复、额外策略字段和整域后缀。资料内容和主机用途需要人工核对。
 
 ## 在线复核
 
@@ -32,7 +35,7 @@ python3 tools/dns_report.py --csv dns-report.csv
 python3 tools/regions.py --latest
 ```
 
-第一条命令通过本机 DNS 解析器查询已收录的公开域名，不访问网站。未取得地址时重试一次。结果只表示该解析器在检查时的观测。后缀根域没有地址时，子域仍可能有效。精确主机连续未解析时，请核实官方资料和业务请求，再决定是否变更。检查不会自动删除规则。
+第一条命令通过本机 DNS 解析器查询主库和细分文件中的公开域名，不访问网站。未取得地址时重试一次。结果只表示该解析器在检查时的观测。后缀根域没有地址时，子域仍可能有效。精确主机连续未解析时，请核实官方资料和业务请求，再决定是否变更。检查不会自动删除规则。
 
 第二条命令将 APNIC 最新报告生成的候选文件与仓库快照比较，不改动文件。更新时可以用以下命令下载并保留原始报告，然后从同一份报告生成规则。
 
@@ -55,5 +58,9 @@ git diff --stat
 | ws.chatgpt.com | AI/ChatGPT.list | 未测 |
 | examplechatgpt.com | 不命中 ChatGPT | 未测 |
 | prod-static.disney-plus.net | Media/DisneyShared.list | 未测 |
+| gamejoin.roblox.com（细分在前） | Specific/Game/RobloxJoin.list | 未测 |
+| gamejoin.roblox.com（原文件在前） | Surge/Game/Roblox.list | 未测 |
+| www.roblox.com（细分在前） | Surge/Game/Roblox.list | 未测 |
+| music.amazon.com | Music/AmazonMusic.list | 未测 |
 | 1.0.1.1 | CN-IPv4.list | 未测 |
 | 2001:250::1 | CN-IPv6.list | 未测 |

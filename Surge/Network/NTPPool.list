@@ -1,0 +1,5 @@
+DOMAIN,pool.ntp.org
+DOMAIN,0.pool.ntp.org
+DOMAIN,1.pool.ntp.org
+DOMAIN,2.pool.ntp.org
+DOMAIN,3.pool.ntp.org

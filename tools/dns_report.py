@@ -8,7 +8,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
-from check import load_rules
+from check import load_rules, check_specific
 
 
 def lookup(item):
@@ -34,6 +34,7 @@ def main():
     args = parser.parse_args()
     stamp = datetime.now(timezone.utc).isoformat(timespec="seconds")
     rules = load_rules()
+    rules.update(check_specific(rules))
     with ThreadPoolExecutor(max_workers=6) as pool:
         rows = list(pool.map(lookup, sorted(rules.items())))
     if args.csv:

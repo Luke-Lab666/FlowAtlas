@@ -7,11 +7,11 @@ from pathlib import Path
 from urllib.parse import quote
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
-from check import ROOT, load_rules, check_sources, check_pending
+from check import RAW, ROOT, load_rules, check_sources, check_pending, check_specific
 import regions
 
 
-def refresh(text, rules, documented, meta):
+def refresh(text, rules, documented, meta, details):
     categories = defaultdict(set)
     counts = defaultdict(int)
     for _, name in rules.values():
@@ -19,6 +19,9 @@ def refresh(text, rules, documented, meta):
         categories[category].add(name)
         counts[category] += 1
     total = sum(map(len, categories.values()))
+    detail_files = len({name for _, name in details.values()})
+    text = re.sub(r"细分目录共 \d+ 份文件、\d+ 条精确规则",
+                  f"细分目录共 {detail_files} 份文件、{len(details)} 条精确规则", text)
     text = re.sub(r"\*\*\d+ 份文件 · \d+ 条规则\*\*", f"**{total} 份文件 · {len(rules)} 条规则**", text)
     text = re.sub(r"当前 \d+ 条规则有", f"当前 {len(documented)} 条规则有", text)
     text = re.sub(r"另有 \[\d+ 条待补证规则", f"另有 [{len(rules)-len(documented)} 条待补证规则", text)
@@ -50,7 +53,7 @@ def refresh(text, rules, documented, meta):
 
 def catalog(readme, rules, documented, meta):
     """List every rule file once, including the number of outstanding reviews."""
-    raw = "https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/"
+    raw = RAW
     counts = Counter(name for _, name in rules.values())
     pending = Counter(name for host, (_, name) in rules.items() if host not in documented)
     categories = re.findall(r"\[([^\]]+)\]\(Surge/(\w+)\) \|", readme)
@@ -60,7 +63,7 @@ def catalog(readme, rules, documented, meta):
              "文件名链接到仓库内的内容，原文链接指向 main 分支的纯文本文件。"
              "待补证数量来自[复核清单](REVIEW.md#待补证)。", "",
              " · ".join([f"[{title}](#{key.lower()})" for title, key in categories]
-                        + ["[地区 IP](#apnic)"])]
+                        + ["[地区 IP](#apnic)", "[可选细分规则](SPECIFIC.md)"])]
     for title, key in categories:
         lines += ["", f"## {key}", "", f"| {title} | 规则 | 待补证 | 文件 |",
                   "| --- | ---: | ---: | --- |"]
@@ -88,7 +91,7 @@ def archive(output, files):
     return hashlib.sha256(output.read_bytes()).hexdigest()
 
 
-def export(folder, rules, documented):
+def export(folder, rules, documented, details):
     folder.mkdir(exist_ok=True, parents=True)
     names = {name for _, name in rules.values()}
     full = {n: (ROOT / n).read_bytes() for n in names}
@@ -98,6 +101,7 @@ def export(folder, rules, documented):
             sourced[name].append(f"{kind},{host}\n")
     ip_files = {p.relative_to(ROOT).as_posix(): p.read_bytes() for p in regions.ROOT.glob("*.list")}
     bundles = {"Surge-Rules.zip": full,
+               "Surge-Specific.zip": {n: (ROOT / n).read_bytes() for _, n in set(details.values())},
                "Surge-Sourced.zip": {n: "".join(v).encode() for n, v in sourced.items()},
                "Surge-APNIC.zip": ip_files}
     sums = [f"{archive(folder / file, contents)}  {file}\n" for file, contents in bundles.items()]
@@ -112,11 +116,13 @@ def main():
     rules = load_rules()
     docs = check_sources(rules)
     pending = check_pending(rules, docs)
+    details = check_specific(rules)
     print(f"{len(rules)} 条域名规则，{len(docs)} 条有出处，{len(pending)} 条待补证")
+    print(f"另有 {len(details)} 条可选细分规则")
     meta = regions.check()
     readme = ROOT / "README.md"
     text = readme.read_text(encoding="utf-8")
-    updated = refresh(text, rules, docs, meta)
+    updated = refresh(text, rules, docs, meta, details)
     outputs = {readme: updated, ROOT / "CATALOG.md": catalog(updated, rules, docs, meta)}
     for path, content in outputs.items():
         if not path.exists() or path.read_text(encoding="utf-8") != content:
@@ -124,7 +130,7 @@ def main():
                 raise ValueError(f"{path.name} 已变化，请执行 python3 tools/build.py --refresh")
             path.write_text(content, encoding="utf-8")
     if args.output:
-        export(args.output, rules, docs)
+        export(args.output, rules, docs, details)
 
 
 if __name__ == "__main__":

@@ -1,15 +1,17 @@
 """在本地检查 Surge 规则及来源索引。仅使用 Python 标准库。"""
 import re
+from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+RAW = "https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/"
 LABEL = r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?"
 RULE = re.compile(rf"(DOMAIN|DOMAIN-SUFFIX),((?:{LABEL}\.)+[a-z]{{2,63}})")
 
 
-def load_rules():
+def load_rules(folder="Surge"):
     rules = {}
-    for path in sorted((ROOT / "Surge").rglob("*.list")):
+    for path in sorted((ROOT / folder).rglob("*.list")):
         name = path.relative_to(ROOT).as_posix()
         lines = path.read_text(encoding="utf-8").splitlines()
         if not lines:
@@ -31,6 +33,38 @@ def load_rules():
             if parent in rules and rules[parent][0] == "DOMAIN-SUFFIX":
                 raise ValueError(f"{name} 的 {host} 被 {rules[parent][1]} 的 {parent} 覆盖")
     return rules
+
+
+def check_specific(rules):
+    """Each optional exact host must refine a suffix in the stated base file."""
+    details = load_rules("Specific")
+    by_file = defaultdict(list)
+    for host, (kind, name) in details.items():
+        if kind != "DOMAIN" or host in rules:
+            raise ValueError(f"{name} 必须使用主库后缀下的精确子域 {host}")
+        by_file[name].append(host)
+
+    for line in (ROOT / "SPECIFIC.md").read_text(encoding="utf-8").splitlines():
+        if not line.startswith("| ["):
+            continue
+        paths = re.findall(r"\]\(((?:Specific|Surge)/[^)]+\.list)\)", line)
+        if len(paths) != 2:
+            raise ValueError(f"细分索引路径错误 {line}")
+        name, parent = paths
+        hosts = by_file.pop(name, None)
+        if not hosts or hosts != re.findall(r"`([^`]+)`", line):
+            raise ValueError(f"细分索引与规则不一致 {name}")
+        if not line.endswith(f"| [原文]({RAW}{name}) |") or not re.search(
+                r"\]\(https://[^)]+\).+\[原文\]", line):
+            raise ValueError(f"细分索引缺少依据或原文链接错误 {name}")
+        for host in hosts:
+            parts = host.split(".")
+            if not any(rules.get(".".join(parts[i:])) == ("DOMAIN-SUFFIX", parent)
+                       for i in range(1, len(parts))):
+                raise ValueError(f"{parent} 未覆盖 {name} 中的 {host}")
+    if by_file:
+        raise ValueError(f"缺少细分索引 {sorted(by_file)}")
+    return details
 
 
 def check_sources(rules):
@@ -81,5 +115,7 @@ if __name__ == "__main__":
     rules = load_rules()
     documented = check_sources(rules)
     pending = check_pending(rules, documented)
+    details = check_specific(rules)
     print(f"{len({name for _, name in rules.values()})} 份文件，{len(rules)} 条规则，"
           f"{len(documented)} 条有出处，{len(pending)} 条待补证")
+    print(f"另有 {len(details)} 条可选细分规则")

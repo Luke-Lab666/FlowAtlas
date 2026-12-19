@@ -748,3 +748,182 @@
 | [SpeedTest/SpeedOfMe](Surge/SpeedTest/SpeedOfMe.list) | `speedof.me`、`api.speedof.me`、`cdn3.speedof.me`、`s.speedof.me` | [speedof.me](https://speedof.me) | 官网或文档列出的主机 |
 | [SpeedTest/SpeedtestCN](Surge/SpeedTest/SpeedtestCN.list) | `www.speedtest.cn`、`speedtest.cn`、`m.speedtest.cn`、`api-v3.speedtest.cn`、`api-v3-ipv6.speedtest.cn`、`nodes-api.speedtest.cn`、`file2.speedtest.cn` | [www.speedtest.cn](https://www.speedtest.cn) | 官网或文档列出的主机 |
 | [SpeedTest/TestMy](Surge/SpeedTest/TestMy.list) | `testmy.net` | [testmy.net](https://testmy.net) | 官网入口 |
+
+## 第四阶段
+
+本批只收录精确主机。已由旧后缀覆盖的主机另列在[服务细分规则](SPECIFIC.md)。
+
+### AI
+
+| 文件 | 精确主机 | 依据 |
+| --- | --- | --- |
+| [AI/Cohere](Surge/AI/Cohere.list) | `cohere.com` | [cohere.com](https://cohere.com) |
+| [AI/Cohere](Surge/AI/Cohere.list) | `dashboard.cohere.com` | [dashboard.cohere.com](https://dashboard.cohere.com) |
+| [AI/Cohere](Surge/AI/Cohere.list) | `api.cohere.com` | [docs.cohere.com](https://docs.cohere.com/reference/chat) |
+| [AI/Coze](Surge/AI/Coze.list) | `www.coze.com` | [www.coze.com](https://www.coze.com) |
+| [AI/DeepMind](Surge/AI/DeepMind.list) | `www.deepmind.google`、`deepmind.google` | [www.deepmind.google](https://www.deepmind.google) |
+| [AI/Dify](Surge/AI/Dify.list) | `dify.ai` | [dify.ai](https://dify.ai) |
+| [AI/Dify](Surge/AI/Dify.list) | `cloud.dify.ai` | [cloud.dify.ai](https://cloud.dify.ai) |
+| [AI/Dify](Surge/AI/Dify.list) | `api.dify.ai` | [docs.dify.ai](https://docs.dify.ai/api-reference/chat/send-chat-message) |
+| [AI/ElevenLabs](Surge/AI/ElevenLabs.list) | `elevenlabs.io` | [elevenlabs.io](https://elevenlabs.io) |
+| [AI/ElevenLabs](Surge/AI/ElevenLabs.list) | `api.elevenlabs.io`、`api.us.elevenlabs.io`、`api.eu.residency.elevenlabs.io`、`api.in.residency.elevenlabs.io`、`api.sg.residency.elevenlabs.io` | [elevenlabs.io](https://elevenlabs.io/docs/api-reference/text-to-speech/convert) |
+| [AI/Fireworks](Surge/AI/Fireworks.list) | `fireworks.ai` | [fireworks.ai](https://fireworks.ai) |
+| [AI/Fireworks](Surge/AI/Fireworks.list) | `app.fireworks.ai` | [app.fireworks.ai](https://app.fireworks.ai/) |
+| [AI/Fireworks](Surge/AI/Fireworks.list) | `api.fireworks.ai` | [docs.fireworks.ai](https://docs.fireworks.ai/getting-started/quickstart) |
+| [AI/GoogleLabs](Surge/AI/GoogleLabs.list) | `labs.google` | [labs.google](https://labs.google) |
+| [AI/Grok-Platform](Surge/AI/Grok-Platform.list) | `console.x.ai` | [console.x.ai](https://console.x.ai) |
+| [AI/Grok-Platform](Surge/AI/Grok-Platform.list) | `docs.x.ai` | [docs.x.ai](https://docs.x.ai) |
+| [AI/Groq](Surge/AI/Groq.list) | `groq.com` | [groq.com](https://groq.com) |
+| [AI/Groq](Surge/AI/Groq.list) | `console.groq.com` | [console.groq.com](https://console.groq.com) |
+| [AI/Groq](Surge/AI/Groq.list) | `api.groq.com` | [console.groq.com](https://console.groq.com/docs/quickstart) |
+| [AI/Kimi-API](Surge/AI/Kimi-API.list) | `api.moonshot.cn` | [platform.kimi.com](https://platform.kimi.com/docs/guide/start-using-kimi-api) |
+| [AI/Kimi-API](Surge/AI/Kimi-API.list) | `api.moonshot.ai`、`platform.kimi.ai` | [platform.moonshot.ai](https://platform.moonshot.ai/docs/guide/start-using-kimi-api) |
+| [AI/Kimi-API](Surge/AI/Kimi-API.list) | `platform.moonshot.ai` | [platform.moonshot.ai](https://platform.moonshot.ai) |
+| [AI/Kimi-API](Surge/AI/Kimi-API.list) | `platform.moonshot.cn` | [platform.moonshot.cn](https://platform.moonshot.cn) |
+| [AI/MiniMax-API](Surge/AI/MiniMax-API.list) | `api.minimax.io`、`api-us.minimax.io`、`platform.minimax.io` | [platform.minimax.io](https://platform.minimax.io/docs/api-reference/text-openai-api) |
+| [AI/MiniMax](Surge/AI/MiniMax.list) | `www.minimaxi.com`、`www.minimax.cn` | [www.minimaxi.com](https://www.minimaxi.com) |
+| [AI/MiniMax](Surge/AI/MiniMax.list) | `www.minimax.io` | [www.minimax.io](https://www.minimax.io) |
+| [AI/NotebookLM](Surge/AI/NotebookLM.list) | `notebooklm.google.com`、`notebook.google.com` | [notebooklm.google.com](https://notebooklm.google.com) |
+| [AI/OpenRouter](Surge/AI/OpenRouter.list) | `openrouter.ai`、`mcp.openrouter.ai` | [openrouter.ai](https://openrouter.ai/docs/quickstart) |
+| [AI/Qianwen](Surge/AI/Qianwen.list) | `www.qianwen.com`、`api.qianwen.com`、`chat2-api.qianwen.com` | [www.qianwen.com](https://www.qianwen.com) |
+| [AI/Qwen-API](Surge/AI/Qwen-API.list) | `dashscope-intl.aliyuncs.com`、`dashscope.aliyuncs.com` | [help.aliyun.com](https://help.aliyun.com/zh/model-studio/compatibility-of-openai-with-dashscope) |
+| [AI/Replicate](Surge/AI/Replicate.list) | `replicate.com`、`api.replicate.com` | [replicate.com](https://replicate.com/docs/reference/http) |
+| [AI/Runway](Surge/AI/Runway.list) | `runwayml.com`、`runway.com` | [runwayml.com](https://runwayml.com) |
+| [AI/Runway](Surge/AI/Runway.list) | `app.runwayml.com` | [app.runwayml.com](https://app.runwayml.com) |
+| [AI/Stability](Surge/AI/Stability.list) | `stability.ai` | [stability.ai](https://stability.ai) |
+| [AI/Stability](Surge/AI/Stability.list) | `platform.stability.ai` | [platform.stability.ai](https://platform.stability.ai) |
+| [AI/Suno](Surge/AI/Suno.list) | `suno.com` | [suno.com](https://suno.com) |
+| [AI/Suno](Surge/AI/Suno.list) | `www.suno.com` | [www.suno.com](https://www.suno.com) |
+| [AI/Together](Surge/AI/Together.list) | `www.together.ai` | [www.together.ai](https://www.together.ai) |
+| [AI/Together](Surge/AI/Together.list) | `api.together.ai` | [docs.together.ai](https://docs.together.ai/docs/quickstart) |
+| [AI/Wenxin](Surge/AI/Wenxin.list) | `yiyan.baidu.com`、`wenxin.baidu.com` | [yiyan.baidu.com](https://yiyan.baidu.com) |
+| [AI/Zhipu](Surge/AI/Zhipu.list) | `open.bigmodel.cn` | [open.bigmodel.cn](https://open.bigmodel.cn) |
+| [AI/Zhipu](Surge/AI/Zhipu.list) | `chatglm.cn` | [chatglm.cn](https://chatglm.cn) |
+| [AI/Zhipu](Surge/AI/Zhipu.list) | `z.ai`、`chat.z.ai` | [z.ai](https://z.ai) |
+| [AI/Zhipu](Surge/AI/Zhipu.list) | `docs.z.ai` | [docs.z.ai](https://docs.z.ai) |
+| [AI/Zhipu](Surge/AI/Zhipu.list) | `api.z.ai` | [docs.z.ai](https://docs.z.ai/guides/overview/quick-start) |
+
+### 游戏
+
+| 文件 | 精确主机 | 依据 |
+| --- | --- | --- |
+| [Game/Bungie](Surge/Game/Bungie.list) | `www.bungie.net` | [www.bungie.net](https://www.bungie.net) |
+| [Game/Faceit](Surge/Game/Faceit.list) | `www.faceit.com`、`cdn-frontend.faceit-cdn.net` | [www.faceit.com](https://www.faceit.com) |
+| [Game/FinalFantasyXIV](Surge/Game/FinalFantasyXIV.list) | `www.finalfantasyxiv.com`、`na.finalfantasyxiv.com` | [www.finalfantasyxiv.com](https://www.finalfantasyxiv.com) |
+| [Game/GeForceNow](Surge/Game/GeForceNow.list) | `play.geforcenow.com` | [play.geforcenow.com](https://play.geforcenow.com) |
+| [Game/Genshin](Surge/Game/Genshin.list) | `ys.mihoyo.com` | [ys.mihoyo.com](https://ys.mihoyo.com) |
+| [Game/Genshin](Surge/Game/Genshin.list) | `genshin.hoyoverse.com` | [genshin.hoyoverse.com](https://genshin.hoyoverse.com) |
+| [Game/GOG](Surge/Game/GOG.list) | `www.gog.com`、`login.gog.com`、`api.gog.com`、`images.gog.com` | [www.gog.com](https://www.gog.com) |
+| [Game/GOGDownload](Surge/Game/GOGDownload.list) | `webinstallers.gog-statics.com` | [www.gog.com](https://www.gog.com) |
+| [Game/GOGGalaxy](Surge/Game/GOGGalaxy.list) | `auth.gog.com`、`content-system.gog.com`、`gogalaxy.gog-statics.com` | [www.gog.com](https://www.gog.com/galaxy) |
+| [Game/GuildWars2](Surge/Game/GuildWars2.list) | `www.guildwars2.com` | [www.guildwars2.com](https://www.guildwars2.com) |
+| [Game/GuildWars2](Surge/Game/GuildWars2.list) | `account.arena.net` | [account.arena.net](https://account.arena.net/welcome) |
+| [Game/HonorOfKings](Surge/Game/HonorOfKings.list) | `pvp.qq.com` | [pvp.qq.com](https://pvp.qq.com) |
+| [Game/HoYoverse](Surge/Game/HoYoverse.list) | `www.hoyoverse.com` | [www.hoyoverse.com](https://www.hoyoverse.com) |
+| [Game/HoYoverse](Surge/Game/HoYoverse.list) | `www.mihoyo.com`、`webstatic.mihoyo.com` | [www.mihoyo.com](https://www.mihoyo.com) |
+| [Game/HoYoverse](Surge/Game/HoYoverse.list) | `www.hoyolab.com` | [www.hoyolab.com](https://www.hoyolab.com) |
+| [Game/HoYoverse](Surge/Game/HoYoverse.list) | `www.miyoushe.com` | [www.miyoushe.com](https://www.miyoushe.com) |
+| [Game/HoYoverse](Surge/Game/HoYoverse.list) | `hoyoplay.hoyoverse.com` | [hoyoplay.hoyoverse.com](https://hoyoplay.hoyoverse.com/) |
+| [Game/HoYoverse](Surge/Game/HoYoverse.list) | `webstatic.hoyoverse.com`、`fastcdn.hoyoverse.com` | [genshin.hoyoverse.com](https://genshin.hoyoverse.com) |
+| [Game/HumbleBundle](Surge/Game/HumbleBundle.list) | `www.humblebundle.com`、`cdn.humblebundle.com` | [www.humblebundle.com](https://www.humblebundle.com) |
+| [Game/Itch](Surge/Game/Itch.list) | `itch.io`、`static.itch.io` | [itch.io](https://itch.io) |
+| [Game/LoLCN](Surge/Game/LoLCN.list) | `lol.qq.com` | [lol.qq.com](https://lol.qq.com) |
+| [Game/Luna](Surge/Game/Luna.list) | `gaming.amazon.com` | [gaming.amazon.com](https://gaming.amazon.com) |
+| [Game/Luna](Surge/Game/Luna.list) | `luna.amazon.com` | [luna.amazon.com](https://luna.amazon.com) |
+| [Game/PUBG](Surge/Game/PUBG.list) | `www.pubg.com` | [www.pubg.com](https://www.pubg.com) |
+| [Game/PUBG](Surge/Game/PUBG.list) | `pubg.qq.com` | [pubg.qq.com](https://pubg.qq.com) |
+| [Game/Rockstar](Surge/Game/Rockstar.list) | `www.rockstargames.com` | [www.rockstargames.com](https://www.rockstargames.com) |
+| [Game/Rockstar](Surge/Game/Rockstar.list) | `socialclub.rockstargames.com` | [socialclub.rockstargames.com](https://socialclub.rockstargames.com) |
+| [Game/SquareEnix](Surge/Game/SquareEnix.list) | `www.square-enix-games.com` | [www.square-enix-games.com](https://www.square-enix-games.com) |
+| [Game/StarRail](Surge/Game/StarRail.list) | `sr.mihoyo.com` | [sr.mihoyo.com](https://sr.mihoyo.com) |
+| [Game/StarRail](Surge/Game/StarRail.list) | `hsr.hoyoverse.com` | [hsr.hoyoverse.com](https://hsr.hoyoverse.com) |
+| [Game/TencentGames](Surge/Game/TencentGames.list) | `game.qq.com` | [game.qq.com](https://game.qq.com) |
+| [Game/ValorantCN](Surge/Game/ValorantCN.list) | `val.qq.com` | [val.qq.com](https://val.qq.com) |
+| [Game/Warframe](Surge/Game/Warframe.list) | `www.warframe.com`、`store.warframe.com` | [www.warframe.com](https://www.warframe.com/download) |
+| [Game/WarframeDownload](Surge/Game/WarframeDownload.list) | `content.warframe.com` | [www.warframe.com](https://www.warframe.com/download) |
+| [Game/WeGame](Surge/Game/WeGame.list) | `www.wegame.com.cn` | [www.wegame.com.cn](https://www.wegame.com.cn) |
+| [Game/Zenless](Surge/Game/Zenless.list) | `zenless.hoyoverse.com` | [zenless.hoyoverse.com](https://zenless.hoyoverse.com) |
+
+### 流媒体
+
+| 文件 | 精确主机 | 依据 |
+| --- | --- | --- |
+| [Media/AcFun](Surge/Media/AcFun.list) | `www.acfun.cn`、`live.acfun.cn`、`m.acfun.cn`、`cdn.aixifan.com`、`cdnfile.aixifan.com` | [www.acfun.cn](https://www.acfun.cn) |
+| [Media/BBCiPlayer](Surge/Media/BBCiPlayer.list) | `ibl.api.bbc.co.uk`、`iplayer-web.files.bbci.co.uk` | [www.bbc.co.uk](https://www.bbc.co.uk/iplayer) |
+| [Media/BritBox](Surge/Media/BritBox.list) | `www.britbox.com` | [www.britbox.com](https://www.britbox.com) |
+| [Media/Catchplay](Surge/Media/Catchplay.list) | `www.catchplay.com` | [www.catchplay.com](https://www.catchplay.com) |
+| [Media/CCTV](Surge/Media/CCTV.list) | `tv.cctv.com`、`tv.cctv.cn`、`r.img.cctvpic.com` | [tv.cctv.com](https://tv.cctv.com) |
+| [Media/Channel4](Surge/Media/Channel4.list) | `www.channel4.com`、`static.c4assets.com`、`static.channel4.com` | [www.channel4.com](https://www.channel4.com) |
+| [Media/DAZN](Surge/Media/DAZN.list) | `www.dazn.com`、`cdn.dazn.com`、`static.dazndn.com` | [www.dazn.com](https://www.dazn.com) |
+| [Media/DiscoveryPlus](Surge/Media/DiscoveryPlus.list) | `www.discoveryplus.com` | [www.discoveryplus.com](https://www.discoveryplus.com) |
+| [Media/DisneyPlayback](Surge/Media/DisneyPlayback.list) | `disney.api.edge.bamgrid.com`、`disney.content.edge.bamgrid.com`、`disney.images.edge.bamgrid.com` | [www.disneyplus.com](https://www.disneyplus.com) |
+| [Media/Douyu](Surge/Media/Douyu.list) | `www.douyu.com`、`play.douyu.com`、`v.douyu.com`、`rpic.douyucdn.cn` | [www.douyu.com](https://www.douyu.com) |
+| [Media/FOD](Surge/Media/FOD.list) | `fod.fujitv.co.jp` | [fod.fujitv.co.jp](https://fod.fujitv.co.jp) |
+| [Media/Hotstar](Surge/Media/Hotstar.list) | `www.hotstar.com` | [www.hotstar.com](https://www.hotstar.com) |
+| [Media/HuluJP](Surge/Media/HuluJP.list) | `www.hulu.jp`、`images.prod.hjholdings.tv` | [www.hulu.jp](https://www.hulu.jp) |
+| [Media/Huya](Surge/Media/Huya.list) | `www.huya.com` | [www.huya.com](https://www.huya.com) |
+| [Media/HuyaLive](Surge/Media/HuyaLive.list) | `al.flv.huya.com`、`al.hls.huya.com`、`hs.flv.huya.com`、`hs.hls.huya.com`、`tx.flv.huya.com`、`tx.hls.huya.com` | [www.huya.com](https://www.huya.com) |
+| [Media/ITVX](Surge/Media/ITVX.list) | `www.itv.com`、`stream-starter.fastly.ottstream.itv.com` | [www.itv.com](https://www.itv.com) |
+| [Media/JioCinema](Surge/Media/JioCinema.list) | `www.jiocinema.com` | [www.jiocinema.com](https://www.jiocinema.com) |
+| [Media/LineTV](Surge/Media/LineTV.list) | `www.linetv.tw`、`web-static.linetv.tw`、`static-img.linetv.tw` | [www.linetv.tw](https://www.linetv.tw) |
+| [Media/MyTVSuper](Surge/Media/MyTVSuper.list) | `www.mytvsuper.com` | [www.mytvsuper.com](https://www.mytvsuper.com) |
+| [Media/ParamountPlus](Surge/Media/ParamountPlus.list) | `www.paramountplus.com`、`player-services.paramountplus.com` | [www.paramountplus.com](https://www.paramountplus.com) |
+| [Media/Peacock](Surge/Media/Peacock.list) | `www.peacocktv.com`、`oauth.id.peacocktv.com`、`imageservice.disco.peacocktv.com` | [www.peacocktv.com](https://www.peacocktv.com) |
+| [Media/Plex](Surge/Media/Plex.list) | `www.plex.tv`、`watch.plex.tv`、`api.plex.tv`、`images.plex.tv` | [www.plex.tv](https://www.plex.tv) |
+| [Media/Plex](Surge/Media/Plex.list) | `app.plex.tv` | [app.plex.tv](https://app.plex.tv) |
+| [Media/Pluto](Surge/Media/Pluto.list) | `pluto.tv`、`player-services.pluto.tv` | [pluto.tv](https://pluto.tv) |
+| [Media/Roku](Surge/Media/Roku.list) | `therokuchannel.roku.com`、`app.roku.com` | [therokuchannel.roku.com](https://therokuchannel.roku.com) |
+| [Media/Tubi](Surge/Media/Tubi.list) | `tubitv.com` | [tubitv.com](https://tubitv.com) |
+| [Media/Tubi](Surge/Media/Tubi.list) | `www.tubitv.com` | [www.tubitv.com](https://www.tubitv.com) |
+| [Media/Tudou](Surge/Media/Tudou.list) | `www.tudou.com` | [www.tudou.com](https://www.tudou.com) |
+| [Media/TVer](Surge/Media/TVer.list) | `tver.jp`、`s.tver.jp` | [tver.jp](https://tver.jp) |
+| [Media/UNext](Surge/Media/UNext.list) | `www.unext.jp`、`video.unext.jp`、`video-static.unext.jp`、`account.unext.jp` | [www.unext.jp](https://www.unext.jp) |
+| [Media/Viki](Surge/Media/Viki.list) | `www.viki.com` | [www.viki.com](https://www.viki.com) |
+| [Media/Viu](Surge/Media/Viu.list) | `www.viu.com` | [www.viu.com](https://www.viu.com) |
+| [Media/Wowow](Surge/Media/Wowow.list) | `www.wowow.co.jp` | [www.wowow.co.jp](https://www.wowow.co.jp) |
+| [Media/Yangshipin](Surge/Media/Yangshipin.list) | `www.yangshipin.cn`、`m.yangshipin.cn`、`s.yangshipin.cn` | [www.yangshipin.cn](https://www.yangshipin.cn) |
+
+### 音乐与音频
+
+| 文件 | 精确主机 | 依据 |
+| --- | --- | --- |
+| [Music/AmazonMusic](Surge/Music/AmazonMusic.list) | `music.amazon.com` | [music.amazon.com](https://music.amazon.com) |
+| [Music/Audible](Surge/Music/Audible.list) | `www.audible.com`、`api.audible.com`、`www.audible.co.jp`、`www.audible.co.uk`、`www.audible.de` | [www.audible.com](https://www.audible.com) |
+| [Music/Audiomack](Surge/Music/Audiomack.list) | `audiomack.com` | [audiomack.com](https://audiomack.com) |
+| [Music/Bandcamp](Surge/Music/Bandcamp.list) | `bandcamp.com`、`daily.bandcamp.com`、`store.bandcamp.com`、`f4.bcbits.com`、`s4.bcbits.com` | [bandcamp.com](https://bandcamp.com) |
+| [Music/Castbox](Surge/Music/Castbox.list) | `castbox.fm` | [castbox.fm](https://castbox.fm) |
+| [Music/Genie](Surge/Music/Genie.list) | `www.genie.co.kr`、`image.genie.co.kr` | [www.genie.co.kr](https://www.genie.co.kr) |
+| [Music/IHeart](Surge/Music/IHeart.list) | `www.iheart.com`、`image.iheart.com`、`account.iheart.com` | [www.iheart.com](https://www.iheart.com) |
+| [Music/Joox](Surge/Music/Joox.list) | `www.joox.com`、`api.joox.com`、`cache.api.joox.com`、`static.joox.com`、`cdn.i-joox.com` | [www.joox.com](https://www.joox.com) |
+| [Music/Kugou](Surge/Music/Kugou.list) | `www.kugou.com`、`m.kugou.com`、`login-user.kugou.com`、`imgessl.kugou.com`、`staticssl.kugou.com` | [www.kugou.com](https://www.kugou.com) |
+| [Music/LineMusic](Surge/Music/LineMusic.list) | `music.line.me` | [music.line.me](https://music.line.me) |
+| [Music/Lizhi](Surge/Music/Lizhi.list) | `www.lizhi.fm` | [www.lizhi.fm](https://www.lizhi.fm) |
+| [Music/Melon](Surge/Music/Melon.list) | `www.melon.com`、`musicwave.melon.com`、`accounts.melon.com`、`cdnimg.melon.co.kr` | [www.melon.com](https://www.melon.com) |
+| [Music/Migu](Surge/Music/Migu.list) | `music.migu.cn` | [music.migu.cn](https://music.migu.cn) |
+| [Music/Mixcloud](Surge/Music/Mixcloud.list) | `www.mixcloud.com`、`app.mixcloud.com`、`live.mixcloud.com`、`audio-previews.mixcloud.com` | [www.mixcloud.com](https://www.mixcloud.com) |
+| [Music/Mixcloud](Surge/Music/Mixcloud.list) | `api.mixcloud.com` | [www.mixcloud.com](https://www.mixcloud.com/developers/) |
+| [Music/Pandora](Surge/Music/Pandora.list) | `www.pandora.com`、`web-cdn.pandora.com` | [www.pandora.com](https://www.pandora.com) |
+| [Music/PocketCasts](Surge/Music/PocketCasts.list) | `pocketcasts.com`、`static.pocketcasts.com` | [pocketcasts.com](https://pocketcasts.com) |
+| [Music/PocketCasts](Surge/Music/PocketCasts.list) | `play.pocketcasts.com` | [play.pocketcasts.com](https://play.pocketcasts.com/) |
+| [Music/Qobuz](Surge/Music/Qobuz.list) | `www.qobuz.com`、`play.qobuz.com`、`open.qobuz.com`、`static.qobuz.com` | [www.qobuz.com](https://www.qobuz.com) |
+| [Music/Shazam](Surge/Music/Shazam.list) | `www.shazam.com`、`assets.shazam.com` | [www.shazam.com](https://www.shazam.com) |
+| [Music/Xiaoyuzhou](Surge/Music/Xiaoyuzhou.list) | `www.xiaoyuzhoufm.com`、`static.xiaoyuzhoufm.com` | [www.xiaoyuzhoufm.com](https://www.xiaoyuzhoufm.com) |
+| [Music/Ximalaya](Surge/Music/Ximalaya.list) | `www.ximalaya.com`、`m.ximalaya.com`、`passport.ximalaya.com`、`imagev2.xmcdn.com` | [www.ximalaya.com](https://www.ximalaya.com) |
+
+### DNS 与时间服务
+
+| 文件 | 精确主机 | 依据 |
+| --- | --- | --- |
+| [Network/AliDNS](Surge/Network/AliDNS.list) | `dns.alidns.com` | [www.alidns.com](https://www.alidns.com) |
+| [Network/AWSTime](Surge/Network/AWSTime.list) | `time.aws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/set-time.html) |
+| [Network/CloudflareDNS](Surge/Network/CloudflareDNS.list) | `cloudflare-dns.com` | [developers.cloudflare.com](https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/make-api-requests/) |
+| [Network/CloudflareTime](Surge/Network/CloudflareTime.list) | `time.cloudflare.com` | [developers.cloudflare.com](https://developers.cloudflare.com/time-services/ntp/usage/) |
+| [Network/GoogleDNS](Surge/Network/GoogleDNS.list) | `dns.google` | [developers.google.com](https://developers.google.com/speed/public-dns/docs/using) |
+| [Network/GoogleTime](Surge/Network/GoogleTime.list) | `time.google.com`、`time1.google.com`、`time2.google.com`、`time3.google.com`、`time4.google.com` | [developers.google.com](https://developers.google.com/time/guides) |
+| [Network/NIST](Surge/Network/NIST.list) | `time.nist.gov` | [www.nist.gov](https://www.nist.gov/pml/time-and-frequency-division/time-distribution/internet-time-service-its) |
+| [Network/NIST](Surge/Network/NIST.list) | `time-a-b.nist.gov`、`time-b-b.nist.gov`、`time-a-g.nist.gov`、`time-a-wwv.nist.gov` | [tf.nist.gov](https://tf.nist.gov/tf-cgi/servers.cgi) |
+| [Network/NTPPool](Surge/Network/NTPPool.list) | `pool.ntp.org`、`0.pool.ntp.org`、`1.pool.ntp.org`、`2.pool.ntp.org`、`3.pool.ntp.org` | [www.ntppool.org](https://www.ntppool.org/en/use.html) |
+| [Network/Quad9](Surge/Network/Quad9.list) | `dns.quad9.net`、`dns10.quad9.net`、`dns11.quad9.net` | [www.quad9.net](https://www.quad9.net/service/service-addresses-and-features/) |
+| [Network/Quad9](Surge/Network/Quad9.list) | `dns12.quad9.net` | [docs.quad9.net](https://docs.quad9.net/services/) |
+| [Network/UbuntuTime](Surge/Network/UbuntuTime.list) | `ntp.ubuntu.com`、`1.ntp.ubuntu.com`、`2.ntp.ubuntu.com`、`3.ntp.ubuntu.com`、`4.ntp.ubuntu.com`、`ntp-bootstrap.ubuntu.com`、`ipv6.ntp.ubuntu.com` | [documentation.ubuntu.com](https://documentation.ubuntu.com/server/how-to/networking/chrony-client/) |
+| [Network/WindowsTime](Surge/Network/WindowsTime.list) | `time.windows.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/windows-time-service-tools-and-settings) |
