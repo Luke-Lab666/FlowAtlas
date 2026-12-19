@@ -1,0 +1,53 @@
+# 维护与验证
+
+在仓库根目录使用 Python 3.11 或更新版本，工具只依赖标准库。
+
+## 离线检查与打包
+
+```sh
+python3 -m unittest discover -s tools -v
+python3 tools/build.py --output dist
+```
+
+打包前检查域名格式、重复与父域覆盖、来源索引、待补证清单、地区文件摘要、地址族及网段重叠。输出文件位于 `dist/`，附带 `SHA256SUMS`。每个压缩包都经过逐文件回读。
+
+| 文件 | 内容 |
+| --- | --- |
+| Surge-Rules.zip | 全部域名规则，含待补证项 |
+| Surge-Sourced.zip | 仅包含来源索引覆盖的域名规则 |
+| Surge-APNIC.zip | 分地区、分地址族的 IP 规则 |
+
+修改域名规则时，同步维护 [来源索引](SOURCES.md) 或 [待补证清单](REVIEW.md#待补证)。运行 `python3 tools/build.py --refresh` 更新 README 数量。新增分类时先在 README 增加分类示例行。
+
+## 在线复核
+
+```sh
+python3 tools/dns_report.py --csv dns-report.csv
+python3 tools/regions.py --latest
+```
+
+第一条命令通过本机 DNS 解析器查询已收录的公开域名，不访问网站。未取得地址时重试一次。结果只表示该解析器在检查时的观测。后缀根域没有地址时，子域仍可能有效。精确主机连续未解析时，请核实官方资料和业务请求，再决定是否变更。检查不会自动删除规则。
+
+第二条命令将 APNIC 最新报告生成的候选文件与仓库快照比较，不改动文件。更新时可以用以下命令下载并保留原始报告，然后从同一份报告生成规则。
+
+```sh
+mkdir -p dist
+curl --fail --location https://ftp.apnic.net/stats/apnic/delegated-apnic-latest -o dist/delegated-apnic
+python3 tools/regions.py --source dist/delegated-apnic --write
+python3 tools/build.py --refresh --output dist
+git diff --stat
+```
+
+复现现有版本时，使用 [清单](Regions/APNIC/manifest.json) 中记录的原始报告和 SHA-256 摘要。若源站调整归档目录，可按快照编号查找相应年份。发布前核对地区范围和变化量，在 [变更记录](CHANGELOG.md) 写明变动。回退时从对应历史提交恢复规则、清单和说明，再重新检查。
+
+## Surge 真机验证
+
+当前仅完成离线检查和 DNS 查询。以下记录留待 Surge 客户端测试。记录平台、Surge 版本、命中的文件、覆盖冲突和测试日期。测试用例只说明匹配范围。
+
+| 输入 | 预期匹配 | 真机结果 |
+| --- | --- | --- |
+| ws.chatgpt.com | AI/ChatGPT.list | 未测 |
+| examplechatgpt.com | 不命中 ChatGPT | 未测 |
+| prod-static.disney-plus.net | Media/DisneyShared.list | 未测 |
+| 1.0.1.1 | CN-IPv4.list | 未测 |
+| 2001:250::1 | CN-IPv6.list | 未测 |
