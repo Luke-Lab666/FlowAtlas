@@ -947,3 +947,19 @@
 | [Media/YouTube](Surge/Media/YouTube.list) | `*.googlevideo.com` | [YouTube 嵌入页](https://www.youtube-nocookie.com/embed/jNQXAC9IVRw)、[官方播放器](https://www.youtube-nocookie.com/s/player/32ecd6ef/player_embed_tcl.vflset/en_US/base.js)、[官方博客](https://blog.youtube/) | 播放器明确匹配该后缀并使用 redirector.googlevideo.com。官方博客的内容安全策略也列出通配域。 |
 | [Media/QQMusic](Surge/Media/QQMusic.list) | `qqmusic.qq.com` | [腾讯域名的公开 CNAME 记录](https://dns.google/resolve?name=qqmusic.qq.com&type=CNAME)、[QQ 音乐](https://y.qq.com/portal/player.html) | 该主机指向 common.y.qq.com。只保留这一别名，未推断其子域用途。 |
 | [Productivity/Slack](Surge/Productivity/Slack.list) | `slack-imgs.com` | [原主机](https://slack-imgs.com/?url=https%3A%2F%2Fslack.com%2Ffavicon.ico)、[对照资源](https://slack.com/favicon.ico) | Slack 图片服务与官网图标内容一致。仅保留已核实的主机。 |
+
+## 第六阶段
+
+以下主机来自此前核对的厂商页面、文档及其跳转记录。只匹配列出的主机。原有文件内的业务拆分另见[细分目录](SPECIFIC.md)。
+
+| 文件 | 精确主机 | 依据 | 范围 |
+| --- | --- | --- | --- |
+| [Apple/AppleWeb](Surge/Apple/AppleWeb.list) | `www.apple.com` | [www.apple.com](https://www.apple.com/store) | Apple 官网，多个产品和商店共用。 |
+| [Google/CloudDocs](Surge/Google/CloudDocs.list) | `docs.cloud.google.com` | [docs.cloud.google.com](https://docs.cloud.google.com/translate/docs/reference/rest) | Google Cloud 文档。 |
+| [Google/Developers](Surge/Google/Developers.list) | `developers.google.com` | [developers.google.com](https://developers.google.com/identity/protocols/oauth2/web-server) | Google 开发者文档。 |
+| [Google/Developers](Surge/Google/Developers.list) | `developers.google.cn` | [developers.google.cn](https://developers.google.cn/identity/protocols/oauth2/web-server?hl=zh-cn) | Google 开发者文档中国站。 |
+| [Google/Support](Surge/Google/Support.list) | `support.google.com` | [support.google.com](https://support.google.com/a/answer/1279090?hl=en) | 多个 Google 产品共用的帮助中心。 |
+| [Microsoft/Learn](Surge/Microsoft/Learn.list) | `learn.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/rest/api/resources/subscriptions/list) | Microsoft Learn 产品文档。 |
+| [Microsoft/Support](Surge/Microsoft/Support.list) | `support.microsoft.com` | [support.microsoft.com](https://support.microsoft.com/en-us/office/pop-imap-and-smtp-settings-for-outlook-com-d088b986-291d-42b8-9564-9c414e2aa040) | 微软产品支持站点。 |
+| [Microsoft/Microsoft365Portal](Surge/Microsoft/Microsoft365Portal.list) | `m365.cloud.microsoft` | [www.office.com](https://www.office.com) | Office 门户跳转目标，覆盖该主机的所有路径。 |
+| [Microsoft/Microsoft365Endpoints](Surge/Microsoft/Microsoft365Endpoints.list) | `endpoints.office.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | Microsoft 365 服务端点清单接口。 |

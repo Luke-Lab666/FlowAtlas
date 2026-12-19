@@ -8,7 +8,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
-from check import load_rules, check_specific, load_samples
+from check import load_rules, check_sources, check_specific, load_samples
 
 
 def lookup(item):
@@ -26,6 +26,12 @@ def lookup(item):
             if not attempt:
                 time.sleep(0.5)
     return path, kind, host, result
+
+
+def query_rules(rules):
+    """Query shared exact hosts once and keep the base file in the report."""
+    details = check_specific(rules, check_sources(rules))
+    return details | rules
 
 
 def observe(rules, samples):
@@ -49,8 +55,7 @@ def main():
     stamp = datetime.now(timezone.utc).isoformat(timespec="seconds")
     rules = load_rules()
     samples = load_samples(rules)
-    rules.update(check_specific(rules))
-    rows, probes = observe(rules, samples)
+    rows, probes = observe(query_rules(rules), samples)
     if args.csv:
         with open(args.csv, "w", encoding="utf-8-sig", newline="") as stream:
             writer = csv.writer(stream)

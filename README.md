@@ -4,14 +4,14 @@ Surge 分流规则库，包含按服务划分的域名规则和独立的[地区 
 
 ## 域名规则
 
-**395 份文件 · 1216 条规则**　[主库目录与原文链接](CATALOG.md) · [可选细分目录](SPECIFIC.md) · [第五阶段复核](AUDIT.md) · [查看域名依据](SOURCES.md) · [下载 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
+**403 份文件 · 1225 条规则**　[主库目录与原文链接](CATALOG.md) · [可选细分目录](SPECIFIC.md) · [第五阶段复核](AUDIT.md) · [查看域名依据](SOURCES.md) · [下载 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
 
 | 分类 | 文件 | 规则 | 示例 |
 | --- | ---: | ---: | --- |
 | [AI](Surge/AI) | 43 | 119 | [ChatGPT](Surge/AI/ChatGPT.list)、[Claude](Surge/AI/Claude.list)、[GitHub Copilot](Surge/AI/GitHubCopilot.list) |
-| [Apple](Surge/Apple) | 26 | 102 | [Apple Intelligence](Surge/Apple/AppleIntelligence.list)、[Siri](Surge/Apple/Siri.list)、[系统更新](Surge/Apple/SoftwareUpdate.list) |
-| [Google](Surge/Google) | 18 | 66 | [Drive](Surge/Google/Drive.list)、[Meet](Surge/Google/Meet.list)、[FCM](Surge/Google/FCM.list) |
-| [Microsoft](Surge/Microsoft) | 15 | 78 | [OneDrive](Surge/Microsoft/OneDrive.list)、[Teams](Surge/Microsoft/Teams.list)、[SharePoint](Surge/Microsoft/SharePoint.list) |
+| [Apple](Surge/Apple) | 27 | 103 | [Apple Intelligence](Surge/Apple/AppleIntelligence.list)、[Siri](Surge/Apple/Siri.list)、[系统更新](Surge/Apple/SoftwareUpdate.list) |
+| [Google](Surge/Google) | 21 | 70 | [Drive](Surge/Google/Drive.list)、[Meet](Surge/Google/Meet.list)、[FCM](Surge/Google/FCM.list) |
+| [Microsoft](Surge/Microsoft) | 19 | 82 | [OneDrive](Surge/Microsoft/OneDrive.list)、[Teams](Surge/Microsoft/Teams.list)、[SharePoint](Surge/Microsoft/SharePoint.list) |
 | [流媒体](Surge/Media) | 56 | 146 | [YouTube](Surge/Media/YouTube.list)、[Netflix](Surge/Media/Netflix.list) |
 | [音乐与音频](Surge/Music) | 20 | 57 | [酷狗](Surge/Music/Kugou.list)、[喜马拉雅](Surge/Music/Ximalaya.list)、[Bandcamp](Surge/Music/Bandcamp.list) |
 | [社交](Surge/Social) | 17 | 57 | [Discord](Surge/Social/Discord.list)、[Telegram](Surge/Social/Telegram.list) |
@@ -30,9 +30,15 @@ Surge 分流规则库，包含按服务划分的域名规则和独立的[地区 
 
 ## 可选细分规则
 
-[服务细分目录](SPECIFIC.md)列出主库后缀下可单独匹配的主机，包括 [Spotify 登录](Specific/Music/SpotifyAuth.list)、[Xbox 多人会话](Specific/Game/XboxSessions.list)、[英雄联盟下载](Specific/Game/LeagueDownload.list)、[Twitch 播放列表](Specific/Media/TwitchPlayback.list) 和 [DeepSeek API](Specific/AI/DeepSeekAPI.list)。细分目录共 42 份文件、58 条精确规则，独立打包，不计入主库总数。
+[服务细分目录](SPECIFIC.md)列出可单独匹配的主机，包括 [Spotify 登录](Specific/Music/SpotifyAuth.list)、[Xbox 多人会话](Specific/Game/XboxSessions.list)、[英雄联盟下载](Specific/Game/LeagueDownload.list)、[Twitch 播放列表](Specific/Media/TwitchPlayback.list) 和 [DeepSeek API](Specific/AI/DeepSeekAPI.list)。细分目录共 122 份文件、183 条精确规则，独立打包，不计入主库总数。
 
-Surge 按顺序匹配。若主库后缀排在对应的细分规则之前，该后缀会先命中。细分文件不改变主库的匹配范围。
+| 服务 | 细分文件 | 精确规则 | 示例 |
+| --- | ---: | ---: | --- |
+| [Apple](SPECIFIC.md#apple) | 27 | 41 | [更新下载](Specific/Apple/UpdateDownload.list)、[系统恢复](Specific/Apple/SystemRecovery.list)、[推送接口](Specific/Apple/APNsProduction.list) |
+| [Google](SPECIFIC.md#google) | 28 | 42 | [Drive 下载](Specific/Google/DriveDownload.list)、[Drive 导出](Specific/Google/DriveExport.list)、[消息长连接](Specific/Google/FCMDelivery.list) |
+| [Microsoft](SPECIFIC.md#microsoft) | 25 | 42 | [设备登录](Specific/Microsoft/DeviceSignIn.list)、[密码重置](Specific/Microsoft/PasswordReset.list)、[Edge 更新分发](Specific/Microsoft/EdgeDelivery.list) |
+
+Surge 按顺序匹配。若原文件排在对应细分文件之前，原文件的精确规则或后缀会先命中。例如，Drive 下载和导出主机都在 Drive 原文件中。细分文件仅提取各自的主机，原订阅范围不变。
 
 ## 地区 IP 规则
 
@@ -68,7 +74,7 @@ Surge 按顺序匹配。若主库后缀排在对应的细分规则之前，该�
 
 ## 来源与验证
 
-首版依据模型已有知识整理，后续按服务商官方资料逐条核对。未导入或转换第三方分流规则库。主库当前 1201 条规则有[来源记录](SOURCES.md)，包括官方文档、服务入口、页面引用、跳转、资源对照及公开 DNS 别名。另有 [15 条待补证规则](REVIEW.md#待补证)仍保留在原文件中。来源能说明主机与服务有关，不能证明后缀下所有子域都属于同一业务。尚未在 Surge 真机逐项验证。
+首版依据模型已有知识整理，后续按服务商官方资料逐条核对。未导入或转换第三方分流规则库。主库当前 1210 条规则有[来源记录](SOURCES.md)，包括官方文档、服务入口、页面引用、跳转、资源对照及公开 DNS 别名。另有 [15 条待补证规则](REVIEW.md#待补证)仍保留在原文件中。来源能说明主机与服务有关，不能证明后缀下所有子域都属于同一业务。尚未在 Surge 真机逐项验证。
 
 在仓库根目录运行 `python3 tools/check.py` 可离线检查格式、重复项、父域覆盖，以及来源索引、待补证清单与规则文件的一致性。检查不访问网络，无法判断域名是否仍在使用。
 

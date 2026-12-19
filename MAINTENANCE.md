@@ -26,7 +26,7 @@ python3 tools/build.py --output dist
 
 修改域名规则时，同步维护 [来源索引](SOURCES.md) 或 [待补证清单](REVIEW.md#待补证)。运行 `python3 tools/build.py --refresh` 更新 README 数量和 [规则文件目录](CATALOG.md)。新增分类时先在 README 增加分类示例行。
 
-新增细分文件时，同步更新 [细分目录](SPECIFIC.md)。每份文件在表中占一行，依次填写细分文件、主库原文件、按文件顺序列出的主机、官方依据和原文链接。检查会核对每个主机是否属于所列原文件的后缀，并拒绝细分文件之间的重复、额外策略字段和整域后缀。资料内容和主机用途需要人工核对。
+新增细分文件时，同步更新 [细分目录](SPECIFIC.md)。每份文件在表中占一行，依次填写细分文件、主库原文件、按文件顺序列出的主机、官方依据和原文链接。每个主机必须是原文件后缀下的具体子域，或该文件已在来源索引中登记的精确主机。禁止复制整份原文件、跨文件归类、重复收录同一细分主机、附加策略字段或写入后缀规则。资料内容和主机用途需要人工核对。
 
 ## 在线复核
 
@@ -36,7 +36,7 @@ python3 tools/dns_report.py --csv dns-report.csv --samples-csv dist/samples.csv
 python3 tools/regions.py --latest
 ```
 
-域名检查命令通过本机 DNS 解析器查询主库和细分文件中的公开域名，不访问网站。未取得地址时重试一次。结果只表示该解析器在检查时的观测。后缀根域没有地址时，子域仍可能有效。精确主机连续未解析时，请核实官方资料和业务请求，再决定是否变更。检查不会自动删除规则。
+域名检查命令通过本机 DNS 解析器查询主库和细分文件中的公开域名，不访问网站。两处相同的精确主机只查询一次，报告保留主库路径。细分目录列出对应关系。未取得地址时重试一次。结果只表示该解析器在检查时的观测。后缀根域没有地址时，子域仍可能有效。精确主机连续未解析时，请核实官方资料和业务请求，再决定是否变更。检查不会自动删除规则。
 
 [子域样本表](tools/dns_samples.csv)每行记录一个主库后缀、一个具体子域和一个资料链接。每个后缀最多一个样本。工具会检查子域边界和引用格式，在线检查只查询 DNS，不访问链接。若样本已在可选规则中，会复用查询结果。样本不计入主库、细分规则和规则包。日志中的“样本”行和单独的 CSV 会同时展示根域及子域的结果。
 
@@ -64,6 +64,11 @@ git diff --stat
 | gamejoin.roblox.com（细分在前） | Specific/Game/RobloxJoin.list | 未测 |
 | gamejoin.roblox.com（原文件在前） | Surge/Game/Roblox.list | 未测 |
 | www.roblox.com（细分在前） | Surge/Game/Roblox.list | 未测 |
+| osrecovery.apple.com（细分在前） | Specific/Apple/SystemRecovery.list | 未测 |
+| drive.usercontent.google.com（细分在前） | Specific/Google/DriveDownload.list | 未测 |
+| drive.usercontent.google.com（原文件在前） | Surge/Google/Drive.list | 未测 |
+| drive-data-export.usercontent.google.com（细分在前） | Specific/Google/DriveExport.list | 未测 |
+| msedge.b.dl.delivery.mp.microsoft.com（细分在前） | Specific/Microsoft/EdgeDelivery.list | 未测 |
 | music.amazon.com | Music/AmazonMusic.list | 未测 |
 | 1.0.1.1 | CN-IPv4.list | 未测 |
 | 2001:250::1 | CN-IPv6.list | 未测 |

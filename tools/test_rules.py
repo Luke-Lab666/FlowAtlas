@@ -23,6 +23,9 @@ class DomainTests(unittest.TestCase):
                     if name == host or (kind == "DOMAIN-SUFFIX" and name.endswith("." + host))]
 
         cases = {
+            "www.apple.com": "Apple/AppleWeb",
+            "developers.google.cn": "Google/Developers",
+            "m365.cloud.microsoft": "Microsoft/Microsoft365Portal",
             "www.amazon.com": "Shopping/Amazon",
             "music.amazon.com": "Music/AmazonMusic",
             "play.qobuz.com": "Music/Qobuz",
@@ -64,7 +67,8 @@ class DomainTests(unittest.TestCase):
         }
         for name, path in cases.items():
             self.assertEqual(match(name), ["Surge/" + path + ".list"])
-        for name in ("www.icbc.com", "www.pdd.com", "tenant.amazonaws.com",
+        for name in ("other.cloud.microsoft", "tenant.developers.google.cn",
+                     "unrelated.apple.com", "www.icbc.com", "www.pdd.com", "tenant.amazonaws.com",
                      "accounts.google.cn", "figmausercontent.com", "x.figmausercontent.com",
                      "x.qqmusic.qq.com", "x.slack-imgs.com",
                      "x.music.amazon.com", "test.dashscope.aliyuncs.com",
@@ -86,7 +90,8 @@ class DomainTests(unittest.TestCase):
                     check.load_rules()
 
     def test_specific_hosts(self):
-        details = check.check_specific(check.load_rules())
+        rules = check.load_rules()
+        details = check.check_specific(rules, check.check_sources(rules))
         for host, target in (("gamejoin.roblox.com", "Game/RobloxJoin"),
                              ("sessiondirectory.xboxlive.com", "Game/XboxSessions"),
                              ("accounts.spotify.com", "Music/SpotifyAuth"),
@@ -107,19 +112,59 @@ class DomainTests(unittest.TestCase):
             rules = {"example.org": ("DOMAIN-SUFFIX", "Surge/Base.list")}
             item.write_text(f"DOMAIN,{host}\n")
             index.write_text(row)
-            self.assertIn(host, check.check_specific(rules))
+            self.assertIn(host, check.check_specific(rules, set()))
             for invalid in ("", row + "\n" + row, row.replace("Base.list", "Other.list"),
                             row.replace(host, "other.example.org"), row.replace(check.RAW, ""),
                             row.replace("[Docs](https://example.org)", "")):
                 index.write_text(invalid)
                 with self.assertRaises(ValueError):
-                    check.check_specific(rules)
+                    check.check_specific(rules, set())
             for kind, name in (("DOMAIN-SUFFIX", host), ("DOMAIN", "example.org"),
                                ("DOMAIN", "play.badexample.org")):
                 item.write_text(f"{kind},{name}\n")
                 index.write_text(row.replace(host, name))
                 with self.assertRaises(ValueError):
-                    check.check_specific(rules)
+                    check.check_specific(rules, set())
+
+    def test_documented_subset_and_parent(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(check, "ROOT", Path(tmp)):
+            folder = Path(tmp) / "Specific"
+            folder.mkdir()
+            item = folder / "Part.list"
+            index = Path(tmp) / "SPECIFIC.md"
+            host, other = "login.example.org", "files.example.org"
+            base = ("DOMAIN", "Surge/Base.list")
+            rules = {host: base, other: base}
+            row = (f"| [Part](Specific/Part.list) | [Base](Surge/Base.list) | `{host}` | "
+                   f"[Docs](https://example.org) | [原文]({check.RAW}Specific/Part.list) |")
+            item.write_text(f"DOMAIN,{host}\n")
+            index.write_text(row)
+            self.assertIn(host, check.check_specific(rules, {host}))
+            with self.assertRaises(ValueError):
+                check.check_specific(rules, {other})
+            with self.assertRaises(ValueError):
+                check.check_specific({host: base}, {host})
+            with self.assertRaises(ValueError):
+                check.check_specific({host: ("DOMAIN", "Surge/Other.list"), other: base}, {host})
+            with self.assertRaises(ValueError):
+                check.check_specific({host: ("DOMAIN-SUFFIX", base[1]), other: base}, {host})
+
+    def test_specific_ownership_and_dns(self):
+        rules = check.load_rules()
+        details = check.check_specific(rules, check.check_sources(rules))
+        queries = dns_report.query_rules(rules)
+        self.assertEqual(queries.keys(), rules.keys() | details.keys())
+        for host in rules.keys() & details.keys():
+            self.assertEqual(queries[host], rules[host])
+        for host, name in (("osrecovery.apple.com", "Apple/SystemRecovery"),
+                           ("drive.usercontent.google.com", "Google/DriveDownload"),
+                           ("drive-data-export.usercontent.google.com", "Google/DriveExport"),
+                           ("passwordreset.microsoftonline.com", "Microsoft/PasswordReset"),
+                           ("msedge.b.dl.delivery.mp.microsoft.com", "Microsoft/EdgeDelivery"),
+                           ("api.push.apple.com", "Apple/APNsProduction")):
+            self.assertEqual(details[host], ("DOMAIN", f"Specific/{name}.list"))
+        self.assertEqual(queries["api.push.apple.com"], details["api.push.apple.com"])
+        self.assertNotIn("drive.googleapis.com", details)
 
     def test_no_address_does_not_mean_dead_suffix(self):
         with patch.object(socket, "getaddrinfo", side_effect=socket.gaierror(socket.EAI_NONAME, "")), \
@@ -175,7 +220,7 @@ class DomainTests(unittest.TestCase):
         pending = check.check_pending(rules, docs)
         with tempfile.TemporaryDirectory() as tmp:
             dest = Path(tmp)
-            details = check.check_specific(rules)
+            details = check.check_specific(rules, docs)
             build.export(dest, rules, docs, details)
             for name, hosts in (("Rules", set(rules)), ("Sourced", docs), ("Specific", set(details))):
                 with ZipFile(dest / f"Surge-{name}.zip") as z:

@@ -36,13 +36,16 @@ def load_rules(folder="Surge"):
     return rules
 
 
-def check_specific(rules):
-    """Each optional exact host must refine a suffix in the stated base file."""
+def check_specific(rules, documented):
+    """A detail must narrow one base file without copying pending hosts."""
     details = load_rules("Specific")
+    by_parent = defaultdict(set)
+    for host, (_, name) in rules.items():
+        by_parent[name].add(host)
     by_file = defaultdict(list)
     for host, (kind, name) in details.items():
-        if kind != "DOMAIN" or host in rules:
-            raise ValueError(f"{name} 必须使用主库后缀下的精确子域 {host}")
+        if kind != "DOMAIN":
+            raise ValueError(f"{name} 只允许精确匹配 {host}")
         by_file[name].append(host)
 
     for line in (ROOT / "SPECIFIC.md").read_text(encoding="utf-8").splitlines():
@@ -58,7 +61,13 @@ def check_specific(rules):
         if not line.endswith(f"| [原文]({RAW}{name}) |") or not re.search(
                 r"\]\(https://[^)]+\).+\[原文\]", line):
             raise ValueError(f"细分索引缺少依据或原文链接错误 {name}")
+        if parent not in by_parent or by_parent[parent].issubset(hosts):
+            raise ValueError(f"{name} 未细分有效的原文件 {parent}")
         for host in hosts:
+            if host in rules:
+                if rules[host] != ("DOMAIN", parent) or host not in documented:
+                    raise ValueError(f"{name} 的 {host} 必须是 {parent} 中有依据的精确主机")
+                continue
             parts = host.split(".")
             if not any(rules.get(".".join(parts[i:])) == ("DOMAIN-SUFFIX", parent)
                        for i in range(1, len(parts))):
@@ -135,7 +144,7 @@ if __name__ == "__main__":
     rules = load_rules()
     documented = check_sources(rules)
     pending = check_pending(rules, documented)
-    details = check_specific(rules)
+    details = check_specific(rules, documented)
     print(f"{len(load_samples(rules))} 个 DNS 子域样本")
     print(f"{len({name for _, name in rules.values()})} 份文件，{len(rules)} 条规则，"
           f"{len(documented)} 条有出处，{len(pending)} 条待补证")

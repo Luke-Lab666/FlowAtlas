@@ -22,6 +22,12 @@ def refresh(text, rules, documented, meta, details):
     detail_files = len({name for _, name in details.values()})
     text = re.sub(r"细分目录共 \d+ 份文件、\d+ 条精确规则",
                   f"细分目录共 {detail_files} 份文件、{len(details)} 条精确规则", text)
+    for key in re.findall(r"\(SPECIFIC.md#(\w+)\) \| \d+ \| \d+ \|", text):
+        files = [name for _, name in details.values() if name.split("/")[1].lower() == key]
+        if not files:
+            raise ValueError(f"README 细分分类不存在 {key}")
+        text = re.sub(rf"\(SPECIFIC.md#{key}\) \| \d+ \| \d+ \|",
+                      f"(SPECIFIC.md#{key}) | {len(set(files))} | {len(files)} |", text)
     text = re.sub(r"\*\*\d+ 份文件 · \d+ 条规则\*\*", f"**{total} 份文件 · {len(rules)} 条规则**", text)
     text = re.sub(r"当前 \d+ 条规则有", f"当前 {len(documented)} 条规则有", text)
     text = re.sub(r"另有 \[\d+ 条待补证规则", f"另有 [{len(rules)-len(documented)} 条待补证规则", text)
@@ -116,7 +122,7 @@ def main():
     rules = load_rules()
     docs = check_sources(rules)
     pending = check_pending(rules, docs)
-    details = check_specific(rules)
+    details = check_specific(rules, docs)
     load_samples(rules)
     print(f"{len(rules)} 条域名规则，{len(docs)} 条有出处，{len(pending)} 条待补证")
     print(f"另有 {len(details)} 条可选细分规则")
