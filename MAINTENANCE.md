@@ -2,6 +2,12 @@
 
 在仓库根目录使用 Python 3.11 或更新版本，工具只依赖标准库。
 
+## GitHub 自动检查
+
+[FlowAtlas checks](https://github.com/Luke-Lab666/FlowAtlas/actions/workflows/check.yml) 在推送到 main 时运行离线测试、打包和文件摘要核对。每周一 UTC 04:17（北京时间 12:17）及手动触发时还会检查 DNS 和 APNIC 最新报告。计划任务可能因 GitHub 排队延迟。
+
+工作流仅读取公开仓库，无写入权限。打开相应运行日志中的 `Report DNS observations` 和 `Compare latest APNIC report` 可查看异常主机和发生变化的地区文件。流程成功表示检查完成，仍可能有需要人工核实的记录。不会自动修改仓库或发布版本。
+
 ## 离线检查与打包
 
 ```sh
