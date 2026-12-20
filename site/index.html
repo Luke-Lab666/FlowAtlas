@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>FlowAtlas — Surge 分流规则目录与检索</title>
-  <meta name="description" content="独立整理、零第三方规则导入的 Surge 分流规则库：支持跨全库检索、按用途浏览、URL 分享直达、一键复制单条规则与 Surge 引用。">
+  <title>FlowAtlas — Surge 分流规则检索与一键导入</title>
+  <meta name="description" content="独立整理、零第三方规则导入的 Surge 分流规则库：跨全库全局检索、常用聚合包直达、自动生成 .sgmodule 模块支持一键导入 Surge 与扫码导入。">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="FlowAtlas — 独立维护的 Surge 分流规则库">
-  <meta property="og:description" content="全第一方来源核对、零第三方规则导入。提供聚合包 RULE-SET &amp; DOMAIN-SET、23 类主库服务与 APNIC 地区 IP。">
+  <meta property="og:title" content="FlowAtlas — Surge 分流规则检索与一键导入">
+  <meta property="og:description" content="全第一方来源核对、零第三方导入。提供聚合包 DOMAIN-SET / RULE-SET、23 类主库服务、APNIC 地区 IP 与一键导入 Surge 模块。">
   <meta property="og:url" content="https://luke-lab666.github.io/FlowAtlas/">
   <meta property="og:image" content="https://luke-lab666.github.io/FlowAtlas/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="FlowAtlas — 独立维护的 Surge 分流规则库">
-  <meta name="twitter:description" content="全第一方来源核对、零第三方规则导入。支持全局检索、URL 分享直达与一键复制。">
+  <meta name="twitter:title" content="FlowAtlas — Surge 分流规则检索与一键导入">
+  <meta name="twitter:description" content="全第一方来源核对、零第三方导入。支持全局检索、URL 分享直达与一键导入 Surge 模块。">
   <meta name="twitter:image" content="https://luke-lab666.github.io/FlowAtlas/og.png">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <script>
@@ -49,24 +49,25 @@
   </header>
 
   <main class="container page">
-    <section class="intro" aria-label="项目简介">
-      <div class="intro-main">
-        <h1>独立维护的 Surge 分流规则目录</h1>
-        <p class="intro-lead">全第一方来源核对、零第三方导入。日常推荐<strong>聚合包</strong>，支持跨全库检索与单条复制。</p>
+    <section class="intro" aria-label="工具说明">
+      <div class="intro-head">
+        <h1>Surge 分流规则检索</h1>
+        <div class="metrics-inline" id="metricsBar" aria-label="规则库统计">
+          <span>聚合 <strong id="mBundles">--</strong></span>
+          <span>服务 <strong id="mSurge">--</strong></span>
+          <span>规则 <strong id="mRules">--</strong></span>
+          <span>模块 <strong id="mModules">--</strong></span>
+        </div>
       </div>
-      <div class="metrics-inline" id="metricsBar" aria-label="规则库统计">
-        <span>聚合 <strong id="mBundles">--</strong></span>
-        <span>服务 <strong id="mSurge">--</strong></span>
-        <span>规则 <strong id="mRules">--</strong></span>
-        <span>地区 <strong id="mRegions">--</strong></span>
-      </div>
+      <p class="intro-lead">第一方来源独立整理、零第三方导入。跨全库检索服务与域名，或通过自动生成的 Surge 模块一键导入。</p>
     </section>
 
-    <section class="controls" id="stickyControls" aria-label="视图切换与搜索">
+    <section class="search-sticky" id="stickySearch" aria-label="全局搜索">
       <div class="search-row">
         <label class="search-box" for="searchInput">
           <svg class="icon search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <input id="searchInput" type="search" autocomplete="off" spellcheck="false" placeholder="搜索服务名、域名、IP 或场景（自动跨全部视图搜索）">
+          <input id="searchInput" type="search" autocomplete="off" spellcheck="false" placeholder="按 / 搜索服务名、域名、IP 或中文名（跨全部视图匹配）">
+          <kbd class="kbd-hint hide-xs" id="searchKbd" aria-hidden="true">/</kbd>
           <button type="button" class="clear-btn" id="clearSearch" aria-label="清空搜索" hidden>清空</button>
         </label>
 
@@ -76,62 +77,76 @@
           <button type="button" class="filter-btn" data-filter="stale">状态标注</button>
         </div>
       </div>
-
-      <div class="scroll-fade-wrap" id="tabsWrap">
-        <div class="view-tabs" role="tablist" id="viewTabs">
-          <button type="button" class="tab" role="tab" aria-selected="false" data-view="all" id="tabAll" hidden>全库结果 <span class="tab-count" data-count="all"></span></button>
-          <button type="button" class="tab is-active" role="tab" aria-selected="true" data-view="bundles">聚合包 <span class="tab-count" data-count="bundles"></span></button>
-          <button type="button" class="tab" role="tab" aria-selected="false" data-view="surge">主库服务 <span class="tab-count" data-count="surge"></span></button>
-          <button type="button" class="tab" role="tab" aria-selected="false" data-view="exact">精确版 <span class="tab-count" data-count="exact"></span></button>
-          <button type="button" class="tab" role="tab" aria-selected="false" data-view="specific">细分版 <span class="tab-count" data-count="specific"></span></button>
-          <button type="button" class="tab" role="tab" aria-selected="false" data-view="regions">地区 IP <span class="tab-count" data-count="regions"></span></button>
-        </div>
-      </div>
-
-      <p class="view-note" id="viewNote"></p>
     </section>
 
-    <div class="workspace">
-      <aside class="sidebar" aria-label="分类导航">
-        <div class="sidebar-title">按用途分类</div>
-        <div class="scroll-fade-wrap cat-scroll-wrap" id="catWrap">
-          <ul class="cat-list" id="categoryList"></ul>
+    <section class="recommended" id="recommendedSection" aria-label="推荐聚合包">
+      <div class="rec-header">
+        <div class="rec-title-row">
+          <h2>常用聚合包</h2>
+          <span class="rec-count" id="recCount"></span>
         </div>
-      </aside>
+        <p class="import-note">导入的是模块，启用时把 <code>policy</code> 改成你自己的策略组名；模块规则会排在现有规则前面。</p>
+      </div>
+      <div class="rec-grid" id="recommendedGrid"></div>
+    </section>
 
-      <section class="results" aria-label="规则列表">
-        <div class="results-bar">
-          <span class="results-summary" id="resultsSummary">正在加载规则索引…</span>
-          <span class="results-hint">点击任意条目查看正文、示例与分享链接</span>
-        </div>
-        <div class="rule-table-wrap">
-          <table class="rule-table" id="ruleTable">
-            <thead>
-              <tr>
-                <th class="col-title">规则集与适用场景</th>
-                <th class="col-format">格式</th>
-                <th class="col-count">条目</th>
-                <th class="col-actions">操作</th>
-              </tr>
-            </thead>
-            <tbody id="ruleTbody"></tbody>
-          </table>
-        </div>
-        <div class="load-more-bar" id="loadMoreBar" hidden>
-          <span class="load-more-info" id="loadMoreInfo"></span>
-          <div class="load-more-actions">
-            <button type="button" class="btn" id="loadMoreBtn">加载更多</button>
-            <button type="button" class="btn" id="showAllBtn">展开全部</button>
+    <section class="browse" id="browseSection" aria-label="分类浏览与全部规则">
+      <div class="browse-head">
+        <div class="scroll-fade-wrap" id="tabsWrap">
+          <div class="view-tabs" role="tablist" id="viewTabs">
+            <button type="button" class="tab" role="tab" aria-selected="false" data-view="all" id="tabAll" hidden>全库结果 <span class="tab-count" data-count="all"></span></button>
+            <button type="button" class="tab is-active" role="tab" aria-selected="true" data-view="bundles">聚合包 <span class="tab-count" data-count="bundles"></span></button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-view="surge">主库服务 <span class="tab-count" data-count="surge"></span></button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-view="exact">精确版 <span class="tab-count" data-count="exact"></span></button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-view="specific">细分版 <span class="tab-count" data-count="specific"></span></button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-view="regions">地区 IP <span class="tab-count" data-count="regions"></span></button>
           </div>
         </div>
-        <div class="empty-state" id="emptyState" hidden>
-          <p class="empty-title" id="emptyTitle">当前条件下没有匹配的规则</p>
-          <p class="empty-desc" id="emptyDesc">尝试缩短关键词、切换到其他视图，或清空筛选条件。</p>
-          <div class="other-views" id="otherViewHits" hidden></div>
-          <button type="button" class="btn" id="resetFilters">重置筛选</button>
-        </div>
-      </section>
-    </div>
+        <p class="view-note" id="viewNote"></p>
+      </div>
+
+      <div class="workspace">
+        <aside class="sidebar" aria-label="分类导航">
+          <div class="sidebar-title">按用途分类</div>
+          <div class="scroll-fade-wrap cat-scroll-wrap" id="catWrap">
+            <ul class="cat-list" id="categoryList"></ul>
+          </div>
+        </aside>
+
+        <section class="results" aria-label="规则列表">
+          <div class="results-bar">
+            <span class="results-summary" id="resultsSummary">正在加载规则索引…</span>
+            <span class="results-hint">点击任意条目查看规则正文、一键导入模块与分享链接</span>
+          </div>
+          <div class="rule-table-wrap">
+            <table class="rule-table" id="ruleTable">
+              <thead>
+                <tr>
+                  <th class="col-title">规则集与适用场景</th>
+                  <th class="col-format">格式</th>
+                  <th class="col-count">条目</th>
+                  <th class="col-actions">操作</th>
+                </tr>
+              </thead>
+              <tbody id="ruleTbody"></tbody>
+            </table>
+          </div>
+          <div class="load-more-bar" id="loadMoreBar" hidden>
+            <span class="load-more-info" id="loadMoreInfo"></span>
+            <div class="load-more-actions">
+              <button type="button" class="btn" id="loadMoreBtn">加载更多</button>
+              <button type="button" class="btn" id="showAllBtn">展开全部</button>
+            </div>
+          </div>
+          <div class="empty-state" id="emptyState" hidden>
+            <p class="empty-title" id="emptyTitle">当前条件下没有匹配的规则</p>
+            <p class="empty-desc" id="emptyDesc">尝试缩短关键词、切换到其他视图，或清空筛选条件。</p>
+            <div class="other-views" id="otherViewHits" hidden></div>
+            <button type="button" class="btn" id="resetFilters">重置筛选</button>
+          </div>
+        </section>
+      </div>
+    </section>
   </main>
 
   <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
@@ -147,9 +162,24 @@
       </button>
     </div>
 
-    <div class="drawer-body" id="drawerBody">
+    <div class="drawer-actions-bar">
       <div class="detail-actions" id="detailActions"></div>
+      <p class="drawer-import-note">导入的是模块，启用时把 <code>policy</code> 改成你自己的策略组名；模块规则会排在现有规则前面。</p>
+      <div class="qr-panel" id="drawerQrPanel" hidden>
+        <div class="qr-box" id="drawerQrSvg"></div>
+        <div class="qr-info">
+          <div class="qr-title">手机扫码导入 Surge</div>
+          <p class="qr-desc">桌面端点击无反应时，用 iPhone 相机扫码，或复制下方模块链接在 Surge 中安装。</p>
+          <div class="qr-url" id="drawerQrUrl"></div>
+          <div class="qr-actions">
+            <button type="button" class="btn btn-sm" id="drawerCopyModBtn">复制模块链接</button>
+            <a class="btn btn-sm" id="drawerModRawLink" href="#" target="_blank" rel="noopener">查看 .sgmodule 原文</a>
+          </div>
+        </div>
+      </div>
+    </div>
 
+    <div class="drawer-body" id="drawerBody">
       <section class="detail-section">
         <h3>适用场景</h3>
         <p class="detail-text" id="detailScenario"></p>
@@ -180,6 +210,29 @@
     </div>
   </aside>
 
+  <div class="modal-backdrop" id="qrModalBackdrop" hidden></div>
+  <div class="qr-modal" id="qrModal" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle" hidden>
+    <div class="qr-modal-head">
+      <div>
+        <h3 id="qrModalTitle">扫码导入 Surge 模块</h3>
+        <p class="qr-modal-sub" id="qrModalSub"></p>
+      </div>
+      <button type="button" class="icon-btn" id="closeQrModal" aria-label="关闭二维码弹窗">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="qr-modal-body">
+      <div class="qr-box qr-box-lg" id="qrModalSvg"></div>
+      <p class="import-note">导入的是模块，启用时把 <code>policy</code> 改成你自己的策略组名；模块规则会排在现有规则前面。</p>
+      <div class="qr-url" id="qrModalUrl"></div>
+      <div class="qr-modal-actions">
+        <a class="btn btn-primary" id="qrModalInstallLink" href="#">一键导入 Surge</a>
+        <button type="button" class="btn" id="qrModalCopyBtn">复制模块链接</button>
+        <a class="btn" id="qrModalRawLink" href="#" target="_blank" rel="noopener">查看 .sgmodule</a>
+      </div>
+    </div>
+  </div>
+
   <footer class="footer">
     <div class="container footer-inner">
       <span>FlowAtlas · 独立整理的 Surge 分流规则库 · MIT License</span>
@@ -194,6 +247,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
+  <script src="./qr.js" defer></script>
   <script src="./app.js" defer></script>
 </body>
 </html>

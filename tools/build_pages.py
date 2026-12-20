@@ -15,7 +15,7 @@ import modules
 import regions
 
 REPO_BLOB = "https://github.com/Luke-Lab666/FlowAtlas/blob/main/"
-SITE_ASSETS = ("index.html", "styles.css", "app.js", "favicon.svg", "og.png")
+SITE_ASSETS = ("index.html", "styles.css", "app.js", "qr.js", "favicon.svg", "og.png")
 VERSION_RE = re.compile(r"^v\d+\.\d+\.\d+$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 RECOMMENDED_BUNDLES = (

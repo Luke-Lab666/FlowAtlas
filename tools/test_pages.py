@@ -96,7 +96,7 @@ class PagesTests(unittest.TestCase):
                 self.assertEqual(item["rules"], disk_lines, item["id"])
 
             # No private paths or emojis leaked into built text assets
-            for rel in ("index.html", "styles.css", "app.js", "favicon.svg", "data/index.json", "data/extra.json"):
+            for rel in ("index.html", "styles.css", "app.js", "qr.js", "favicon.svg", "data/index.json", "data/extra.json"):
                 text = (out / rel).read_text(encoding="utf-8")
                 self.assertNotIn("/Users/", text, rel)
                 self.assertIsNone(EMOJI_RE.search(text), f"emoji found in {rel}")

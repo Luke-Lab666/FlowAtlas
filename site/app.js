@@ -11,12 +11,20 @@
   };
   const VIEW_NOTES = {
     all: '正在跨全部五个视图搜索（结果已标注来源视图）。点击上方任意视图标签可收窄范围。',
-    bundles: '聚合包从主库已补证规则自动编译、去重并稳定排序。纯域名聚合包推荐在 Surge 中使用 DOMAIN-SET；含官方服务 IP 的包请使用 RULE-SET。',
+    bundles: '聚合包从主库已补证规则自动编译、去重并稳定排序。纯域名聚合包自动生成 DOMAIN-SET 模块；含官方服务 IP 的包生成 RULE-SET 模块。',
     surge: '主库按 23 个业务场景划分原子规则，包含精确主机、域名后缀与带 no-resolve 的第一方官方服务 IP。',
-    exact: '精确版仅保留明确核对的单个主机（全部为 DOMAIN），不匹配未列出的子域或动态节点。',
+    exact: '精确版仅保留明确核对的单个主机，不匹配未列出的子域或动态节点。',
     specific: '细分版提取自已补证主库的单一业务主机（如登录、下载、API），在 Surge 中须排在对应主库或聚合包之前。',
-    regions: 'APNIC 地区分配网段，同时提供 IPv4、IPv6 与合并版（v4+v6）。仅代表登记分配地区，按需在 RULE-SET 行尾控制 no-resolve。',
+    regions: 'APNIC 地区分配网段，同时提供 IPv4、IPv6 与合并版（v4+v6）。模块内已附带 no-resolve 说明。',
   };
+
+  const QR_ICON_SVG =
+    '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">' +
+    '<rect x="3" y="3" width="7" height="7"/>' +
+    '<rect x="14" y="3" width="7" height="7"/>' +
+    '<rect x="3" y="14" width="7" height="7"/>' +
+    '<path d="M14 14h3v3h-3zm4 4h3v3h-3zm-4 2h2m4-6h1"/>' +
+    '</svg>';
 
   const state = {
     primary: null,
@@ -31,6 +39,7 @@
     renderedCount: PAGE_SIZE,
     currentVisible: [],
     activeItem: null,
+    qrModalItem: null,
     inFileQuery: '',
     filteredLines: [],
   };
@@ -51,7 +60,7 @@
     el.textContent = msg;
     el.hidden = false;
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => { el.hidden = true; }, 1900);
+    toastTimer = setTimeout(() => { el.hidden = true; }, 2000);
   }
 
   async function copyText(text, label) {
@@ -77,6 +86,15 @@
     }
   }
 
+  function renderQrSvg(installUrl) {
+    if (!window.FlowAtlasQR) return '';
+    try {
+      return window.FlowAtlasQR.toSvg(installUrl, 4);
+    } catch (_) {
+      return '';
+    }
+  }
+
   function syncThemeLabel() {
     const isDark = document.documentElement.dataset.theme === 'dark';
     $('themeLabel').textContent = isDark ? '浅色' : '深色';
@@ -98,7 +116,7 @@
     const isMobile = window.matchMedia && window.matchMedia('(max-width: 680px)').matches;
     input.placeholder = isMobile
       ? '搜服务名、域名或 IP'
-      : '搜索服务名、域名、IP 或场景（自动跨全部视图搜索）';
+      : '按 / 搜索服务名、域名、IP 或中文名（跨全部视图匹配）';
   }
 
   function updateScrollFade(wrapId, scrollerEl) {
@@ -184,11 +202,22 @@
     return [];
   }
 
+  function primarySurgeLine(item) {
+    const policy = item.example.includes(',DIRECT') ? 'DIRECT' : 'PROXY';
+    if (item.domainSetUrl) {
+      return `DOMAIN-SET,${item.domainSetUrl},${policy}`;
+    }
+    if (item.view === 'regions' && !item.name.startsWith('CN')) {
+      return `RULE-SET,${item.rawUrl},${policy},no-resolve`;
+    }
+    return `RULE-SET,${item.rawUrl},${policy}`;
+  }
+
   function renderHeaderMeta(summary) {
     $('mBundles').textContent = summary.bundleRuleSetCount.toLocaleString();
     $('mSurge').textContent = summary.surgeFileCount.toLocaleString();
     $('mRules').textContent = summary.surgeRuleCount.toLocaleString();
-    $('mRegions').textContent = summary.regionFileCount.toLocaleString();
+    $('mModules').textContent = summary.moduleCount.toLocaleString();
     $('versionTag').textContent = `${summary.version} · ${summary.updatedDate}`;
 
     if (summary.latestAudit && summary.latestAudit.url) {
@@ -196,6 +225,45 @@
       link.href = summary.latestAudit.url;
       link.textContent = `最新核验 (${summary.latestAudit.name})`;
     }
+  }
+
+  function renderRecommended() {
+    const ids = (state.primary && state.primary.summary && state.primary.summary.recommendedIds) || [];
+    const byId = new Map(state.primary.bundles.map((b) => [b.id, b]));
+    const items = ids.map((id) => byId.get(id)).filter(Boolean);
+    $('recCount').textContent = `${items.length} 个精选`;
+
+    $('recommendedGrid').innerHTML = items.map((item) => {
+      const modeTag = item.hasIp ? 'RULE-SET · 含 IP' : 'DOMAIN-SET';
+      const desc = item.shortDesc || item.scenario;
+      return `
+        <article class="rec-card" data-rec-id="${escapeHtml(item.id)}">
+          <div>
+            <div class="rec-card-top">
+              <h3 class="rec-card-title">${escapeHtml(item.title)}</h3>
+              <span class="rec-card-meta">${escapeHtml(modeTag)} · ${item.count}</span>
+            </div>
+            <p class="rec-card-desc">${escapeHtml(desc)}</p>
+          </div>
+          <div class="rec-card-actions">
+            <div class="rec-import-row">
+              <a class="btn btn-primary btn-sm" href="${escapeHtml(item.installUrl)}">一键导入 Surge</a>
+              <button type="button" class="btn btn-sm btn-qr" data-open-qr="${escapeHtml(item.id)}" aria-label="扫码导入或复制模块链接" title="手机扫码导入 / 复制模块链接">${QR_ICON_SVG}</button>
+            </div>
+            <div class="rec-secondary-row">
+              <button type="button" class="btn btn-sm" data-copy-ref="${escapeHtml(item.id)}">复制引用</button>
+              <button type="button" class="btn btn-sm" data-view-rule="${escapeHtml(item.id)}">查看规则</button>
+            </div>
+          </div>
+        </article>
+      `;
+    }).join('');
+  }
+
+  function syncRecommendedVisibility() {
+    const searching = Boolean(state.query.trim()) || state.filter !== 'all';
+    $('recommendedSection').hidden = searching;
+    $('searchKbd').hidden = Boolean(state.query);
   }
 
   function matchSingleView(rawItems) {
@@ -295,17 +363,6 @@
     requestAnimationFrame(() => updateScrollFade('catWrap', list));
   }
 
-  function primarySurgeLine(item) {
-    const policy = item.example.includes(',DIRECT') ? 'DIRECT' : 'PROXY';
-    if (item.domainSetUrl) {
-      return `DOMAIN-SET,${item.domainSetUrl},${policy}`;
-    }
-    if (item.view === 'regions' && !item.name.startsWith('CN')) {
-      return `RULE-SET,${item.rawUrl},${policy},no-resolve`;
-    }
-    return `RULE-SET,${item.rawUrl},${policy}`;
-  }
-
   function renderRowHtml({ item, matchedRule }, showViewBadge) {
     const badges = [];
     if (showViewBadge) {
@@ -338,6 +395,7 @@
         </td>
         <td class="col-actions">
           <div class="row-actions">
+            <a class="btn btn-sm btn-primary" href="${escapeHtml(item.installUrl)}" data-stop="1">导入</a>
             <button type="button" class="btn btn-sm" data-copy-ref="${escapeHtml(item.id)}">复制引用</button>
             <a class="btn btn-sm" href="${escapeHtml(item.rawUrl)}" target="_blank" rel="noopener" data-stop="1">原文</a>
           </div>
@@ -378,6 +436,7 @@
 
   function renderTable({ resetPaging = true, syncHistory = true } = {}) {
     if (resetPaging) state.renderedCount = PAGE_SIZE;
+    syncRecommendedVisibility();
     $('viewNote').textContent = VIEW_NOTES[state.view] || '';
 
     const { byView, totalAll } = computeAllViewMatches();
@@ -515,23 +574,47 @@
     $('detailPath').textContent = item.subtitle;
 
     const actionButtons = [
-      `<button type="button" class="btn btn-primary" id="copyPrimaryRefBtn">复制 Surge 引用</button>`,
-      `<button type="button" class="btn" id="copyShareLinkBtn">复制分享链接</button>`,
-      `<a class="btn" href="${escapeHtml(item.rawUrl)}" target="_blank" rel="noopener">Raw 原文</a>`,
-      `<a class="btn" href="${escapeHtml(item.githubUrl)}" target="_blank" rel="noopener">GitHub 文件</a>`,
+      `<a class="btn btn-primary btn-sm" id="drawerImportBtn" href="${escapeHtml(item.installUrl)}">一键导入 Surge</a>`,
+      `<button type="button" class="btn btn-sm" id="toggleDrawerQrBtn" aria-expanded="false">${QR_ICON_SVG}<span>扫码导入</span></button>`,
+      `<button type="button" class="btn btn-sm" id="copyModuleUrlBtn">复制模块链接</button>`,
+      `<button type="button" class="btn btn-sm" id="copyPrimaryRefBtn">复制引用</button>`,
+      `<a class="btn btn-sm" href="${escapeHtml(item.rawUrl)}" target="_blank" rel="noopener">Raw 原文</a>`,
+      `<button type="button" class="btn btn-sm" id="copyShareLinkBtn">分享链接</button>`,
+      `<a class="btn btn-sm" href="${escapeHtml(item.githubUrl)}" target="_blank" rel="noopener">GitHub</a>`,
     ];
     if (item.domainSetUrl) {
       actionButtons.splice(
-        2,
+        5,
         0,
-        `<a class="btn" href="${escapeHtml(item.domainSetUrl)}" target="_blank" rel="noopener">DOMAIN-SET 原文</a>`
+        `<a class="btn btn-sm" href="${escapeHtml(item.domainSetUrl)}" target="_blank" rel="noopener">DOMAIN-SET 原文</a>`
       );
     }
     $('detailActions').innerHTML = actionButtons.join('');
 
+    // Reset & populate desktop QR fallback panel
+    const qrPanel = $('drawerQrPanel');
+    qrPanel.hidden = true;
+    $('drawerQrSvg').innerHTML = '';
+    $('drawerQrUrl').textContent = item.moduleUrl;
+    $('drawerModRawLink').href = item.moduleUrl;
+
+    $('toggleDrawerQrBtn').addEventListener('click', () => {
+      const willOpen = qrPanel.hidden;
+      if (willOpen && !$('drawerQrSvg').innerHTML) {
+        $('drawerQrSvg').innerHTML = renderQrSvg(item.installUrl);
+      }
+      qrPanel.hidden = !willOpen;
+      $('toggleDrawerQrBtn').setAttribute('aria-expanded', String(willOpen));
+    });
+
+    $('copyModuleUrlBtn').addEventListener('click', () => {
+      copyText(item.moduleUrl, '已复制 .sgmodule 模块链接');
+    });
+
     $('copyPrimaryRefBtn').addEventListener('click', () => {
       copyText(primarySurgeLine(item), '已复制 Surge 引用行');
     });
+
     $('copyShareLinkBtn').addEventListener('click', () => {
       syncUrl(false);
       copyText(window.location.href, '已复制本规则直达分享链接');
@@ -569,6 +652,7 @@
     }
 
     renderDetailLines(item);
+    $('drawerBody').scrollTop = 0;
 
     $('drawerBackdrop').hidden = false;
     $('detailDrawer').classList.add('is-open');
@@ -583,8 +667,28 @@
     $('drawerBackdrop').hidden = true;
     $('detailDrawer').classList.remove('is-open');
     $('detailDrawer').setAttribute('aria-hidden', 'true');
-    document.body.style.overflow = '';
+    if (!state.qrModalItem) document.body.style.overflow = '';
     if (syncHistory) syncUrl(false);
+  }
+
+  function openQrModal(item) {
+    state.qrModalItem = item;
+    $('qrModalTitle').textContent = item.title;
+    $('qrModalSub').textContent = `${item.modulePath} · 手机扫码或复制链接安装`;
+    $('qrModalSvg').innerHTML = renderQrSvg(item.installUrl);
+    $('qrModalUrl').textContent = item.moduleUrl;
+    $('qrModalInstallLink').href = item.installUrl;
+    $('qrModalRawLink').href = item.moduleUrl;
+    $('qrModalBackdrop').hidden = false;
+    $('qrModal').hidden = false;
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeQrModal() {
+    state.qrModalItem = null;
+    $('qrModalBackdrop').hidden = true;
+    $('qrModal').hidden = true;
+    if (!state.activeItem) document.body.style.overflow = '';
   }
 
   async function switchView(view, { fromUser = true, syncHistory = true } = {}) {
@@ -675,6 +779,35 @@
   }
 
   function bindEvents() {
+    $('recommendedGrid').addEventListener('click', (e) => {
+      const qrBtn = e.target.closest('[data-open-qr]');
+      if (qrBtn) {
+        const item = findItemById(qrBtn.dataset.openQr);
+        if (item) openQrModal(item);
+        return;
+      }
+      const copyBtn = e.target.closest('[data-copy-ref]');
+      if (copyBtn) {
+        const item = findItemById(copyBtn.dataset.copyRef);
+        if (item) copyText(primarySurgeLine(item), `已复制 ${item.name} 引用行`);
+        return;
+      }
+      const viewBtn = e.target.closest('[data-view-rule]');
+      if (viewBtn) {
+        const item = findItemById(viewBtn.dataset.viewRule);
+        if (item) openDetail(item, { pushHistory: true });
+      }
+    });
+
+    $('closeQrModal').addEventListener('click', closeQrModal);
+    $('qrModalBackdrop').addEventListener('click', closeQrModal);
+    $('qrModalCopyBtn').addEventListener('click', () => {
+      if (state.qrModalItem) copyText(state.qrModalItem.moduleUrl, '已复制 .sgmodule 模块链接');
+    });
+    $('drawerCopyModBtn').addEventListener('click', () => {
+      if (state.activeItem) copyText(state.activeItem.moduleUrl, '已复制 .sgmodule 模块链接');
+    });
+
     $('viewTabs').addEventListener('click', (e) => {
       const btn = e.target.closest('.tab');
       if (btn) switchView(btn.dataset.view, { fromUser: true });
@@ -841,9 +974,13 @@
     });
 
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && state.activeItem) {
-        closeDetail({ syncHistory: true });
-      } else if (e.key === '/' && document.activeElement !== searchInput && !state.activeItem) {
+      if (e.key === 'Escape') {
+        if (state.qrModalItem) {
+          closeQrModal();
+        } else if (state.activeItem) {
+          closeDetail({ syncHistory: true });
+        }
+      } else if (e.key === '/' && document.activeElement !== searchInput && !state.activeItem && !state.qrModalItem) {
         e.preventDefault();
         searchInput.focus();
       }
@@ -861,6 +998,7 @@
       if (!res.ok) throw new Error('HTTP ' + res.status);
       state.primary = await res.json();
       renderHeaderMeta(state.primary.summary);
+      renderRecommended();
       await applyUrlState();
     } catch (err) {
       $('resultsSummary').textContent = `索引加载失败：${err.message}`;
