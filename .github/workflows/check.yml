@@ -25,6 +25,9 @@ jobs:
           python3 -m unittest discover -s tools -v
           python3 tools/build.py --output dist
           (cd dist && sha256sum --check SHA256SUMS)
+      - name: Compare all published lists with main
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+        run: python3 tools/verify_links.py --online
       - name: Report DNS observations
         if: github.event_name != 'push'
         run: python3 tools/dns_report.py

@@ -4,7 +4,7 @@
 
 ## GitHub 自动检查
 
-[FlowAtlas checks](https://github.com/Luke-Lab666/FlowAtlas/actions/workflows/check.yml) 在推送到 main 时运行离线测试、打包和文件摘要核对。每周一 UTC 04:17（北京时间 12:17）及手动触发时还会检查 DNS 和 APNIC 最新报告。计划任务可能因 GitHub 排队延迟。
+[FlowAtlas checks](https://github.com/Luke-Lab666/FlowAtlas/actions/workflows/check.yml) 在推送到 main 时运行离线测试、打包和文件摘要核对。每周一 UTC 04:17（北京时间 12:17）及手动触发时还会检查 DNS 和 APNIC 最新报告。在 main 分支手动触发还会逐份比对线上订阅文件。计划任务可能因 GitHub 排队延迟。
 
 工作流仅读取公开仓库，无写入权限。打开相应运行日志中的 `Report DNS observations` 和 `Compare latest APNIC report` 可查看异常主机和发生变化的地区文件。流程成功表示检查完成，仍可能有需要人工核实的记录。不会自动修改仓库或发布版本。
 
@@ -14,9 +14,10 @@
 python3 -m unittest discover -s tools -v
 python3 tools/build.py --output dist
 python3 tools/audit.py --csv dist/coverage.csv
+(cd dist && sha256sum --check SHA256SUMS)
 ```
 
-打包前检查域名格式、重复与父域覆盖、来源索引、待补证清单、地区文件摘要、地址族及网段重叠。输出文件位于 `dist/`，附带 `SHA256SUMS`。每个压缩包都经过逐文件回读。
+打包前检查目录与原文链接是否一一对应、文件编码与换行、域名格式、重复与父域覆盖、来源索引、待补证清单、地区文件摘要、地址族及网段重叠。输出文件位于 `dist/`，附带 `SHA256SUMS`。每个压缩包都经过逐文件回读。
 
 | 文件 | 内容 |
 | --- | --- |
@@ -44,9 +45,12 @@ python3 tools/audit.py --csv dist/coverage.csv
 
 ```sh
 mkdir -p dist
+python3 tools/verify_links.py --online --csv dist/links.csv
 python3 tools/dns_report.py --csv dns-report.csv --samples-csv dist/samples.csv
 python3 tools/regions.py --latest
 ```
+
+订阅核对只读取本仓库 main 分支的原文链接，不跟随跳转。HTTP 状态必须为 200，内容须与本地文件逐字节相同。连续三次未通过会记录异常，命令以非零状态结束。发布前请确认本地规则已推送到 main。遇到差异时，先核对提交是否相同，再排查缓存或网络错误。省略 `--online` 和 `--csv` 可只核对本地目录。
 
 域名检查命令通过本机 DNS 解析器查询主库、细分文件和精确版的公开域名，不访问网站。同一域名只查询一次，报告依次优先保留主库、细分、精确版路径。细分目录列出对应关系。未取得地址时重试一次。结果只表示该解析器在检查时的观测。后缀根域没有地址时，子域仍可能有效。精确主机连续未解析时，请核实官方资料和业务请求，再决定是否变更。检查不会自动删除规则。
 
@@ -70,7 +74,7 @@ git diff --stat
 
 ## Surge 真机验证
 
-当前仅完成离线检查和 DNS 查询。以下记录留待 Surge 客户端测试。记录平台、Surge 版本、命中的文件、覆盖冲突和测试日期。测试用例只说明匹配范围。
+[官方解析器检查和原文比对](AUDIT-12.md)无法验证客户端的实际行为。以下记录留待 Surge 客户端测试。记录平台、Surge 版本、命中的文件、覆盖冲突和测试日期。测试用例只说明匹配范围。
 
 | 输入 | 预期匹配 | 真机结果 |
 | --- | --- | --- |

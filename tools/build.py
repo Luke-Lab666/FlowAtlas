@@ -10,6 +10,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 from check import RAW, ROOT, load_rules, load_samples, check_sources, check_pending, check_specific
 import exact
 import regions
+import verify_links
 
 
 def refresh(text, rules, documented, meta, details):
@@ -191,6 +192,7 @@ def main():
                 raise ValueError(f"{path.name} 已变化，请执行 python3 tools/build.py --refresh")
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(content, encoding="utf-8")
+    print(f"原文链接与文件核对通过，共 {len(verify_links.index())} 份")
     if args.output:
         export(args.output, rules, docs, details, exact_files)
 

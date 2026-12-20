@@ -6,7 +6,7 @@ Surge 按顺序匹配。以 `gamejoin.roblox.com` 为例，若 RobloxJoin 排在
 
 [主库目录](CATALOG.md) · [主库依据](SOURCES.md) · [维护说明](MAINTENANCE.md)
 
-[生活服务](#life) · [Apple](#apple) · [Google](#google) · [Microsoft](#microsoft) · [AI](#ai) · [开发](#developer) · [社交通讯](#social) · [游戏](#游戏) · [流媒体](#流媒体) · [音乐与音频](#音乐与音频)
+[开发](#developer) · [社交通讯](#social) · [AI](#ai) · [游戏](#游戏) · [流媒体](#流媒体) · [音乐与音频](#音乐与音频) · [Apple](#apple) · [Google](#google) · [Microsoft](#microsoft) · [生活服务](#life)
 
 ## Developer
 

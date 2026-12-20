@@ -9,7 +9,7 @@ import exact
 
 
 def matches(host, rules):
-    labels = host.split(".")
+    labels = host.removesuffix(".").lower().split(".")
     for i in range(len(labels) - 1):
         item = rules.get(".".join(labels[i:]))
         if item and (not i or item[0] == "DOMAIN-SUFFIX"):
@@ -20,7 +20,8 @@ def verify_boundaries(rules):
     count = 0
     for host, (kind, path) in rules.items():
         expected = [path] if kind == "DOMAIN-SUFFIX" else []
-        for query, result in ((host, [path]), ("probe." + host, expected),
+        for query, result in ((host, [path]), (host.upper(), [path]),
+                              (host + ".", [path]), ("probe." + host, expected),
                               ("probe.nested." + host, expected),
                               ("probe" + host, []), (host + ".invalid", [])):
             # A separately listed subdomain can be valid under an exact host.
