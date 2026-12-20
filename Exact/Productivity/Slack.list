@@ -1,6 +1,7 @@
 DOMAIN,a.slack-edge.com
 DOMAIN,api.slack.com
 DOMAIN,app.slack.com
+DOMAIN,my.slack.com
 DOMAIN,slack-imgs.com
 DOMAIN,slack.com
 DOMAIN,wss-backup.slack.com

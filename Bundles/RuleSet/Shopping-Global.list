@@ -1,6 +1,8 @@
 # FlowAtlas Bundle: Shopping-Global (RULE-SET)
-# Rules: 56 (DOMAIN: 56)
+# Rules: 80 (DOMAIN: 80)
 # Sources: 12 files
+DOMAIN,acs-m.lazada.co.th
+DOMAIN,acs-m.lazada.sg
 DOMAIN,aliexpress.com
 DOMAIN,amazon.ca
 DOMAIN,amazon.co.jp
@@ -13,23 +15,45 @@ DOMAIN,amazon.fr
 DOMAIN,amazon.in
 DOMAIN,amazon.it
 DOMAIN,amazon.sg
+DOMAIN,auth.mercari.com
 DOMAIN,bestbuy.com
+DOMAIN,business.walmart.com
+DOMAIN,cart.ebay.co.uk
 DOMAIN,cart.ebay.com
+DOMAIN,cart.lazada.co.th
+DOMAIN,cart.lazada.sg
 DOMAIN,costco.com
 DOMAIN,ebay.co.uk
 DOMAIN,ebay.com
 DOMAIN,etsy.com
+DOMAIN,gdx-assets.costco.com
+DOMAIN,help.etsy.com
+DOMAIN,help.jp.mercari.com
+DOMAIN,helpcenter.lazada.co.th
+DOMAIN,helpcenter.lazada.sg
+DOMAIN,home.lazada.sg
 DOMAIN,i.ebayimg.com
+DOMAIN,i.etsystatic.com
 DOMAIN,img0.etsystatic.com
 DOMAIN,img1.etsystatic.com
 DOMAIN,jp.mercari.com
 DOMAIN,lazada.co.th
 DOMAIN,lazada.sg
 DOMAIN,m.media-amazon.com
+DOMAIN,member.lazada.co.th
+DOMAIN,member.lazada.sg
 DOMAIN,mercari.com
+DOMAIN,mobilecontent.costco.com
+DOMAIN,my.lazada.co.th
+DOMAIN,my.lazada.sg
 DOMAIN,rakuten.co.jp
 DOMAIN,shein.com
+DOMAIN,signin.ebay.co.uk
 DOMAIN,signin.ebay.com
+DOMAIN,signup.ebay.co.uk
+DOMAIN,signup.ebay.com
+DOMAIN,static.jp.mercari.com
+DOMAIN,status.mercari.com
 DOMAIN,temu.com
 DOMAIN,us.shein.com
 DOMAIN,walmart.com

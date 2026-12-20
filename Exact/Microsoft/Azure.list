@@ -1,3 +1,15 @@
+DOMAIN,adf.azure.com
+DOMAIN,api.azrbac.mspim.azure.com
+DOMAIN,appmanagement.activedirectory.microsoft.com
 DOMAIN,azure.microsoft.com
+DOMAIN,azuremarketplace.microsoft.com
+DOMAIN,catalogapi.azure.com
+DOMAIN,cosmos.azure.com
+DOMAIN,dev.azure.com
+DOMAIN,elm.iga.azure.com
+DOMAIN,functions.azure.com
+DOMAIN,main.prod.marketplacedataprovider.azure.com
 DOMAIN,management.azure.com
 DOMAIN,portal.azure.com
+DOMAIN,shell.azure.com
+DOMAIN,ux.console.azure.com

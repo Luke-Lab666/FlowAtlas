@@ -1,1 +1,5 @@
 DOMAIN,edge.microsoft.com
+DOMAIN,config.edge.skype.com
+DOMAIN,edgepasskeysenclave.microsoft.com
+DOMAIN,edgeservices.bing.com
+DOMAIN,msedge.api.cdp.microsoft.com

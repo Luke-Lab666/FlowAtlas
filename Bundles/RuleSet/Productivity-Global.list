@@ -1,11 +1,17 @@
 # FlowAtlas Bundle: Productivity-Global (RULE-SET)
-# Rules: 36 (DOMAIN: 6, DOMAIN-SUFFIX: 30)
-# Sources: 14 files
+# Rules: 42 (DOMAIN: 12, DOMAIN-SUFFIX: 30)
+# Sources: 15 files
 DOMAIN,account.proton.me
+DOMAIN,calendar.proton.me
+DOMAIN,drive.proton.me
 DOMAIN,mail.proton.me
 DOMAIN,mail.protonmail.com
+DOMAIN,meet.proton.me
+DOMAIN,pass.proton.me
 DOMAIN,proton.me
 DOMAIN,slack-imgs.com
+DOMAIN,status.proton.me
+DOMAIN,wallet.proton.me
 DOMAIN,www.proton.me
 DOMAIN-SUFFIX,1password.ca
 DOMAIN-SUFFIX,1password.com

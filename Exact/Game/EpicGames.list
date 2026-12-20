@@ -1,5 +1,9 @@
 DOMAIN,api.epicgames.dev
+DOMAIN,cdn1.epicgames.com
 DOMAIN,dev.epicgames.com
 DOMAIN,launcher-public-service-prod06.ol.epicgames.com
+DOMAIN,static-assets-help-prod.epicgames.com
+DOMAIN,static-assets-prod.epicgames.com
+DOMAIN,status.epicgames.com
 DOMAIN,store.epicgames.com
 DOMAIN,www.epicgames.com

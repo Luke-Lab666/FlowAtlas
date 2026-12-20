@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Life-Global (RULE-SET)
-# Rules: 415 (DOMAIN: 415)
+# Rules: 477 (DOMAIN: 477)
 # Sources: 135 files
 DOMAIN,111.nhs.uk
 DOMAIN,17track.net
@@ -7,6 +7,7 @@ DOMAIN,a0.muscache.com
 DOMAIN,account.booking.com
 DOMAIN,accounts.bahn.de
 DOMAIN,accounts.emirates.com
+DOMAIN,accounts.tfl.gov.uk
 DOMAIN,agoda.com
 DOMAIN,airasia.com
 DOMAIN,airbnb.com
@@ -30,12 +31,15 @@ DOMAIN,api.www.gov.tw
 DOMAIN,apigw.my.gov.au
 DOMAIN,app.gov.mo
 DOMAIN,app.singpass.gov.sg
+DOMAIN,app.tabi-wester.westjr.co.jp
 DOMAIN,appvics.dsat.gov.mo
 DOMAIN,assets.cathaypacific.com
 DOMAIN,assets.grab.com
 DOMAIN,assets.grubhub.com
 DOMAIN,assets.homepage.bolt.eu
 DOMAIN,assets.hyatt.com
+DOMAIN,assets.life.gov.sg
+DOMAIN,assets.nhs.uk
 DOMAIN,assets.ryanair.com
 DOMAIN,assets.singaporeair.com
 DOMAIN,assets.ups.com
@@ -59,6 +63,10 @@ DOMAIN,booking.jal.co.jp
 DOMAIN,bookingportal.china-airlines.com
 DOMAIN,britishairways.com
 DOMAIN,bus.travel.rakuten.co.jp
+DOMAIN,business.booking.com
+DOMAIN,business.delta.com
+DOMAIN,business.just-eat.co.uk
+DOMAIN,business.kuronekoyamato.co.jp
 DOMAIN,cache.marriott.com
 DOMAIN,canada.ca
 DOMAIN,canadapost-postescanada.ca
@@ -68,19 +76,28 @@ DOMAIN,cdn-site.gojek.com
 DOMAIN,cdn.aa.com
 DOMAIN,cdn.doordash.com
 DOMAIN,cdn.flyscoot.com
+DOMAIN,cdn.healthhub.sg
 DOMAIN,cdn.kkday.com
 DOMAIN,cdn.klook.com
 DOMAIN,cdn.lyft.com
+DOMAIN,cdn6.agoda.net
+DOMAIN,ch-api.healthhub.sg
 DOMAIN,citymapper.com
 DOMAIN,cloudassets.starbucks.com
 DOMAIN,cms.hilton.com
 DOMAIN,cmypage.kuronekoyamato.co.jp
 DOMAIN,concportal.simplygo.com.sg
+DOMAIN,consist.mta.info
+DOMAIN,content.delta.com
+DOMAIN,couriers.just-eat.co.uk
 DOMAIN,data.etabus.gov.hk
 DOMAIN,data.gov.mo
 DOMAIN,data.weather.gov.hk
 DOMAIN,delay.trafficinfo.westjr.co.jp
 DOMAIN,deliveroo.co.uk
+DOMAIN,developer.fedex.com
+DOMAIN,developer.singpass.gov.sg
+DOMAIN,developer.ups.com
 DOMAIN,dhl.com
 DOMAIN,digitalapi.auspost.com.au
 DOMAIN,dominos.com
@@ -118,6 +135,8 @@ DOMAIN,foodpanda.hk
 DOMAIN,foodpanda.my
 DOMAIN,foodpanda.sg
 DOMAIN,forecast.weather.gov
+DOMAIN,gateway.usps.com
+DOMAIN,giftcards.just-eat.co.uk
 DOMAIN,go.goinc.jp
 DOMAIN,gojek.com
 DOMAIN,gov.mo
@@ -131,6 +150,8 @@ DOMAIN,healthhub.sg
 DOMAIN,help.doordash.com
 DOMAIN,help.grab.com
 DOMAIN,help.lyft.com
+DOMAIN,help.royalmail.com
+DOMAIN,help.tabelog.com
 DOMAIN,help.uber.com
 DOMAIN,hertz.com
 DOMAIN,hilton.com
@@ -138,16 +159,21 @@ DOMAIN,hk.sf-express.com
 DOMAIN,hk.trip.com
 DOMAIN,homes-and-villas.marriott.com
 DOMAIN,hostelworld.com
+DOMAIN,hotels.airnewzealand.com
 DOMAIN,hotels.com
 DOMAIN,htm.sf-express.com
 DOMAIN,hyatt.com
 DOMAIN,iamsmart.gov.hk
 DOMAIN,id.bahn.de
+DOMAIN,id.hotels.com
+DOMAIN,id.trip.com
 DOMAIN,identity.doordash.com
 DOMAIN,identity.easyjet.com
+DOMAIN,image-service.web.oebb.at
 DOMAIN,image.kkday.com
 DOMAIN,images.avis.com
 DOMAIN,images.flightradar24.com
+DOMAIN,images.nationalrail.co.uk
 DOMAIN,images.zipair.net
 DOMAIN,img.cnt.traveloka.com
 DOMAIN,img.sixt.com
@@ -158,6 +184,9 @@ DOMAIN,irs.thsrc.com.tw
 DOMAIN,italotreno.com
 DOMAIN,jal.co.jp
 DOMAIN,journey.smrt.com.sg
+DOMAIN,jp.hotels.com
+DOMAIN,jp.thsrc.com.tw
+DOMAIN,jp.trip.com
 DOMAIN,jpservices.nationalrail.co.uk
 DOMAIN,jr-central.co.jp
 DOMAIN,just-eat.co.uk
@@ -179,11 +208,16 @@ DOMAIN,m.17track.net
 DOMAIN,m.kkday.com
 DOMAIN,m.metro.taipei
 DOMAIN,m.uber.com
+DOMAIN,magazine.tabelog.com
 DOMAIN,manage.flypeach.com
+DOMAIN,map.japanpost.jp
+DOMAIN,maps.weather.gov.hk
 DOMAIN,maratp.ratp.fr
 DOMAIN,marriott.com
 DOMAIN,mcdonalds.com
 DOMAIN,media-cdn.grubhub.com
+DOMAIN,media2.zipcar.com
+DOMAIN,member.post.gov.tw
 DOMAIN,members.china-airlines.com
 DOMAIN,merchants.ubereats.com
 DOMAIN,mobile.southwest.com
@@ -193,6 +227,7 @@ DOMAIN,mtr.com.hk
 DOMAIN,my.agoda.com
 DOMAIN,my.flightradar24.com
 DOMAIN,my.gov.au
+DOMAIN,my.trip.com
 DOMAIN,my.zipcar.com
 DOMAIN,myaccount.flypeach.com
 DOMAIN,mydhl.express.dhl
@@ -201,7 +236,9 @@ DOMAIN,nationalrail.co.uk
 DOMAIN,new.mta.info
 DOMAIN,nhs.uk
 DOMAIN,ns.nl
+DOMAIN,ocp.ns.nl
 DOMAIN,oebb.at
+DOMAIN,open.canada.ca
 DOMAIN,opendata.cwa.gov.tw
 DOMAIN,opentable.ca
 DOMAIN,opentable.co.uk
@@ -216,6 +253,7 @@ DOMAIN,portal.singpass.gov.sg
 DOMAIN,postcalc.usps.com
 DOMAIN,postserv.post.gov.tw
 DOMAIN,prd-west.webapi.enterprise.com
+DOMAIN,prod.static-assets.hostelworld.com
 DOMAIN,railway.jr-central.co.jp
 DOMAIN,ratp.fr
 DOMAIN,reg.usps.com
@@ -233,8 +271,15 @@ DOMAIN,search.travel.rakuten.co.jp
 DOMAIN,search.usa.gov
 DOMAIN,secure.booking.com
 DOMAIN,send.royalmail.com
+DOMAIN,shop.delta.com
+DOMAIN,shop.flypeach.com
+DOMAIN,shop.oebb.at
 DOMAIN,shop.oebbtickets.at
+DOMAIN,shop.royalmail.com
+DOMAIN,shop.singpost.com
+DOMAIN,shopping.jreast.co.jp
 DOMAIN,signin.delta.com
+DOMAIN,signup.hostelworld.com
 DOMAIN,simplygo.com.sg
 DOMAIN,singaporeair.com
 DOMAIN,singpass.gov.sg
@@ -244,15 +289,20 @@ DOMAIN,skyscanner.com
 DOMAIN,skyscanner.net
 DOMAIN,smart-ex.jp
 DOMAIN,smrt.com.sg
+DOMAIN,sp5971.jal.co.jp
+DOMAIN,srh.westjr.co.jp
 DOMAIN,ssl.tokyometro.jp
 DOMAIN,sso-osu.canadapost-postescanada.ca
 DOMAIN,starbucks.com
+DOMAIN,static-ns-nl-data.fep-p.cla.ns.nl
 DOMAIN,static.17track.net
 DOMAIN,static.airasia.com
 DOMAIN,stationpicker.nationalrail.co.uk
+DOMAIN,store.usps.com
 DOMAIN,subway.com
 DOMAIN,support.airasia.com
 DOMAIN,support.go.goinc.jp
+DOMAIN,support.healthhub.sg
 DOMAIN,support.thetrainline.com
 DOMAIN,support.zipcar.com
 DOMAIN,t.17track.net
@@ -282,6 +332,7 @@ DOMAIN,venta.renfe.com
 DOMAIN,web.metro.taipei
 DOMAIN,webapis.ups.com
 DOMAIN,world.hyatt.com
+DOMAIN,ws.www.gov.tw
 DOMAIN,www.17track.net
 DOMAIN,www.aa.com
 DOMAIN,www.agoda.com
@@ -312,6 +363,7 @@ DOMAIN,www.dominos.com
 DOMAIN,www.doordash.com
 DOMAIN,www.dpd.com
 DOMAIN,www.dsat.gov.mo
+DOMAIN,www.e-service.sagawa-exp.co.jp
 DOMAIN,www.easyjet.com
 DOMAIN,www.eki-net.com
 DOMAIN,www.emirates.com
@@ -347,8 +399,10 @@ DOMAIN,www.hostelworld.com
 DOMAIN,www.hotels.com
 DOMAIN,www.hyatt.com
 DOMAIN,www.iamsmart.gov.hk
+DOMAIN,www.int-mypage.post.japanpost.jp
 DOMAIN,www.italotreno.com
 DOMAIN,www.jal.co.jp
+DOMAIN,www.japanpost.jp
 DOMAIN,www.japanrailpass-reservation.net
 DOMAIN,www.jma.go.jp
 DOMAIN,www.jreast.co.jp
@@ -359,6 +413,7 @@ DOMAIN,www.kmb.hk
 DOMAIN,www.kuronekoyamato.co.jp
 DOMAIN,www.lalamove.com
 DOMAIN,www.laposte.fr
+DOMAIN,www.life-support.post.japanpost.jp
 DOMAIN,www.life.gov.sg
 DOMAIN,www.lufthansa.com
 DOMAIN,www.lyft.com
@@ -373,6 +428,7 @@ DOMAIN,www.nhs.uk
 DOMAIN,www.nhsapp.service.nhs.uk
 DOMAIN,www.ns.nl
 DOMAIN,www.oebb.at
+DOMAIN,www.office.fedex.com
 DOMAIN,www.opentable.ca
 DOMAIN,www.opentable.co.uk
 DOMAIN,www.opentable.com
@@ -385,6 +441,8 @@ DOMAIN,www.royalmail.com
 DOMAIN,www.ryanair.com
 DOMAIN,www.sagawa-exp.co.jp
 DOMAIN,www.sf-international.com
+DOMAIN,www.shop.post.japanpost.jp
+DOMAIN,www.shop.starbucks.com
 DOMAIN,www.simplygo.com.sg
 DOMAIN,www.singaporeair.com
 DOMAIN,www.singpass.gov.sg
@@ -396,10 +454,12 @@ DOMAIN,www.smrt.com.sg
 DOMAIN,www.southwest.com
 DOMAIN,www.starbucks.com
 DOMAIN,www.subway.com
+DOMAIN,www.tfl.gov.uk
 DOMAIN,www.thetrainline.com
 DOMAIN,www.thsrc.com.tw
 DOMAIN,www.timhortons.com
 DOMAIN,www.tokyometro.jp
+DOMAIN,www.train-guide.westjr.co.jp
 DOMAIN,www.traveloka.com
 DOMAIN,www.trip.com
 DOMAIN,www.turkishairlines.com
@@ -413,6 +473,8 @@ DOMAIN,www.weather.gov.sg
 DOMAIN,www.westjr.co.jp
 DOMAIN,www.zipair.net
 DOMAIN,www.zipcar.com
+DOMAIN,www121.jal.co.jp
+DOMAIN,www2.sagawa-exp.co.jp
 DOMAIN,yoyaku.tabelog.com
 DOMAIN,zh.hotels.com
 DOMAIN,zipcar.com

@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Social-Global (RULE-SET)
-# Rules: 103 (DOMAIN: 38, DOMAIN-SUFFIX: 54, IP-CIDR: 7, IP-CIDR6: 4)
+# Rules: 119 (DOMAIN: 54, DOMAIN-SUFFIX: 54, IP-CIDR: 7, IP-CIDR6: 4)
 # Sources: 23 files
 DOMAIN,access.line.me
 DOMAIN,accounts.kakao.com
@@ -7,30 +7,46 @@ DOMAIN,accounts.snapchat.com
 DOMAIN,api.jitsi.net
 DOMAIN,app.element.io
 DOMAIN,chatapi.viber.com
+DOMAIN,customer.element.io
+DOMAIN,developers.kakao.com
+DOMAIN,developers.viber.com
+DOMAIN,docs.element.io
+DOMAIN,docs.whereby.com
 DOMAIN,download.cdn.viber.com
 DOMAIN,download.viber.com
 DOMAIN,element.io
 DOMAIN,files.mastodon.social
+DOMAIN,help.snapchat.com
+DOMAIN,help.viber.com
+DOMAIN,help.webex.com
 DOMAIN,kakao.com
 DOMAIN,kapi.kakao.com
 DOMAIN,kauth.kakao.com
 DOMAIN,liff.line.me
 DOMAIN,line.me
+DOMAIN,link.snapchat.com
 DOMAIN,mastodon.social
 DOMAIN,matrix.org
 DOMAIN,matrix.to
 DOMAIN,meet.jit.si
+DOMAIN,packages.element.io
 DOMAIN,signin.webex.com
 DOMAIN,snapchat.com
+DOMAIN,spec.matrix.org
+DOMAIN,static.element.io
 DOMAIN,static.snapchat.com
+DOMAIN,status.element.io
+DOMAIN,status.matrix.org
 DOMAIN,store.line.me
 DOMAIN,streaming.mastodon.social
+DOMAIN,support.viber.com
 DOMAIN,teams.webex.com
 DOMAIN,viber.com
 DOMAIN,web.snapchat.com
 DOMAIN,webex.com
 DOMAIN,whereby.com
 DOMAIN,www.element.io
+DOMAIN,www.forbusiness.viber.com
 DOMAIN,www.kakao.com
 DOMAIN,www.line.me
 DOMAIN,www.mastodon.social

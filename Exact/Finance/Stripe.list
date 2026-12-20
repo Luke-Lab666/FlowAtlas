@@ -9,5 +9,7 @@ DOMAIN,files.stripe.com
 DOMAIN,hooks.stripe.com
 DOMAIN,invoice.stripe.com
 DOMAIN,js.stripe.com
+DOMAIN,status.stripe.com
 DOMAIN,stripe.com
+DOMAIN,support.stripe.com
 DOMAIN,www.stripe.com

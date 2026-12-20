@@ -11,3 +11,12 @@ DOMAIN,office15client.microsoft.com
 DOMAIN,appsforoffice.microsoft.com
 DOMAIN,activation.sls.microsoft.com
 DOMAIN,officespeech.platform.bing.com
+DOMAIN,blobs.officehome.msocdn.com
+DOMAIN,clients.config.office.net
+DOMAIN,o15.officeredir.microsoft.com
+DOMAIN,officehomeblobs.blob.core.windows.net
+DOMAIN,officepreviewredir.microsoft.com
+DOMAIN,officeredir.microsoft.com
+DOMAIN,r.office.microsoft.com
+DOMAIN,shellprod.msocdn.com
+DOMAIN,substrate.office.com

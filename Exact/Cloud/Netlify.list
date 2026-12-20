@@ -1,5 +1,8 @@
 DOMAIN,api.netlify.com
 DOMAIN,app.netlify.com
+DOMAIN,cli.netlify.com
+DOMAIN,developers.netlify.com
 DOMAIN,docs.netlify.com
 DOMAIN,netlify.com
+DOMAIN,open-api.netlify.com
 DOMAIN,www.netlify.com

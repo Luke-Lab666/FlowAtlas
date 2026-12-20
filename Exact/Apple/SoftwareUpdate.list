@@ -1,4 +1,5 @@
 DOMAIN,appldnld.apple.com
+DOMAIN,appldnld.apple.com.edgesuite.net
 DOMAIN,configuration.apple.com
 DOMAIN,fcs-keys-pub-prod.cdn-apple.com
 DOMAIN,gdmf-ados.apple.com
@@ -6,6 +7,7 @@ DOMAIN,gdmf.apple.com
 DOMAIN,gg.apple.com
 DOMAIN,gsra.apple.com
 DOMAIN,ig.apple.com
+DOMAIN,itunes.com
 DOMAIN,mesu.apple.com
 DOMAIN,oscdn.apple.com
 DOMAIN,osrecovery.apple.com

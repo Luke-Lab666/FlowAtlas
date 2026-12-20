@@ -1,9 +1,11 @@
 # FlowAtlas Bundle: Game-CN (DOMAIN-SET)
-# Rules: 25 (DOMAIN: 25)
+# Rules: 27 (DOMAIN: 27)
 # Sources: 11 files
 api.steamchina.com
 checkout.steamchina.com
+fastcdn.mihoyo.com
 game.qq.com
+help.steamchina.com
 login.steamchina.com
 lol.qq.com
 mc.163.com

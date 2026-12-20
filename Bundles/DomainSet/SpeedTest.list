@@ -1,14 +1,16 @@
 # FlowAtlas Bundle: SpeedTest (DOMAIN-SET)
-# Rules: 36 (DOMAIN: 36)
+# Rules: 41 (DOMAIN: 41)
 # Sources: 12 files
 api-v3-ipv6.speedtest.cn
 api-v3.speedtest.cn
 api.fast.com
 api.speedof.me
+b.cdnst.net
 cdn.nperf.com
 cdn3.speedof.me
 fast.com
 file2.speedtest.cn
+forge.speedtest.cn
 ipv6-api.speedtest.net
 librespeed.org
 locate.measurementlab.net
@@ -29,9 +31,12 @@ speedtest.im
 speedtest.net
 stats.nperf.com
 testmy.net
+tisu-api-v3.speedtest.cn
+tisu-api.speedtest.cn
 ws.nperf.com
 www.fast.com
 www.librespeed.org
+www.measurementlab.net
 www.meter.net
 www.nperf.com
 www.speedtest.cn

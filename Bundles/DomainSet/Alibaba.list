@@ -1,7 +1,8 @@
 # FlowAtlas Bundle: Alibaba (DOMAIN-SET)
-# Rules: 88 (DOMAIN: 79, DOMAIN-SUFFIX: 9)
+# Rules: 136 (DOMAIN: 127, DOMAIN-SUFFIX: 9)
 # Sources: 21 files
 1688.com
+a.amap.com
 account.alibabacloud.com
 account.aliyun.com
 alibabacloud.com
@@ -15,8 +16,11 @@ cainiao.com
 cart.1688.com
 cart.taobao.com
 chaoshi.tmall.com
+chat-side.qianwen.com
 chat2-api.qianwen.com
+connect.alibabacloud.com
 console.aliyun.com
+console.amap.com
 dashscope-intl.aliyuncs.com
 dashscope.aliyuncs.com
 detail.tmall.com
@@ -27,6 +31,7 @@ ecs.cn-beijing.aliyuncs.com
 ecs.cn-hangzhou.aliyuncs.com
 ecs.cn-hongkong.aliyuncs.com
 ecs.cn-shanghai.aliyuncs.com
+edu.alibabacloud.com
 ele.me
 favorite.taobao.com
 fliggy.com
@@ -38,6 +43,7 @@ help.aliyun.com
 home.console.alibabacloud.com
 hotel.fliggy.com
 i.alipayobjects.com
+id.amap.com
 ijipiao.fliggy.com
 item.taobao.com
 jipiao.fliggy.com
@@ -46,15 +52,54 @@ m.1688.com
 m.fliggy.com
 m.taobao.com
 market.m.taobao.com
+marketplace.alibabacloud.com
 mdn.alipayobjects.com
 open.alipay.com
 opendocs.alipay.com
+oss-ap-northeast-1.aliyuncs.com
+oss-ap-northeast-2.aliyuncs.com
+oss-ap-southeast-1.aliyuncs.com
+oss-ap-southeast-3.aliyuncs.com
+oss-ap-southeast-5.aliyuncs.com
+oss-ap-southeast-6.aliyuncs.com
+oss-ap-southeast-7.aliyuncs.com
+oss-ap-southeast-8.aliyuncs.com
+oss-cn-beijing.aliyuncs.com
+oss-cn-chengdu.aliyuncs.com
+oss-cn-guangzhou.aliyuncs.com
+oss-cn-hangzhou.aliyuncs.com
+oss-cn-heyuan.aliyuncs.com
+oss-cn-hongkong.aliyuncs.com
+oss-cn-huhehaote.aliyuncs.com
+oss-cn-north-2-gov-1.aliyuncs.com
+oss-cn-qingdao.aliyuncs.com
+oss-cn-shanghai.aliyuncs.com
+oss-cn-shenzhen.aliyuncs.com
+oss-cn-wuhan-lr.aliyuncs.com
+oss-cn-wulanchabu.aliyuncs.com
+oss-cn-zhangjiakou.aliyuncs.com
+oss-cn-zhongwei.aliyuncs.com
+oss-eu-central-1.aliyuncs.com
+oss-eu-west-1.aliyuncs.com
+oss-eu-west-2.aliyuncs.com
+oss-eu-west-3.aliyuncs.com
+oss-me-east-1.aliyuncs.com
+oss-na-south-1.aliyuncs.com
+oss-rg-china-mainland.aliyuncs.com
+oss-sa-east-1.aliyuncs.com
+oss-us-east-1.aliyuncs.com
+oss-us-west-1.aliyuncs.com
+p.qianwen.com
+pages.tmall.com
 pc.taobao.com
 pcdetail.taobao.com
 qianwen.com
+render-intl.alipayobjects.com
 render.alipay.com
 restapi.amap.com
 s.taobao.com
+sec.qianwen.com
+smartservice.console.alibabacloud.com
 status.alibabacloud.com
 taobao.com
 taobaoshangou.ele.me
@@ -62,6 +107,7 @@ tmall.com
 tongyi.aliyun.com
 trade.1688.com
 tudou.com
+ur.alipay.com
 uri.amap.com
 webapi.amap.com
 webgw-internet.alipay.com
@@ -80,6 +126,8 @@ www.taobao.com
 www.tmall.com
 www.tmall.hk
 www.tudou.com
+zd.qianwen.com
+zos.alipayobjects.com
 .alicdn.com
 .alipan.com
 .aliyundrive.com

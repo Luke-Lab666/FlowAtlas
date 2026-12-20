@@ -1827,3 +1827,632 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Transit/Caocao](Surge/Transit/Caocao.list) | `caocaokeji.cn` | [caocaokeji.cn](https://caocaokeji.cn/) | HTTPS 301 跳转至 www.caocao.com.cn（DoH 已核验） |
 | [Game/RocketLeague](Surge/Game/RocketLeague.list) | `rocketleague.com` | [rocketleague.com](https://rocketleague.com/) | HTTP 301 跳转至 https://rocketleague.com/（DoH 与 TLS 已核验） |
 | [Transit/Amtrak](Surge/Transit/Amtrak.list) | `amtrak.com` | [amtrak.com](https://amtrak.com/) | HTTPS 响应指向 www.amtrak.com（DoH 与 TLS 已核验） |
+
+## 服务覆盖复查
+
+本节记录新增主库规则。官网引用包括页面资源、入口链接和跳转。共享平台只收录有依据的具体主机。已由原后缀覆盖的具体主机见 [精确主机表](tools/exact_hosts.csv) 与 [细分目录](SPECIFIC.md)。
+
+### AI 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [AI/AssemblyAI](Surge/AI/AssemblyAI.list) | `status.assemblyai.com` | [www.assemblyai.com](https://www.assemblyai.com/) | 官网链接或资源引用 |
+| [FLUX · BlackForestLabs](Surge/AI/BlackForestLabs.list) | `docs.bfl.ai`、`flux.bfl.ai`、`help.bfl.ai`、`status.bfl.ai` | [bfl.ai](https://bfl.ai/) | 官网链接或资源引用 |
+| [AI/Cerebras](Surge/AI/Cerebras.list) | `inference-docs.cerebras.ai` | [inference-docs.cerebras.ai](https://inference-docs.cerebras.ai/quickstart) | 官方开发或帮助站点 |
+| [AI/ChatGPT](Surge/AI/ChatGPT.list) | `cdn.openaimerge.com` | [help.openai.com](https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps) | 官方网络清单或接口文档 |
+| [AI/Civitai](Surge/AI/Civitai.list) | `developer.civitai.com`、`status.civitai.com` | [civitai.com](https://civitai.com/) | 官网链接或资源引用 |
+| [AI/Cohere](Surge/AI/Cohere.list) | `docs.cohere.com` | [cohere.com](https://cohere.com) | 官网链接或资源引用 |
+| [AI/Coze](Surge/AI/Coze.list) | `sf-coze-web-cdn.coze.com` | [www.coze.com](https://www.coze.com) | 官网链接或资源引用 |
+| [AI/Deepgram](Surge/AI/Deepgram.list) | `developers.deepgram.com`、`help.deepgram.com`、`status.deepgram.com` | [deepgram.com](https://deepgram.com/) | 官网链接或资源引用 |
+| [AI/Dify](Surge/AI/Dify.list) | `assets.dify.ai`、`docs.dify.ai` | [dify.ai](https://dify.ai) | 官网链接或资源引用 |
+| [AI/Dify](Surge/AI/Dify.list) | `marketplace.dify.ai` | [www.dify.ai](https://www.dify.ai) | 官网链接或资源引用 |
+| [AI/ElevenLabs](Surge/AI/ElevenLabs.list) | `eleven-public-cdn.elevenlabs.io` | [elevenlabs.io](https://elevenlabs.io) | 官网链接或资源引用 |
+| [AI/Exa](Surge/AI/Exa.list) | `status.exa.ai` | [exa.ai](https://exa.ai/) | 官网链接或资源引用 |
+| [fal平台 · Fal](Surge/AI/Fal.list) | `status.fal.ai` | [fal.ai](https://fal.ai/) | 官网链接或资源引用 |
+| [AI/Fireworks](Surge/AI/Fireworks.list) | `docs.fireworks.ai`、`status.fireworks.ai` | [fireworks.ai](https://fireworks.ai) | 官网链接或资源引用 |
+| [Fish语音 · FishAudio](Surge/AI/FishAudio.list) | `docs.fish.audio`、`public-platform.r2.fish.audio` | [fish.audio](https://fish.audio/) | 官网链接或资源引用 |
+| [AI/Genspark](Surge/AI/Genspark.list) | `cdn1.genspark.ai` | [www.genspark.ai](https://www.genspark.ai/) | 官网链接或资源引用 |
+| [AI/Ideogram](Surge/AI/Ideogram.list) | `docs.ideogram.ai`、`status.ideogram.ai` | [developer.ideogram.ai](https://developer.ideogram.ai/api-reference/api-reference/generate-v3) | 官网链接或资源引用 |
+| [AI/Lovable](Surge/AI/Lovable.list) | `docs.lovable.dev`、`status.lovable.dev` | [lovable.dev](https://lovable.dev/) | 官网链接或资源引用 |
+| [AI/Luma](Surge/AI/Luma.list) | `docs.lumalabs.ai` | [docs.lumalabs.ai](https://docs.lumalabs.ai/docs/video-generation) | 官方开发或帮助站点 |
+| [AI/Luma](Surge/AI/Luma.list) | `app.lumalabs.ai` | [lumalabs.ai](https://lumalabs.ai/dream-machine) | 官网链接或资源引用 |
+| [AI/Manus](Surge/AI/Manus.list) | `help.manus.im` | [manus.im](https://manus.im/) | 官网链接或资源引用 |
+| [MiniMax 国内 · MiniMaxCN](Surge/AI/MiniMaxCN.list) | `agent.minimax.cn`、`code.minimax.cn`、`design.minimax.cn`、`platform.minimax.cn`、`status.minimax.cn` | [minimax.cn](https://minimax.cn/) | 官网链接或资源引用 |
+| [AI/OpenAI-API](Surge/AI/OpenAI-API.list) | `developers.openai.com` | [developers.openai.com](https://developers.openai.com/) | 官方站点 |
+| [AI/OpenAI](Surge/AI/OpenAI.list) | `academy.openai.com` | [developers.openai.com](https://developers.openai.com/) | 官网链接或资源引用 |
+| [AI/OpenRouter](Surge/AI/OpenRouter.list) | `clerk.openrouter.ai`、`status.openrouter.ai` | [openrouter.ai](https://openrouter.ai) | 官网链接或资源引用 |
+| [通义千问网页版 · Qianwen](Surge/AI/Qianwen.list) | `chat-side.qianwen.com`、`p.qianwen.com`、`sec.qianwen.com`、`zd.qianwen.com` | [www.qianwen.com](https://www.qianwen.com) | 官网链接或资源引用 |
+| [AI/SambaNova](Surge/AI/SambaNova.list) | `docs.sambanova.ai` | [docs.sambanova.ai](https://docs.sambanova.ai/cloud/docs/get-started/quickstart) | 官方开发或帮助站点 |
+| [硅基流动 · SiliconFlow](Surge/AI/SiliconFlow.list) | `docs.siliconflow.com` | [docs.siliconflow.com](https://docs.siliconflow.com/en/userguide/quickstart) | 官方开发或帮助站点 |
+| [硅基流动国内 · SiliconFlowCN](Surge/AI/SiliconFlowCN.list) | `docs.siliconflow.cn` | [docs.siliconflow.cn](https://docs.siliconflow.cn/cn/userguide/quickstart) | 官方开发或帮助站点 |
+| [讯飞星火 · Spark](Surge/AI/Spark.list) | `sso.xfyun.cn`、`xhspdup.xfyun.cn` | [xinghuo.xfyun.cn](https://xinghuo.xfyun.cn/) | 官网链接或资源引用 |
+| [AI/Stability](Surge/AI/Stability.list) | `docs.stability.ai`、`kb.stability.ai`、`status.stability.ai` | [platform.stability.ai](https://platform.stability.ai) | 官网链接或资源引用 |
+| [阶跃星辰 · StepFun](Surge/AI/StepFun.list) | `static-openapi.stepfun.com` | [platform.stepfun.com](https://platform.stepfun.com/) | 官网链接或资源引用 |
+| [AI/Suno](Surge/AI/Suno.list) | `cdn-o.suno.com`、`help.suno.com` | [suno.com](https://suno.com) | 官网链接或资源引用 |
+| [AI/Tavily](Surge/AI/Tavily.list) | `docs.tavily.com` | [www.tavily.com](https://www.tavily.com/) | 官网链接或资源引用 |
+| [AI/Together](Surge/AI/Together.list) | `chat.together.ai`、`docs.together.ai` | [www.together.ai](https://www.together.ai) | 官网链接或资源引用 |
+| [智谱清言 · Zhipu](Surge/AI/Zhipu.list) | `cdn.bigmodel.cn`、`static.bigmodel.cn` | [open.bigmodel.cn](https://open.bigmodel.cn) | 官网链接或资源引用 |
+
+### Airlines 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [新西兰航空 · AirNewZealand](Surge/Airlines/AirNewZealand.list) | `hotels.airnewzealand.com` | [www.airnewzealand.com](https://www.airnewzealand.com/) | 官网链接或资源引用 |
+| [达美航空 · Delta](Surge/Airlines/Delta.list) | `business.delta.com`、`content.delta.com`、`shop.delta.com` | [www.delta.com](https://www.delta.com/us/en/check-in/overview) | 官网链接或资源引用 |
+| [海南航空 · HainanAir](Surge/Airlines/HainanAir.list) | `wza.hnair.com` | [www.hnair.com](https://www.hnair.com/) | 官网链接或资源引用 |
+| [日本航空 · JAL](Surge/Airlines/JAL.list) | `sp5971.jal.co.jp`、`www121.jal.co.jp` | [www.jal.co.jp](https://www.jal.co.jp/jp/en/) | 官网链接或资源引用 |
+| [乐桃航空 · Peach](Surge/Airlines/Peach.list) | `shop.flypeach.com` | [www.flypeach.com](https://www.flypeach.com/) | 官网链接或资源引用 |
+| [春秋航空 · SpringAir](Surge/Airlines/SpringAir.list) | `appmedia.springairlines.com`、`en.ch.com`、`help.ch.com`、`jp.ch.com`、`media.springairlines.com`、`pages.ch.com` | [www.ch.com](https://www.ch.com/) | 官网链接或资源引用 |
+| [航旅纵横 · Umetrip](Surge/Airlines/Umetrip.list) | `static.umetrip.com` | [www.umetrip.com.cn](https://www.umetrip.com.cn/) | 官网链接或资源引用 |
+
+### Apple 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [Apple/AppStore](Surge/Apple/AppStore.list) | `*.apps-marketplace.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) | 网页及第三方应用市场安装 |
+| [Apple/AppleAccount](Surge/Apple/AppleAccount.list) | `iforgot.apple.com` | [support.apple.com](https://support.apple.com) | 官网链接或资源引用 |
+| [Apple/AppleSupport](Surge/Apple/AppleSupport.list) | `cdsassets.apple.com` | [support.apple.com](https://support.apple.com/en-us/102515) | 官网链接或资源引用 |
+| [Apple/AppleSupport](Surge/Apple/AppleSupport.list) | `help.apple.com` | [support.apple.com](https://support.apple.com/guide/icloud/add-a-domain-you-own-mma75578f02a/icloud) | 官网链接或资源引用 |
+| [Apple/AppleSupport](Surge/Apple/AppleSupport.list) | `discussions.apple.com` | [www.apple.com](https://www.apple.com/legal/privacy/data/en/apple-maps/) | 官网链接或资源引用 |
+| [Apple/AppleWeb](Surge/Apple/AppleWeb.list) | `www.apple.com.cn` | [www.apple.com.cn](https://www.apple.com.cn/) | 官方站点 |
+| [Apple/AppleWeb](Surge/Apple/AppleWeb.list) | `locate.apple.com` | [www.apple.com.cn](https://www.apple.com.cn/) | 官网链接或资源引用 |
+| [Apple/Business](Surge/Apple/Business.list) | `businessconnect.apple.com` | [maps.apple.com](https://maps.apple.com/) | 官网链接或资源引用 |
+| [Apple/ContentCaching](Surge/Apple/ContentCaching.list) | `xp-cdn.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) | 官方网络清单或接口文档 |
+| [Apple/Developer](Surge/Apple/Developer.list) | `feedbackassistant.apple.com`、`mfi.apple.com`、`opensource.apple.com` | [developer.apple.com](https://developer.apple.com/icloud/cloudkit/) | 官网链接或资源引用 |
+| [Apple/DeviceManagement](Surge/Apple/DeviceManagement.list) | `icons.axm-usercontent-apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) | 官方网络清单或接口文档 |
+| [浏览器安全浏览 · Safari](Surge/Apple/Safari.list) | `token.safebrowsing.apple` | [support.apple.com](https://support.apple.com/en-us/101555) | 官方网络清单或接口文档 |
+| [Apple/SoftwareUpdate](Surge/Apple/SoftwareUpdate.list) | `appldnld.apple.com.edgesuite.net`、`itunes.com` | [support.apple.com](https://support.apple.com/en-us/101555) | 官方网络清单或接口文档 |
+| [钱包和信用卡 · Wallet](Surge/Apple/Wallet.list) | `card.apple.com` | [www.apple.com](https://www.apple.com/) | 官网链接或资源引用 |
+| [钱包和信用卡 · Wallet](Surge/Apple/Wallet.list) | `wallet.apple.com` | [www.apple.com](https://www.apple.com/apple-pay/) | 官网链接或资源引用 |
+| [Apple/iCloud](Surge/Apple/iCloud.list) | `*.gc.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) | iCloud 服务 |
+
+### China 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [高德地图 · AMap](Surge/China/AMap.list) | `a.amap.com`、`console.amap.com`、`id.amap.com` | [lbs.amap.com](https://lbs.amap.com/api/javascript-api-v2/guide/abc/load) | 官网链接或资源引用 |
+| [百度 · Baidu](Surge/China/Baidu.list) | `baikebcs.bdimg.com`、`bkssl.bdimg.com` | [baike.baidu.com](https://baike.baidu.com) | 官网链接或资源引用 |
+| [百度 · Baidu](Surge/China/Baidu.list) | `developer.baidu.com` | [cloud.baidu.com](https://cloud.baidu.com/doc/index.html) | 官网链接或资源引用 |
+| [百度 · Baidu](Surge/China/Baidu.list) | `anquan.baidu.com`、`openauth.baidu.com` | [developer.baidu.com](https://developer.baidu.com/) | 官网链接或资源引用 |
+| [百度 · Baidu](Surge/China/Baidu.list) | `fanyi-cdn.cdn.bcebos.com` | [fanyi.baidu.com](https://fanyi.baidu.com) | 官网链接或资源引用 |
+| [百度 · Baidu](Surge/China/Baidu.list) | `now.bdstatic.com` | [image.baidu.com](https://image.baidu.com) | 官网链接或资源引用 |
+| [百度 · Baidu](Surge/China/Baidu.list) | `ms.bdstatic.com`、`pss.bdstatic.com`、`psstatic.cdn.bcebos.com` | [m.baidu.com](https://m.baidu.com) | 官网链接或资源引用 |
+| [百度 · Baidu](Surge/China/Baidu.list) | `gss0.bdstatic.com`、`help.baidu.com`、`mbdp02.bdstatic.com`、`news-bos.cdn.bcebos.com` | [news.baidu.com](https://news.baidu.com) | 官网链接或资源引用 |
+| [百度 · Baidu](Surge/China/Baidu.list) | `edu-wenku.bdimg.com`、`wkstatic.bdimg.com` | [wenku.baidu.com](https://wenku.baidu.com) | 官网链接或资源引用 |
+| [百度 · Baidu](Surge/China/Baidu.list) | `ss1.bdstatic.com` | [www.baidu.com](https://www.baidu.com) | 官网链接或资源引用 |
+| [百度 · Baidu](Surge/China/Baidu.list) | `himg.bdimg.com`、`iknow-pic.cdn.bcebos.com`、`iknow-zhidao.bdimg.com`、`passport.baidu.com`、`pic.rmb.bdstatic.com` | [zhidao.baidu.com](https://zhidao.baidu.com) | 官网链接或资源引用 |
+| [百度地图 · BaiduMaps](Surge/China/BaiduMaps.list) | `mapauto.baidu.com` | [lbsyun.baidu.com](https://lbsyun.baidu.com) | 官网链接或资源引用 |
+| [百度地图 · BaiduMaps](Surge/China/BaiduMaps.list) | `lbs.baidu.com` | [lbsyun.baidu.com](https://lbsyun.baidu.com/index.php?title=jspopularGL) | 官网链接或资源引用 |
+| [携程 · Ctrip](Surge/China/Ctrip.list) | `pages.ctrip.com` | [www.ctrip.com](https://www.ctrip.com) | 官网链接或资源引用 |
+| [滴滴出行 · DiDi](Surge/China/DiDi.list) | `website.didiglobal.com` | [www.didiglobal.com](https://www.didiglobal.com) | 官网链接或资源引用 |
+| [豆瓣 · Douban](Surge/China/Douban.list) | `accounts.douban.com`、`help.douban.com`、`m.douban.com`、`read.douban.com`、`search.douban.com`、`site.douban.com` | [book.douban.com](https://book.douban.com) | 官网链接或资源引用 |
+| [荣耀 · Honor](Surge/China/Honor.list) | `www.honor.com` | [www.honor.com](https://www.honor.com/cn/) | 官方站点 |
+| [荣耀 · Honor](Surge/China/Honor.list) | `club.honor.com`、`developer.honor.com`、`hnid-drcn.cloud.honor.com`、`www-file.honor.com`、`yoyo.honor.com` | [www.honor.com](https://www.honor.com/cn/) | 官网链接或资源引用 |
+| [华为 · Huawei](Surge/China/Huawei.list) | `www.huawei.com` | [www.huawei.com](https://www.huawei.com/cn/) | 官方站点 |
+| [华为 · Huawei](Surge/China/Huawei.list) | `consumer.huawei.com`、`developer.huawei.com`、`info.support.huawei.com`、`support.huawei.com`、`www-file.huawei.com` | [www.huawei.com](https://www.huawei.com/cn/) | 官网链接或资源引用 |
+| [IT之家 · ITHome](Surge/China/ITHome.list) | `www.ithome.com` | [www.ithome.com](https://www.ithome.com/) | 官方站点 |
+| [IT之家 · ITHome](Surge/China/ITHome.list) | `api.ithome.com`、`auto.ithome.com`、`digi.ithome.com`、`dyn.ithome.com`、`game.ithome.com`、`hmos.ithome.com`、`img.ithome.com`、`iphone.ithome.com` | [www.ithome.com](https://www.ithome.com/) | 官网链接或资源引用 |
+| [IT之家 · ITHome](Surge/China/ITHome.list) | `it.ithome.com`、`m.ithome.com`、`mobile.ithome.com`、`soft.ithome.com`、`win11.ithome.com` | [www.ithome.com](https://www.ithome.com/) | 官网链接或资源引用 |
+| [美团 · Meituan](Surge/China/Meituan.list) | `appsec-mobile.meituan.com` | [waimai.meituan.com](https://waimai.meituan.com) | 官网链接或资源引用 |
+| [网易账号 · NetEaseAccount](Surge/China/NetEaseAccount.list) | `dl.reg.163.com`、`q.reg.163.com`、`reg.163.com`、`urswebzj.nosdn.127.net` | [email.163.com](https://email.163.com) | 官网链接或资源引用 |
+| [网易账号 · NetEaseAccount](Surge/China/NetEaseAccount.list) | `urswebzj-v6.nosdn.127.net` | [mail.yeah.net](https://mail.yeah.net) | 官网链接或资源引用 |
+| [网易邮箱 · NetEaseMail](Surge/China/NetEaseMail.list) | `ir3.mail.163.com`、`mimg.127.net`、`passport-v6.yeah.net`、`passport.126.com`、`passport.yeah.net`、`r.mail.163.com`、`scanlogin.mail.163.com` | [email.163.com](https://email.163.com) | 官网链接或资源引用 |
+| [网易邮箱 · NetEaseMail](Surge/China/NetEaseMail.list) | `scanlogin.mail.126.com`、`scanlogin.mail.yeah.net` | [mail.126.com](https://mail.126.com) | 官网链接或资源引用 |
+| [网易邮箱 · NetEaseMail](Surge/China/NetEaseMail.list) | `iplocator.mail.163.com` | [mail.yeah.net](https://mail.yeah.net) | 官网链接或资源引用 |
+| [OPPO手机 · OPPO](Surge/China/OPPO.list) | `www.oppo.com` | [www.oppo.com](https://www.oppo.com/cn/) | 官方站点 |
+| [OPPO手机 · OPPO](Surge/China/OPPO.list) | `chat.oppo.com`、`cloud.oppo.com`、`connect.oppo.com`、`image.oppo.com`、`support.oppo.com` | [www.oppo.com](https://www.oppo.com/cn/) | 官网链接或资源引用 |
+| [腾讯 QQ · QQ](Surge/China/QQ.list) | `aq.qq.com`、`qun.qq.com`、`qzonestyle.gtimg.cn`、`sqimg.qq.com`、`vip.qq.com`、`zc.qq.com` | [im.qq.com](https://im.qq.com/download) | 官网链接或资源引用 |
+| [腾讯 QQ · QQ](Surge/China/QQ.list) | `qq-web.cdn-go.cn`、`static-res.qq.com` | [im.qq.com](https://im.qq.com/index) | 官网链接或资源引用 |
+| [腾讯 QQ · QQ](Surge/China/QQ.list) | `pub.idqqimg.com`、`staticfile.qq.com` | [im.qq.com](https://im.qq.com/pcqq/index.shtml) | 官网链接或资源引用 |
+| [腾讯 QQ · QQ](Surge/China/QQ.list) | `js.aq.qq.com` | [lol.qq.com](https://lol.qq.com/download.shtml) | 官网链接或资源引用 |
+| [腾讯 QQ · QQ](Surge/China/QQ.list) | `i.qq.com`、`my.qzone.qq.com`、`qzone.qzone.qq.com`、`user.qzone.qq.com` | [qzone.qq.com](https://qzone.qq.com/) | 官网链接或资源引用 |
+| [新浪账号 · SinaAccount](Surge/China/SinaAccount.list) | `i.sso.sina.com.cn`、`login.sina.com.cn` | [finance.sina.com.cn](https://finance.sina.com.cn) | 官网链接或资源引用 |
+| [新浪新闻 · SinaNews](Surge/China/SinaNews.list) | `biz.finance.sina.com.cn`、`ent.sina.com.cn`、`i.finance.sina.com.cn`、`live.finance.sina.com.cn`、`search.sina.com.cn`、`tech.sina.com.cn`、`top.finance.sina.com.cn`、`video.sina.com.cn` | [finance.sina.com.cn](https://finance.sina.com.cn) | 官网链接或资源引用 |
+| [新浪新闻 · SinaNews](Surge/China/SinaNews.list) | `vip.stock.finance.sina.com.cn`、`www.sina.com.cn` | [finance.sina.com.cn](https://finance.sina.com.cn) | 官网链接或资源引用 |
+| [新浪新闻 · SinaNews](Surge/China/SinaNews.list) | `book.sina.com.cn`、`edu.sina.com.cn`、`help.sina.com.cn`、`m.sina.com.cn`、`mobile.sina.com.cn` | [news.sina.com.cn](https://news.sina.com.cn) | 官网链接或资源引用 |
+| [腾讯共享服务 · Tencent](Surge/China/Tencent.list) | `www.tencent.com` | [exmail.qq.com](https://exmail.qq.com) | 官网链接或资源引用 |
+| [腾讯共享服务 · Tencent](Surge/China/Tencent.list) | `dldir1.qq.com`、`downv6.qq.com`、`kf.qq.com`、`support.qq.com` | [im.qq.com](https://im.qq.com/download) | 官网链接或资源引用 |
+| [腾讯共享服务 · Tencent](Surge/China/Tencent.list) | `down.qq.com` | [lol.qq.com](https://lol.qq.com/download.shtml) | 官网链接或资源引用 |
+| [腾讯地图 · TencentMaps](Surge/China/TencentMaps.list) | `wemap.qq.com` | [lbs.qq.com](https://lbs.qq.com) | 官网链接或资源引用 |
+| [腾讯地图 · TencentMaps](Surge/China/TencentMaps.list) | `industry.map.qq.com` | [lbs.qq.com](https://lbs.qq.com/service/webService/webServiceGuide/webServiceSearch) | 官网链接或资源引用 |
+| [腾讯地图 · TencentMaps](Surge/China/TencentMaps.list) | `5gimg.map.qq.com`、`map.wap.qq.com` | [map.qq.com](https://map.qq.com) | 官网链接或资源引用 |
+| [腾讯新闻 · TencentNews](Surge/China/TencentNews.list) | `www.qq.com` | [qq.com](https://qq.com/) | 官网链接或资源引用 |
+| [vivo手机 · Vivo](Surge/China/Vivo.list) | `www.vivo.com.cn` | [www.vivo.com.cn](https://www.vivo.com.cn/) | 官方站点 |
+| [vivo手机 · Vivo](Surge/China/Vivo.list) | `asia-exstatic-vivofs.vivo.com`、`portalstatic-cn.vivo.com`、`shop.vivo.com.cn`、`wwwresstatic.vivo.com.cn` | [www.vivo.com.cn](https://www.vivo.com.cn/) | 官网链接或资源引用 |
+| [微信读书 · WeRead](Surge/China/WeRead.list) | `weread.qq.com` | [weread.qq.com](https://weread.qq.com/) | 官方站点 |
+| [微信读书 · WeRead](Surge/China/WeRead.list) | `cdn.weread.qq.com`、`weread-1258476243.file.myqcloud.com`、`wfqqreader-1252317822.image.myqcloud.com` | [weread.qq.com](https://weread.qq.com/) | 官网链接或资源引用 |
+| [迅雷 · Xunlei](Surge/China/Xunlei.list) | `help.xunlei.com`、`i.xunlei.com`、`mobile.xunlei.com`、`open.xunlei.com`、`video.xunlei.com`、`vip.xunlei.com` | [www.xunlei.com](https://www.xunlei.com/) | 官网链接或资源引用 |
+
+### Cloud 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `bedrock-runtime.ap-northeast-1.amazonaws.com`、`bedrock-runtime.ap-northeast-2.amazonaws.com`、`bedrock-runtime.ap-northeast-3.amazonaws.com`、`bedrock-runtime.ap-south-1.amazonaws.com`、`bedrock-runtime.ap-south-2.amazonaws.com`、`bedrock-runtime.ap-southeast-1.amazonaws.com`、`bedrock-runtime.ap-southeast-2.amazonaws.com`、`bedrock-runtime.ca-central-1.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/bedrock.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `bedrock-runtime.eu-central-1.amazonaws.com`、`bedrock-runtime.eu-central-2.amazonaws.com`、`bedrock-runtime.eu-north-1.amazonaws.com`、`bedrock-runtime.eu-south-1.amazonaws.com`、`bedrock-runtime.eu-south-2.amazonaws.com`、`bedrock-runtime.eu-west-1.amazonaws.com`、`bedrock-runtime.eu-west-2.amazonaws.com`、`bedrock-runtime.eu-west-3.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/bedrock.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `bedrock-runtime.sa-east-1.amazonaws.com`、`bedrock-runtime.us-east-1.amazonaws.com`、`bedrock-runtime.us-east-2.amazonaws.com`、`bedrock-runtime.us-west-2.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/bedrock.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `ec2.af-south-1.amazonaws.com`、`ec2.ap-east-1.amazonaws.com`、`ec2.ap-east-2.amazonaws.com`、`ec2.ap-northeast-2.amazonaws.com`、`ec2.ap-northeast-3.amazonaws.com`、`ec2.ap-south-1.amazonaws.com`、`ec2.ap-south-2.amazonaws.com`、`ec2.ap-southeast-2.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/ec2-service.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `ec2.ap-southeast-3.amazonaws.com`、`ec2.ap-southeast-4.amazonaws.com`、`ec2.ap-southeast-5.amazonaws.com`、`ec2.ap-southeast-6.amazonaws.com`、`ec2.ap-southeast-7.amazonaws.com`、`ec2.ca-central-1.amazonaws.com`、`ec2.ca-west-1.amazonaws.com`、`ec2.eu-central-1.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/ec2-service.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `ec2.eu-central-2.amazonaws.com`、`ec2.eu-north-1.amazonaws.com`、`ec2.eu-south-1.amazonaws.com`、`ec2.eu-south-2.amazonaws.com`、`ec2.eu-west-1.amazonaws.com`、`ec2.eu-west-2.amazonaws.com`、`ec2.eu-west-3.amazonaws.com`、`ec2.il-central-1.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/ec2-service.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `ec2.me-central-1.amazonaws.com`、`ec2.me-south-1.amazonaws.com`、`ec2.mx-central-1.amazonaws.com`、`ec2.sa-east-1.amazonaws.com`、`ec2.sa-west-1.amazonaws.com`、`ec2.us-east-2.amazonaws.com`、`ec2.us-west-1.amazonaws.com`、`ec2.us-west-2.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/ec2-service.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `api.ecr.af-south-1.amazonaws.com`、`api.ecr.ap-east-1.amazonaws.com`、`api.ecr.ap-east-2.amazonaws.com`、`api.ecr.ap-northeast-1.amazonaws.com`、`api.ecr.ap-northeast-2.amazonaws.com`、`api.ecr.ap-northeast-3.amazonaws.com`、`api.ecr.ap-south-1.amazonaws.com`、`api.ecr.ap-south-2.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/ecr.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `api.ecr.ap-southeast-1.amazonaws.com`、`api.ecr.ap-southeast-2.amazonaws.com`、`api.ecr.ap-southeast-3.amazonaws.com`、`api.ecr.ap-southeast-4.amazonaws.com`、`api.ecr.ap-southeast-5.amazonaws.com`、`api.ecr.ap-southeast-6.amazonaws.com`、`api.ecr.ap-southeast-7.amazonaws.com`、`api.ecr.ca-central-1.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/ecr.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `api.ecr.ca-west-1.amazonaws.com`、`api.ecr.eu-central-1.amazonaws.com`、`api.ecr.eu-central-2.amazonaws.com`、`api.ecr.eu-north-1.amazonaws.com`、`api.ecr.eu-south-1.amazonaws.com`、`api.ecr.eu-south-2.amazonaws.com`、`api.ecr.eu-west-1.amazonaws.com`、`api.ecr.eu-west-2.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/ecr.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `api.ecr.eu-west-3.amazonaws.com`、`api.ecr.il-central-1.amazonaws.com`、`api.ecr.me-central-1.amazonaws.com`、`api.ecr.me-south-1.amazonaws.com`、`api.ecr.mx-central-1.amazonaws.com`、`api.ecr.sa-east-1.amazonaws.com`、`api.ecr.sa-west-1.amazonaws.com`、`api.ecr.us-east-1.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/ecr.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `api.ecr.us-east-2.amazonaws.com`、`api.ecr.us-west-1.amazonaws.com`、`api.ecr.us-west-2.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/ecr.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `s3.af-south-1.amazonaws.com`、`s3.ap-east-1.amazonaws.com`、`s3.ap-east-2.amazonaws.com`、`s3.ap-northeast-1.amazonaws.com`、`s3.ap-northeast-2.amazonaws.com`、`s3.ap-northeast-3.amazonaws.com`、`s3.ap-south-1.amazonaws.com`、`s3.ap-south-2.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/s3.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `s3.ap-southeast-1.amazonaws.com`、`s3.ap-southeast-2.amazonaws.com`、`s3.ap-southeast-3.amazonaws.com`、`s3.ap-southeast-4.amazonaws.com`、`s3.ap-southeast-5.amazonaws.com`、`s3.ap-southeast-6.amazonaws.com`、`s3.ap-southeast-7.amazonaws.com`、`s3.ca-central-1.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/s3.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `s3.ca-west-1.amazonaws.com`、`s3.eu-central-1.amazonaws.com`、`s3.eu-central-2.amazonaws.com`、`s3.eu-north-1.amazonaws.com`、`s3.eu-south-1.amazonaws.com`、`s3.eu-south-2.amazonaws.com`、`s3.eu-west-1.amazonaws.com`、`s3.eu-west-2.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/s3.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `s3.eu-west-3.amazonaws.com`、`s3.il-central-1.amazonaws.com`、`s3.me-central-1.amazonaws.com`、`s3.me-south-1.amazonaws.com`、`s3.mx-central-1.amazonaws.com`、`s3.sa-east-1.amazonaws.com`、`s3.sa-west-1.amazonaws.com`、`s3.us-east-1.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/s3.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `s3.us-east-2.amazonaws.com`、`s3.us-west-1.amazonaws.com`、`s3.us-west-2.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/s3.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `sts.af-south-1.amazonaws.com`、`sts.amazonaws.com`、`sts.ap-east-1.amazonaws.com`、`sts.ap-east-2.amazonaws.com`、`sts.ap-northeast-1.amazonaws.com`、`sts.ap-northeast-2.amazonaws.com`、`sts.ap-northeast-3.amazonaws.com`、`sts.ap-south-1.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/sts.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `sts.ap-south-2.amazonaws.com`、`sts.ap-southeast-1.amazonaws.com`、`sts.ap-southeast-2.amazonaws.com`、`sts.ap-southeast-3.amazonaws.com`、`sts.ap-southeast-4.amazonaws.com`、`sts.ap-southeast-5.amazonaws.com`、`sts.ap-southeast-6.amazonaws.com`、`sts.ap-southeast-7.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/sts.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `sts.ca-central-1.amazonaws.com`、`sts.ca-west-1.amazonaws.com`、`sts.eu-central-1.amazonaws.com`、`sts.eu-central-2.amazonaws.com`、`sts.eu-north-1.amazonaws.com`、`sts.eu-south-1.amazonaws.com`、`sts.eu-south-2.amazonaws.com`、`sts.eu-west-1.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/sts.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `sts.eu-west-2.amazonaws.com`、`sts.eu-west-3.amazonaws.com`、`sts.il-central-1.amazonaws.com`、`sts.me-central-1.amazonaws.com`、`sts.me-south-1.amazonaws.com`、`sts.mx-central-1.amazonaws.com`、`sts.sa-east-1.amazonaws.com`、`sts.sa-west-1.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/sts.html) | 官方网络清单或接口文档 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `sts.us-east-1.amazonaws.com`、`sts.us-east-2.amazonaws.com`、`sts.us-west-1.amazonaws.com`、`sts.us-west-2.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/sts.html) | 官方网络清单或接口文档 |
+| [阿里云 · Aliyun](Surge/Cloud/Aliyun.list) | `oss-ap-northeast-1.aliyuncs.com`、`oss-ap-northeast-2.aliyuncs.com`、`oss-ap-southeast-1.aliyuncs.com`、`oss-ap-southeast-3.aliyuncs.com`、`oss-ap-southeast-5.aliyuncs.com`、`oss-ap-southeast-6.aliyuncs.com`、`oss-ap-southeast-7.aliyuncs.com`、`oss-ap-southeast-8.aliyuncs.com` | [help.aliyun.com](https://help.aliyun.com/zh/oss/user-guide/regions-and-endpoints) | 官方网络清单或接口文档 |
+| [阿里云 · Aliyun](Surge/Cloud/Aliyun.list) | `oss-cn-beijing.aliyuncs.com`、`oss-cn-chengdu.aliyuncs.com`、`oss-cn-guangzhou.aliyuncs.com`、`oss-cn-hangzhou.aliyuncs.com`、`oss-cn-heyuan.aliyuncs.com`、`oss-cn-hongkong.aliyuncs.com`、`oss-cn-huhehaote.aliyuncs.com`、`oss-cn-north-2-gov-1.aliyuncs.com` | [help.aliyun.com](https://help.aliyun.com/zh/oss/user-guide/regions-and-endpoints) | 官方网络清单或接口文档 |
+| [阿里云 · Aliyun](Surge/Cloud/Aliyun.list) | `oss-cn-qingdao.aliyuncs.com`、`oss-cn-shanghai.aliyuncs.com`、`oss-cn-shenzhen.aliyuncs.com`、`oss-cn-wuhan-lr.aliyuncs.com`、`oss-cn-wulanchabu.aliyuncs.com`、`oss-cn-zhangjiakou.aliyuncs.com`、`oss-cn-zhongwei.aliyuncs.com`、`oss-eu-central-1.aliyuncs.com` | [help.aliyun.com](https://help.aliyun.com/zh/oss/user-guide/regions-and-endpoints) | 官方网络清单或接口文档 |
+| [阿里云 · Aliyun](Surge/Cloud/Aliyun.list) | `oss-eu-west-1.aliyuncs.com`、`oss-eu-west-2.aliyuncs.com`、`oss-eu-west-3.aliyuncs.com`、`oss-me-east-1.aliyuncs.com`、`oss-na-south-1.aliyuncs.com`、`oss-rg-china-mainland.aliyuncs.com`、`oss-sa-east-1.aliyuncs.com`、`oss-us-east-1.aliyuncs.com` | [help.aliyun.com](https://help.aliyun.com/zh/oss/user-guide/regions-and-endpoints) | 官方网络清单或接口文档 |
+| [阿里云 · Aliyun](Surge/Cloud/Aliyun.list) | `oss-us-west-1.aliyuncs.com` | [help.aliyun.com](https://help.aliyun.com/zh/oss/user-guide/regions-and-endpoints) | 官方网络清单或接口文档 |
+| [阿里云 · Aliyun](Surge/Cloud/Aliyun.list) | `connect.alibabacloud.com`、`edu.alibabacloud.com`、`marketplace.alibabacloud.com`、`smartservice.console.alibabacloud.com` | [www.alibabacloud.com](https://www.alibabacloud.com) | 官网链接或资源引用 |
+| [百度智能云 · BaiduCloud](Surge/Cloud/BaiduCloud.list) | `login.bce.baidu.com` | [developer.baidu.com](https://developer.baidu.com/) | 官网链接或资源引用 |
+| [Cloud/DigitalOcean](Surge/Cloud/DigitalOcean.list) | `assets.digitalocean.com` | [cloud.digitalocean.com](https://cloud.digitalocean.com) | 官网链接或资源引用 |
+| [Cloud/DigitalOcean](Surge/Cloud/DigitalOcean.list) | `cloudsupport.digitalocean.com` | [docs.digitalocean.com](https://docs.digitalocean.com) | 官网链接或资源引用 |
+| [Cloud/DigitalOcean](Surge/Cloud/DigitalOcean.list) | `marketplace.digitalocean.com` | [docs.digitalocean.com](https://docs.digitalocean.com/products/droplets/how-to/create/) | 官网链接或资源引用 |
+| [Cloud/DigitalOcean](Surge/Cloud/DigitalOcean.list) | `status.digitalocean.com`、`store.digitalocean.com` | [www.digitalocean.com](https://www.digitalocean.com) | 官网链接或资源引用 |
+| [Cloud/Firebase](Surge/Cloud/Firebase.list) | `status.firebase.google.com` | [firebase.google.com](https://firebase.google.com/docs/cloud-messaging/network-configuration) | 官网链接或资源引用 |
+| [Cloud/Firebase](Surge/Cloud/Firebase.list) | `firebaseinstallations.googleapis.com` | [support.google.com](https://support.google.com/work/android/answer/10513641) | 官方网络清单或接口文档 |
+| [Cloud/Firebase](Surge/Cloud/Firebase.list) | `firebase.googleapis.com`、`firebaseappcheck.googleapis.com`、`firebaseappdistribution.googleapis.com`、`firebaseapphosting.googleapis.com`、`firebasedatabase.googleapis.com`、`firebasedataconnect.googleapis.com`、`firebasehosting.googleapis.com`、`firebaseml.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+| [Cloud/Firebase](Surge/Cloud/Firebase.list) | `firebaserules.googleapis.com`、`firebasestorage.googleapis.com`、`identitytoolkit.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+| [Cloud/FlyIO](Surge/Cloud/FlyIO.list) | `docs.fly.io` | [fly.io](https://fly.io) | 官网链接或资源引用 |
+| [Cloud/Heroku](Surge/Cloud/Heroku.list) | `elements.heroku.com`、`help.heroku.com`、`signup.heroku.com` | [devcenter.heroku.com](https://devcenter.heroku.com) | 官网链接或资源引用 |
+| [Cloud/Heroku](Surge/Cloud/Heroku.list) | `status.heroku.com` | [devcenter.heroku.com](https://devcenter.heroku.com/articles/platform-api-reference) | 官网链接或资源引用 |
+| [Cloud/Heroku](Surge/Cloud/Heroku.list) | `data.heroku.com`、`dataclips.heroku.com`、`id.heroku.com`、`www0.assets.heroku.com` | [www.heroku.com](https://www.heroku.com) | 官网链接或资源引用 |
+| [Cloud/Hetzner](Surge/Cloud/Hetzner.list) | `cdn.hetzner.com`、`docs.hetzner.com`、`konsoleh.hetzner.com`、`robot.hetzner.com`、`status.hetzner.com`、`website-price-api.hetzner.com` | [www.hetzner.com](https://www.hetzner.com) | 官网链接或资源引用 |
+| [华为云 · HuaweiCloud](Surge/Cloud/HuaweiCloud.list) | `account.huaweicloud.com`、`auth.huaweicloud.com`、`beian.huaweicloud.com`、`codearts.huaweicloud.com`、`developer.huaweicloud.com`、`devstation.developer.huaweicloud.com`、`mirrors.huaweicloud.com`、`reg.huaweicloud.com` | [support.huaweicloud.com](https://support.huaweicloud.com) | 官网链接或资源引用 |
+| [华为云 · HuaweiCloud](Surge/Cloud/HuaweiCloud.list) | `status.service.huaweicloud.com` | [support.huaweicloud.com](https://support.huaweicloud.com) | 官网链接或资源引用 |
+| [华为云 · HuaweiCloud](Surge/Cloud/HuaweiCloud.list) | `devcloud.cn-north-4.huaweicloud.com`、`edu.huaweicloud.com` | [www.huaweicloud.com](https://www.huaweicloud.com) | 官网链接或资源引用 |
+| [Cloud/Linode](Surge/Cloud/Linode.list) | `assets.linode.com`、`content.linode.com`、`login.linode.com`、`status.linode.com` | [www.linode.com](https://www.linode.com) | 官网链接或资源引用 |
+| [Cloud/Netlify](Surge/Cloud/Netlify.list) | `cli.netlify.com`、`developers.netlify.com`、`open-api.netlify.com` | [docs.netlify.com](https://docs.netlify.com) | 官网链接或资源引用 |
+| [七牛云 · Qiniu](Surge/Cloud/Qiniu.list) | `developer-doc.qiniu.com`、`static.qiniu.com`、`support.qiniu.com` | [developer.qiniu.com](https://developer.qiniu.com/kodo/1671/region-endpoint-fq) | 官网链接或资源引用 |
+| [Cloud/Railway](Surge/Cloud/Railway.list) | `backboard.railway.com`、`cms.railway.com`、`docs.railway.com`、`status.railway.com` | [railway.com](https://railway.com) | 官网链接或资源引用 |
+| [Cloud/Render](Surge/Cloud/Render.list) | `docs.render.com` | [render.com](https://render.com) | 官网链接或资源引用 |
+| [Cloud/Render](Surge/Cloud/Render.list) | `api-docs.render.com`、`status.render.com` | [render.com](https://render.com/docs/api) | 官网链接或资源引用 |
+| [Cloud/Supabase](Surge/Cloud/Supabase.list) | `status.supabase.com` | [supabase.com](https://supabase.com/docs/reference/api/introduction) | 官网链接或资源引用 |
+| [又拍云 · Upyun](Surge/Cloud/Upyun.list) | `help.upyun.com` | [www.upyun.com](https://www.upyun.com) | 官网链接或资源引用 |
+| [Cloud/Vercel](Surge/Cloud/Vercel.list) | `assets.vercel.com` | [vercel.com](https://vercel.com) | 官网链接或资源引用 |
+| [火山引擎 · Volcengine](Surge/Cloud/Volcengine.list) | `ark.volcengine.com`、`res.volccdn.com`、`signin.volcengine.com` | [www.volcengine.com](https://www.volcengine.com) | 官网链接或资源引用 |
+
+### Developer 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [PHP依赖管理 · Composer](Surge/Developer/Composer.list) | `getcomposer.org` | [getcomposer.org](https://getcomposer.org/) | 官方站点 |
+| [Debian系统 · Debian](Surge/Developer/Debian.list) | `www.debian.org` | [www.debian.org](https://www.debian.org/) | 官方站点 |
+| [Debian系统 · Debian](Surge/Developer/Debian.list) | `cdimage.debian.org`、`salsa.debian.org`、`search.debian.org`、`wiki.debian.org` | [www.debian.org](https://www.debian.org/) | 官网链接或资源引用 |
+| [Debian系统 · Debian](Surge/Developer/Debian.list) | `cloud.debian.org` | [www.debian.org](https://www.debian.org/distrib/) | 官网链接或资源引用 |
+| [火狐浏览器 · Firefox](Surge/Developer/Firefox.list) | `www.firefox.com` | [www.firefox.com](https://www.firefox.com/) | 官方站点 |
+| [Developer/GitHub](Surge/Developer/GitHub.list) | `github-cloud.s3.amazonaws.com` | [docs.github.com](https://docs.github.com/en/copilot/reference/copilot-allowlist-reference) | 官方网络清单或接口文档 |
+| [容器编排 · Kubernetes](Surge/Developer/Kubernetes.list) | `kubernetes.io` | [kubernetes.io](https://kubernetes.io/) | 官方站点 |
+| [容器编排 · Kubernetes](Surge/Developer/Kubernetes.list) | `discuss.kubernetes.io` | [kubernetes.io](https://kubernetes.io/) | 官网链接或资源引用 |
+| [容器编排 · Kubernetes](Surge/Developer/Kubernetes.list) | `dl.k8s.io`、`pkgs.k8s.io` | [kubernetes.io](https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/) | 官方安装文档 |
+| [Linux内核 · LinuxKernel](Surge/Developer/LinuxKernel.list) | `www.kernel.org` | [www.kernel.org](https://www.kernel.org/) | 官方站点 |
+| [Linux内核 · LinuxKernel](Surge/Developer/LinuxKernel.list) | `cdn.kernel.org`、`docs.kernel.org`、`git.kernel.org`、`lore.kernel.org`、`mirrors.kernel.org`、`patchwork.kernel.org` | [www.kernel.org](https://www.kernel.org/) | 官网链接或资源引用 |
+| [Mozilla开发者 · Mozilla](Surge/Developer/Mozilla.list) | `www.mozilla.org` | [www.mozilla.org](https://www.mozilla.org/en-US/) | 官方站点 |
+| [Mozilla开发者 · Mozilla](Surge/Developer/Mozilla.list) | `bugzilla.mozilla.org`、`developer.mozilla.org`、`support.mozilla.org` | [www.mozilla.org](https://www.mozilla.org/en-US/) | 官网链接或资源引用 |
+| [英伟达开发者 · NVIDIA](Surge/Developer/NVIDIA.list) | `developer.nvidia.com` | [developer.nvidia.com](https://developer.nvidia.com/) | 官方站点 |
+| [英伟达开发者 · NVIDIA](Surge/Developer/NVIDIA.list) | `api-prod.nvidia.com`、`build.nvidia.com`、`catalog.ngc.nvidia.com`、`developer.download.nvidia.com`、`docs.nvidia.com`、`images.nvidia.com`、`learn.nvidia.com`、`webassets.nvidia.com` | [developer.nvidia.com](https://developer.nvidia.com/) | 官网链接或资源引用 |
+| [英伟达开发者 · NVIDIA](Surge/Developer/NVIDIA.list) | `www.nvidia.com` | [developer.nvidia.com](https://developer.nvidia.com/) | 官网链接或资源引用 |
+| [英伟达开发者 · NVIDIA](Surge/Developer/NVIDIA.list) | `developer.nvidia.cn` | [developer.nvidia.com](https://developer.nvidia.com/cuda-downloads) | 官网链接或资源引用 |
+| [Node.js运行时 · NodeJS](Surge/Developer/NodeJS.list) | `nodejs.org` | [nodejs.org](https://nodejs.org/en/download) | 官方站点 |
+| [PHP语言 · PHP](Surge/Developer/PHP.list) | `www.php.net` | [www.php.net](https://www.php.net/) | 官方站点 |
+| [PHP语言 · PHP](Surge/Developer/PHP.list) | `downloads.php.net`、`wiki.php.net` | [www.php.net](https://www.php.net/) | 官网链接或资源引用 |
+| [pnpm软件包管理 · PNPM](Surge/Developer/PNPM.list) | `pnpm.io` | [pnpm.io](https://pnpm.io/) | 官方站点 |
+| [PHP软件包 · Packagist](Surge/Developer/Packagist.list) | `packagist.org` | [packagist.org](https://packagist.org/) | 官方站点 |
+| [PHP软件包 · Packagist](Surge/Developer/Packagist.list) | `status.packagist.org` | [packagist.org](https://packagist.org/) | 官网链接或资源引用 |
+| [深度学习框架 · PyTorch](Surge/Developer/PyTorch.list) | `pytorch.org` | [pytorch.org](https://pytorch.org/) | 官方站点 |
+| [深度学习框架 · PyTorch](Surge/Developer/PyTorch.list) | `discuss.pytorch.org`、`docs.pytorch.org` | [pytorch.org](https://pytorch.org/) | 官网链接或资源引用 |
+| [深度学习框架 · PyTorch](Surge/Developer/PyTorch.list) | `download.pytorch.org` | [pytorch.org](https://pytorch.org/get-started/locally/) | 官方安装文档 |
+| [Python语言 · Python](Surge/Developer/Python.list) | `packaging.python.org` | [pypi.org](https://pypi.org) | 官网链接或资源引用 |
+| [Python语言 · Python](Surge/Developer/Python.list) | `www.python.org` | [www.python.org](https://www.python.org/) | 官方站点 |
+| [Python语言 · Python](Surge/Developer/Python.list) | `devguide.python.org`、`docs.python.org`、`peps.python.org`、`status.python.org`、`wiki.python.org` | [www.python.org](https://www.python.org/) | 官网链接或资源引用 |
+| [Ruby语言 · Ruby](Surge/Developer/Ruby.list) | `www.ruby-lang.org` | [www.ruby-lang.org](https://www.ruby-lang.org/en/) | 官方站点 |
+| [Ruby语言 · Ruby](Surge/Developer/Ruby.list) | `try.ruby-lang.org` | [www.ruby-lang.org](https://www.ruby-lang.org/en/) | 官网链接或资源引用 |
+| [Ruby软件包 · RubyGems](Surge/Developer/RubyGems.list) | `rubygems.org` | [rubygems.org](https://rubygems.org/) | 官方站点 |
+| [Ruby软件包 · RubyGems](Surge/Developer/RubyGems.list) | `guides.rubygems.org`、`status.rubygems.org` | [rubygems.org](https://rubygems.org/) | 官网链接或资源引用 |
+| [机器学习框架 · TensorFlow](Surge/Developer/TensorFlow.list) | `www.tensorflow.org` | [www.tensorflow.org](https://www.tensorflow.org/) | 官方站点 |
+| [机器学习框架 · TensorFlow](Surge/Developer/TensorFlow.list) | `discuss.tensorflow.org`、`js.tensorflow.org` | [www.tensorflow.org](https://www.tensorflow.org/) | 官网链接或资源引用 |
+| [Ubuntu系统 · Ubuntu](Surge/Developer/Ubuntu.list) | `ubuntu.com` | [ubuntu.com](https://ubuntu.com/) | 官方站点 |
+| [Ubuntu系统 · Ubuntu](Surge/Developer/Ubuntu.list) | `assets.ubuntu.com`、`cn.ubuntu.com`、`documentation.ubuntu.com` | [ubuntu.com](https://ubuntu.com/) | 官网链接或资源引用 |
+| [Ubuntu系统 · Ubuntu](Surge/Developer/Ubuntu.list) | `releases.ubuntu.com` | [ubuntu.com](https://ubuntu.com/download) | 官网链接或资源引用 |
+| [Developer/VSCode](Surge/Developer/VSCode.list) | `marketplace.visualstudio.com`、`vscode-sync-insiders.trafficmanager.net`、`vscode-sync.trafficmanager.net`、`vscode.download.prss.microsoft.com`、`vsmarketplacebadges.dev` | [code.visualstudio.com](https://code.visualstudio.com/docs/setup/network) | 官方网络清单或接口文档 |
+| [Yarn软件包管理 · Yarn](Surge/Developer/Yarn.list) | `yarnpkg.com` | [yarnpkg.com](https://yarnpkg.com/) | 官方站点 |
+
+### Finance 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [中国农业银行 · ABC](Surge/Finance/ABC.list) | `app.abchina.com.cn`、`www.abchina.com.cn` | [www.abchina.com](https://www.abchina.com/cn/) | 官网链接或资源引用 |
+| [Finance/Adyen](Surge/Finance/Adyen.list) | `help.adyen.com` | [docs.adyen.com](https://docs.adyen.com/development-resources/live-endpoints/) | 官网链接或资源引用 |
+| [Finance/Adyen](Surge/Finance/Adyen.list) | `status.adyen.com` | [www.adyen.com](https://www.adyen.com) | 官网链接或资源引用 |
+| [支付宝 · Alipay](Surge/Finance/Alipay.list) | `render-intl.alipayobjects.com` | [b.alipay.com](https://b.alipay.com) | 官网链接或资源引用 |
+| [支付宝 · Alipay](Surge/Finance/Alipay.list) | `ur.alipay.com` | [open.alipay.com](https://open.alipay.com) | 官网链接或资源引用 |
+| [支付宝 · Alipay](Surge/Finance/Alipay.list) | `zos.alipayobjects.com` | [render.alipay.com](https://render.alipay.com) | 官网链接或资源引用 |
+| [Finance/AlipayPlus](Surge/Finance/AlipayPlus.list) | `connect.alipayplus.com`、`docs.alipayplus.com` | [www.alipayplus.com](https://www.alipayplus.com/) | 官网链接或资源引用 |
+| [中国银行 · BankOfChina](Surge/Finance/BankOfChina.list) | `csv2.bankofchina.com`、`pic.bankofchina.com`、`srh.bankofchina.com` | [www.bankofchina.com](https://www.bankofchina.com) | 官网链接或资源引用 |
+| [交通银行 · BankOfCommunications](Surge/Finance/BankOfCommunications.list) | `www.bankcomm.cn` | [www.bankcomm.com](https://www.bankcomm.com/BankCommSite/default.shtml) | 官网链接或资源引用 |
+| [中国建设银行 · CCB](Surge/Finance/CCB.list) | `image3.ccb.com`、`image4.ccb.com`、`jp.ccb.com` | [www.ccb.com](https://www.ccb.com/cn/home/indexv3.html) | 官网链接或资源引用 |
+| [中信银行 · CITIC](Surge/Finance/CITIC.list) | `open.citicbank.com` | [www.citicbank.com](https://www.citicbank.com/) | 官网链接或资源引用 |
+| [中国民生银行 · CMBC](Surge/Finance/CMBC.list) | `e.cmbc.com.cn`、`en.cmbc.com.cn`、`pay.cmbc.com.cn` | [www.cmbc.com.cn](https://www.cmbc.com.cn/) | 官网链接或资源引用 |
+| [招商银行 · ChinaMerchantsBank](Surge/Finance/ChinaMerchantsBank.list) | `images.cmbchina.com`、`map.cmbchina.com` | [www.cmbchina.com](https://www.cmbchina.com) | 官网链接或资源引用 |
+| [中国工商银行 · ICBC](Surge/Finance/ICBC.list) | `v.icbc.com.cn` | [www.icbc.com.cn](https://www.icbc.com.cn) | 官网链接或资源引用 |
+| [京东支付 · JDPay](Surge/Finance/JDPay.list) | `help.jdpay.com` | [www.jdpay.com](https://www.jdpay.com/) | 官网链接或资源引用 |
+| [中国邮政储蓄银行 · PSBC](Surge/Finance/PSBC.list) | `s.psbc.com` | [www.psbc.com](https://www.psbc.com/cn/) | 官网链接或资源引用 |
+| [Finance/Payoneer](Surge/Finance/Payoneer.list) | `pubs.payoneer.com` | [www.payoneer.com](https://www.payoneer.com) | 官网链接或资源引用 |
+| [浦发银行 · SPDB](Surge/Finance/SPDB.list) | `download.spdb.com.cn` | [www.spdb.com.cn](https://www.spdb.com.cn/) | 官网链接或资源引用 |
+| [Finance/Stripe](Surge/Finance/Stripe.list) | `support.stripe.com` | [docs.stripe.com](https://docs.stripe.com) | 官网链接或资源引用 |
+| [Finance/Stripe](Surge/Finance/Stripe.list) | `status.stripe.com` | [stripe.com](https://stripe.com) | 官网链接或资源引用 |
+| [中国银联 · UnionPay](Surge/Finance/UnionPay.list) | `open.unionpayintl.com` | [www.unionpayintl.com](https://www.unionpayintl.com) | 官网链接或资源引用 |
+| [Finance/Wise](Surge/Finance/Wise.list) | `docs.wise.com`、`status.wise.com` | [wise.com](https://wise.com) | 官网链接或资源引用 |
+
+### Food 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [Food/JustEat](Surge/Food/JustEat.list) | `business.just-eat.co.uk`、`couriers.just-eat.co.uk`、`giftcards.just-eat.co.uk` | [www.just-eat.co.uk](https://www.just-eat.co.uk/) | 官网链接或资源引用 |
+| [麦当劳中国 · McDonaldsChina](Surge/Food/McDonaldsChina.list) | `officiaweb-afd.mcdonalds.com.cn` | [www.mcdonalds.com.cn](https://www.mcdonalds.com.cn/) | 官网链接或资源引用 |
+| [星巴克 · Starbucks](Surge/Food/Starbucks.list) | `www.shop.starbucks.com` | [www.starbucks.com](https://www.starbucks.com/) | 官网链接或资源引用 |
+| [星巴克中国 · StarbucksChina](Surge/Food/StarbucksChina.list) | `bff.starbucks.com.cn` | [www.starbucks.com.cn](https://www.starbucks.com.cn/) | 官网链接或资源引用 |
+| [食べログ · Tabelog](Surge/Food/Tabelog.list) | `help.tabelog.com`、`magazine.tabelog.com` | [tabelog.com](https://tabelog.com/) | 官网链接或资源引用 |
+
+### Game 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [Game/Faceit](Surge/Game/Faceit.list) | `cms.faceit-cdn.net` | [www.faceit.com](https://www.faceit.com) | 官网链接或资源引用 |
+| [Game/FinalFantasyXIV](Surge/Game/FinalFantasyXIV.list) | `de.finalfantasyxiv.com`、`eu.finalfantasyxiv.com`、`fr.finalfantasyxiv.com`、`img.finalfantasyxiv.com`、`img2.finalfantasyxiv.com`、`jp.finalfantasyxiv.com`、`lds-img.finalfantasyxiv.com`、`starter-guide.finalfantasyxiv.com` | [na.finalfantasyxiv.com](https://na.finalfantasyxiv.com/lodestone/) | 官网链接或资源引用 |
+| [Game/FinalFantasyXIV](Surge/Game/FinalFantasyXIV.list) | `store.finalfantasyxiv.com` | [na.finalfantasyxiv.com](https://na.finalfantasyxiv.com/lodestone/) | 官网链接或资源引用 |
+| [Game/GeForceNow](Surge/Game/GeForceNow.list) | `pcs.geforcenow.com` | [play.geforcenow.com](https://play.geforcenow.com) | 官网链接或资源引用 |
+| [Game/GuildWars2](Surge/Game/GuildWars2.list) | `buy.guildwars2.com`、`help.guildwars2.com`、`leaderboards.guildwars2.com` | [www.guildwars2.com](https://www.guildwars2.com) | 官网链接或资源引用 |
+| [Game/HumbleBundle](Surge/Game/HumbleBundle.list) | `portal.humblebundle.com`、`support.humblebundle.com` | [www.humblebundle.com](https://www.humblebundle.com) | 官网链接或资源引用 |
+| [米哈游国服 · MiHoYo](Surge/Game/MiHoYo.list) | `fastcdn.mihoyo.com` | [sr.mihoyo.com](https://sr.mihoyo.com) | 官网链接或资源引用 |
+| [osu! · Osu](Surge/Game/Osu.list) | `assets.ppy.sh`、`m1.ppy.sh`、`m2.ppy.sh`、`osx.ppy.sh`、`status.ppy.sh` | [osu.ppy.sh](https://osu.ppy.sh/home/download) | 官网链接或资源引用 |
+| [Game/PUBG](Surge/Game/PUBG.list) | `documentation.pubg.com`、`playstationsupport.pubg.com`、`support.pubg.com`、`wstatic-prod.pubg.com`、`xboxsupport.pubg.com` | [www.pubg.com](https://www.pubg.com) | 官网链接或资源引用 |
+| [Game/SquareEnix](Surge/Game/SquareEnix.list) | `static.square-enix-games.com`、`widgets.square-enix-games.com` | [www.square-enix-games.com](https://www.square-enix-games.com) | 官网链接或资源引用 |
+| [蒸汽平台 · SteamChina](Surge/Game/SteamChina.list) | `help.steamchina.com` | [store.steamchina.com](https://store.steamchina.com/) | 官网链接或资源引用 |
+| [Game/TapTap](Surge/Game/TapTap.list) | `developer.taptap.io` | [www.taptap.io](https://www.taptap.io/) | 官网链接或资源引用 |
+
+### Google 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [Google/Accounts](Surge/Google/Accounts.list) | `myactivity.google.com` | [support.google.com](https://support.google.com/youtube/answer/2524549) | 官网链接或资源引用 |
+| [Google/Accounts](Surge/Google/Accounts.list) | `people.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+| [Google/Admin](Surge/Google/Admin.list) | `admin.googleapis.com`、`vault.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+| [安卓系统 · Android](Surge/Google/Android.list) | `developer.android.google.cn` | [developers.google.cn](https://developers.google.cn/identity/protocols/oauth2/web-server?hl=zh-cn) | 官网链接或资源引用 |
+| [安卓系统 · Android](Surge/Google/Android.list) | `android-safebrowsing.google.com`、`android.apis.google.com`、`android.com`、`android.googleapis.com`、`androidmanagement.googleapis.com`、`connectivitycheck.android.com`、`device-provisioning.googleapis.com`、`ota-cache1.googlezip.net` | [support.google.com](https://support.google.com/work/android/answer/10513641) | 官方网络清单或接口文档 |
+| [安卓系统 · Android](Surge/Google/Android.list) | `ota-cache3.googlezip.net`、`ota.googlezip.net` | [support.google.com](https://support.google.com/work/android/answer/10513641) | 官方网络清单或接口文档 |
+| [安卓系统 · Android](Surge/Google/Android.list) | `www.android.com` | [www.android.com](https://www.android.com/) | 官方站点 |
+| [安卓系统 · Android](Surge/Google/Android.list) | `developer.android.com`、`source.android.com` | [www.android.com](https://www.android.com/) | 官网链接或资源引用 |
+| [安卓系统 · Android](Surge/Google/Android.list) | `androiddeveloperidstatus.googleapis.com`、`androiddeviceprovisioning.googleapis.com`、`androidenterprise.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+| [Google/AppsScript](Surge/Google/AppsScript.list) | `script.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+| [谷歌浏览器 · Chrome](Surge/Google/Chrome.list) | `developer.chrome.google.cn` | [developers.google.cn](https://developers.google.cn/identity/protocols/oauth2/web-server?hl=zh-cn) | 官网链接或资源引用 |
+| [谷歌浏览器 · Chrome](Surge/Google/Chrome.list) | `chromereporting-pa.googleapis.com` | [support.google.com](https://support.google.com/chrome/a/answer/6350036?hl=en) | 官方网络清单或接口文档 |
+| [谷歌浏览器 · Chrome](Surge/Google/Chrome.list) | `chromewebstore.google.com` | [www.google.com](https://www.google.com/chrome/) | 官网链接或资源引用 |
+| [谷歌浏览器 · Chrome](Surge/Google/Chrome.list) | `chromemanagement.googleapis.com`、`chromepolicy.googleapis.com`、`chromeuxreport.googleapis.com`、`chromewebstore.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+| [Google/Cloud](Surge/Google/Cloud.list) | `bigquery.googleapis.com`、`bigqueryconnection.googleapis.com`、`bigquerydatapolicy.googleapis.com`、`bigquerydatatransfer.googleapis.com`、`bigqueryreservation.googleapis.com`、`cloudasset.googleapis.com`、`cloudbilling.googleapis.com`、`cloudbuild.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+| [Google/Cloud](Surge/Google/Cloud.list) | `clouddeploy.googleapis.com`、`cloudfunctions.googleapis.com`、`cloudidentity.googleapis.com`、`cloudkms.googleapis.com`、`cloudresourcemanager.googleapis.com`、`cloudscheduler.googleapis.com`、`cloudshell.googleapis.com`、`cloudsupport.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+| [Google/Cloud](Surge/Google/Cloud.list) | `cloudtasks.googleapis.com`、`compute.googleapis.com`、`dns.googleapis.com`、`language.googleapis.com`、`speech.googleapis.com`、`storage.googleapis.com`、`storagebatchoperations.googleapis.com`、`storagetransfer.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+| [Google/Cloud](Surge/Google/Cloud.list) | `vision.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+| [Google/CloudDocs](Surge/Google/CloudDocs.list) | `docs.cloud.google.cn` | [developers.google.cn](https://developers.google.cn/identity/protocols/oauth2/web-server?hl=zh-cn) | 官网链接或资源引用 |
+| [谷歌协作笔记本 · Colab](Surge/Google/Colab.list) | `colab.research.google.com` | [www.tensorflow.org](https://www.tensorflow.org/) | 官网链接或资源引用 |
+| [Google/Developers](Surge/Google/Developers.list) | `me.developers.google.com` | [cloud.google.com](https://cloud.google.com/) | 官网链接或资源引用 |
+| [Google/Developers](Surge/Google/Developers.list) | `code.google.com`、`console.developers.google.com` | [developers.google.com](https://developers.google.com/identity/openid-connect/openid-connect) | 官网链接或资源引用 |
+| [Google/Developers](Surge/Google/Developers.list) | `codelabs.developers.google.com` | [developers.google.com](https://developers.google.com/workspace/drive/api/reference/rest/v3) | 官网链接或资源引用 |
+| [Google/Developers](Surge/Google/Developers.list) | `issuetracker.google.com` | [developers.google.com](https://developers.google.com/youtube/iframe_api_reference) | 官网链接或资源引用 |
+| [Google/Docs](Surge/Google/Docs.list) | `forms.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+| [Google/Drive](Surge/Google/Drive.list) | `driveactivity.googleapis.com`、`drivelabels.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+| [Google/FCM](Surge/Google/FCM.list) | `fcmconnection.googleapis.com` | [knowledge.workspace.google.com](https://knowledge.workspace.google.com/admin/drive/drive-and-sites-firewall-and-proxy-settings?hl=en) | 官方网络清单或接口文档 |
+| [Google/FCM](Surge/Google/FCM.list) | `fcmdata.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+| [Google/Gmail](Surge/Google/Gmail.list) | `gmailpostmastertools.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+| [Google/Maps](Surge/Google/Maps.list) | `addressvalidation.googleapis.com`、`aerialview.googleapis.com`、`airquality.googleapis.com`、`areainsights.googleapis.com`、`cbks0.google.com`、`cbks0.googleapis.com`、`cbks1.google.com`、`cbks1.googleapis.com` | [developers.google.com](https://developers.google.com/maps/domains) | 官方网络清单或接口文档 |
+| [Google/Maps](Surge/Google/Maps.list) | `cbks2.google.com`、`cbks2.googleapis.com`、`cbks3.google.com`、`cbks3.googleapis.com`、`fleetengine.googleapis.com`、`geo0.ggpht.com`、`geo1.ggpht.com`、`geo2.ggpht.com` | [developers.google.com](https://developers.google.com/maps/domains) | 官方网络清单或接口文档 |
+| [Google/Maps](Surge/Google/Maps.list) | `geo3.ggpht.com`、`keyhole-pa.googleapis.com`、`khm.google.com`、`khm.googleapis.com`、`khm0.google.com`、`khm0.googleapis.com`、`khm1.google.com`、`khm1.googleapis.com` | [developers.google.com](https://developers.google.com/maps/domains) | 官方网络清单或接口文档 |
+| [Google/Maps](Surge/Google/Maps.list) | `khmdb0.google.com`、`khmdb0.googleapis.com`、`khmdb1.google.com`、`khmdb1.googleapis.com`、`khms0.google.com`、`khms0.googleapis.com`、`khms1.google.com`、`khms1.googleapis.com` | [developers.google.com](https://developers.google.com/maps/domains) | 官方网络清单或接口文档 |
+| [Google/Maps](Surge/Google/Maps.list) | `khms2.google.com`、`khms2.googleapis.com`、`khms3.google.com`、`khms3.googleapis.com`、`mapsmobilesdks-pa.googleapis.com`、`mapsplatformdatasets.googleapis.com`、`mapsresources-pa.googleapis.com`、`places.googleapis.com` | [developers.google.com](https://developers.google.com/maps/domains) | 官方网络清单或接口文档 |
+| [Google/Maps](Surge/Google/Maps.list) | `pollen.googleapis.com`、`roads.googleapis.com`、`routeoptimization.googleapis.com`、`routes.googleapis.com`、`solar.googleapis.com`、`streetviewpixels-pa.googleapis.com`、`tile.googleapis.com`、`weather.googleapis.com` | [developers.google.com](https://developers.google.com/maps/domains) | 官方网络清单或接口文档 |
+| [Google/Meet](Surge/Google/Meet.list) | `hangouts.googleapis.com` | [knowledge.workspace.google.com](https://knowledge.workspace.google.com/admin/meet/prepare-your-network-for-meet-meetings-and-live-streams?hl=en) | 官方网络清单或接口文档 |
+| [Google/Meet](Surge/Google/Meet.list) | `meet.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+| [谷歌云存储订阅 · One](Surge/Google/One.list) | `one.google.com` | [one.google.com](https://one.google.com/) | 官网链接或资源引用 |
+| [Google/Play](Surge/Google/Play.list) | `androidpublisher.googleapis.com`、`playcustomapp.googleapis.com`、`playdeveloperreporting.googleapis.com`、`playgrouping.googleapis.com`、`playintegrity.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+| [Google/Search](Surge/Google/Search.list) | `search.google.com`、`status.search.google.com` | [developers.google.com](https://developers.google.com/search/docs/appearance/translated-results) | 官网链接或资源引用 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.ae` | [www.google.ae](https://www.google.ae/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.at` | [www.google.at](https://www.google.at/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.be` | [www.google.be](https://www.google.be/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.ca` | [www.google.ca](https://www.google.ca/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.ch` | [www.google.ch](https://www.google.ch/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.co.id` | [www.google.co.id](https://www.google.co.id/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.co.il` | [www.google.co.il](https://www.google.co.il/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.co.in` | [www.google.co.in](https://www.google.co.in/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.co.kr` | [www.google.co.kr](https://www.google.co.kr/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.co.nz` | [www.google.co.nz](https://www.google.co.nz/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.co.th` | [www.google.co.th](https://www.google.co.th/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.co.ve` | [www.google.co.ve](https://www.google.co.ve/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.co.za` | [www.google.co.za](https://www.google.co.za/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.com.ar` | [www.google.com.ar](https://www.google.com.ar/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.com.au` | [www.google.com.au](https://www.google.com.au/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.com.br` | [www.google.com.br](https://www.google.com.br/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.com.co` | [www.google.com.co](https://www.google.com.co/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.com.eg` | [www.google.com.eg](https://www.google.com.eg/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.com.mx` | [www.google.com.mx](https://www.google.com.mx/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.com.my` | [www.google.com.my](https://www.google.com.my/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.com.ng` | [www.google.com.ng](https://www.google.com.ng/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.com.ph` | [www.google.com.ph](https://www.google.com.ph/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.com.pk` | [www.google.com.pk](https://www.google.com.pk/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.com.sa` | [www.google.com.sa](https://www.google.com.sa/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.com.sg` | [www.google.com.sg](https://www.google.com.sg/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.com.tr` | [www.google.com.tr](https://www.google.com.tr/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.com.tw` | [www.google.com.tw](https://www.google.com.tw/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.com.vn` | [www.google.com.vn](https://www.google.com.vn/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.cz` | [www.google.cz](https://www.google.cz/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.de` | [www.google.de](https://www.google.de/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.dk` | [www.google.dk](https://www.google.dk/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.es` | [www.google.es](https://www.google.es/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.fi` | [www.google.fi](https://www.google.fi/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.fr` | [www.google.fr](https://www.google.fr/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.gr` | [www.google.gr](https://www.google.gr/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.ie` | [www.google.ie](https://www.google.ie/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.it` | [www.google.it](https://www.google.it/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.nl` | [www.google.nl](https://www.google.nl/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.no` | [www.google.no](https://www.google.no/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.pl` | [www.google.pl](https://www.google.pl/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.pt` | [www.google.pt](https://www.google.pt/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.ro` | [www.google.ro](https://www.google.ro/) | 地区入口跳转到 Google 搜索 |
+| [Google/Search](Surge/Google/Search.list) | `www.google.se` | [www.google.se](https://www.google.se/) | 地区入口跳转到 Google 搜索 |
+| [谷歌共享服务 · SharedServices](Surge/Google/SharedServices.list) | `lh3.ggpht.com`、`lh3.googleusercontent.com`、`lh4.ggpht.com`、`lh4.googleusercontent.com`、`lh5.ggpht.com`、`lh5.googleusercontent.com`、`lh6.ggpht.com`、`lh6.googleusercontent.com` | [developers.google.com](https://developers.google.com/maps/domains) | 官方网络清单或接口文档 |
+| [谷歌共享服务 · SharedServices](Surge/Google/SharedServices.list) | `inputtools.google.com` | [knowledge.workspace.google.com](https://knowledge.workspace.google.com/admin/drive/drive-and-sites-firewall-and-proxy-settings?hl=en) | 官方网络清单或接口文档 |
+| [谷歌共享服务 · SharedServices](Surge/Google/SharedServices.list) | `www.gstatic.com` | [knowledge.workspace.google.com](https://knowledge.workspace.google.com/admin/meet/prepare-your-network-for-meet-meetings-and-live-streams?hl=en) | 官方网络清单或接口文档 |
+| [谷歌共享服务 · SharedServices](Surge/Google/SharedServices.list) | `clients2.googleusercontent.com`、`tools.google.com`、`update.googleapis.com` | [support.google.com](https://support.google.com/chrome/a/answer/6350036?hl=en) | 官方网络清单或接口文档 |
+| [谷歌共享服务 · SharedServices](Surge/Google/SharedServices.list) | `ajax.googleapis.com`、`apis.google.com`、`clients1.google.com`、`clients2.google.com`、`clients3.google.com`、`clients4.google.com`、`clients5.google.com`、`clients6.google.com` | [support.google.com](https://support.google.com/work/android/answer/10513641) | 官方网络清单或接口文档 |
+| [谷歌共享服务 · SharedServices](Surge/Google/SharedServices.list) | `connectivitycheck.gstatic.com`、`dl-ssl.google.com`、`dl.google.com`、`notifications.google.com`、`ogs.google.com`、`pki.google.com`、`safebrowsing.google.com` | [support.google.com](https://support.google.com/work/android/answer/10513641) | 官方网络清单或接口文档 |
+| [Google/Wallet](Surge/Google/Wallet.list) | `payments.google.com` | [support.google.com](https://support.google.com/work/android/answer/10513641) | 官方网络清单或接口文档 |
+| [Google/Wallet](Surge/Google/Wallet.list) | `walletobjects.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+| [谷歌办公套件 · Workspace](Surge/Google/Workspace.list) | `workspace.google.com` | [cloud.google.com](https://cloud.google.com/) | 官网链接或资源引用 |
+| [谷歌办公套件 · Workspace](Surge/Google/Workspace.list) | `groups.google.com` | [developers.google.com](https://developers.google.com/speed/public-dns/docs/doh) | 官网链接或资源引用 |
+| [谷歌办公套件 · Workspace](Surge/Google/Workspace.list) | `knowledge.workspace.google.com` | [developers.google.com](https://developers.google.com/workspace/drive/api/guides/limits) | 官网链接或资源引用 |
+| [谷歌办公套件 · Workspace](Surge/Google/Workspace.list) | `apps.google.com` | [knowledge.workspace.google.com](https://knowledge.workspace.google.com/admin/meet/prepare-your-network-for-meet-meetings-and-live-streams?hl=en) | 官方网络清单或接口文档 |
+| [谷歌办公套件 · Workspace](Surge/Google/Workspace.list) | `edu.google.com` | [www.google.com](https://www.google.com/chromebook/) | 官网链接或资源引用 |
+| [谷歌办公套件 · Workspace](Surge/Google/Workspace.list) | `classroom.googleapis.com`、`cloudsearch.googleapis.com`、`keep.googleapis.com`、`tasks.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+
+### Knowledge 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [Knowledge/Wikimedia](Surge/Knowledge/Wikimedia.list) | `wikimediafoundation.org`、`www.wikibooks.org`、`www.wikifunctions.org`、`www.wikiquote.org`、`www.wikiversity.org`、`www.wikivoyage.org`、`www.wiktionary.org` | [www.wikipedia.org](https://www.wikipedia.org) | 官网链接或资源引用 |
+
+### Logistics 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [中华邮政 · ChunghwaPost](Surge/Logistics/ChunghwaPost.list) | `member.post.gov.tw` | [www.post.gov.tw](https://www.post.gov.tw/) | 官网链接或资源引用 |
+| [Logistics/FedEx](Surge/Logistics/FedEx.list) | `developer.fedex.com`、`www.office.fedex.com` | [www.fedex.com](https://www.fedex.com/en-us/tracking.html) | 官网链接或资源引用 |
+| [日本邮便 · JapanPost](Surge/Logistics/JapanPost.list) | `map.japanpost.jp`、`www.int-mypage.post.japanpost.jp`、`www.japanpost.jp`、`www.life-support.post.japanpost.jp`、`www.shop.post.japanpost.jp` | [www.post.japanpost.jp](https://www.post.japanpost.jp/) | 官网链接或资源引用 |
+| [快递100 · Kuaidi100](Surge/Logistics/Kuaidi100.list) | `cdn.kuaidi100.com`、`wx.kuaidi100.com` | [www.kuaidi100.com](https://www.kuaidi100.com/) | 官网链接或资源引用 |
+| [皇家邮政 · RoyalMail](Surge/Logistics/RoyalMail.list) | `help.royalmail.com`、`shop.royalmail.com` | [www.royalmail.com](https://www.royalmail.com/) | 官网链接或资源引用 |
+| [佐川急便 · Sagawa](Surge/Logistics/Sagawa.list) | `www.e-service.sagawa-exp.co.jp`、`www2.sagawa-exp.co.jp` | [www.sagawa-exp.co.jp](https://www.sagawa-exp.co.jp/) | 官网链接或资源引用 |
+| [新加坡邮政 · SingPost](Surge/Logistics/SingPost.list) | `shop.singpost.com` | [www.singpost.com](https://www.singpost.com/) | 官网链接或资源引用 |
+| [Logistics/UPS](Surge/Logistics/UPS.list) | `developer.ups.com` | [developer.ups.com](https://developer.ups.com/api/reference?loc=en_US) | 官方开发或帮助站点 |
+| [美国邮政 · USPS](Surge/Logistics/USPS.list) | `gateway.usps.com`、`store.usps.com` | [www.usps.com](https://www.usps.com/) | 官网链接或资源引用 |
+| [雅玛多 · Yamato](Surge/Logistics/Yamato.list) | `business.kuronekoyamato.co.jp` | [www.kuronekoyamato.co.jp](https://www.kuronekoyamato.co.jp/) | 官网链接或资源引用 |
+| [韵达快递 · Yunda](Surge/Logistics/Yunda.list) | `open.yundaex.com`、`wcdn.yundaex.com` | [www.yundaex.com](https://www.yundaex.com/) | 官网链接或资源引用 |
+| [中通快递 · ZTO](Surge/Logistics/ZTO.list) | `en.zto.com` | [www.zto.com](https://www.zto.com/) | 官网链接或资源引用 |
+
+### Media 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [AcFun 弹幕视频网 · AcFun](Surge/Media/AcFun.list) | `ali-imgs.acfun.cn`、`ali-safety-video.acfun.cn`、`imgs.aixifan.com`、`member.acfun.cn`、`message.acfun.cn`、`tx-free-imgs.acfun.cn`、`tx-free-imgs2.acfun.cn`、`tx-safety-video.acfun.cn` | [www.acfun.cn](https://www.acfun.cn) | 官网链接或资源引用 |
+| [Media/BritBox](Surge/Media/BritBox.list) | `help.britbox.com`、`watch.britbox.com` | [www.britbox.com](https://www.britbox.com) | 官网链接或资源引用 |
+| [央视网 · CCTV](Surge/Media/CCTV.list) | `p1.img.cctvpic.com`、`p2.img.cctvpic.com`、`p3.img.cctvpic.com`、`p4.img.cctvpic.com`、`p5.img.cctvpic.com`、`search.cctv.com`、`www.cctv.com` | [tv.cctv.com](https://tv.cctv.com) | 官网链接或资源引用 |
+| [Media/Channel4](Surge/Media/Channel4.list) | `all4nav.channel4.com`、`fonts.channel4.com` | [www.channel4.com](https://www.channel4.com) | 官网链接或资源引用 |
+| [Media/Dailymotion](Surge/Media/Dailymotion.list) | `developer.dailymotion.com` | [www.dailymotion.com](https://www.dailymotion.com/) | 官网链接或资源引用 |
+| [Media/DiscoveryPlus](Surge/Media/DiscoveryPlus.list) | `auth.discoveryplus.com`、`help.discoveryplus.com`、`lightning.discoveryplus.com` | [www.discoveryplus.com](https://www.discoveryplus.com) | 官网链接或资源引用 |
+| [抖音 · Douyin](Surge/Media/Douyin.list) | `lf-fe-creator.douyinstatic.com` | [creator.douyin.com](https://creator.douyin.com/) | 官网链接或资源引用 |
+| [抖音 · Douyin](Surge/Media/Douyin.list) | `sf1-cdn-tos.douyinstatic.com` | [live.douyin.com](https://live.douyin.com/) | 官网链接或资源引用 |
+| [抖音 · Douyin](Surge/Media/Douyin.list) | `lf-developer-cdn.open-douyin.com`、`sf3-cdn-tos.douyinstatic.com` | [open.douyin.com](https://open.douyin.com/) | 官网链接或资源引用 |
+| [斗鱼直播 · Douyu](Surge/Media/Douyu.list) | `kefu.douyu.com`、`m.douyu.com` | [v.douyu.com](https://v.douyu.com/) | 官网链接或资源引用 |
+| [斗鱼直播 · Douyu](Surge/Media/Douyu.list) | `apic.douyucdn.cn`、`shark.douyucdn.cn`、`shark2.douyucdn.cn`、`sta-op.douyucdn.cn`、`yuba.douyu.com` | [www.douyu.com](https://www.douyu.com) | 官网链接或资源引用 |
+| [Media/ESPN](Surge/Media/ESPN.list) | `cdn.espn.com`、`dcf.espn.com`、`fan.api.espn.com` | [www.espn.com](https://www.espn.com/watch/) | 官网链接或资源引用 |
+| [Media/FOD](Surge/Media/FOD.list) | `i.fod.fujitv.co.jp` | [fod.fujitv.co.jp](https://fod.fujitv.co.jp) | 官网链接或资源引用 |
+| [Media/Fubo](Surge/Media/Fubo.list) | `assets-imgx.fubo.tv`、`imgs.fubo.tv`、`support.fubo.tv` | [www.fubo.tv](https://www.fubo.tv/) | 官网链接或资源引用 |
+| [Media/Hotstar](Surge/Media/Hotstar.list) | `help.hotstar.com`、`secure-media.hotstar.com` | [www.hotstar.com](https://www.hotstar.com) | 官网链接或资源引用 |
+| [Media/HuluJP](Surge/Media/HuluJP.list) | `help.hulu.jp` | [www.hulu.jp](https://www.hulu.jp) | 官网链接或资源引用 |
+| [Media/ITVX](Surge/Media/ITVX.list) | `app.10ft.itv.com`、`assets.fe.itv.com`、`ovp.itv.com` | [www.itv.com](https://www.itv.com) | 官网链接或资源引用 |
+| [Media/Jellyfin](Surge/Media/Jellyfin.list) | `status.jellyfin.org` | [jellyfin.org](https://jellyfin.org/downloads/) | 官网链接或资源引用 |
+| [Media/Kick](Surge/Media/Kick.list) | `assets.kick.com`、`dev.kick.com`、`files.kick.com`、`help.kick.com`、`shop.kick.com`、`static.kick.com`、`streamer.kick.com` | [kick.com](https://kick.com/) | 官网链接或资源引用 |
+| [Media/LineTV](Surge/Media/LineTV.list) | `help.linetv.tw`、`img.linetv.tw`、`static.linetv.tw` | [www.linetv.tw](https://www.linetv.tw) | 官网链接或资源引用 |
+| [Media/MyTVSuper](Surge/Media/MyTVSuper.list) | `assets.mytvsuper.com` | [www.mytvsuper.com](https://www.mytvsuper.com) | 官网链接或资源引用 |
+| [Media/ParamountPlus](Surge/Media/ParamountPlus.list) | `help.paramountplus.com` | [www.paramountplus.com](https://www.paramountplus.com) | 官网链接或资源引用 |
+| [Media/Peacock](Surge/Media/Peacock.list) | `rango.id.a.peacocktv.com`、`rango.id.f.peacocktv.com`、`rango.id.peacocktv.com`、`sas.a.peacocktv.com`、`sas.f.peacocktv.com`、`sas.peacocktv.com` | [www.peacocktv.com](https://www.peacocktv.com) | 官网链接或资源引用 |
+| [Media/Philo](Surge/Media/Philo.list) | `help.philo.com`、`kenny-s.cdn-cf.philo.com`、`prod-s.cdn-cf.philo.com`、`static-us-east-2-fastly-a.www.philo.com` | [www.philo.com](https://www.philo.com/) | 官网链接或资源引用 |
+| [Media/Pluto](Surge/Media/Pluto.list) | `support.pluto.tv` | [pluto.tv](https://pluto.tv) | 官网链接或资源引用 |
+| [腾讯视频 · TencentVideo](Surge/Media/TencentVideo.list) | `film.qq.com`、`puui.qpic.cn`、`tv.puui.qpic.cn`、`vfiles.gtimg.cn`、`vm.gtimg.cn`、`vmmp.qpic.cn` | [v.qq.com](https://v.qq.com/channel/movie) | 官网链接或资源引用 |
+| [Media/Tubi](Surge/Media/Tubi.list) | `canvas-bridge.tubitv.com`、`canvas-bridge02.tubitv.com`、`canvas.tubitv.com`、`mcdn.tubitv.com`、`md0.tubitv.com` | [tubitv.com](https://tubitv.com) | 官网链接或资源引用 |
+| [Media/UNext](Surge/Media/UNext.list) | `sidecar.unext.jp` | [video.unext.jp](https://video.unext.jp) | 官网链接或资源引用 |
+| [Media/Viki](Surge/Media/Viki.list) | `clsp.viki.com`、`support.viki.com` | [www.viki.com](https://www.viki.com) | 官网链接或资源引用 |
+| [Media/Wowow](Surge/Media/Wowow.list) | `my.wowow.co.jp`、`support.wowow.co.jp`、`wod.wowow.co.jp` | [www.wowow.co.jp](https://www.wowow.co.jp) | 官网链接或资源引用 |
+| [央视频 · Yangshipin](Surge/Media/Yangshipin.list) | `sapi.yangshipin.cn` | [www.yangshipin.cn](https://www.yangshipin.cn) | 官网链接或资源引用 |
+| [Media/YouTube](Surge/Media/YouTube.list) | `youtubeanalytics.googleapis.com`、`youtubereporting.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
+
+### Microsoft 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [Microsoft/Account](Surge/Microsoft/Account.list) | `signup.live.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | 官方网络清单或接口文档 |
+| [Microsoft/Account](Surge/Microsoft/Account.list) | `mysignins.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-authenticator-app) | 官网链接或资源引用 |
+| [Microsoft/Account](Surge/Microsoft/Account.list) | `entra.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-mfaserver-deploy) | 官网链接或资源引用 |
+| [Microsoft/Azure](Surge/Microsoft/Azure.list) | `adf.azure.com`、`api.azrbac.mspim.azure.com`、`appmanagement.activedirectory.microsoft.com`、`catalogapi.azure.com`、`cosmos.azure.com`、`dev.azure.com`、`elm.iga.azure.com`、`functions.azure.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/azure/azure-portal/azure-portal-safelist-urls) | 官方网络清单或接口文档 |
+| [Microsoft/Azure](Surge/Microsoft/Azure.list) | `main.prod.marketplacedataprovider.azure.com`、`shell.azure.com`、`ux.console.azure.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/azure/azure-portal/azure-portal-safelist-urls) | 官方网络清单或接口文档 |
+| [Microsoft/Azure](Surge/Microsoft/Azure.list) | `azuremarketplace.microsoft.com` | [www.microsoft.com](https://www.microsoft.com/) | 官网链接或资源引用 |
+| [Microsoft/Bing](Surge/Microsoft/Bing.list) | `tse1.mm.bing.net` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | 官方网络清单或接口文档 |
+| [Microsoft/Bing](Surge/Microsoft/Bing.list) | `business.bing.com`、`r.bing.com`、`th.bing.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 官方网络清单或接口文档 |
+| [Microsoft/Certificates](Surge/Microsoft/Certificates.list) | `mscrl.microsoft.com`、`oneocsp.microsoft.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | 官方网络清单或接口文档 |
+| [微软安全防护 · Defender](Surge/Microsoft/Defender.list) | `checkappexec.microsoft.com`、`data-edge.smartscreen.microsoft.com`、`definitionupdates.microsoft.com`、`nav-edge.smartscreen.microsoft.com`、`ping-edge.smartscreen.microsoft.com`、`wdcp.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 官方网络清单或接口文档 |
+| [Microsoft/Edge](Surge/Microsoft/Edge.list) | `config.edge.skype.com`、`edgepasskeysenclave.microsoft.com`、`edgeservices.bing.com`、`msedge.api.cdp.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-security-endpoints) | 官方网络清单或接口文档 |
+| [Microsoft/Learn](Surge/Microsoft/Learn.list) | `docs.microsoft.com`、`msdn.microsoft.com`、`technet.microsoft.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | 官方网络清单或接口文档 |
+| [微软资讯 · MSN](Surge/Microsoft/MSN.list) | `api.msn.com`、`assets.msn.com`、`ntp.msn.com`、`staticview.msn.com`、`windows.msn.com`、`www.msn.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 官方网络清单或接口文档 |
+| [Microsoft/Office](Surge/Microsoft/Office.list) | `o15.officeredir.microsoft.com`、`officepreviewredir.microsoft.com`、`officeredir.microsoft.com`、`r.office.microsoft.com`、`shellprod.msocdn.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | 官方网络清单或接口文档 |
+| [Microsoft/Office](Surge/Microsoft/Office.list) | `clients.config.office.net`、`substrate.office.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-security-endpoints) | 官方网络清单或接口文档 |
+| [Microsoft/Office](Surge/Microsoft/Office.list) | `blobs.officehome.msocdn.com`、`officehomeblobs.blob.core.windows.net` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 官方网络清单或接口文档 |
+| [Microsoft/OneDrive](Surge/Microsoft/OneDrive.list) | `storage.live.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | 官方网络清单或接口文档 |
+| [Microsoft/OneNote](Surge/Microsoft/OneNote.list) | `cdn.onenote.net` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | 官方网络清单或接口文档 |
+| [Microsoft/PowerPlatform](Surge/Microsoft/PowerPlatform.list) | `api.admin.powerplatform.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/power-platform/admin/online-requirements) | 官网链接或资源引用 |
+| [微软共享服务 · SharedServices](Surge/Microsoft/SharedServices.list) | `uhf.microsoft.com` | [account.microsoft.com](https://account.microsoft.com/) | 官网链接或资源引用 |
+| [微软共享服务 · SharedServices](Surge/Microsoft/SharedServices.list) | `download.visualstudio.microsoft.com` | [code.visualstudio.com](https://code.visualstudio.com/docs/setup/network) | 官方网络清单或接口文档 |
+| [微软共享服务 · SharedServices](Surge/Microsoft/SharedServices.list) | `ajax.aspnetcdn.com`、`aka.ms`、`apis.live.net`、`g.live.com`、`go.microsoft.com`、`www.microsoft.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | 官方网络清单或接口文档 |
+| [微软共享服务 · SharedServices](Surge/Microsoft/SharedServices.list) | `developer.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/gaming/gdk/docs/services/multiplayer/matchmaking/live-matchmaking-overview) | 官网链接或资源引用 |
+| [微软共享服务 · SharedServices](Surge/Microsoft/SharedServices.list) | `wcpstatic.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/deployment/update/windows-update-troubleshooting) | 官网链接或资源引用 |
+| [微软共享服务 · SharedServices](Surge/Microsoft/SharedServices.list) | `marketplace.microsoft.com` | [support.microsoft.com](https://support.microsoft.com/en-us/onedrive) | 官网链接或资源引用 |
+| [微软共享服务 · SharedServices](Surge/Microsoft/SharedServices.list) | `appsource.microsoft.com` | [www.microsoft.com](https://www.microsoft.com/) | 官网链接或资源引用 |
+| [微软共享服务 · SharedServices](Surge/Microsoft/SharedServices.list) | `cdn-dynmedia-1.microsoft.com` | [www.microsoft.com](https://www.microsoft.com/en-us/microsoft-365/) | 官网链接或资源引用 |
+| [微软应用商店 · Store](Surge/Microsoft/Store.list) | `displaycatalog.mp.microsoft.com`、`licensing.mp.microsoft.com`、`livetileedge.dsx.mp.microsoft.com`、`storecatalogrevocation.storequality.microsoft.com`、`storeedgefd.dsx.mp.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 官方网络清单或接口文档 |
+| [微软应用商店 · Store](Surge/Microsoft/Store.list) | `apps.microsoft.com` | [www.microsoft.com](https://www.microsoft.com/en-us/software-download/windows11) | 官网链接或资源引用 |
+| [Microsoft/Teams](Surge/Microsoft/Teams.list) | `statics.teams.cdn.live.net` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 官方网络清单或接口文档 |
+| [微软待办 · ToDo](Surge/Microsoft/ToDo.list) | `to-do.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 官方网络清单或接口文档 |
+| [微软集成开发环境 · VisualStudio](Surge/Microsoft/VisualStudio.list) | `visualstudio.microsoft.com` | [support.microsoft.com](https://support.microsoft.com/en-us/onedrive) | 官网链接或资源引用 |
+| [Windows 系统服务 · Windows](Surge/Microsoft/Windows.list) | `adl.windows.com`、`fs.microsoft.com`、`inference.location.live.net`、`ipv6.msftconnecttest.com`、`www.msftconnecttest.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 官方网络清单或接口文档 |
+
+### Music 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [Music/Audible](Surge/Music/Audible.list) | `help.audible.com` | [www.audible.com](https://www.audible.com) | 官网链接或资源引用 |
+| [Music/Audiomack](Surge/Music/Audiomack.list) | `api.audiomack.com`、`i.audiomack.com` | [audiomack.com](https://audiomack.com) | 官网链接或资源引用 |
+| [Music/Castbox](Surge/Music/Castbox.list) | `helpcenter.castbox.fm`、`s3.castbox.fm` | [castbox.fm](https://castbox.fm) | 官网链接或资源引用 |
+| [Music/Genie](Surge/Music/Genie.list) | `member.genie.co.kr`、`pay.genie.co.kr` | [www.genie.co.kr](https://www.genie.co.kr) | 官网链接或资源引用 |
+| [Music/IHeart](Surge/Music/IHeart.list) | `i.iheart.com` | [www.iheart.com](https://www.iheart.com) | 官网链接或资源引用 |
+| [Music/Kugou](Surge/Music/Kugou.list) | `download.kugou.com`、`m3ws.kugou.com` | [www.kugou.com](https://www.kugou.com) | 官网链接或资源引用 |
+| [Music/Melon](Surge/Music/Melon.list) | `info.melon.com`、`static.melon.co.kr`、`ticket.melon.com` | [www.melon.com](https://www.melon.com) | 官网链接或资源引用 |
+| [Music/Mixcloud](Surge/Music/Mixcloud.list) | `thumbnailer.mixcloud.com`、`waveform.mixcloud.com` | [www.mixcloud.com](https://www.mixcloud.com) | 官网链接或资源引用 |
+| [Music/Mixcloud](Surge/Music/Mixcloud.list) | `help.mixcloud.com` | [www.mixcloud.com](https://www.mixcloud.com/developers/) | 官网链接或资源引用 |
+| [Music/PocketCasts](Surge/Music/PocketCasts.list) | `support.pocketcasts.com` | [pocketcasts.com](https://pocketcasts.com) | 官网链接或资源引用 |
+| [Music/Qobuz](Surge/Music/Qobuz.list) | `help.qobuz.com` | [www.qobuz.com](https://www.qobuz.com) | 官网链接或资源引用 |
+| [Music/Ximalaya](Surge/Music/Ximalaya.list) | `fdfs.xmcdn.com`、`s1.xmcdn.com` | [www.ximalaya.com](https://www.ximalaya.com) | 官网链接或资源引用 |
+
+### Network 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [Network/AliDNS](Surge/Network/AliDNS.list) | `www.alidns.com` | [www.alidns.com](https://www.alidns.com/) | 官方站点 |
+| [Network/NIST](Surge/Network/NIST.list) | `time-b-g.nist.gov`、`time-b-wwv.nist.gov`、`time-c-b.nist.gov`、`time-c-g.nist.gov`、`time-c-wwv.nist.gov`、`time-d-b.nist.gov`、`time-d-g.nist.gov`、`time-d-wwv.nist.gov` | [tf.nist.gov](https://tf.nist.gov/tf-cgi/servers.cgi) | 官方授时节点 |
+| [Network/NIST](Surge/Network/NIST.list) | `time-e-b.nist.gov`、`time-e-g.nist.gov`、`time-e-wwv.nist.gov`、`time-f-g.nist.gov` | [tf.nist.gov](https://tf.nist.gov/tf-cgi/servers.cgi) | 官方授时节点 |
+| [Network/NTPPool](Surge/Network/NTPPool.list) | `0.ch.pool.ntp.org`、`ch.pool.ntp.org` | [www.ntppool.org](https://www.ntppool.org/en/use.html) | 官方网络清单或接口文档 |
+| [Network/Quad9](Surge/Network/Quad9.list) | `docs.quad9.net` | [docs.quad9.net](https://docs.quad9.net/services/) | 官方开发或帮助站点 |
+| [Network/Quad9](Surge/Network/Quad9.list) | `www.quad9.net` | [www.quad9.net](https://www.quad9.net/service/service-addresses-and-features/) | 官方开发或帮助站点 |
+
+### Productivity 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [百度网盘 · BaiduPan](Surge/Productivity/BaiduPan.list) | `c.pcs.baidu.com`、`pcs.baidu.com`、`pcsdata.baidu.com` | [yun.baidu.com](https://yun.baidu.com/union/) | 官网链接或资源引用 |
+| [Proton协作与存储 · Proton](Surge/Productivity/Proton.list) | `calendar.proton.me`、`drive.proton.me`、`meet.proton.me`、`pass.proton.me`、`status.proton.me`、`wallet.proton.me` | [proton.me](https://proton.me/support/what-is-difference-between-proton-domains) | 官网链接或资源引用 |
+
+### PublicService 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [中国气象局 · CMA](Surge/PublicService/CMA.list) | `weather.cma.cn` | [www.cma.gov.cn](https://www.cma.gov.cn/) | 官网链接或资源引用 |
+| [加拿大政府 · GovCA](Surge/PublicService/GovCA.list) | `open.canada.ca` | [www.canada.ca](https://www.canada.ca/en.html) | 官网链接或资源引用 |
+| [我的E政府 · GovTW](Surge/PublicService/GovTW.list) | `ws.www.gov.tw` | [www.gov.tw](https://www.gov.tw/) | 官网链接或资源引用 |
+| [香港天文台 · HKO](Surge/PublicService/HKO.list) | `maps.weather.gov.hk` | [www.hko.gov.hk](https://www.hko.gov.hk/en/index.html) | 官网链接或资源引用 |
+| [新加坡HealthHub · HealthHubSG](Surge/PublicService/HealthHubSG.list) | `cdn.healthhub.sg`、`ch-api.healthhub.sg`、`support.healthhub.sg` | [www.healthhub.sg](https://www.healthhub.sg/) | 官网链接或资源引用 |
+| [国家医疗保障局 · HealthcareCN](Surge/PublicService/HealthcareCN.list) | `cap.nhsa.gov.cn` | [www.nhsa.gov.cn](https://www.nhsa.gov.cn/) | 官网链接或资源引用 |
+| [国家移民管理局 · ImmigrationCN](Surge/PublicService/ImmigrationCN.list) | `en.nia.gov.cn` | [www.nia.gov.cn](https://www.nia.gov.cn/) | 官网链接或资源引用 |
+| [江苏政务服务 · JiangsuGov](Surge/PublicService/JiangsuGov.list) | `pintai3.jszwfw.gov.cn`、`ydzt.jszwfw.gov.cn` | [www.jszwfw.gov.cn](https://www.jszwfw.gov.cn/) | 官网链接或资源引用 |
+| [新加坡LifeSG · LifeSG](Surge/PublicService/LifeSG.list) | `assets.life.gov.sg` | [www.life.gov.sg](https://www.life.gov.sg/) | 官网链接或资源引用 |
+| [英国国家医疗服务 · NHS](Surge/PublicService/NHS.list) | `assets.nhs.uk` | [www.nhs.uk](https://www.nhs.uk/) | 官网链接或资源引用 |
+| [中央气象台 · NMC](Surge/PublicService/NMC.list) | `image.nmc.cn` | [www.nmc.cn](https://www.nmc.cn/) | 官网链接或资源引用 |
+| [上海一网通办 · ShanghaiGov](Surge/PublicService/ShanghaiGov.list) | `cdn.shanghai.gov.cn`、`mail.shanghai.gov.cn` | [www.shanghai.gov.cn](https://www.shanghai.gov.cn/) | 官网链接或资源引用 |
+| [新加坡 Singpass · Singpass](Surge/PublicService/Singpass.list) | `developer.singpass.gov.sg` | [www.singpass.gov.sg](https://www.singpass.gov.sg/) | 官网链接或资源引用 |
+| [国家社会保险公共服务平台 · SocialInsurance](Surge/PublicService/SocialInsurance.list) | `downloads.12333.gov.cn` | [www.12333.gov.cn](https://www.12333.gov.cn/) | 官网链接或资源引用 |
+| [中国天气网 · WeatherChina](Surge/PublicService/WeatherChina.list) | `e.weather.com.cn`、`pi.weather.com.cn` | [www.weather.com.cn](https://www.weather.com.cn/) | 官网链接或资源引用 |
+
+### Shopping 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [Shopping/Costco](Surge/Shopping/Costco.list) | `gdx-assets.costco.com`、`mobilecontent.costco.com` | [www.costco.com](https://www.costco.com) | 官网链接或资源引用 |
+| [当当网 · Dangdang](Surge/Shopping/Dangdang.list) | `static.dangdang.com` | [www.dangdang.com](https://www.dangdang.com) | 官网链接或资源引用 |
+| [Shopping/Etsy](Surge/Shopping/Etsy.list) | `help.etsy.com`、`i.etsystatic.com` | [www.etsy.com](https://www.etsy.com) | 官网链接或资源引用 |
+| [京东 · JD](Surge/Shopping/JD.list) | `home.jd.com`、`order.jd.com`、`vip.jd.com` | [app.jd.com](https://app.jd.com/) | 官网链接或资源引用 |
+| [京东 · JD](Surge/Shopping/JD.list) | `help.jd.com`、`helpcenter.jd.com` | [global.jd.com](https://global.jd.com/) | 官网链接或资源引用 |
+| [京东 · JD](Surge/Shopping/JD.list) | `mobile.jd.com`、`o.jd.com` | [list.jd.com](https://list.jd.com/list.html?cat=9987,653,655) | 官网链接或资源引用 |
+| [京东 · JD](Surge/Shopping/JD.list) | `jm-static.jd.com`、`storage.jd.com`、`unpkg.shop.jd.com` | [open.jd.com](https://open.jd.com/) | 官网链接或资源引用 |
+| [京东 · JD](Surge/Shopping/JD.list) | `reg.jd.com` | [passport.jd.com](https://passport.jd.com/new/login.aspx) | 官网链接或资源引用 |
+| [Shopping/Lazada](Surge/Shopping/Lazada.list) | `acs-m.lazada.co.th`、`cart.lazada.co.th`、`helpcenter.lazada.co.th`、`member.lazada.co.th`、`my.lazada.co.th` | [www.lazada.co.th](https://www.lazada.co.th) | 官网链接或资源引用 |
+| [Shopping/Lazada](Surge/Shopping/Lazada.list) | `acs-m.lazada.sg`、`cart.lazada.sg`、`helpcenter.lazada.sg`、`home.lazada.sg`、`member.lazada.sg`、`my.lazada.sg` | [www.lazada.sg](https://www.lazada.sg) | 官网链接或资源引用 |
+| [Shopping/Mercari](Surge/Shopping/Mercari.list) | `auth.mercari.com`、`help.jp.mercari.com`、`static.jp.mercari.com` | [jp.mercari.com](https://jp.mercari.com/) | 官网链接或资源引用 |
+| [Shopping/Mercari](Surge/Shopping/Mercari.list) | `status.mercari.com` | [www.mercari.com](https://www.mercari.com/) | 官网链接或资源引用 |
+| [拼多多 · Pinduoduo](Surge/Shopping/Pinduoduo.list) | `t13img.yangkeduo.com` | [mobile.yangkeduo.com](https://mobile.yangkeduo.com) | 官网链接或资源引用 |
+| [什么值得买 · SMZDM](Surge/Shopping/SMZDM.list) | `avatarimg.smzdm.com`、`m.smzdm.com`、`qnam.smzdm.com`、`res.smzdm.com`、`static.smzdm.com` | [www.smzdm.com](https://www.smzdm.com) | 官网链接或资源引用 |
+| [苏宁易购 · Suning](Surge/Shopping/Suning.list) | `pay.suning.com`、`search.suning.com`、`shop.suning.com`、`shopping.suning.com`、`talk8.suning.com`、`vip.suning.com` | [www.suning.com](https://www.suning.com) | 官网链接或资源引用 |
+| [天猫 · Tmall](Surge/Shopping/Tmall.list) | `pages.tmall.com` | [www.tmall.hk](https://www.tmall.hk) | 官网链接或资源引用 |
+| [唯品会 · Vipshop](Surge/Shopping/Vipshop.list) | `mlogin.vip.com` | [m.vip.com](https://m.vip.com) | 官网链接或资源引用 |
+| [唯品会 · Vipshop](Surge/Shopping/Vipshop.list) | `captcha.vip.com`、`common.vip.com` | [www.vip.com](https://www.vip.com) | 官网链接或资源引用 |
+| [Shopping/Walmart](Surge/Shopping/Walmart.list) | `business.walmart.com` | [www.walmart.com](https://www.walmart.com) | 官网链接或资源引用 |
+| [Shopping/eBay](Surge/Shopping/eBay.list) | `cart.ebay.co.uk`、`signin.ebay.co.uk`、`signup.ebay.co.uk` | [www.ebay.co.uk](https://www.ebay.co.uk) | 官网链接或资源引用 |
+| [Shopping/eBay](Surge/Shopping/eBay.list) | `signup.ebay.com` | [www.ebay.com](https://www.ebay.com) | 官网链接或资源引用 |
+
+### Social 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [Social/Element](Surge/Social/Element.list) | `customer.element.io`、`docs.element.io`、`packages.element.io`、`static.element.io`、`status.element.io` | [element.io](https://element.io/download) | 官网链接或资源引用 |
+| [Social/Kakao](Surge/Social/Kakao.list) | `developers.kakao.com` | [developers.kakao.com](https://developers.kakao.com/docs/latest/en/kakaologin/rest-api) | 官方开发或帮助站点 |
+| [Social/Matrix](Surge/Social/Matrix.list) | `spec.matrix.org`、`status.matrix.org` | [matrix.org](https://matrix.org/) | 官网链接或资源引用 |
+| [Social/Snapchat](Surge/Social/Snapchat.list) | `help.snapchat.com`、`link.snapchat.com` | [www.snapchat.com](https://www.snapchat.com/) | 官网链接或资源引用 |
+| [Social/Viber](Surge/Social/Viber.list) | `developers.viber.com` | [developers.viber.com](https://developers.viber.com/docs/api/rest-bot-api/) | 官方开发或帮助站点 |
+| [Social/Viber](Surge/Social/Viber.list) | `help.viber.com`、`support.viber.com`、`www.forbusiness.viber.com` | [www.viber.com](https://www.viber.com/en/download/) | 官网链接或资源引用 |
+| [Social/Webex](Surge/Social/Webex.list) | `help.webex.com` | [help.webex.com](https://help.webex.com/en-us/article/WBX000028782/Network-Requirements-for-Webex-Services) | 官方开发或帮助站点 |
+| [微博 · Weibo](Surge/Social/Weibo.list) | `js.t.sinajs.cn` | [open.weibo.com](https://open.weibo.com/wiki/API) | 官网链接或资源引用 |
+| [Social/Whereby](Surge/Social/Whereby.list) | `docs.whereby.com` | [whereby.com](https://whereby.com/) | 官网链接或资源引用 |
+
+### SpeedTest 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [SpeedTest/MLab](Surge/SpeedTest/MLab.list) | `www.measurementlab.net` | [speed.measurementlab.net](https://speed.measurementlab.net) | 官网链接或资源引用 |
+| [SpeedTest/Ookla](Surge/SpeedTest/Ookla.list) | `b.cdnst.net` | [www.speedtest.net](https://www.speedtest.net) | 官网链接或资源引用 |
+| [SpeedTest/SpeedtestCN](Surge/SpeedTest/SpeedtestCN.list) | `forge.speedtest.cn`、`tisu-api-v3.speedtest.cn`、`tisu-api.speedtest.cn` | [www.speedtest.cn](https://www.speedtest.cn) | 官网链接或资源引用 |
+
+### Transit 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [京港地铁 · BJMTR](Surge/Transit/BJMTR.list) | `cdnwww.mtr.bj.cn` | [www.mtr.bj.cn](https://www.mtr.bj.cn/) | 官网链接或资源引用 |
+| [一嗨租车 · EHi](Surge/Transit/EHi.list) | `en.1hai.cn`、`externalimage.1hai.cn` | [www.1hai.cn](https://www.1hai.cn/) | 官网链接或资源引用 |
+| [货拉拉 · Huolala](Surge/Transit/Huolala.list) | `open.huolala.cn` | [www.huolala.cn](https://www.huolala.cn/) | 官网链接或资源引用 |
+| [JR 东日本 · JREast](Surge/Transit/JREast.list) | `shopping.jreast.co.jp` | [www.jreast.co.jp](https://www.jreast.co.jp/) | 官网链接或资源引用 |
+| [JR 西日本 · JRWest](Surge/Transit/JRWest.list) | `app.tabi-wester.westjr.co.jp`、`srh.westjr.co.jp`、`www.train-guide.westjr.co.jp` | [www.westjr.co.jp](https://www.westjr.co.jp/) | 官网链接或资源引用 |
+| [纽约大都会运输署 · MTA](Surge/Transit/MTA.list) | `consist.mta.info` | [www.mta.info](https://www.mta.info/) | 官网链接或资源引用 |
+| [荷兰铁路 · NS](Surge/Transit/NS.list) | `ocp.ns.nl`、`static-ns-nl-data.fep-p.cla.ns.nl` | [www.ns.nl](https://www.ns.nl/) | 官网链接或资源引用 |
+| [英国国家铁路 · NationalRail](Surge/Transit/NationalRail.list) | `images.nationalrail.co.uk` | [www.nationalrail.co.uk](https://www.nationalrail.co.uk/) | 官网链接或资源引用 |
+| [奥地利联邦铁路 · OeBB](Surge/Transit/OeBB.list) | `image-service.web.oebb.at`、`shop.oebb.at` | [www.oebb.at](https://www.oebb.at/) | 官网链接或资源引用 |
+| [台湾高铁 · THSR](Surge/Transit/THSR.list) | `jp.thsrc.com.tw` | [www.thsrc.com.tw](https://www.thsrc.com.tw/) | 官网链接或资源引用 |
+| [伦敦交通局 · TfL](Surge/Transit/TfL.list) | `accounts.tfl.gov.uk`、`www.tfl.gov.uk` | [oyster.tfl.gov.uk](https://oyster.tfl.gov.uk/) | 官网链接或资源引用 |
+| [Transit/Zipcar](Surge/Transit/Zipcar.list) | `media2.zipcar.com` | [www.zipcar.com](https://www.zipcar.com/) | 官网链接或资源引用 |
+
+### Travel 服务核对
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [Travel/Agoda](Surge/Travel/Agoda.list) | `cdn6.agoda.net` | [www.agoda.com](https://www.agoda.com/) | 官网链接或资源引用 |
+| [Booking.com · Booking](Surge/Travel/Booking.list) | `business.booking.com` | [www.booking.com](https://www.booking.com/) | 官网链接或资源引用 |
+| [Travel/Hostelworld](Surge/Travel/Hostelworld.list) | `prod.static-assets.hostelworld.com`、`signup.hostelworld.com` | [www.hostelworld.com](https://www.hostelworld.com/) | 官网链接或资源引用 |
+| [Hotels.com · Hotels](Surge/Travel/Hotels.list) | `id.hotels.com`、`jp.hotels.com` | [www.hotels.com](https://www.hotels.com/) | 官网链接或资源引用 |
+| [马蜂窝 · Mafengwo](Surge/Travel/Mafengwo.list) | `passport.mafengwo.cn` | [m.mafengwo.cn](https://m.mafengwo.cn/) | 官网链接或资源引用 |
+| [去哪儿 · Qunar](Surge/Travel/Qunar.list) | `hotel.qunar.com`、`i.qunar.com`、`order.qunar.com`、`qimgs.qunarzz.com`、`s.qunarzz.com`、`user.qunar.com`、`zt.dujia.qunar.com` | [train.qunar.com](https://train.qunar.com/) | 官网链接或资源引用 |
+| [去哪儿 · Qunar](Surge/Travel/Qunar.list) | `q.qunarzz.com`、`qunarzz.com`、`simg4.qunarzz.com` | [www.qunar.com](https://www.qunar.com/) | 官网链接或资源引用 |
+| [同程旅行 · Tongcheng](Surge/Travel/Tongcheng.list) | `app.ly.com`、`member.ly.com` | [www.ly.com](https://www.ly.com/) | 官网链接或资源引用 |
+| [Trip.com · TripCom](Surge/Travel/TripCom.list) | `id.trip.com`、`jp.trip.com`、`my.trip.com` | [www.trip.com](https://www.trip.com/hotels/) | 官网链接或资源引用 |
+| [途家 · Tujia](Surge/Travel/Tujia.list) | `staticfile.tujia.com` | [www.tujia.com](https://www.tujia.com/) | 官网链接或资源引用 |

@@ -3,3 +3,8 @@ DOMAIN,update.code.visualstudio.com
 DOMAIN,vscode.dev
 DOMAIN-SUFFIX,vscode-cdn.net
 DOMAIN,www.vscode.dev
+DOMAIN,marketplace.visualstudio.com
+DOMAIN,vscode-sync-insiders.trafficmanager.net
+DOMAIN,vscode-sync.trafficmanager.net
+DOMAIN,vscode.download.prss.microsoft.com
+DOMAIN,vsmarketplacebadges.dev

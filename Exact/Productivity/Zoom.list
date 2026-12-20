@@ -1,7 +1,17 @@
 DOMAIN,app.zoom.us
+DOMAIN,assets.zoom.com
 DOMAIN,assets.zoom.us
+DOMAIN,developers.zoom.us
+DOMAIN,devsupport.zoom.us
+DOMAIN,file-paa.zoom.us
+DOMAIN,learning.zoom.us
 DOMAIN,marketplace.zoom.us
+DOMAIN,marketplacefront.zoom.us
+DOMAIN,media.zoom.com
 DOMAIN,st1.zoom.us
 DOMAIN,support.zoom.com
+DOMAIN,support.zoom.us
+DOMAIN,us01ccistatic.zoom.us
 DOMAIN,www.zoom.com
+DOMAIN,www.zoom.us
 DOMAIN,zoom.us

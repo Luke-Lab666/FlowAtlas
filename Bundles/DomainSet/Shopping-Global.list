@@ -1,6 +1,8 @@
 # FlowAtlas Bundle: Shopping-Global (DOMAIN-SET)
-# Rules: 56 (DOMAIN: 56)
+# Rules: 80 (DOMAIN: 80)
 # Sources: 12 files
+acs-m.lazada.co.th
+acs-m.lazada.sg
 aliexpress.com
 amazon.ca
 amazon.co.jp
@@ -13,23 +15,45 @@ amazon.fr
 amazon.in
 amazon.it
 amazon.sg
+auth.mercari.com
 bestbuy.com
+business.walmart.com
+cart.ebay.co.uk
 cart.ebay.com
+cart.lazada.co.th
+cart.lazada.sg
 costco.com
 ebay.co.uk
 ebay.com
 etsy.com
+gdx-assets.costco.com
+help.etsy.com
+help.jp.mercari.com
+helpcenter.lazada.co.th
+helpcenter.lazada.sg
+home.lazada.sg
 i.ebayimg.com
+i.etsystatic.com
 img0.etsystatic.com
 img1.etsystatic.com
 jp.mercari.com
 lazada.co.th
 lazada.sg
 m.media-amazon.com
+member.lazada.co.th
+member.lazada.sg
 mercari.com
+mobilecontent.costco.com
+my.lazada.co.th
+my.lazada.sg
 rakuten.co.jp
 shein.com
+signin.ebay.co.uk
 signin.ebay.com
+signup.ebay.co.uk
+signup.ebay.com
+static.jp.mercari.com
+status.mercari.com
 temu.com
 us.shein.com
 walmart.com

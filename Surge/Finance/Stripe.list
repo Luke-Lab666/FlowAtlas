@@ -11,3 +11,5 @@ DOMAIN,invoice.stripe.com
 DOMAIN,hooks.stripe.com
 DOMAIN,files.stripe.com
 DOMAIN,www.stripe.com
+DOMAIN,status.stripe.com
+DOMAIN,support.stripe.com

@@ -22,3 +22,4 @@ DOMAIN,media.githubusercontent.com
 DOMAIN,desktop.githubusercontent.com
 DOMAIN-SUFFIX,githubstatus.com
 DOMAIN-SUFFIX,github.blog
+DOMAIN,github-cloud.s3.amazonaws.com

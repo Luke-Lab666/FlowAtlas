@@ -26,3 +26,6 @@ DOMAIN,clientconfig.microsoftonline-p.net
 DOMAIN,companymanager.microsoftonline.com
 DOMAIN,nexus.microsoftonline-p.com
 DOMAIN,enterpriseregistration.windows.net
+DOMAIN,entra.microsoft.com
+DOMAIN,mysignins.microsoft.com
+DOMAIN,signup.live.com

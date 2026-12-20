@@ -1,5 +1,6 @@
 DOMAIN,cache-video.iq.com
 DOMAIN,intl-api.iq.com
+DOMAIN,intl-help.iq.com
 DOMAIN,iq.com
 DOMAIN,iqiyi.com
 DOMAIN,mesh.if.iqiyi.com
@@ -7,7 +8,15 @@ DOMAIN,pcw-api.iq.com
 DOMAIN,pic0.iqiyipic.com
 DOMAIN,pic1.iqiyipic.com
 DOMAIN,pic2.iqiyipic.com
+DOMAIN,pic3.iqiyipic.com
+DOMAIN,pic6.iqiyipic.com
+DOMAIN,security.iq.com
+DOMAIN,security.iqiyi.com
 DOMAIN,static.iqiyi.com
+DOMAIN,stc.iqiyipic.com
+DOMAIN,u5.iqiyipic.com
+DOMAIN,u6.iqiyipic.com
 DOMAIN,www.iq.com
 DOMAIN,www.iqiyi.com
+DOMAIN,www.iqiyipic.com
 DOMAIN,www.qiyi.com

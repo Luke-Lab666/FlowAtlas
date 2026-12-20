@@ -1,3 +1,5 @@
 DOMAIN,accounts.google.com
 DOMAIN,oauth2.googleapis.com
 DOMAIN,myaccount.google.com
+DOMAIN,myactivity.google.com
+DOMAIN,people.googleapis.com

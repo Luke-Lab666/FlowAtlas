@@ -1,4 +1,9 @@
+DOMAIN,ai-backend-service.docker.com
 DOMAIN,api.docker.com
+DOMAIN,api.dso.docker.com
+DOMAIN,api.offload.docker.com
+DOMAIN,api.sandboxes-cloud.docker.com
+DOMAIN,app.docker.com
 DOMAIN,auth.docker.com
 DOMAIN,auth.docker.io
 DOMAIN,desktop.docker.com
@@ -8,5 +13,7 @@ DOMAIN,docker.com
 DOMAIN,docs.docker.com
 DOMAIN,hub.docker.com
 DOMAIN,login.docker.com
+DOMAIN,production.cloudfront.docker.com
 DOMAIN,registry-1.docker.io
+DOMAIN,registry.scout.docker.com
 DOMAIN,www.docker.com

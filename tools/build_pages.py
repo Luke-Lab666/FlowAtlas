@@ -55,6 +55,7 @@ SPECIFIC_GROUPS = {
     "ai": "AI 细分",
     "music": "音乐与音频细分",
     "life": "生活服务细分",
+    "cloud": "云服务细分",
     "apple": "Apple 细分",
     "google": "Google 细分",
     "microsoft": "Microsoft 细分",

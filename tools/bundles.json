@@ -50,7 +50,7 @@
     "name": "Google",
     "group": "ecosystem",
     "title": "Google 核心服务",
-    "description": "合并搜索、账号、Drive、Gmail、Meet、FCM、Play、云平台及 Firebase 等（不含 YouTube 与 AI）",
+    "description": "合并搜索、账号、地图、Android、Chrome、Workspace、Play、云平台、Firebase 与共享服务等，不含 YouTube 与独立 AI 规则",
     "includes": [
       "Surge/Google/*",
       "Surge/Cloud/Firebase.list",
@@ -61,7 +61,7 @@
     "name": "Microsoft",
     "group": "ecosystem",
     "title": "Microsoft 全服务",
-    "description": "合并 Microsoft 365、OneDrive、Outlook、Teams、Azure、Edge、Windows 更新与 VS Code",
+    "description": "合并 Microsoft 365、OneDrive、Outlook、Teams、Azure、Edge、应用商店、Defender、Windows 更新与 VS Code",
     "includes": [
       "Surge/Microsoft/*",
       "Surge/Developer/VSCode.list",
@@ -317,7 +317,7 @@
     "name": "Developer",
     "group": "policy",
     "title": "海外开发与包仓库",
-    "description": "GitHub、GitLab、Docker、NPM、PyPI、Crates、Homebrew、JetBrains、Stack Overflow 等（不含 Gitee）",
+    "description": "GitHub、GitLab、Docker、Kubernetes、Python、Node.js、Linux、PyTorch、软件包仓库与开发工具等，不含 Gitee",
     "includes": [
       "Surge/Developer/*"
     ],
@@ -562,7 +562,7 @@
     "name": "Productivity-Global",
     "group": "policy",
     "title": "海外效率与协作",
-    "description": "Notion、Figma、Slack、Zoom、Dropbox、Canva、Proton Mail、Lark、1Password、Bitwarden、Linear、Obsidian 与 Atlassian",
+    "description": "Notion、Figma、Slack、Zoom、Dropbox、Canva、Proton Mail、Proton Drive、Lark、1Password、Bitwarden、Linear、Obsidian 与 Atlassian",
     "includes": [
       "Surge/Productivity/*"
     ],

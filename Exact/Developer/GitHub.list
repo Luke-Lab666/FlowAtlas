@@ -1,15 +1,18 @@
 DOMAIN,api.github.com
+DOMAIN,api.mcp.github.com
 DOMAIN,avatars.githubusercontent.com
 DOMAIN,broker.actions.githubusercontent.com
 DOMAIN,camo.githubusercontent.com
 DOMAIN,cli.github.com
 DOMAIN,codeload.github.com
 DOMAIN,containers.pkg.github.com
+DOMAIN,copilot-reports.github.com
 DOMAIN,desktop.githubusercontent.com
 DOMAIN,docker.pkg.github.com
 DOMAIN,docs.github.com
 DOMAIN,ghcr.io
 DOMAIN,github-cloud.githubusercontent.com
+DOMAIN,github-cloud.s3.amazonaws.com
 DOMAIN,github-registry-files.githubusercontent.com
 DOMAIN,github-releases.githubusercontent.com
 DOMAIN,github.blog
@@ -18,6 +21,7 @@ DOMAIN,github.dev
 DOMAIN,github.githubassets.com
 DOMAIN,githubstatus.com
 DOMAIN,launch.actions.githubusercontent.com
+DOMAIN,lfs.github.com
 DOMAIN,maven.pkg.github.com
 DOMAIN,mavenregistryv2prod.blob.core.windows.net
 DOMAIN,media.githubusercontent.com
@@ -84,5 +88,7 @@ DOMAIN,setup-tools.actions.githubusercontent.com
 DOMAIN,support.github.com
 DOMAIN,tokenghub.actions.githubusercontent.com
 DOMAIN,tuf-repo.github.com
+DOMAIN,uploads.github.com
 DOMAIN,user-images.githubusercontent.com
 DOMAIN,vstoken.actions.githubusercontent.com
+DOMAIN,www.githubstatus.com

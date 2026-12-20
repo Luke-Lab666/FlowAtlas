@@ -4,6 +4,7 @@ DOMAIN,i.ytimg.com
 DOMAIN,m.youtube.com
 DOMAIN,music.youtube.com
 DOMAIN,redirector.googlevideo.com
+DOMAIN,s.ytimg.com
 DOMAIN,studio.youtube.com
 DOMAIN,tv.youtube.com
 DOMAIN,www.youtube-nocookie.com
@@ -11,6 +12,8 @@ DOMAIN,www.youtube.com
 DOMAIN,youtu.be
 DOMAIN,youtube.com
 DOMAIN,youtube.googleapis.com
+DOMAIN,youtubeanalytics.googleapis.com
 DOMAIN,youtubei.googleapis.com
+DOMAIN,youtubereporting.googleapis.com
 DOMAIN,yt3.ggpht.com
 DOMAIN,yt3.googleusercontent.com

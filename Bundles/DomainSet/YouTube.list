@@ -1,10 +1,12 @@
 # FlowAtlas Bundle: YouTube (DOMAIN-SET)
-# Rules: 11 (DOMAIN: 6, DOMAIN-SUFFIX: 5)
+# Rules: 13 (DOMAIN: 8, DOMAIN-SUFFIX: 5)
 # Sources: 2 files
 www.youtubekids.com
 youtube.googleapis.com
+youtubeanalytics.googleapis.com
 youtubei.googleapis.com
 youtubekids.com
+youtubereporting.googleapis.com
 yt3.ggpht.com
 yt3.googleusercontent.com
 .googlevideo.com

@@ -1,6 +1,7 @@
 DOMAIN,api.telegram.org
 DOMAIN,cdn1.cdn-telegram.org
 DOMAIN,comments.app
+DOMAIN,core.telegram.org
 DOMAIN,desktop.telegram.org
 DOMAIN,fragment.com
 DOMAIN,instantview.telegram.org
@@ -13,6 +14,7 @@ DOMAIN,telegram.me
 DOMAIN,telegram.org
 DOMAIN,telesco.pe
 DOMAIN,tg.dev
+DOMAIN,translations.telegram.org
 DOMAIN,tx.me
 DOMAIN,updates.tdesktop.com
 DOMAIN,web.telegram.org

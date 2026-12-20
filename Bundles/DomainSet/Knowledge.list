@@ -1,6 +1,13 @@
 # FlowAtlas Bundle: Knowledge (DOMAIN-SET)
-# Rules: 11 (DOMAIN-SUFFIX: 11)
+# Rules: 18 (DOMAIN: 7, DOMAIN-SUFFIX: 11)
 # Sources: 8 files
+wikimediafoundation.org
+www.wikibooks.org
+www.wikifunctions.org
+www.wikiquote.org
+www.wikiversity.org
+www.wikivoyage.org
+www.wiktionary.org
 .archive.org
 .arxiv.org
 .coursera.org

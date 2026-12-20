@@ -1,6 +1,12 @@
 DOMAIN,atlassian.com
 DOMAIN,atlassian.net
+DOMAIN,confluence.atlassian.com
+DOMAIN,dac-static.atlassian.com
+DOMAIN,developer.atlassian.com
 DOMAIN,id.atlassian.com
+DOMAIN,status.developer.atlassian.com
+DOMAIN,support.atlassian.com
 DOMAIN,trello.com
+DOMAIN,wac-cdn.atlassian.com
 DOMAIN,www.atlassian.com
 DOMAIN,www.trello.com

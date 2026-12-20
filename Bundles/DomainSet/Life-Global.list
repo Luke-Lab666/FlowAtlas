@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Life-Global (DOMAIN-SET)
-# Rules: 415 (DOMAIN: 415)
+# Rules: 477 (DOMAIN: 477)
 # Sources: 135 files
 111.nhs.uk
 17track.net
@@ -7,6 +7,7 @@ a0.muscache.com
 account.booking.com
 accounts.bahn.de
 accounts.emirates.com
+accounts.tfl.gov.uk
 agoda.com
 airasia.com
 airbnb.com
@@ -30,12 +31,15 @@ api.www.gov.tw
 apigw.my.gov.au
 app.gov.mo
 app.singpass.gov.sg
+app.tabi-wester.westjr.co.jp
 appvics.dsat.gov.mo
 assets.cathaypacific.com
 assets.grab.com
 assets.grubhub.com
 assets.homepage.bolt.eu
 assets.hyatt.com
+assets.life.gov.sg
+assets.nhs.uk
 assets.ryanair.com
 assets.singaporeair.com
 assets.ups.com
@@ -59,6 +63,10 @@ booking.jal.co.jp
 bookingportal.china-airlines.com
 britishairways.com
 bus.travel.rakuten.co.jp
+business.booking.com
+business.delta.com
+business.just-eat.co.uk
+business.kuronekoyamato.co.jp
 cache.marriott.com
 canada.ca
 canadapost-postescanada.ca
@@ -68,19 +76,28 @@ cdn-site.gojek.com
 cdn.aa.com
 cdn.doordash.com
 cdn.flyscoot.com
+cdn.healthhub.sg
 cdn.kkday.com
 cdn.klook.com
 cdn.lyft.com
+cdn6.agoda.net
+ch-api.healthhub.sg
 citymapper.com
 cloudassets.starbucks.com
 cms.hilton.com
 cmypage.kuronekoyamato.co.jp
 concportal.simplygo.com.sg
+consist.mta.info
+content.delta.com
+couriers.just-eat.co.uk
 data.etabus.gov.hk
 data.gov.mo
 data.weather.gov.hk
 delay.trafficinfo.westjr.co.jp
 deliveroo.co.uk
+developer.fedex.com
+developer.singpass.gov.sg
+developer.ups.com
 dhl.com
 digitalapi.auspost.com.au
 dominos.com
@@ -118,6 +135,8 @@ foodpanda.hk
 foodpanda.my
 foodpanda.sg
 forecast.weather.gov
+gateway.usps.com
+giftcards.just-eat.co.uk
 go.goinc.jp
 gojek.com
 gov.mo
@@ -131,6 +150,8 @@ healthhub.sg
 help.doordash.com
 help.grab.com
 help.lyft.com
+help.royalmail.com
+help.tabelog.com
 help.uber.com
 hertz.com
 hilton.com
@@ -138,16 +159,21 @@ hk.sf-express.com
 hk.trip.com
 homes-and-villas.marriott.com
 hostelworld.com
+hotels.airnewzealand.com
 hotels.com
 htm.sf-express.com
 hyatt.com
 iamsmart.gov.hk
 id.bahn.de
+id.hotels.com
+id.trip.com
 identity.doordash.com
 identity.easyjet.com
+image-service.web.oebb.at
 image.kkday.com
 images.avis.com
 images.flightradar24.com
+images.nationalrail.co.uk
 images.zipair.net
 img.cnt.traveloka.com
 img.sixt.com
@@ -158,6 +184,9 @@ irs.thsrc.com.tw
 italotreno.com
 jal.co.jp
 journey.smrt.com.sg
+jp.hotels.com
+jp.thsrc.com.tw
+jp.trip.com
 jpservices.nationalrail.co.uk
 jr-central.co.jp
 just-eat.co.uk
@@ -179,11 +208,16 @@ m.17track.net
 m.kkday.com
 m.metro.taipei
 m.uber.com
+magazine.tabelog.com
 manage.flypeach.com
+map.japanpost.jp
+maps.weather.gov.hk
 maratp.ratp.fr
 marriott.com
 mcdonalds.com
 media-cdn.grubhub.com
+media2.zipcar.com
+member.post.gov.tw
 members.china-airlines.com
 merchants.ubereats.com
 mobile.southwest.com
@@ -193,6 +227,7 @@ mtr.com.hk
 my.agoda.com
 my.flightradar24.com
 my.gov.au
+my.trip.com
 my.zipcar.com
 myaccount.flypeach.com
 mydhl.express.dhl
@@ -201,7 +236,9 @@ nationalrail.co.uk
 new.mta.info
 nhs.uk
 ns.nl
+ocp.ns.nl
 oebb.at
+open.canada.ca
 opendata.cwa.gov.tw
 opentable.ca
 opentable.co.uk
@@ -216,6 +253,7 @@ portal.singpass.gov.sg
 postcalc.usps.com
 postserv.post.gov.tw
 prd-west.webapi.enterprise.com
+prod.static-assets.hostelworld.com
 railway.jr-central.co.jp
 ratp.fr
 reg.usps.com
@@ -233,8 +271,15 @@ search.travel.rakuten.co.jp
 search.usa.gov
 secure.booking.com
 send.royalmail.com
+shop.delta.com
+shop.flypeach.com
+shop.oebb.at
 shop.oebbtickets.at
+shop.royalmail.com
+shop.singpost.com
+shopping.jreast.co.jp
 signin.delta.com
+signup.hostelworld.com
 simplygo.com.sg
 singaporeair.com
 singpass.gov.sg
@@ -244,15 +289,20 @@ skyscanner.com
 skyscanner.net
 smart-ex.jp
 smrt.com.sg
+sp5971.jal.co.jp
+srh.westjr.co.jp
 ssl.tokyometro.jp
 sso-osu.canadapost-postescanada.ca
 starbucks.com
+static-ns-nl-data.fep-p.cla.ns.nl
 static.17track.net
 static.airasia.com
 stationpicker.nationalrail.co.uk
+store.usps.com
 subway.com
 support.airasia.com
 support.go.goinc.jp
+support.healthhub.sg
 support.thetrainline.com
 support.zipcar.com
 t.17track.net
@@ -282,6 +332,7 @@ venta.renfe.com
 web.metro.taipei
 webapis.ups.com
 world.hyatt.com
+ws.www.gov.tw
 www.17track.net
 www.aa.com
 www.agoda.com
@@ -312,6 +363,7 @@ www.dominos.com
 www.doordash.com
 www.dpd.com
 www.dsat.gov.mo
+www.e-service.sagawa-exp.co.jp
 www.easyjet.com
 www.eki-net.com
 www.emirates.com
@@ -347,8 +399,10 @@ www.hostelworld.com
 www.hotels.com
 www.hyatt.com
 www.iamsmart.gov.hk
+www.int-mypage.post.japanpost.jp
 www.italotreno.com
 www.jal.co.jp
+www.japanpost.jp
 www.japanrailpass-reservation.net
 www.jma.go.jp
 www.jreast.co.jp
@@ -359,6 +413,7 @@ www.kmb.hk
 www.kuronekoyamato.co.jp
 www.lalamove.com
 www.laposte.fr
+www.life-support.post.japanpost.jp
 www.life.gov.sg
 www.lufthansa.com
 www.lyft.com
@@ -373,6 +428,7 @@ www.nhs.uk
 www.nhsapp.service.nhs.uk
 www.ns.nl
 www.oebb.at
+www.office.fedex.com
 www.opentable.ca
 www.opentable.co.uk
 www.opentable.com
@@ -385,6 +441,8 @@ www.royalmail.com
 www.ryanair.com
 www.sagawa-exp.co.jp
 www.sf-international.com
+www.shop.post.japanpost.jp
+www.shop.starbucks.com
 www.simplygo.com.sg
 www.singaporeair.com
 www.singpass.gov.sg
@@ -396,10 +454,12 @@ www.smrt.com.sg
 www.southwest.com
 www.starbucks.com
 www.subway.com
+www.tfl.gov.uk
 www.thetrainline.com
 www.thsrc.com.tw
 www.timhortons.com
 www.tokyometro.jp
+www.train-guide.westjr.co.jp
 www.traveloka.com
 www.trip.com
 www.turkishairlines.com
@@ -413,6 +473,8 @@ www.weather.gov.sg
 www.westjr.co.jp
 www.zipair.net
 www.zipcar.com
+www121.jal.co.jp
+www2.sagawa-exp.co.jp
 yoyaku.tabelog.com
 zh.hotels.com
 zipcar.com

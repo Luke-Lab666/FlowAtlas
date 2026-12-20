@@ -1,5 +1,10 @@
 DOMAIN,code.visualstudio.com
 DOMAIN,main.vscode-cdn.net
+DOMAIN,marketplace.visualstudio.com
 DOMAIN,update.code.visualstudio.com
+DOMAIN,vscode-sync-insiders.trafficmanager.net
+DOMAIN,vscode-sync.trafficmanager.net
 DOMAIN,vscode.dev
+DOMAIN,vscode.download.prss.microsoft.com
+DOMAIN,vsmarketplacebadges.dev
 DOMAIN,www.vscode.dev

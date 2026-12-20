@@ -5,3 +5,5 @@ DOMAIN,chat.z.ai
 DOMAIN,docs.z.ai
 DOMAIN,api.z.ai
 DOMAIN,www.chatglm.cn
+DOMAIN,cdn.bigmodel.cn
+DOMAIN,static.bigmodel.cn

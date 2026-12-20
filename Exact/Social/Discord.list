@@ -9,4 +9,7 @@ DOMAIN,images-ext-2.discordapp.net
 DOMAIN,latency.discord.media
 DOMAIN,media.discordapp.net
 DOMAIN,remote-auth-gateway.discord.gg
+DOMAIN,status.discord.com
+DOMAIN,support-apps.discord.com
+DOMAIN,support-dev.discord.com
 DOMAIN,support.discord.com

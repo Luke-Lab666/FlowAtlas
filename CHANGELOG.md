@@ -2,6 +2,9 @@
 
 ## 未发布（main）
 
+- [全库覆盖复查](docs/audits/AUDIT-14.md) 涉及 23 个分类，扩充 333 份原服务并新增 43 份服务。主库新增 1,229 条，精确版新增 1,768 个主机，细分版新增 320 条。详见[逐服务对照表](docs/audits/AUDIT-14-services.csv)。
+- 补充 Android 更新、Google 地图、Edge 浏览器和扩展下载、iCloud 专用代理、AI 接口与资源、开发工具下载、国内账号和订单入口。新增 [AWS 与阿里云细分](SPECIFIC.md#cloud)，增加针对共享平台租户边界及跨视图归属的[回归测试](tools/test_service_coverage.py)。
+
 - **新增 AI 与高频服务（34 份）**：
   - AI 与翻译：新增 [Google Antigravity](Surge/AI/Antigravity.list)（11 条官方网络清单专属主机，同步并入 `Gemini` / `AI-Global`）、[Meta Muse](Surge/AI/Muse.list)、[Meta AI](Surge/AI/MetaAI.list)、[DeepL](Surge/AI/DeepL.list)、[Bolt.new](Surge/AI/Bolt.list)、[Replit](Surge/AI/Replit.list)、[Zed](Surge/AI/Zed.list)、[Trae 国际版](Surge/AI/Trae.list)、[Cline](Surge/AI/Cline.list)、[Augment Code](Surge/AI/Augment.list)、[Devin](Surge/AI/Devin.list)、[Character.ai](Surge/AI/CharacterAI.list)，以及国内 AI [Trae 国内版](Surge/AI/TraeCN.list)、[扣子国内版](Surge/AI/CozeCN.list)、[魔搭社区](Surge/AI/ModelScope.list)（均归入 `AI-CN` / `China-Direct`）。
   - 办公协作、开发、DNS 与国内服务：新增 [Lark](Surge/Productivity/Lark.list)、[1Password](Surge/Productivity/1Password.list)、[Bitwarden](Surge/Productivity/Bitwarden.list)、[Linear](Surge/Productivity/Linear.list)、[Obsidian](Surge/Productivity/Obsidian.list)、[Atlassian](Surge/Productivity/Atlassian.list)、[WPS 国际版](Surge/Productivity/WPS.list)、[WPS 国内版](Surge/Productivity/WPSCN.list)、[语雀](Surge/Productivity/Yuque.list)、[Tailscale](Surge/Developer/Tailscale.list)、[Raycast](Surge/Developer/Raycast.list)、[Postman](Surge/Developer/Postman.list)、[Sentry](Surge/Developer/Sentry.list)、[Astral](Surge/Developer/Astral.list)、[Bun](Surge/Developer/Bun.list)、[Deno](Surge/Developer/Deno.list)、[NextDNS](Surge/Network/NextDNS.list)、[AdGuard DNS](Surge/Network/AdGuardDNS.list)、[中国电信](Surge/China/ChinaTelecom.list)，以及 Apple [Messaging](Surge/Apple/Messaging.list) 与 [Weather](Surge/Apple/Weather.list)。

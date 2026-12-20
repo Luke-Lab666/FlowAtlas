@@ -1,7 +1,8 @@
 # FlowAtlas Bundle: AI-CN (RULE-SET)
-# Rules: 49 (DOMAIN: 42, DOMAIN-SUFFIX: 7)
+# Rules: 64 (DOMAIN: 57, DOMAIN-SUFFIX: 7)
 # Sources: 19 files
 DOMAIN,account.siliconflow.cn
+DOMAIN,agent.minimax.cn
 DOMAIN,api.hunyuan.tencent.com
 DOMAIN,api.moonshot.ai
 DOMAIN,api.moonshot.cn
@@ -9,12 +10,17 @@ DOMAIN,api.qianwen.com
 DOMAIN,api.siliconflow.cn
 DOMAIN,api.stepfun.com
 DOMAIN,api.z.ai
+DOMAIN,cdn.bigmodel.cn
+DOMAIN,chat-side.qianwen.com
 DOMAIN,chat.z.ai
 DOMAIN,chat2-api.qianwen.com
 DOMAIN,chatglm.cn
 DOMAIN,cloud.siliconflow.cn
+DOMAIN,code.minimax.cn
 DOMAIN,dashscope-intl.aliyuncs.com
 DOMAIN,dashscope.aliyuncs.com
+DOMAIN,design.minimax.cn
+DOMAIN,docs.siliconflow.cn
 DOMAIN,docs.z.ai
 DOMAIN,hunyuan.tencent.com
 DOMAIN,kimi.moonshot.cn
@@ -22,13 +28,20 @@ DOMAIN,klingai.kuaishou.com
 DOMAIN,minimax.cn
 DOMAIN,minimaxi.com
 DOMAIN,open.bigmodel.cn
+DOMAIN,p.qianwen.com
 DOMAIN,platform.kimi.ai
+DOMAIN,platform.minimax.cn
 DOMAIN,platform.moonshot.ai
 DOMAIN,platform.moonshot.cn
 DOMAIN,platform.stepfun.com
 DOMAIN,qianwen.com
+DOMAIN,sec.qianwen.com
 DOMAIN,siliconflow.cn
+DOMAIN,sso.xfyun.cn
+DOMAIN,static-openapi.stepfun.com
+DOMAIN,static.bigmodel.cn
 DOMAIN,static.yuanbao.tencent.com
+DOMAIN,status.minimax.cn
 DOMAIN,stepfun.com
 DOMAIN,studio.stepfun.com
 DOMAIN,tongyi.aliyun.com
@@ -39,10 +52,12 @@ DOMAIN,www.minimaxi.com
 DOMAIN,www.qianwen.com
 DOMAIN,www.siliconflow.cn
 DOMAIN,www.stepfun.com
+DOMAIN,xhspdup.xfyun.cn
 DOMAIN,xinghuo.xfyun.cn
 DOMAIN,yiyan.baidu.com
 DOMAIN,yuanbao.tencent.com
 DOMAIN,z.ai
+DOMAIN,zd.qianwen.com
 DOMAIN-SUFFIX,coze.cn
 DOMAIN-SUFFIX,deepseek.com
 DOMAIN-SUFFIX,doubao.com

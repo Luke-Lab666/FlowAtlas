@@ -4,6 +4,7 @@ DOMAIN,axm-adm-scep.apple.com
 DOMAIN,axm-servicediscovery.apple.com
 DOMAIN,deviceenrollment.apple.com
 DOMAIN,deviceservices-external.apple.com
+DOMAIN,icons.axm-usercontent-apple.com
 DOMAIN,identity.apple.com
 DOMAIN,iprofiles.apple.com
 DOMAIN,mdmenrollment.apple.com

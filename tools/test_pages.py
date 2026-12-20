@@ -47,8 +47,11 @@ class PagesTests(unittest.TestCase):
             self.assertNotIn("moduleCount", summary)
             self.assertRegex(summary["version"], r"^v\d+\.\d+\.\d+$")
             self.assertRegex(summary["updatedDate"], r"^\d{4}-\d{2}-\d{2}$")
-            self.assertEqual(summary["latestAudit"]["path"], "docs/audits/AUDIT-13.md")
-            self.assertTrue(summary["latestAudit"]["url"].endswith("/docs/audits/AUDIT-13.md"))
+            stages = [int(p.stem.split("-")[1]) for p in (check.ROOT / "docs/audits").glob("AUDIT-*.md")]
+            self.assertGreaterEqual(max(stages), 14)
+            latest = f"docs/audits/AUDIT-{max(stages)}.md"
+            self.assertEqual(summary["latestAudit"]["path"], latest)
+            self.assertTrue(summary["latestAudit"]["url"].endswith("/" + latest))
 
             self.assertEqual(len(primary["bundles"]), summary["bundleRuleSetCount"])
             self.assertEqual(len(primary["surge"]), summary["surgeFileCount"])

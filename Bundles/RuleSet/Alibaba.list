@@ -1,7 +1,8 @@
 # FlowAtlas Bundle: Alibaba (RULE-SET)
-# Rules: 88 (DOMAIN: 79, DOMAIN-SUFFIX: 9)
+# Rules: 136 (DOMAIN: 127, DOMAIN-SUFFIX: 9)
 # Sources: 21 files
 DOMAIN,1688.com
+DOMAIN,a.amap.com
 DOMAIN,account.alibabacloud.com
 DOMAIN,account.aliyun.com
 DOMAIN,alibabacloud.com
@@ -15,8 +16,11 @@ DOMAIN,cainiao.com
 DOMAIN,cart.1688.com
 DOMAIN,cart.taobao.com
 DOMAIN,chaoshi.tmall.com
+DOMAIN,chat-side.qianwen.com
 DOMAIN,chat2-api.qianwen.com
+DOMAIN,connect.alibabacloud.com
 DOMAIN,console.aliyun.com
+DOMAIN,console.amap.com
 DOMAIN,dashscope-intl.aliyuncs.com
 DOMAIN,dashscope.aliyuncs.com
 DOMAIN,detail.tmall.com
@@ -27,6 +31,7 @@ DOMAIN,ecs.cn-beijing.aliyuncs.com
 DOMAIN,ecs.cn-hangzhou.aliyuncs.com
 DOMAIN,ecs.cn-hongkong.aliyuncs.com
 DOMAIN,ecs.cn-shanghai.aliyuncs.com
+DOMAIN,edu.alibabacloud.com
 DOMAIN,ele.me
 DOMAIN,favorite.taobao.com
 DOMAIN,fliggy.com
@@ -38,6 +43,7 @@ DOMAIN,help.aliyun.com
 DOMAIN,home.console.alibabacloud.com
 DOMAIN,hotel.fliggy.com
 DOMAIN,i.alipayobjects.com
+DOMAIN,id.amap.com
 DOMAIN,ijipiao.fliggy.com
 DOMAIN,item.taobao.com
 DOMAIN,jipiao.fliggy.com
@@ -46,15 +52,54 @@ DOMAIN,m.1688.com
 DOMAIN,m.fliggy.com
 DOMAIN,m.taobao.com
 DOMAIN,market.m.taobao.com
+DOMAIN,marketplace.alibabacloud.com
 DOMAIN,mdn.alipayobjects.com
 DOMAIN,open.alipay.com
 DOMAIN,opendocs.alipay.com
+DOMAIN,oss-ap-northeast-1.aliyuncs.com
+DOMAIN,oss-ap-northeast-2.aliyuncs.com
+DOMAIN,oss-ap-southeast-1.aliyuncs.com
+DOMAIN,oss-ap-southeast-3.aliyuncs.com
+DOMAIN,oss-ap-southeast-5.aliyuncs.com
+DOMAIN,oss-ap-southeast-6.aliyuncs.com
+DOMAIN,oss-ap-southeast-7.aliyuncs.com
+DOMAIN,oss-ap-southeast-8.aliyuncs.com
+DOMAIN,oss-cn-beijing.aliyuncs.com
+DOMAIN,oss-cn-chengdu.aliyuncs.com
+DOMAIN,oss-cn-guangzhou.aliyuncs.com
+DOMAIN,oss-cn-hangzhou.aliyuncs.com
+DOMAIN,oss-cn-heyuan.aliyuncs.com
+DOMAIN,oss-cn-hongkong.aliyuncs.com
+DOMAIN,oss-cn-huhehaote.aliyuncs.com
+DOMAIN,oss-cn-north-2-gov-1.aliyuncs.com
+DOMAIN,oss-cn-qingdao.aliyuncs.com
+DOMAIN,oss-cn-shanghai.aliyuncs.com
+DOMAIN,oss-cn-shenzhen.aliyuncs.com
+DOMAIN,oss-cn-wuhan-lr.aliyuncs.com
+DOMAIN,oss-cn-wulanchabu.aliyuncs.com
+DOMAIN,oss-cn-zhangjiakou.aliyuncs.com
+DOMAIN,oss-cn-zhongwei.aliyuncs.com
+DOMAIN,oss-eu-central-1.aliyuncs.com
+DOMAIN,oss-eu-west-1.aliyuncs.com
+DOMAIN,oss-eu-west-2.aliyuncs.com
+DOMAIN,oss-eu-west-3.aliyuncs.com
+DOMAIN,oss-me-east-1.aliyuncs.com
+DOMAIN,oss-na-south-1.aliyuncs.com
+DOMAIN,oss-rg-china-mainland.aliyuncs.com
+DOMAIN,oss-sa-east-1.aliyuncs.com
+DOMAIN,oss-us-east-1.aliyuncs.com
+DOMAIN,oss-us-west-1.aliyuncs.com
+DOMAIN,p.qianwen.com
+DOMAIN,pages.tmall.com
 DOMAIN,pc.taobao.com
 DOMAIN,pcdetail.taobao.com
 DOMAIN,qianwen.com
+DOMAIN,render-intl.alipayobjects.com
 DOMAIN,render.alipay.com
 DOMAIN,restapi.amap.com
 DOMAIN,s.taobao.com
+DOMAIN,sec.qianwen.com
+DOMAIN,smartservice.console.alibabacloud.com
 DOMAIN,status.alibabacloud.com
 DOMAIN,taobao.com
 DOMAIN,taobaoshangou.ele.me
@@ -62,6 +107,7 @@ DOMAIN,tmall.com
 DOMAIN,tongyi.aliyun.com
 DOMAIN,trade.1688.com
 DOMAIN,tudou.com
+DOMAIN,ur.alipay.com
 DOMAIN,uri.amap.com
 DOMAIN,webapi.amap.com
 DOMAIN,webgw-internet.alipay.com
@@ -80,6 +126,8 @@ DOMAIN,www.taobao.com
 DOMAIN,www.tmall.com
 DOMAIN,www.tmall.hk
 DOMAIN,www.tudou.com
+DOMAIN,zd.qianwen.com
+DOMAIN,zos.alipayobjects.com
 DOMAIN-SUFFIX,alicdn.com
 DOMAIN-SUFFIX,alipan.com
 DOMAIN-SUFFIX,aliyundrive.com

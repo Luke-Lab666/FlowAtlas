@@ -1,6 +1,7 @@
 # FlowAtlas Bundle: Network-DNS (RULE-SET)
-# Rules: 54 (DOMAIN: 35, DOMAIN-SUFFIX: 3, IP-CIDR: 8, IP-CIDR6: 8)
+# Rules: 71 (DOMAIN: 52, DOMAIN-SUFFIX: 3, IP-CIDR: 8, IP-CIDR6: 8)
 # Sources: 13 files
+DOMAIN,0.ch.pool.ntp.org
 DOMAIN,0.pool.ntp.org
 DOMAIN,1.ntp.ubuntu.com
 DOMAIN,1.pool.ntp.org
@@ -9,6 +10,7 @@ DOMAIN,2.pool.ntp.org
 DOMAIN,3.ntp.ubuntu.com
 DOMAIN,3.pool.ntp.org
 DOMAIN,4.ntp.ubuntu.com
+DOMAIN,ch.pool.ntp.org
 DOMAIN,cloudflare-dns.com
 DOMAIN,dns.alidns.com
 DOMAIN,dns.google
@@ -16,6 +18,7 @@ DOMAIN,dns.quad9.net
 DOMAIN,dns10.quad9.net
 DOMAIN,dns11.quad9.net
 DOMAIN,dns12.quad9.net
+DOMAIN,docs.quad9.net
 DOMAIN,family.cloudflare-dns.com
 DOMAIN,ipv6.ntp.ubuntu.com
 DOMAIN,ntp-bootstrap.ubuntu.com
@@ -27,6 +30,18 @@ DOMAIN,time-a-b.nist.gov
 DOMAIN,time-a-g.nist.gov
 DOMAIN,time-a-wwv.nist.gov
 DOMAIN,time-b-b.nist.gov
+DOMAIN,time-b-g.nist.gov
+DOMAIN,time-b-wwv.nist.gov
+DOMAIN,time-c-b.nist.gov
+DOMAIN,time-c-g.nist.gov
+DOMAIN,time-c-wwv.nist.gov
+DOMAIN,time-d-b.nist.gov
+DOMAIN,time-d-g.nist.gov
+DOMAIN,time-d-wwv.nist.gov
+DOMAIN,time-e-b.nist.gov
+DOMAIN,time-e-g.nist.gov
+DOMAIN,time-e-wwv.nist.gov
+DOMAIN,time-f-g.nist.gov
 DOMAIN,time.aws.com
 DOMAIN,time.cloudflare.com
 DOMAIN,time.google.com
@@ -36,6 +51,8 @@ DOMAIN,time1.google.com
 DOMAIN,time2.google.com
 DOMAIN,time3.google.com
 DOMAIN,time4.google.com
+DOMAIN,www.alidns.com
+DOMAIN,www.quad9.net
 DOMAIN-SUFFIX,adguard-dns.com
 DOMAIN-SUFFIX,adguard-dns.io
 DOMAIN-SUFFIX,nextdns.io

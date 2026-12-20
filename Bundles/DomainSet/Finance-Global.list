@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Finance-Global (DOMAIN-SET)
-# Rules: 48 (DOMAIN: 48)
+# Rules: 57 (DOMAIN: 57)
 # Sources: 11 files
 adyen.com
 airwallex.com
@@ -16,13 +16,17 @@ buy.stripe.com
 ca-live.adyen.com
 ca-test.adyen.com
 checkout.stripe.com
+connect.alipayplus.com
 connect.stripe.com
 dashboard.stripe.com
 developer.paypal.com
 docs.adyen.com
 docs.alipay.hk
+docs.alipayplus.com
 docs.stripe.com
+docs.wise.com
 files.stripe.com
+help.adyen.com
 help.airwallex.com
 hooks.stripe.com
 invoice.stripe.com
@@ -31,9 +35,14 @@ mastercard.com
 payoneer.com
 paypal.com
 paypal.me
+pubs.payoneer.com
 render.alipay.hk
+status.adyen.com
 status.airwallex.com
+status.stripe.com
+status.wise.com
 stripe.com
+support.stripe.com
 usa.visa.com
 visa.com
 wise.com

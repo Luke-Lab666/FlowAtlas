@@ -7,6 +7,8 @@ DOMAIN,alt6-mtalk.google.com
 DOMAIN,alt7-mtalk.google.com
 DOMAIN,alt8-mtalk.google.com
 DOMAIN,fcm.googleapis.com
+DOMAIN,fcmconnection.googleapis.com
+DOMAIN,fcmdata.googleapis.com
 DOMAIN,fcmregistrations.googleapis.com
 DOMAIN,mtalk-dev.google.com
 DOMAIN,mtalk-staging.google.com
