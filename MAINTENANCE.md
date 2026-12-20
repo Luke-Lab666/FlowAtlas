@@ -14,6 +14,15 @@
 
 该任务需要仓库内容写入权限，只有上传步骤显式使用临时令牌。任务重新运行测试、边界审计和构建，核对草稿状态、目标提交和附件数量后，上传下列六个规则包及 `SHA256SUMS`（共 7 个附件）。不会覆盖已有附件或发布草稿。发布前核对附件摘要与目标提交，并确认在线检查结果。
 
+### GitHub Pages 站点构建
+
+[Deploy FlowAtlas Pages](https://github.com/Luke-Lab666/FlowAtlas/actions/workflows/pages.yml) 在推送到 main 或手动触发时运行 `tools/test_pages.py` 与 `python3 tools/build_pages.py --output _site`，将静态检索页部署至 GitHub Pages（产物目录 `_site/` 已加入 `.gitignore`，不提交到仓库）。本地预览可执行：
+
+```sh
+python3 tools/build_pages.py --output _site
+python3 -m http.server 8765 --bind 127.0.0.1 --directory _site
+```
+
 ## 离线检查与打包
 
 ```sh
