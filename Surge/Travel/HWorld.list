@@ -1,7 +1,2 @@
-DOMAIN,www.hworld.com
-DOMAIN,www.huazhu.com
-DOMAIN,m.hworld.com
-DOMAIN,signin.hworld.com
-DOMAIN,hweb-personalcenter.hworld.com
-DOMAIN,huazhu.com
-DOMAIN,hworld.com
+DOMAIN-SUFFIX,huazhu.com
+DOMAIN-SUFFIX,hworld.com

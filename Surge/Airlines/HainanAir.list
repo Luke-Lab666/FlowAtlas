@@ -1,7 +1,2 @@
-DOMAIN,www.hnair.com
-DOMAIN,m.hnair.com
-DOMAIN,ffp.hnair.com
-DOMAIN,search.hnair.com
-DOMAIN,www.hainanairlines.com
-DOMAIN,hainanairlines.com
-DOMAIN,wza.hnair.com
+DOMAIN-SUFFIX,hainanairlines.com
+DOMAIN-SUFFIX,hnair.com

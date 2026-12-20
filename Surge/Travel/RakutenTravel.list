@@ -1,8 +1,7 @@
 DOMAIN,travel.rakuten.co.jp
-DOMAIN,travel.rakuten.com
 DOMAIN,search.travel.rakuten.co.jp
 DOMAIN,bus.travel.rakuten.co.jp
 DOMAIN,cars.travel.rakuten.co.jp
 DOMAIN,mypage.travel.rakuten.co.jp
 DOMAIN,img.travel.rakuten.co.jp
-DOMAIN,api.travel.rakuten.com
+DOMAIN-SUFFIX,rakuten.com

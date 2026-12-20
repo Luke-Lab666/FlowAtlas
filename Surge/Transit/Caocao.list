@@ -1,6 +1,2 @@
-DOMAIN,www.caocaokeji.cn
-DOMAIN,www.caocao.com.cn
-DOMAIN,mobile.caocaokeji.cn
-DOMAIN,cdncc-frontend.caocaokeji.cn
-DOMAIN,caocao.com.cn
-DOMAIN,caocaokeji.cn
+DOMAIN-SUFFIX,caocao.com.cn
+DOMAIN-SUFFIX,caocaokeji.cn

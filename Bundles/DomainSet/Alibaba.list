@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Alibaba (DOMAIN-SET)
-# Rules: 111 (DOMAIN: 60, DOMAIN-SUFFIX: 51)
+# Rules: 105 (DOMAIN: 52, DOMAIN-SUFFIX: 53)
 # Sources: 21 files
 account.aliyun.com
 aliyun.com
@@ -14,13 +14,7 @@ ecs.cn-beijing.aliyuncs.com
 ecs.cn-hangzhou.aliyuncs.com
 ecs.cn-hongkong.aliyuncs.com
 ecs.cn-shanghai.aliyuncs.com
-fliggy.com
-freshippo.com
 help.aliyun.com
-hotel.fliggy.com
-ijipiao.fliggy.com
-jipiao.fliggy.com
-m.fliggy.com
 market.aliyun.com
 oss-ap-northeast-1.aliyuncs.com
 oss-ap-northeast-2.aliyuncs.com
@@ -59,8 +53,6 @@ status.aliyun.com
 tongyi.aliyun.com
 wanwang.aliyun.com
 www.aliyun.com
-www.fliggy.com
-www.freshippo.com
 .1688.com
 .alibabacloud.com
 .alicdn.com
@@ -91,6 +83,8 @@ www.freshippo.com
 .elemecdn.com
 .elenet.me
 .etao.com
+.fliggy.com
+.freshippo.com
 .gaode.com
 .goofish.com
 .guoguo-app.com

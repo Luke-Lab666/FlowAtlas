@@ -1,4 +1,2 @@
 DOMAIN,gjzwfw.www.gov.cn
-DOMAIN,app.gjzwfw.gov.cn
-DOMAIN,www.gjzwfw.gov.cn
-DOMAIN,login.gjzwfw.gov.cn
+DOMAIN-SUFFIX,gjzwfw.gov.cn

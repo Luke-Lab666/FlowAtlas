@@ -1,4 +1,2 @@
-DOMAIN,www.cma.gov.cn
-DOMAIN,data.cma.cn
-DOMAIN,zwfw.cma.gov.cn
-DOMAIN,weather.cma.cn
+DOMAIN-SUFFIX,cma.cn
+DOMAIN-SUFFIX,cma.gov.cn

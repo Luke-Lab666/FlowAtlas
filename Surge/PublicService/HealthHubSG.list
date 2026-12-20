@@ -1,6 +1,1 @@
-DOMAIN,www.healthhub.sg
-DOMAIN,eservices.healthhub.sg
-DOMAIN,healthhub.sg
-DOMAIN,cdn.healthhub.sg
-DOMAIN,ch-api.healthhub.sg
-DOMAIN,support.healthhub.sg
+DOMAIN-SUFFIX,healthhub.sg

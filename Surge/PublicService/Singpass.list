@@ -1,5 +1,1 @@
-DOMAIN,www.singpass.gov.sg
-DOMAIN,app.singpass.gov.sg
-DOMAIN,portal.singpass.gov.sg
-DOMAIN,singpass.gov.sg
-DOMAIN,developer.singpass.gov.sg
+DOMAIN-SUFFIX,singpass.gov.sg

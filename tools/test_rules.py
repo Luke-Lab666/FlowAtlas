@@ -147,6 +147,10 @@ class DomainTests(unittest.TestCase):
             "player.vimeo.com": "Media/Vimeo",
             "app.plex.direct": "Media/Plex",
             "cdn.kgimg.com": "Music/Kugou",
+            "cf.bstatic.com": "Travel/Booking",
+            "a0.muscache.com": "Travel/Airbnb",
+            "gd.122.gov.cn": "PublicService/Traffic12123",
+            "111.nhs.uk": "PublicService/NHS",
         }
         for name, path in cases.items():
             self.assertEqual(match(name), ["Surge/" + path + ".list"])
@@ -156,7 +160,7 @@ class DomainTests(unittest.TestCase):
                      "twitchcdn.net", "other.twitchcdn.net", "unrelated.akamaihd.net",
                      "translate.goog.example", "othertranslate.goog", "other.goog",
                      "other.cloud.microsoft", "tenant.developers.google.cn",
-                     "www.hema.com", "x.hotel.fliggy.com", "x.api.jdl.com",
+                     "www.hema.com",
                      "other.gov.cn", "other.www.gov.cn", "www.gov.cn.example",
                      "unknown.uber.com", "unrelated.grab.com",
                      "unrelated.apple.com", "www.icbc.com", "www.pdd.com", "tenant.amazonaws.com",
@@ -354,7 +358,7 @@ class DomainTests(unittest.TestCase):
         categories = {"Transit", "Airlines", "Travel", "Food", "Logistics", "PublicService"}
         for host, (kind, name) in rules.items():
             if name.split("/")[1] in categories:
-                self.assertEqual(kind, "DOMAIN")
+                self.assertIn(kind, check.DOMAIN_KINDS)
                 self.assertIn(host, sources)
         for host, parent in (
             ("kyfw.12306.cn", "China/ChinaRail"),

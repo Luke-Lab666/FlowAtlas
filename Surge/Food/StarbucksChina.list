@@ -1,7 +1,1 @@
-DOMAIN,www.starbucks.com.cn
-DOMAIN,auth.starbucks.com.cn
-DOMAIN,order.starbucks.com.cn
-DOMAIN,cards.starbucks.com.cn
-DOMAIN,profile.starbucks.com.cn
-DOMAIN,starbucks.com.cn
-DOMAIN,bff.starbucks.com.cn
+DOMAIN-SUFFIX,starbucks.com.cn

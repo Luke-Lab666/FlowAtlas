@@ -1,4 +1,2 @@
-DOMAIN,www.zuche.com
-DOMAIN,cars.zuchecdn.com
-DOMAIN,s.zuchecdn.com
-DOMAIN,zuche.com
+DOMAIN-SUFFIX,zuche.com
+DOMAIN-SUFFIX,zuchecdn.com

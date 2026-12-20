@@ -1,5 +1,1 @@
-DOMAIN,www.fedex.com
-DOMAIN,local.fedex.com
-DOMAIN,fedex.com
-DOMAIN,developer.fedex.com
-DOMAIN,www.office.fedex.com
+DOMAIN-SUFFIX,fedex.com

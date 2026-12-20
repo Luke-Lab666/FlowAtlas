@@ -680,254 +680,57 @@
 
 | 文件 | 精确主机 | 核对链接 | 依据 |
 | --- | --- | --- | --- |
-| [美铁 · Amtrak](Surge/Transit/Amtrak.list) | `www.amtrak.com`、`login.amtrak.com` | [www.amtrak.com](https://www.amtrak.com/) | 入口、引用 |
-| [安飞士 · Avis](Surge/Transit/Avis.list) | `www.avis.com`、`images.avis.com` | [www.avis.com](https://www.avis.com/) | 入口、引用 |
-| [湾区捷运 · BART](Surge/Transit/BART.list) | `www.bart.gov` | [www.bart.gov](https://www.bart.gov/) | 入口 |
-| [北京公交 · BeijingBus](Surge/Transit/BeijingBus.list) | `www.bjbus.com` | [www.bjbus.com](https://www.bjbus.com/) | 入口 |
 | [北京市交通委 · BeijingTransport](Surge/Transit/BeijingTransport.list) | `jtw.beijing.gov.cn`、`service.jtw.beijing.gov.cn` | [jtw.beijing.gov.cn](https://jtw.beijing.gov.cn/) | 入口、引用 |
-| [京港地铁 · BJMTR](Surge/Transit/BJMTR.list) | `www.mtr.bj.cn` | [www.mtr.bj.cn](https://www.mtr.bj.cn/) | 入口 |
 | [Bolt](Surge/Transit/Bolt.list) | `bolt.eu`、`assets.homepage.bolt.eu` | [bolt.eu](https://bolt.eu/) | 入口、引用 |
-| [曹操出行 · Caocao](Surge/Transit/Caocao.list) | `www.caocaokeji.cn`、`www.caocao.com.cn`、`mobile.caocaokeji.cn`、`cdncc-frontend.caocaokeji.cn` | [www.caocaokeji.cn](https://www.caocaokeji.cn/) | 入口、跳转、引用 |
-| [Citymapper](Surge/Transit/Citymapper.list) | `citymapper.com` | [citymapper.com](https://citymapper.com/) | 入口 |
-| [德铁 · DeutscheBahn](Surge/Transit/DeutscheBahn.list) | `www.bahn.de`、`int.bahn.de`、`accounts.bahn.de`、`id.bahn.de` | [www.bahn.de](https://www.bahn.de/) | 入口、引用 |
-| [一嗨租车 · EHi](Surge/Transit/EHi.list) | `www.1hai.cn`、`booking.1hai.cn`、`ehilogin.1hai.cn`、`m.1hai.cn`、`my.1hai.cn` | [www.1hai.cn](https://www.1hai.cn/) | 入口、引用 |
-| [日本铁路订票 · EkiNet](Surge/Transit/EkiNet.list) | `www.eki-net.com` | [www.eki-net.com](https://www.eki-net.com/) | 入口 |
-| [Enterprise](Surge/Transit/Enterprise.list) | `www.enterprise.com`、`enterpriseplus.enterprise.com`、`prd-west.webapi.enterprise.com` | [www.enterprise.com](https://www.enterprise.com/) | 入口、引用 |
-| [Gojek](Surge/Transit/Gojek.list) | `www.gojek.com`、`cdn-site.gojek.com` | [www.gojek.com](https://www.gojek.com/) | 入口、引用 |
-| [日本GO出租车 · GoTaxi](Surge/Transit/GoTaxi.list) | `go.goinc.jp`、`support.go.goinc.jp` | [go.goinc.jp](https://go.goinc.jp/) | 入口、引用 |
 | [Grab](Surge/Transit/Grab.list) | `www.grab.com`、`assets.grab.com`、`grabmaps.grab.com`、`help.grab.com` | [www.grab.com](https://www.grab.com/) | 入口、引用 |
-| [赫兹 · Hertz](Surge/Transit/Hertz.list) | `www.hertz.com` | [www.hertz.com](https://www.hertz.com/) | 入口 |
-| [意大利Italo · Italo](Surge/Transit/Italo.list) | `www.italotreno.com`、`biglietti.italotreno.com` | [www.italotreno.com](https://www.italotreno.com/) | 入口、引用 |
-| [日本铁路通票 · JapanRailPass](Surge/Transit/JapanRailPass.list) | `www.japanrailpass-reservation.net` | [www.japanrailpass-reservation.net](https://www.japanrailpass-reservation.net/) | 入口 |
-| [JR 东海 · JRCentral](Surge/Transit/JRCentral.list) | `jr-central.co.jp`、`railway.jr-central.co.jp`、`traininfo.jr-central.co.jp` | [jr-central.co.jp](https://jr-central.co.jp/) | 入口、引用 |
-| [JR 东日本 · JREast](Surge/Transit/JREast.list) | `www.jreast.co.jp`、`timetables.jreast.co.jp`、`traininfo.jreast.co.jp` | [www.jreast.co.jp](https://www.jreast.co.jp/) | 入口、引用 |
-| [JR 西日本 · JRWest](Surge/Transit/JRWest.list) | `www.westjr.co.jp`、`trafficinfo.westjr.co.jp`、`delay.trafficinfo.westjr.co.jp` | [www.westjr.co.jp](https://www.westjr.co.jp/) | 入口、引用 |
-| [香港九巴 · KMB](Surge/Transit/KMB.list) | `www.kmb.hk` | [www.kmb.hk](https://www.kmb.hk/) | 入口 |
 | [香港九巴 · KMB](Surge/Transit/KMB.list) | `data.etabus.gov.hk` | [data.etabus.gov.hk](https://data.etabus.gov.hk/v1/transport/kmb/route/) | 香港政府公开的九巴路线数据 |
-| [货拉拉 · Huolala](Surge/Transit/Huolala.list) | `www.huolala.cn`、`uappweb.huolala.cn`、`dappweb.huolala.cn`、`static.huolala.cn` | [www.huolala.cn](https://www.huolala.cn/) | 入口、引用 |
-| [Lalamove](Surge/Transit/Lalamove.list) | `www.lalamove.com` | [www.lalamove.com](https://www.lalamove.com/) | 入口 |
-| [Lyft](Surge/Transit/Lyft.list) | `www.lyft.com`、`cdn.lyft.com`、`help.lyft.com` | [www.lyft.com](https://www.lyft.com/) | 入口、引用 |
-| [Lyft](Surge/Transit/Lyft.list) | `ride.lyft.com` | [ride.lyft.com](https://ride.lyft.com/) | 入口 |
-| [澳门交通事务局 · MacauTransport](Surge/Transit/MacauTransport.list) | `www.dsat.gov.mo`、`appvics.dsat.gov.mo` | [www.dsat.gov.mo](https://www.dsat.gov.mo/) | 入口、引用 |
-| [杭州地铁 · MetroHZ](Surge/Transit/MetroHZ.list) | `www.hzmetro.com` | [www.hzmetro.com](https://www.hzmetro.com/) | 入口 |
-| [纽约大都会运输署 · MTA](Surge/Transit/MTA.list) | `www.mta.info`、`files.mta.info`、`new.mta.info` | [www.mta.info](https://www.mta.info/) | 入口、引用 |
-| [港铁 · MTR](Surge/Transit/MTR.list) | `www.mtr.com.hk` | [www.mtr.com.hk](https://www.mtr.com.hk/) | 入口 |
-| [港铁 · MTR](Surge/Transit/MTR.list) | `www.highspeed.mtr.com.hk`、`airport-express-ticket.mtr.com.hk` | [www.mtr.com.hk](https://www.mtr.com.hk/ch/customer/main/index.html) | 引用 |
-| [英国国家铁路 · NationalRail](Surge/Transit/NationalRail.list) | `www.nationalrail.co.uk`、`jpservices.nationalrail.co.uk`、`stationpicker.nationalrail.co.uk` | [www.nationalrail.co.uk](https://www.nationalrail.co.uk/) | 入口、引用 |
-| [荷兰铁路 · NS](Surge/Transit/NS.list) | `www.ns.nl` | [www.ns.nl](https://www.ns.nl/) | 入口 |
-| [奥地利联邦铁路 · OeBB](Surge/Transit/OeBB.list) | `www.oebb.at`、`fahrplan.oebb.at`、`shop.oebbtickets.at` | [www.oebb.at](https://www.oebb.at/) | 入口、引用 |
-| [巴黎公交 · RATP](Surge/Transit/RATP.list) | `www.ratp.fr`、`maratp.ratp.fr` | [www.ratp.fr](https://www.ratp.fr/) | 入口、引用 |
-| [西班牙国家铁路 · Renfe](Surge/Transit/Renfe.list) | `www.renfe.com`、`venta.renfe.com`、`api.rsv.renfe.com` | [www.renfe.com](https://www.renfe.com/) | 入口、引用 |
 | [上海市交通委 · ShanghaiTransport](Surge/Transit/ShanghaiTransport.list) | `jtw.sh.gov.cn`、`cx.jtw.sh.gov.cn` | [jtw.sh.gov.cn](https://jtw.sh.gov.cn/) | 入口、引用 |
-| [神州租车 · Shenzhou](Surge/Transit/Shenzhou.list) | `www.zuche.com`、`cars.zuchecdn.com`、`s.zuchecdn.com` | [www.zuche.com](https://www.zuche.com/) | 入口、引用 |
-| [新加坡SimplyGo · SimplyGo](Surge/Transit/SimplyGo.list) | `www.simplygo.com.sg`、`portal.simplygo.com.sg`、`concportal.simplygo.com.sg` | [www.simplygo.com.sg](https://www.simplygo.com.sg/) | 入口、引用 |
-| [Sixt租车 · Sixt](Surge/Transit/Sixt.list) | `www.sixt.com`、`img.sixt.com` | [www.sixt.com](https://www.sixt.com/) | 入口、引用 |
-| [新干线SmartEX · SmartEX](Surge/Transit/SmartEX.list) | `smart-ex.jp` | [smart-ex.jp](https://smart-ex.jp/en/) | 入口 |
-| [新加坡SMRT · SMRT](Surge/Transit/SMRT.list) | `www.smrt.com.sg`、`journey.smrt.com.sg` | [www.smrt.com.sg](https://www.smrt.com.sg/) | 入口、引用 |
-| [移动Suica · SuicaMobile](Surge/Transit/SuicaMobile.list) | `www.mobilesuica.com`、`msfaq.mobilesuica.com` | [www.jreast.co.jp](https://www.jreast.co.jp/mobilesuica/) | 引用 |
-| [台北捷运 · TaipeiMetro](Surge/Transit/TaipeiMetro.list) | `www.metro.taipei`、`m.metro.taipei`、`web.metro.taipei`、`english.metro.taipei` | [www.metro.taipei](https://www.metro.taipei/) | 入口、引用 |
-| [台湾铁路 · TaiwanRail](Surge/Transit/TaiwanRail.list) | `www.railway.gov.tw` | [www.railway.gov.tw](https://www.railway.gov.tw/) | 入口 |
-| [伦敦交通局 · TfL](Surge/Transit/TfL.list) | `tfl.gov.uk`、`api.tfl.gov.uk`、`api-portal.tfl.gov.uk` | [api.tfl.gov.uk](https://api.tfl.gov.uk/) | 引用、入口、跳转 |
-| [伦敦交通局 · TfL](Surge/Transit/TfL.list) | `oyster.tfl.gov.uk` | [oyster.tfl.gov.uk](https://oyster.tfl.gov.uk/) | 入口 |
-| [台湾高铁 · THSR](Surge/Transit/THSR.list) | `www.thsrc.com.tw`、`irs.thsrc.com.tw`、`en.thsrc.com.tw`、`tgo.thsrc.com.tw` | [www.thsrc.com.tw](https://www.thsrc.com.tw/) | 入口、引用 |
-| [东京地铁 · TokyoMetro](Surge/Transit/TokyoMetro.list) | `www.tokyometro.jp`、`ssl.tokyometro.jp` | [www.tokyometro.jp](https://www.tokyometro.jp/) | 入口、引用 |
-| [Trainline](Surge/Transit/Trainline.list) | `www.thetrainline.com`、`api.thetrainline.com`、`support.thetrainline.com` | [www.thetrainline.com](https://www.thetrainline.com/) | 入口、引用 |
 | [优步 · Uber](Surge/Transit/Uber.list) | `www.uber.com`、`auth.uber.com`、`help.uber.com`、`m.uber.com`、`riders.uber.com` | [www.ubereats.com](https://www.ubereats.com/) | Uber Eats 页面及账号配置引用，部分主机为多项业务共用 |
-| [Zipcar](Surge/Transit/Zipcar.list) | `www.zipcar.com`、`my.zipcar.com`、`support.zipcar.com` | [www.zipcar.com](https://www.zipcar.com/) | 入口、引用 |
 
 ### 航空与航班
 
 | 文件 | 精确主机 | 核对链接 | 依据 |
 | --- | --- | --- | --- |
-| [亚洲航空 · AirAsia](Surge/Airlines/AirAsia.list) | `www.airasia.com`、`static.airasia.com`、`support.airasia.com` | [www.airasia.com](https://www.airasia.com/) | 入口、引用 |
-| [加拿大航空 · AirCanada](Surge/Airlines/AirCanada.list) | `www.aircanada.com` | [www.aircanada.com](https://www.aircanada.com/) | 入口 |
-| [中国国航 · AirChina](Surge/Airlines/AirChina.list) | `www.airchina.com.cn`、`ffp.airchina.com.cn` | [www.shenzhenair.com](https://www.shenzhenair.com/) | 深圳航空官网链接 |
-| [新西兰航空 · AirNewZealand](Surge/Airlines/AirNewZealand.list) | `www.airnewzealand.com`、`flightbookings.airnewzealand.com` | [www.airnewzealand.com](https://www.airnewzealand.com/) | 入口、引用 |
-| [美国航空 · AmericanAir](Surge/Airlines/AmericanAir.list) | `www.aa.com`、`cdn.aa.com` | [www.aa.com](https://www.aa.com/) | 入口、引用 |
-| [全日空 · ANA](Surge/Airlines/ANA.list) | `www.ana.co.jp`、`aswbe.ana.co.jp`、`search.ana.co.jp` | [www.ana.co.jp](https://www.ana.co.jp/) | 入口、引用 |
-| [英国航空 · BritishAirways](Surge/Airlines/BritishAirways.list) | `www.britishairways.com` | [www.britishairways.com](https://www.britishairways.com/) | 入口 |
-| [国泰航空 · Cathay](Surge/Airlines/Cathay.list) | `www.cathaypacific.com`、`api.cathaypacific.com`、`book.cathaypacific.com`、`flights.cathaypacific.com`、`assets.cathaypacific.com` | [www.cathaypacific.com](https://www.cathaypacific.com/) | 入口、引用 |
-| [中华航空 · ChinaAirlines](Surge/Airlines/ChinaAirlines.list) | `www.china-airlines.com`、`flights.china-airlines.com`、`booking.china-airlines.com`、`bookingportal.china-airlines.com`、`members.china-airlines.com` | [www.china-airlines.com](https://www.china-airlines.com/) | 入口、引用 |
-| [东方航空 · ChinaEastern](Surge/Airlines/ChinaEastern.list) | `www.ceair.com`、`sso.ceair.com`、`static.ceair.com` | [www.ceair.com](https://www.ceair.com/) | 入口、引用 |
-| [南方航空 · ChinaSouthern](Surge/Airlines/ChinaSouthern.list) | `www.csair.com`、`m.csair.com` | [www.csair.com](https://www.csair.com/) | 入口、引用 |
-| [达美航空 · Delta](Surge/Airlines/Delta.list) | `www.delta.com`、`signin.delta.com` | [www.delta.com](https://www.delta.com/) | 入口、引用 |
-| [易捷航空 · EasyJet](Surge/Airlines/EasyJet.list) | `www.easyjet.com`、`identity.easyjet.com` | [www.easyjet.com](https://www.easyjet.com/) | 入口、引用 |
-| [阿联酋航空 · Emirates](Surge/Airlines/Emirates.list) | `www.emirates.com`、`accounts.emirates.com`、`auth.emirates.com` | [www.emirates.com](https://www.emirates.com/) | 入口、引用 |
-| [长荣航空 · EVA](Surge/Airlines/EVA.list) | `www.evaair.com`、`booking.evaair.com`、`flights.evaair.com`、`eservice.evaair.com` | [www.evaair.com](https://www.evaair.com/) | 入口、引用 |
-| [FlightAware](Surge/Airlines/FlightAware.list) | `www.flightaware.com`、`login.flightaware.com` | [www.flightaware.com](https://www.flightaware.com/) | 入口、引用 |
-| [Flightradar24](Surge/Airlines/Flightradar24.list) | `www.flightradar24.com`、`my.flightradar24.com`、`images.flightradar24.com` | [www.flightradar24.com](https://www.flightradar24.com/) | 入口、引用 |
-| [海南航空 · HainanAir](Surge/Airlines/HainanAir.list) | `www.hnair.com`、`m.hnair.com`、`ffp.hnair.com`、`search.hnair.com`、`www.hainanairlines.com` | [www.hnair.com](https://www.hnair.com/) | 入口、引用 |
-| [香港航空 · HongKongAirlines](Surge/Airlines/HongKongAirlines.list) | `www.hongkongairlines.com` | [www.hnair.com](https://www.hnair.com/) | 引用 |
-| [日本航空 · JAL](Surge/Airlines/JAL.list) | `www.jal.co.jp`、`booking.jal.co.jp`、`book-i.jal.co.jp` | [www.jal.co.jp](https://www.jal.co.jp/) | 入口、引用 |
-| [汉莎航空 · Lufthansa](Surge/Airlines/Lufthansa.list) | `www.lufthansa.com`、`api.travelid.lufthansa.com` | [www.lufthansa.com](https://www.lufthansa.com/) | 入口、引用 |
-| [乐桃航空 · Peach](Surge/Airlines/Peach.list) | `www.flypeach.com`、`booking.flypeach.com`、`manage.flypeach.com`、`myaccount.flypeach.com` | [www.flypeach.com](https://www.flypeach.com/) | 入口、引用 |
-| [瑞安航空 · Ryanair](Surge/Airlines/Ryanair.list) | `www.ryanair.com`、`assets.ryanair.com` | [www.ryanair.com](https://www.ryanair.com/) | 入口、引用 |
-| [酷航 · Scoot](Surge/Airlines/Scoot.list) | `www.flyscoot.com`、`cdn.flyscoot.com` | [www.flyscoot.com](https://www.flyscoot.com/) | 入口、引用 |
-| [深圳航空 · ShenzhenAir](Surge/Airlines/ShenzhenAir.list) | `www.shenzhenair.com`、`m.shenzhenair.com`、`global.shenzhenair.com` | [www.shenzhenair.com](https://www.shenzhenair.com/) | 入口、引用 |
-| [四川航空 · SichuanAir](Surge/Airlines/SichuanAir.list) | `www.sichuanair.com`、`flights.sichuanair.com`、`m.sichuanair.com`、`vip.sichuanair.com` | [www.sichuanair.com](https://www.sichuanair.com/) | 入口、引用 |
-| [新加坡航空 · SingaporeAir](Surge/Airlines/SingaporeAir.list) | `www.singaporeair.com`、`assets.singaporeair.com` | [www.singaporeair.com](https://www.singaporeair.com/) | 入口、引用 |
-| [西南航空 · Southwest](Surge/Airlines/Southwest.list) | `www.southwest.com`、`mobile.southwest.com` | [www.southwest.com](https://www.southwest.com/) | 入口、引用 |
-| [春秋航空 · SpringAir](Surge/Airlines/SpringAir.list) | `www.ch.com`、`flights.ch.com`、`account.ch.com`、`passport.ch.com`、`ajax.springairlines.com` | [www.ch.com](https://www.ch.com/) | 入口、引用 |
-| [土耳其航空 · TurkishAirlines](Surge/Airlines/TurkishAirlines.list) | `www.turkishairlines.com` | [www.turkishairlines.com](https://www.turkishairlines.com/) | 入口 |
-| [航旅纵横 · Umetrip](Surge/Airlines/Umetrip.list) | `www.umetrip.com` | [www.umetrip.com](https://www.umetrip.com/) | 入口 |
-| [航旅纵横 · Umetrip](Surge/Airlines/Umetrip.list) | `www.umetrip.com.cn` | [www.umetrip.com.cn](https://www.umetrip.com.cn/) | 入口 |
-| [美联航 · United](Surge/Airlines/United.list) | `www.united.com` | [www.united.com](https://www.united.com/) | 入口 |
-| [飞常准 · VariFlight](Surge/Airlines/VariFlight.list) | `www.variflight.com` | [www.variflight.com](https://www.variflight.com/) | 入口 |
-| [厦门航空 · XiamenAir](Surge/Airlines/XiamenAir.list) | `www.xiamenair.com`、`flights.xiamenair.com`、`ffp.xiamenair.com`、`int-h5.xiamenair.com` | [www.xiamenair.com](https://www.xiamenair.com/) | 入口、引用 |
-| [Zipair](Surge/Airlines/Zipair.list) | `www.zipair.net`、`flights.zipair.net`、`images.zipair.net` | [www.zipair.net](https://www.zipair.net/) | 入口、引用 |
 
 ### 旅行与住宿
 
 | 文件 | 精确主机 | 核对链接 | 依据 |
 | --- | --- | --- | --- |
-| [雅高 · Accor](Surge/Travel/Accor.list) | `all.accor.com` | [all.accor.com](https://all.accor.com/) | 入口 |
-| [Agoda](Surge/Travel/Agoda.list) | `www.agoda.com`、`my.agoda.com`、`pix6.agoda.net` | [www.agoda.com](https://www.agoda.com/) | 入口、引用 |
-| [爱彼迎 · Airbnb](Surge/Travel/Airbnb.list) | `www.airbnb.com`、`a0.muscache.com` | [www.airbnb.com](https://www.airbnb.com/) | 入口、引用 |
-| [爱彼迎中国 · AirbnbCN](Surge/Travel/AirbnbCN.list) | `www.airbnb.cn` | [www.airbnb.cn](https://www.airbnb.cn/) | 入口 |
-| [Booking.com · Booking](Surge/Travel/Booking.list) | `www.booking.com`、`account.booking.com`、`secure.booking.com` | [www.booking.com](https://www.booking.com/) | 入口、引用 |
-| [Expedia](Surge/Travel/Expedia.list) | `www.expedia.com` | [www.expedia.com](https://www.expedia.com/) | 入口 |
-| [飞猪 · Fliggy](Surge/Travel/Fliggy.list) | `www.fliggy.com`、`m.fliggy.com`、`hotel.fliggy.com`、`jipiao.fliggy.com`、`ijipiao.fliggy.com` | [www.fliggy.com](https://www.fliggy.com/) | 官网与订单页面配置 |
-| [希尔顿 · Hilton](Surge/Travel/Hilton.list) | `www.hilton.com`、`cms.hilton.com` | [www.hilton.com](https://www.hilton.com/) | 入口、引用 |
-| [希尔顿中国 · HiltonCN](Surge/Travel/HiltonCN.list) | `www.hilton.com.cn`、`image.hilton.com.cn`、`imgp.hilton.com.cn` | [www.hilton.com.cn](https://www.hilton.com.cn/) | 入口、引用 |
-| [首旅如家 · HomeInn](Surge/Travel/HomeInn.list) | `www.bthhotels.com`、`login2.bthhotels.com`、`webimgs.bthhotels.com` | [www.bthhotels.com](https://www.bthhotels.com/) | 入口、引用 |
-| [Hostelworld](Surge/Travel/Hostelworld.list) | `www.hostelworld.com`、`api.hostelworld.com` | [www.hostelworld.com](https://www.hostelworld.com/) | 入口、引用 |
-| [Hotels.com · Hotels](Surge/Travel/Hotels.list) | `www.hotels.com`、`zh.hotels.com` | [www.hotels.com](https://www.hotels.com/) | 入口、引用 |
-| [Hotels.com 中国 · HotelsCN](Surge/Travel/HotelsCN.list) | `www.hotels.cn` | [www.hotels.cn](https://www.hotels.cn/) | 入口 |
-| [华住 · HWorld](Surge/Travel/HWorld.list) | `www.hworld.com`、`m.hworld.com`、`signin.hworld.com`、`hweb-personalcenter.hworld.com` | [www.hworld.com](https://www.hworld.com/) | 入口、引用 |
-| [华住 · HWorld](Surge/Travel/HWorld.list) | `www.huazhu.com` | [www.huazhu.com](https://www.huazhu.com/) | 入口 |
-| [凯悦 · Hyatt](Surge/Travel/Hyatt.list) | `www.hyatt.com`、`world.hyatt.com`、`assets.hyatt.com` | [www.hyatt.com](https://www.hyatt.com/) | 入口、引用 |
-| [锦江 · JinJiang](Surge/Travel/JinJiang.list) | `www.jinjianghotels.com` | [www.jinjianghotels.com](https://www.jinjianghotels.com/) | 入口 |
-| [KKday](Surge/Travel/KKday.list) | `www.kkday.com`、`m.kkday.com`、`image.kkday.com`、`cdn.kkday.com` | [www.kkday.com](https://www.kkday.com/) | 入口、引用 |
-| [客路 · Klook](Surge/Travel/Klook.list) | `www.klook.com`、`cdn.klook.com`、`res.klook.com` | [www.klook.com](https://www.klook.com/) | 入口、引用 |
-| [马蜂窝 · Mafengwo](Surge/Travel/Mafengwo.list) | `m.mafengwo.cn` | [m.mafengwo.cn](https://m.mafengwo.cn/) | 入口 |
-| [万豪 · Marriott](Surge/Travel/Marriott.list) | `www.marriott.com`、`cache.marriott.com`、`homes-and-villas.marriott.com` | [www.marriott.com](https://www.marriott.com/) | 入口、引用 |
-| [去哪儿 · Qunar](Surge/Travel/Qunar.list) | `www.qunar.com`、`common.qunarzz.com`、`source.qunarzz.com` | [www.qunar.com](https://www.qunar.com/) | 入口、引用 |
-| [去哪儿 · Qunar](Surge/Travel/Qunar.list) | `touch.qunar.com` | [touch.qunar.com](https://touch.qunar.com/) | 入口 |
-| [去哪儿 · Qunar](Surge/Travel/Qunar.list) | `flight.qunar.com` | [flight.qunar.com](https://flight.qunar.com/) | 入口 |
-| [去哪儿 · Qunar](Surge/Travel/Qunar.list) | `train.qunar.com` | [train.qunar.com](https://train.qunar.com/) | 入口 |
 | [乐天旅行 · RakutenTravel](Surge/Travel/RakutenTravel.list) | `travel.rakuten.co.jp`、`search.travel.rakuten.co.jp`、`bus.travel.rakuten.co.jp`、`cars.travel.rakuten.co.jp`、`mypage.travel.rakuten.co.jp`、`img.travel.rakuten.co.jp` | [travel.rakuten.co.jp](https://travel.rakuten.co.jp/) | 入口、引用 |
-| [乐天旅行 · RakutenTravel](Surge/Travel/RakutenTravel.list) | `travel.rakuten.com`、`api.travel.rakuten.com` | [travel.rakuten.com](https://travel.rakuten.com/) | 入口、引用 |
-| [天巡 · Skyscanner](Surge/Travel/Skyscanner.list) | `www.skyscanner.net` | [www.skyscanner.net](https://www.skyscanner.net/) | 入口 |
-| [天巡 · Skyscanner](Surge/Travel/Skyscanner.list) | `www.skyscanner.com` | [www.skyscanner.com](https://www.skyscanner.com/) | 入口 |
-| [同程旅行 · Tongcheng](Surge/Travel/Tongcheng.list) | `www.ly.com`、`ghotel.ly.com`、`bus.ly.com`、`flights.ly.com`、`ship.ly.com`、`m.ly.com`、`passport.ly.com` | [www.ly.com](https://www.ly.com/) | 入口、引用 |
-| [Traveloka](Surge/Travel/Traveloka.list) | `www.traveloka.com`、`api-web.traveloka.com`、`img.cnt.traveloka.com` | [www.traveloka.com](https://www.traveloka.com/) | 入口、引用 |
-| [Trip.com · TripCom](Surge/Travel/TripCom.list) | `www.trip.com`、`hk.trip.com`、`pages.trip.com` | [www.trip.com](https://www.trip.com/hotels/) | 入口、引用 |
-| [途家 · Tujia](Surge/Travel/Tujia.list) | `www.tujia.com`、`m.tujia.com`、`booking.tujia.com`、`order.tujia.com`、`passport.tujia.com`、`api.tujia.com` | [www.tujia.com](https://www.tujia.com/) | 入口、引用 |
 
 ### 餐饮与外卖
 
 | 文件 | 精确主机 | 核对链接 | 依据 |
 | --- | --- | --- | --- |
 | [Bolt 外卖 · BoltFood](Surge/Food/BoltFood.list) | `food.bolt.eu` | [food.bolt.eu](https://food.bolt.eu/) | 入口 |
-| [Deliveroo](Surge/Food/Deliveroo.list) | `deliveroo.co.uk` | [deliveroo.co.uk](https://deliveroo.co.uk/) | 入口 |
-| [叮咚买菜 · Dingdong](Surge/Food/Dingdong.list) | `www.100.me` | [www.100.me](https://www.100.me/) | 入口 |
-| [达美乐 · Dominos](Surge/Food/Dominos.list) | `www.dominos.com`、`order.dominos.com` | [www.dominos.com](https://www.dominos.com/) | 入口、引用 |
-| [DoorDash](Surge/Food/DoorDash.list) | `www.doordash.com`、`cdn.doordash.com`、`identity.doordash.com`、`help.doordash.com` | [www.doordash.com](https://www.doordash.com/) | 入口、引用 |
-| [全家中国 · FamilyMart](Surge/Food/FamilyMart.list) | `www.familymart.com.cn` | [www.familymart.com.cn](https://www.familymart.com.cn/) | 入口 |
-| [Foodpanda](Surge/Food/Foodpanda.list) | `www.foodpanda.com`、`www.foodpanda.com.tw`、`www.foodpanda.hk`、`www.foodpanda.sg`、`www.foodpanda.my` | [www.foodpanda.com](https://www.foodpanda.com/) | 入口、引用 |
 | [Grab 外卖 · GrabFood](Surge/Food/GrabFood.list) | `food.grab.com` | [food.grab.com](https://food.grab.com/) | 入口 |
-| [Grubhub](Surge/Food/Grubhub.list) | `www.grubhub.com`、`assets.grubhub.com`、`media-cdn.grubhub.com` | [www.grubhub.com](https://www.grubhub.com/) | 入口、引用 |
-| [海底捞 · Haidilao](Surge/Food/Haidilao.list) | `www.haidilao.com` | [www.haidilao.com](https://www.haidilao.com/) | 入口 |
-| [盒马 · Hema](Surge/Food/Hema.list) | `www.freshippo.com` | [www.freshippo.com](https://www.freshippo.com/) | 入口 |
-| [喜茶 · HeyTea](Surge/Food/HeyTea.list) | `www.heytea.com`、`www-cos-cdn.heytea.com` | [www.heytea.com](https://www.heytea.com/) | 入口、引用 |
-| [JustEat](Surge/Food/JustEat.list) | `www.just-eat.co.uk` | [www.just-eat.co.uk](https://www.just-eat.co.uk/) | 入口 |
-| [肯德基中国 · KFCChina](Surge/Food/KFCChina.list) | `www.kfc.com.cn` | [www.kfc.com.cn](https://www.kfc.com.cn/) | 入口 |
-| [瑞幸咖啡 · Luckin](Surge/Food/Luckin.list) | `www.lkcoffee.com` | [www.lkcoffee.com](https://www.lkcoffee.com/) | 入口 |
-| [麦当劳 · McDonalds](Surge/Food/McDonalds.list) | `www.mcdonalds.com` | [www.mcdonalds.com](https://www.mcdonalds.com/) | 入口 |
-| [麦当劳中国 · McDonaldsChina](Surge/Food/McDonaldsChina.list) | `www.mcdonalds.com.cn` | [www.mcdonalds.com.cn](https://www.mcdonalds.com.cn/) | 入口 |
-| [OpenTable](Surge/Food/OpenTable.list) | `www.opentable.com`、`www.opentable.co.uk`、`www.opentable.ca` | [www.opentable.com](https://www.opentable.com/) | 入口、引用 |
-| [必胜客中国 · PizzaHutChina](Surge/Food/PizzaHutChina.list) | `www.pizzahut.com.cn` | [www.pizzahut.com.cn](https://www.pizzahut.com.cn/) | 入口 |
-| [星巴克 · Starbucks](Surge/Food/Starbucks.list) | `www.starbucks.com`、`cloudassets.starbucks.com` | [www.starbucks.com](https://www.starbucks.com/) | 入口、引用 |
-| [星巴克中国 · StarbucksChina](Surge/Food/StarbucksChina.list) | `www.starbucks.com.cn`、`auth.starbucks.com.cn`、`order.starbucks.com.cn`、`cards.starbucks.com.cn`、`profile.starbucks.com.cn` | [www.starbucks.com.cn](https://www.starbucks.com.cn/) | 入口、引用 |
-| [赛百味 · Subway](Surge/Food/Subway.list) | `www.subway.com` | [www.subway.com](https://www.subway.com/) | 入口 |
-| [食べログ · Tabelog](Surge/Food/Tabelog.list) | `tabelog.com`、`s.tabelog.com`、`yoyaku.tabelog.com` | [tabelog.com](https://tabelog.com/) | 入口、引用 |
-| [TimHortons](Surge/Food/TimHortons.list) | `www.timhortons.com` | [www.timhortons.com](https://www.timhortons.com/) | 入口 |
-| [UberEats](Surge/Food/UberEats.list) | `www.ubereats.com`、`eats.uber.com`、`merchants.ubereats.com` | [www.ubereats.com](https://www.ubereats.com/) | 入口、引用 |
+| [UberEats](Surge/Food/UberEats.list) | `eats.uber.com` | [www.ubereats.com](https://www.ubereats.com/) | 入口、引用 |
 
 ### 快递与物流
 
 | 文件 | 精确主机 | 核对链接 | 依据 |
 | --- | --- | --- | --- |
-| [澳大利亚邮政 · AustraliaPost](Surge/Logistics/AustraliaPost.list) | `auspost.com.au`、`digitalapi.auspost.com.au` | [auspost.com.au](https://auspost.com.au/) | 入口、引用 |
-| [加拿大邮政 · CanadaPost](Surge/Logistics/CanadaPost.list) | `www.canadapost-postescanada.ca`、`sso-osu.canadapost-postescanada.ca` | [www.canadapost-postescanada.ca](https://www.canadapost-postescanada.ca/) | 入口、引用 |
-| [中国邮政 · ChinaPost](Surge/Logistics/ChinaPost.list) | `www.chinapost.com.cn` | [www.chinapost.com.cn](https://www.chinapost.com.cn/) | 入口 |
-| [中华邮政 · ChunghwaPost](Surge/Logistics/ChunghwaPost.list) | `www.post.gov.tw`、`ezpost.post.gov.tw`、`postserv.post.gov.tw` | [www.post.gov.tw](https://www.post.gov.tw/) | 入口、引用 |
-| [德邦快递 · Deppon](Surge/Logistics/Deppon.list) | `www.deppon.com` | [www.deppon.com](https://www.deppon.com/) | 入口 |
-| [DHL](Surge/Logistics/DHL.list) | `www.dhl.com` | [www.dhl.com](https://www.dhl.com/) | 入口 |
 | [DHL](Surge/Logistics/DHL.list) | `mydhl.express.dhl` | [mydhl.express.dhl](https://mydhl.express.dhl/) | 入口 |
-| [DPD](Surge/Logistics/DPD.list) | `www.dpd.com` | [www.dpd.com](https://www.dpd.com/) | 入口 |
-| [邮政速递 · EMS](Surge/Logistics/EMS.list) | `www.ems.com.cn` | [www.chinapost.com.cn](https://www.chinapost.com.cn/) | 引用 |
-| [FedEx](Surge/Logistics/FedEx.list) | `www.fedex.com`、`local.fedex.com` | [www.fedex.com](https://www.fedex.com/en-us/tracking.html) | 入口、引用 |
-| [日本邮便 · JapanPost](Surge/Logistics/JapanPost.list) | `www.post.japanpost.jp` | [www.post.japanpost.jp](https://www.post.japanpost.jp/) | 入口 |
-| [日本邮便 · JapanPost](Surge/Logistics/JapanPost.list) | `trackings.post.japanpost.jp` | [trackings.post.japanpost.jp](https://trackings.post.japanpost.jp/services/srv/search/input) | 入口 |
-| [京东物流 · JDL](Surge/Logistics/JDL.list) | `www.jdl.com`、`api.jdl.com` | [www.jdl.com](https://www.jdl.com/) | 入口、引用 |
-| [极兔速递 · JNT](Surge/Logistics/JNT.list) | `www.jtexpress.com` | [www.jtexpress.com](https://www.jtexpress.com/) | 入口 |
-| [极兔速递 · JNT](Surge/Logistics/JNT.list) | `www.jtexpress.cn`、`hk.jtexpress.com` | [www.jtexpress.cn](https://www.jtexpress.cn/) | 入口、引用 |
-| [韩国邮政 · KoreaPost](Surge/Logistics/KoreaPost.list) | `www.epost.go.kr` | [www.epost.go.kr](https://www.epost.go.kr/) | 入口 |
-| [快递100 · Kuaidi100](Surge/Logistics/Kuaidi100.list) | `www.kuaidi100.com`、`m.kuaidi100.com`、`api.kuaidi100.com`、`sso.kuaidi100.com` | [www.kuaidi100.com](https://www.kuaidi100.com/) | 入口、引用 |
-| [法国邮政 · LaPoste](Surge/Logistics/LaPoste.list) | `www.laposte.fr`、`moncompte.laposte.fr`、`localiser.laposte.fr` | [www.laposte.fr](https://www.laposte.fr/) | 入口、引用 |
-| [皇家邮政 · RoyalMail](Surge/Logistics/RoyalMail.list) | `www.royalmail.com`、`send.royalmail.com`、`parcel.royalmail.com` | [www.royalmail.com](https://www.royalmail.com/) | 入口、引用 |
-| [佐川急便 · Sagawa](Surge/Logistics/Sagawa.list) | `www.sagawa-exp.co.jp`、`k2k.sagawa-exp.co.jp`、`search.sagawa-exp.co.jp` | [www.sagawa-exp.co.jp](https://www.sagawa-exp.co.jp/) | 入口、引用 |
 | [顺丰香港 · SFHK](Surge/Logistics/SFHK.list) | `htm.sf-express.com`、`hk.sf-express.com` | [htm.sf-express.com](https://htm.sf-express.com/hk/tc/dynamic_function/waybill/) | 入口、引用 |
-| [顺丰国际 · SFInternational](Surge/Logistics/SFInternational.list) | `www.sf-international.com` | [www.sf-international.com](https://www.sf-international.com/) | 入口 |
-| [新加坡邮政 · SingPost](Surge/Logistics/SingPost.list) | `www.singpost.com` | [www.singpost.com](https://www.singpost.com/) | 入口 |
-| [申通快递 · STO](Surge/Logistics/STO.list) | `www.sto.cn` | [www.sto.cn](https://www.sto.cn/) | 入口 |
-| [17TRACK · Tracking17](Surge/Logistics/Tracking17.list) | `www.17track.net`、`m.17track.net`、`static.17track.net`、`res.17track.net` | [www.17track.net](https://www.17track.net/) | 入口、引用 |
-| [17TRACK · Tracking17](Surge/Logistics/Tracking17.list) | `t.17track.net` | [t.17track.net](https://t.17track.net/) | 入口 |
-| [UPS](Surge/Logistics/UPS.list) | `www.ups.com`、`assets.ups.com`、`webapis.ups.com` | [developer.ups.com](https://developer.ups.com/api/reference?loc=en_US) | 引用 |
-| [美国邮政 · USPS](Surge/Logistics/USPS.list) | `www.usps.com`、`tools.usps.com`、`postcalc.usps.com`、`reg.usps.com`、`informeddelivery.usps.com` | [www.usps.com](https://www.usps.com/) | 入口、引用 |
-| [雅玛多 · Yamato](Surge/Logistics/Yamato.list) | `www.kuronekoyamato.co.jp`、`cmypage.kuronekoyamato.co.jp` | [www.kuronekoyamato.co.jp](https://www.kuronekoyamato.co.jp/) | 入口、引用 |
-| [雅玛多 · Yamato](Surge/Logistics/Yamato.list) | `toi.kuronekoyamato.co.jp` | [toi.kuronekoyamato.co.jp](https://toi.kuronekoyamato.co.jp/cgi-bin/tneko) | 入口 |
-| [圆通速递 · YTO](Surge/Logistics/YTO.list) | `www.yto.net.cn`、`mec.yto.net.cn`、`ec-rs-cdn.yto56.com.cn` | [www.yto.net.cn](https://www.yto.net.cn/) | 入口、引用 |
-| [韵达快递 · Yunda](Surge/Logistics/Yunda.list) | `www.yundaex.com`、`web.yundaex.com` | [www.yundaex.com](https://www.yundaex.com/) | 入口、引用 |
-| [中通快递 · ZTO](Surge/Logistics/ZTO.list) | `www.zto.com`、`my.zto.com`、`mapi.zto.com`、`mtoc.zto.com`、`fscdn.zto.com` | [www.zto.com](https://www.zto.com/) | 入口、引用 |
 
 ### 政务与公共服务
 
 | 文件 | 精确主机 | 核对链接 | 依据 |
 | --- | --- | --- | --- |
 | [首都之窗 · BeijingGov](Surge/PublicService/BeijingGov.list) | `www.beijing.gov.cn`、`banshi.beijing.gov.cn`、`zhengce.beijing.gov.cn` | [www.beijing.gov.cn](https://www.beijing.gov.cn/) | 入口、引用 |
-| [中国气象局 · CMA](Surge/PublicService/CMA.list) | `www.cma.gov.cn`、`data.cma.cn`、`zwfw.cma.gov.cn` | [www.cma.gov.cn](https://www.cma.gov.cn/) | 入口、引用 |
-| [台湾气象署 · CWA](Surge/PublicService/CWA.list) | `www.cwa.gov.tw` | [www.cwa.gov.tw](https://www.cwa.gov.tw/) | 入口 |
-| [台湾气象署 · CWA](Surge/PublicService/CWA.list) | `opendata.cwa.gov.tw` | [opendata.cwa.gov.tw](https://opendata.cwa.gov.tw/) | 入口 |
 | [澳大利亚 myGov · GovAU](Surge/PublicService/GovAU.list) | `www.australia.gov.au`、`my.gov.au`、`login.my.gov.au`、`apigw.my.gov.au` | [www.australia.gov.au](https://www.australia.gov.au/) | 入口、跳转、引用 |
 | [加拿大政府 · GovCA](Surge/PublicService/GovCA.list) | `www.canada.ca` | [www.canada.ca](https://www.canada.ca/) | 入口 |
 | [中国政府网 · GovCN](Surge/PublicService/GovCN.list) | `www.gov.cn`、`sousuo.www.gov.cn`、`liuyan.www.gov.cn`、`user.www.gov.cn` | [www.gov.cn](https://www.gov.cn/) | 入口、引用 |
-| [国家政务服务平台 · GovernmentServices](Surge/PublicService/GovernmentServices.list) | `gjzwfw.www.gov.cn`、`app.gjzwfw.gov.cn`、`www.gjzwfw.gov.cn` | [gjzwfw.www.gov.cn](https://gjzwfw.www.gov.cn/) | 入口、引用 |
-| [国家政务服务平台 · GovernmentServices](Surge/PublicService/GovernmentServices.list) | `login.gjzwfw.gov.cn` | [www.12333.gov.cn](https://www.12333.gov.cn/) | 引用 |
+| [国家政务服务平台 · GovernmentServices](Surge/PublicService/GovernmentServices.list) | `gjzwfw.www.gov.cn` | [gjzwfw.www.gov.cn](https://gjzwfw.www.gov.cn/) | 入口、引用 |
 | [香港政府一站通 · GovHK](Surge/PublicService/GovHK.list) | `www.gov.hk` | [www.gov.hk](https://www.gov.hk/) | 入口 |
 | [澳门政府入口 · GovMO](Surge/PublicService/GovMO.list) | `www.gov.mo`、`app.gov.mo`、`data.gov.mo` | [www.gov.mo](https://www.gov.mo/) | 入口、引用 |
 | [新加坡政府 · GovSG](Surge/PublicService/GovSG.list) | `www.gov.sg` | [www.gov.sg](https://www.gov.sg/) | 入口 |
 | [我的E政府 · GovTW](Surge/PublicService/GovTW.list) | `www.gov.tw`、`api.www.gov.tw` | [www.gov.tw](https://www.gov.tw/) | 入口、引用 |
 | [英国政府 · GovUK](Surge/PublicService/GovUK.list) | `www.gov.uk` | [www.gov.uk](https://www.gov.uk/) | 入口 |
 | [美国政府 · GovUS](Surge/PublicService/GovUS.list) | `www.usa.gov`、`search.usa.gov` | [www.usa.gov](https://www.usa.gov/) | 入口、引用 |
-| [广东政务服务网 · GuangdongGov](Surge/PublicService/GuangdongGov.list) | `www.gdzwfw.gov.cn`、`apps.gdzwfw.gov.cn`、`static.gdzwfw.gov.cn` | [www.gdzwfw.gov.cn](https://www.gdzwfw.gov.cn/portal/index) | 入口、引用 |
-| [国家医疗保障局 · HealthcareCN](Surge/PublicService/HealthcareCN.list) | `www.nhsa.gov.cn`、`fuwu.nhsa.gov.cn`、`code.nhsa.gov.cn` | [www.nhsa.gov.cn](https://www.nhsa.gov.cn/) | 入口、引用 |
-| [新加坡HealthHub · HealthHubSG](Surge/PublicService/HealthHubSG.list) | `www.healthhub.sg`、`eservices.healthhub.sg` | [www.healthhub.sg](https://www.healthhub.sg/) | 入口、引用 |
-| [香港天文台 · HKO](Surge/PublicService/HKO.list) | `www.hko.gov.hk` | [www.hko.gov.hk](https://www.hko.gov.hk/) | 入口 |
-| [香港天文台 · HKO](Surge/PublicService/HKO.list) | `data.weather.gov.hk` | [www.hko.gov.hk](https://www.hko.gov.hk/en/abouthko/opendata_intro.htm) | 引用 |
-| [智方便 · IAMSmart](Surge/PublicService/IAMSmart.list) | `www.iamsmart.gov.hk` | [www.iamsmart.gov.hk](https://www.iamsmart.gov.hk/) | 入口 |
-| [国家移民管理局 · ImmigrationCN](Surge/PublicService/ImmigrationCN.list) | `www.nia.gov.cn` | [www.nia.gov.cn](https://www.nia.gov.cn/) | 入口 |
-| [国家移民管理局 · ImmigrationCN](Surge/PublicService/ImmigrationCN.list) | `s.nia.gov.cn` | [s.nia.gov.cn](https://s.nia.gov.cn/) | 入口 |
 | [增值税发票查验 · InvoiceCheck](Surge/PublicService/InvoiceCheck.list) | `inv-veri.chinatax.gov.cn` | [inv-veri.chinatax.gov.cn](https://inv-veri.chinatax.gov.cn/) | 入口 |
-| [江苏政务服务 · JiangsuGov](Surge/PublicService/JiangsuGov.list) | `www.jszwfw.gov.cn`、`12345.jszwfw.gov.cn` | [www.jszwfw.gov.cn](https://www.jszwfw.gov.cn/) | 入口、引用 |
-| [日本气象厅 · JMA](Surge/PublicService/JMA.list) | `www.jma.go.jp`、`www.data.jma.go.jp` | [www.jma.go.jp](https://www.jma.go.jp/) | 入口、引用 |
-| [中国法律服务网 · LegalAid](Surge/PublicService/LegalAid.list) | `www.12348.gov.cn` | [www.12348.gov.cn](https://www.12348.gov.cn/) | 入口 |
-| [新加坡LifeSG · LifeSG](Surge/PublicService/LifeSG.list) | `www.life.gov.sg` | [www.life.gov.sg](https://www.life.gov.sg/) | 入口 |
-| [澳大利亚气象局 · MeteorologyAU](Surge/PublicService/MeteorologyAU.list) | `www.bom.gov.au`、`api.bom.gov.au` | [www.bom.gov.au](https://www.bom.gov.au/) | 入口、引用 |
-| [英国国家医疗服务 · NHS](Surge/PublicService/NHS.list) | `www.nhs.uk`、`111.nhs.uk`、`www.nhsapp.service.nhs.uk` | [www.nhs.uk](https://www.nhs.uk/) | 入口、引用 |
-| [中央气象台 · NMC](Surge/PublicService/NMC.list) | `www.nmc.cn` | [www.nmc.cn](https://www.nmc.cn/) | 入口 |
-| [上海一网通办 · ShanghaiGov](Surge/PublicService/ShanghaiGov.list) | `www.shanghai.gov.cn` | [www.shanghai.gov.cn](https://www.shanghai.gov.cn/) | 入口 |
 | [上海一网通办 · ShanghaiGov](Surge/PublicService/ShanghaiGov.list) | `zwdt.sh.gov.cn` | [zwdt.sh.gov.cn](https://zwdt.sh.gov.cn/) | 入口 |
-| [新加坡 Singpass · Singpass](Surge/PublicService/Singpass.list) | `www.singpass.gov.sg`、`app.singpass.gov.sg`、`portal.singpass.gov.sg` | [www.singpass.gov.sg](https://www.singpass.gov.sg/) | 入口、引用 |
-| [国家社会保险公共服务平台 · SocialInsurance](Surge/PublicService/SocialInsurance.list) | `si.12333.gov.cn` | [si.12333.gov.cn](https://si.12333.gov.cn/) | 入口 |
-| [国家社会保险公共服务平台 · SocialInsurance](Surge/PublicService/SocialInsurance.list) | `www.12333.gov.cn` | [www.12333.gov.cn](https://www.12333.gov.cn/) | 入口 |
-| [国家电网 95598 · StateGrid](Surge/PublicService/StateGrid.list) | `www.95598.cn` | [www.95598.cn](https://www.95598.cn/) | 入口 |
 | [国家税务总局 · TaxCN](Surge/PublicService/TaxCN.list) | `www.chinatax.gov.cn`、`etax.chinatax.gov.cn`、`12366.chinatax.gov.cn`、`fgk.chinatax.gov.cn` | [www.chinatax.gov.cn](https://www.chinatax.gov.cn/) | 入口、引用 |
-| [北京交管服务 · Traffic12123](Surge/PublicService/Traffic12123.list) | `bj.122.gov.cn` | [www.beijing.gov.cn](https://www.beijing.gov.cn/) | 北京市政府车辆违法查询链接 |
-| [中国天气网 · WeatherChina](Surge/PublicService/WeatherChina.list) | `www.weather.com.cn`、`typhoon.weather.com.cn`、`i.weather.com.cn` | [www.weather.com.cn](https://www.weather.com.cn/) | 入口、引用 |
-| [新加坡气象署 · WeatherSG](Surge/PublicService/WeatherSG.list) | `www.weather.gov.sg` | [www.weather.gov.sg](https://www.weather.gov.sg/) | 入口 |
-| [美国天气预报 · WeatherUS](Surge/PublicService/WeatherUS.list) | `forecast.weather.gov` | [www.noaa.gov](https://www.noaa.gov/) | 美国海洋和大气管理局官网链接 |
 
 ## 第八阶段
 
@@ -1090,67 +893,14 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | 规则文件 | 匹配范围 | 查阅链接 | 核对方式 |
 | --- | --- | --- | --- |
 | [AI/MiniMax](Surge/AI/MiniMax.list) | `minimax.io` | [minimax.io](https://minimax.io/) | HTTPS 302 跳转至 www.minimax.io |
-| [Airlines/ANA](Surge/Airlines/ANA.list) | `ana.co.jp` | [ana.co.jp](https://ana.co.jp/) | HTTPS 301 跳转至 www.ana.co.jp |
-| [Airlines/AirAsia](Surge/Airlines/AirAsia.list) | `airasia.com` | [airasia.com](https://airasia.com/) | HTTPS 301 跳转至 www.airasia.com |
-| [Airlines/AirCanada](Surge/Airlines/AirCanada.list) | `aircanada.com` | [aircanada.com](https://aircanada.com/) | HTTPS 301 跳转至同服务入口 |
-| [Airlines/AirNewZealand](Surge/Airlines/AirNewZealand.list) | `airnewzealand.com` | [airnewzealand.com](https://airnewzealand.com/) | HTTPS 301 跳转至 www.airnewzealand.com |
-| [Airlines/BritishAirways](Surge/Airlines/BritishAirways.list) | `britishairways.com` | [britishairways.com](https://britishairways.com/) | HTTPS 200 直达官网 |
-| [Airlines/Cathay](Surge/Airlines/Cathay.list) | `cathaypacific.com` | [cathaypacific.com](https://cathaypacific.com/) | HTTPS 301 跳转至 www.cathaypacific.com |
-| [Airlines/ChinaEastern](Surge/Airlines/ChinaEastern.list) | `ceair.com` | [ceair.com](https://ceair.com/) | HTTPS 301 跳转至 www.ceair.com |
-| [Airlines/ChinaSouthern](Surge/Airlines/ChinaSouthern.list) | `csair.com` | [csair.com](https://csair.com/) | HTTPS 200 直达官网 |
-| [Airlines/EasyJet](Surge/Airlines/EasyJet.list) | `easyjet.com` | [easyjet.com](https://easyjet.com/) | HTTPS 301 跳转至 www.easyjet.com |
-| [Airlines/Emirates](Surge/Airlines/Emirates.list) | `emirates.com` | [emirates.com](https://emirates.com/) | HTTPS 301 跳转至 www.emirates.com |
-| [Airlines/FlightAware](Surge/Airlines/FlightAware.list) | `flightaware.com` | [flightaware.com](https://flightaware.com/) | HTTPS 308 跳转至 www.flightaware.com |
-| [Airlines/Flightradar24](Surge/Airlines/Flightradar24.list) | `flightradar24.com` | [flightradar24.com](https://flightradar24.com/) | HTTPS 301 跳转至 www.flightradar24.com |
-| [Airlines/HainanAir](Surge/Airlines/HainanAir.list) | `hainanairlines.com` | [hainanairlines.com](https://hainanairlines.com/) | HTTPS 301 跳转至 www.hainanairlines.com |
-| [Airlines/JAL](Surge/Airlines/JAL.list) | `jal.co.jp` | [jal.co.jp](https://jal.co.jp/) | HTTPS 302 跳转至 www.jal.co.jp |
-| [Airlines/Lufthansa](Surge/Airlines/Lufthansa.list) | `lufthansa.com` | [lufthansa.com](https://lufthansa.com/) | HTTPS 301 跳转至 www.lufthansa.com |
-| [Airlines/Ryanair](Surge/Airlines/Ryanair.list) | `ryanair.com` | [ryanair.com](https://ryanair.com/) | HTTPS 302 跳转至 www.ryanair.com |
-| [Airlines/Scoot](Surge/Airlines/Scoot.list) | `flyscoot.com` | [flyscoot.com](https://flyscoot.com/) | HTTPS 301 跳转至 www.flyscoot.com |
-| [Airlines/SingaporeAir](Surge/Airlines/SingaporeAir.list) | `singaporeair.com` | [singaporeair.com](https://singaporeair.com/) | HTTPS 301 跳转至 www.singaporeair.com |
-| [Airlines/SpringAir](Surge/Airlines/SpringAir.list) | `ch.com` | [ch.com](https://ch.com/) | HTTPS 302 跳转至 www.ch.com |
-| [Airlines/United](Surge/Airlines/United.list) | `united.com` | [united.com](https://united.com/) | HTTPS 302 跳转至 www.united.com |
-| [Airlines/VariFlight](Surge/Airlines/VariFlight.list) | `variflight.com` | [variflight.com](https://variflight.com/) | HTTPS 301 跳转至 www.variflight.com |
 | [Apple/AppleCore](Surge/Apple/AppleCore.list) | `apple.com` | [apple.com](https://apple.com/) | HTTPS 301 跳转至 www.apple.com |
 | [China/Baidu](Surge/China/Baidu.list) | `baidu.com` | [baidu.com](https://baidu.com/) | HTTPS 301 跳转至 www.baidu.com |
 | [China/Kuaishou](Surge/China/Kuaishou.list) | `kuaishou.com` | [kuaishou.com](https://kuaishou.com/) | HTTPS 301 跳转至 www.kuaishou.com |
 | [Cloud/Aliyun](Surge/Cloud/Aliyun.list) | `aliyun.com` | [alibabacloud.com](https://alibabacloud.com/)、[aliyun.com](https://aliyun.com/) | HTTPS 301 跳转至 www.alibabacloud.com；HTTPS 301 跳转至 www.aliyun.com |
 | [Cloud/Cloudflare](Surge/Cloud/Cloudflare.list) | `cloudflare.com` | [cloudflare.com](https://cloudflare.com/) | HTTPS 301 跳转至 www.cloudflare.com |
-| [Food/Dingdong](Surge/Food/Dingdong.list) | `100.me` | [100.me](https://100.me/) | HTTPS 200 直达官网 |
-| [Food/Dominos](Surge/Food/Dominos.list) | `dominos.com` | [dominos.com](https://dominos.com/) | HTTPS 301 跳转至 www.dominos.com |
-| [Food/Foodpanda](Surge/Food/Foodpanda.list) | `foodpanda.com`、`foodpanda.com.tw`、`foodpanda.hk`、`foodpanda.my`、`foodpanda.sg` | [foodpanda.com](https://foodpanda.com/)、[foodpanda.com.tw](https://foodpanda.com.tw/)、[foodpanda.hk](https://foodpanda.hk/)、[foodpanda.my](https://foodpanda.my/)、[foodpanda.sg](https://foodpanda.sg/) | HTTPS 301 跳转至 www.foodpanda.com；HTTPS 301 跳转至 www.foodpanda.com.tw；HTTPS 301 跳转至 www.foodpanda.hk；HTTPS 301 跳转至 www.foodpanda.my；HTTPS 301 跳转至 www.foodpanda.sg |
-| [Food/Grubhub](Surge/Food/Grubhub.list) | `grubhub.com` | [grubhub.com](https://grubhub.com/) | HTTPS 301 跳转至 www.grubhub.com |
-| [Food/Haidilao](Surge/Food/Haidilao.list) | `haidilao.com` | [haidilao.com](https://haidilao.com/) | HTTPS 200 直达官网 |
-| [Food/Hema](Surge/Food/Hema.list) | `freshippo.com` | [freshippo.com](https://freshippo.com/) | HTTPS 200 直达官网 |
-| [Food/HeyTea](Surge/Food/HeyTea.list) | `heytea.com` | [heytea.com](https://heytea.com/) | HTTPS 301 跳转至 www.heytea.com |
-| [Food/JustEat](Surge/Food/JustEat.list) | `just-eat.co.uk` | [just-eat.co.uk](https://just-eat.co.uk/) | HTTPS 301 跳转至 www.just-eat.co.uk |
-| [Food/Luckin](Surge/Food/Luckin.list) | `lkcoffee.com` | [lkcoffee.com](https://lkcoffee.com/) | HTTPS 200 直达官网 |
-| [Food/McDonalds](Surge/Food/McDonalds.list) | `mcdonalds.com` | [mcdonalds.com](https://mcdonalds.com/) | HTTPS 301 跳转至 www.mcdonalds.com |
-| [Food/OpenTable](Surge/Food/OpenTable.list) | `opentable.ca`、`opentable.co.uk`、`opentable.com` | [opentable.ca](https://opentable.ca/)、[opentable.co.uk](https://opentable.co.uk/)、[opentable.com](https://opentable.com/) | HTTPS 301 跳转至 www.opentable.ca；HTTPS 301 跳转至 www.opentable.co.uk；HTTPS 301 跳转至 www.opentable.com |
-| [Food/Starbucks](Surge/Food/Starbucks.list) | `starbucks.com` | [starbucks.com](https://starbucks.com/) | HTTPS 301 跳转至 www.starbucks.com |
-| [Food/StarbucksChina](Surge/Food/StarbucksChina.list) | `starbucks.com.cn` | [starbucks.com.cn](https://starbucks.com.cn/) | HTTPS 301 跳转至 www.starbucks.com.cn |
-| [Food/Subway](Surge/Food/Subway.list) | `subway.com` | [subway.com](https://subway.com/) | HTTPS 301 跳转至 www.subway.com |
-| [Food/TimHortons](Surge/Food/TimHortons.list) | `timhortons.com` | [timhortons.com](https://timhortons.com/) | HTTPS 301 跳转至 www.timhortons.com |
-| [Food/UberEats](Surge/Food/UberEats.list) | `ubereats.com` | [ubereats.com](https://ubereats.com/) | HTTPS 301 跳转至 www.ubereats.com |
 | [Game/GOG](Surge/Game/GOG.list) | `gog.com` | [gog.com](https://gog.com/) | HTTPS 301 跳转至 www.gog.com |
 | [Game/Warframe](Surge/Game/Warframe.list) | `warframe.com` | [warframe.com](https://warframe.com/) | HTTPS 302 跳转至 www.warframe.com |
 | [Google/Search](Surge/Google/Search.list) | `google.co.jp`、`google.co.uk`、`google.com`、`google.com.hk` | [google.co.jp](https://google.co.jp/)、[google.co.uk](https://google.co.uk/)、[google.com](https://google.com/)、[google.com.hk](https://google.com.hk/) | HTTPS 301 跳转至 www.google.co.jp；HTTPS 301 跳转至 www.google.co.uk；HTTPS 301 跳转至 www.google.com；HTTPS 301 跳转至 www.google.com.hk |
-| [Logistics/CanadaPost](Surge/Logistics/CanadaPost.list) | `canadapost-postescanada.ca` | [canadapost-postescanada.ca](https://canadapost-postescanada.ca/) | HTTPS 301 跳转至 www.canadapost-postescanada.ca |
-| [Logistics/DHL](Surge/Logistics/DHL.list) | `dhl.com` | [dhl.com](https://dhl.com/) | HTTPS 301 跳转至 www.dhl.com |
-| [Logistics/DPD](Surge/Logistics/DPD.list) | `dpd.com` | [dpd.com](https://dpd.com/) | HTTPS 301 跳转至 www.dpd.com |
-| [Logistics/FedEx](Surge/Logistics/FedEx.list) | `fedex.com` | [fedex.com](https://fedex.com/) | HTTPS 301 跳转至 www.fedex.com |
-| [Logistics/JDL](Surge/Logistics/JDL.list) | `jdl.com` | [jdl.com](https://jdl.com/) | HTTPS 301 跳转至 www.jdl.com |
-| [Logistics/JNT](Surge/Logistics/JNT.list) | `jtexpress.cn`、`jtexpress.com` | [jtexpress.cn](https://jtexpress.cn/)、[jtexpress.com](https://jtexpress.com/) | HTTPS 200 直达官网 |
-| [Logistics/KoreaPost](Surge/Logistics/KoreaPost.list) | `epost.go.kr` | [epost.go.kr](https://epost.go.kr/) | HTTPS 200 直达官网 |
-| [Logistics/Kuaidi100](Surge/Logistics/Kuaidi100.list) | `kuaidi100.com` | [kuaidi100.com](https://kuaidi100.com/) | HTTPS 302 跳转至 www.kuaidi100.com |
-| [Logistics/LaPoste](Surge/Logistics/LaPoste.list) | `laposte.fr` | [laposte.fr](https://laposte.fr/) | HTTPS 301 跳转至 www.laposte.fr |
-| [Logistics/RoyalMail](Surge/Logistics/RoyalMail.list) | `royalmail.com` | [royalmail.com](https://royalmail.com/) | HTTPS 301 跳转至 www.royalmail.com |
-| [Logistics/SingPost](Surge/Logistics/SingPost.list) | `singpost.com` | [singpost.com](https://singpost.com/) | HTTPS 301 跳转至 www.singpost.com |
-| [Logistics/Tracking17](Surge/Logistics/Tracking17.list) | `17track.net` | [17track.net](https://17track.net/) | HTTPS 301 跳转至 www.17track.net |
-| [Logistics/UPS](Surge/Logistics/UPS.list) | `ups.com` | [ups.com](https://ups.com/) | HTTPS 301 跳转至 www.ups.com |
-| [Logistics/USPS](Surge/Logistics/USPS.list) | `usps.com` | [usps.com](https://usps.com/) | HTTPS 301 跳转至 www.usps.com |
-| [Logistics/Yunda](Surge/Logistics/Yunda.list) | `yundaex.com` | [yundaex.com](https://yundaex.com/) | HTTPS 302 跳转至同服务入口 |
-| [Logistics/ZTO](Surge/Logistics/ZTO.list) | `zto.com` | [zto.com](https://zto.com/) | HTTPS 301 跳转至 www.zto.com |
 | [Media/Huya](Surge/Media/Huya.list) | `huya.com` | [huya.com](https://huya.com/) | HTTPS 302 跳转至 www.huya.com |
 | [PublicService/GovAU](Surge/PublicService/GovAU.list) | `australia.gov.au` | [australia.gov.au](https://australia.gov.au/) | HTTPS 302 跳转至 www.australia.gov.au |
 | [PublicService/GovCA](Surge/PublicService/GovCA.list) | `canada.ca` | [canada.ca](https://canada.ca/) | HTTPS 302 跳转至 www.canada.ca |
@@ -1159,67 +909,10 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [PublicService/GovTW](Surge/PublicService/GovTW.list) | `gov.tw` | [gov.tw](https://gov.tw/) | HTTPS 302 跳转至 www.gov.tw |
 | [PublicService/GovUK](Surge/PublicService/GovUK.list) | `gov.uk` | [gov.uk](https://gov.uk/) | HTTPS 301 跳转至 www.gov.uk |
 | [PublicService/GovUS](Surge/PublicService/GovUS.list) | `usa.gov` | [usa.gov](https://usa.gov/) | HTTPS 302 跳转至 www.usa.gov |
-| [PublicService/HealthHubSG](Surge/PublicService/HealthHubSG.list) | `healthhub.sg` | [healthhub.sg](https://healthhub.sg/) | HTTPS 301 跳转至 www.healthhub.sg |
-| [PublicService/IAMSmart](Surge/PublicService/IAMSmart.list) | `iamsmart.gov.hk` | [iamsmart.gov.hk](https://iamsmart.gov.hk/) | HTTPS 302 跳转至 www.iamsmart.gov.hk |
-| [PublicService/LifeSG](Surge/PublicService/LifeSG.list) | `life.gov.sg` | [life.gov.sg](https://life.gov.sg/) | HTTPS 301 跳转至同服务入口 |
-| [PublicService/MeteorologyAU](Surge/PublicService/MeteorologyAU.list) | `bom.gov.au` | [bom.gov.au](https://bom.gov.au/) | HTTPS 302 跳转至 www.bom.gov.au |
-| [PublicService/NHS](Surge/PublicService/NHS.list) | `nhs.uk` | [nhs.uk](https://nhs.uk/) | HTTPS 301 跳转至 www.nhs.uk |
-| [PublicService/NMC](Surge/PublicService/NMC.list) | `nmc.cn` | [nmc.cn](https://nmc.cn/) | HTTPS 200 直达官网 |
-| [PublicService/ShanghaiGov](Surge/PublicService/ShanghaiGov.list) | `shanghai.gov.cn` | [shanghai.gov.cn](https://shanghai.gov.cn/) | HTTPS 301 跳转至 www.shanghai.gov.cn |
-| [PublicService/Singpass](Surge/PublicService/Singpass.list) | `singpass.gov.sg` | [singpass.gov.sg](https://singpass.gov.sg/) | HTTPS 301 跳转至 www.singpass.gov.sg |
-| [PublicService/SocialInsurance](Surge/PublicService/SocialInsurance.list) | `12333.gov.cn` | [12333.gov.cn](https://12333.gov.cn/) | HTTPS 200 直达官网 |
-| [PublicService/StateGrid](Surge/PublicService/StateGrid.list) | `95598.cn` | [95598.cn](https://95598.cn/) | HTTPS 200 直达官网 |
-| [PublicService/WeatherChina](Surge/PublicService/WeatherChina.list) | `weather.com.cn` | [weather.com.cn](https://weather.com.cn/) | HTTPS 301 跳转至 www.weather.com.cn |
 | [Shopping/Amazon](Surge/Shopping/Amazon.list) | `amazon.com` | [amazon.ca](https://amazon.ca/)、[amazon.co.jp](https://amazon.co.jp/)、[amazon.co.uk](https://amazon.co.uk/)、[amazon.com](https://amazon.com/)、[amazon.com.au](https://amazon.com.au/)、[amazon.de](https://amazon.de/)、[amazon.es](https://amazon.es/)、[amazon.fr](https://amazon.fr/)、[amazon.in](https://amazon.in/)、[amazon.it](https://amazon.it/)、[amazon.sg](https://amazon.sg/) | HTTPS 301 跳转至 www.amazon.ca；HTTPS 301 跳转至 www.amazon.co.jp；HTTPS 301 跳转至 www.amazon.co.uk；HTTPS 301 跳转至 www.amazon.com；HTTPS 301 跳转至 www.amazon.com.au；HTTPS 301 跳转至 www.amazon.de；HTTPS 301 跳转至 www.amazon.es；HTTPS 301 跳转至 www.amazon.fr；HTTPS 301 跳转至 www.amazon.in；HTTPS 301 跳转至 www.amazon.it；HTTPS 301 跳转至同服务入口 |
 | [Shopping/Rakuten](Surge/Shopping/Rakuten.list) | `rakuten.co.jp` | [rakuten.co.jp](https://rakuten.co.jp/) | HTTPS 301 跳转至 www.rakuten.co.jp |
-| [Transit/Avis](Surge/Transit/Avis.list) | `avis.com` | [avis.com](https://avis.com/) | HTTPS 301 跳转至 www.avis.com |
-| [Transit/Caocao](Surge/Transit/Caocao.list) | `caocao.com.cn` | [caocao.com.cn](https://caocao.com.cn/) | HTTPS 308 跳转至 www.caocao.com.cn |
-| [Transit/DeutscheBahn](Surge/Transit/DeutscheBahn.list) | `bahn.de` | [bahn.de](https://bahn.de/) | HTTPS 301 跳转至同服务入口 |
-| [Transit/Enterprise](Surge/Transit/Enterprise.list) | `enterprise.com` | [enterprise.com](https://enterprise.com/) | HTTPS 301 跳转至 www.enterprise.com |
-| [Transit/Gojek](Surge/Transit/Gojek.list) | `gojek.com` | [gojek.com](https://gojek.com/) | HTTPS 307 跳转至 www.gojek.com |
 | [Transit/Grab](Surge/Transit/Grab.list) | `grab.com` | [grab.com](https://grab.com/) | HTTPS 302 跳转至 www.grab.com |
-| [Transit/Hertz](Surge/Transit/Hertz.list) | `hertz.com` | [hertz.com](https://hertz.com/) | HTTPS 301 跳转至 www.hertz.com |
-| [Transit/Italo](Surge/Transit/Italo.list) | `italotreno.com` | [italotreno.com](https://italotreno.com/) | HTTPS 301 跳转至 www.italotreno.com |
-| [Transit/KMB](Surge/Transit/KMB.list) | `kmb.hk` | [kmb.hk](https://kmb.hk/) | HTTPS 200 直达官网 |
-| [Transit/Huolala](Surge/Transit/Huolala.list) | `huolala.cn` | [huolala.cn](https://huolala.cn/) | HTTPS 301 跳转至 www.huolala.cn |
-| [Transit/Lalamove](Surge/Transit/Lalamove.list) | `lalamove.com` | [lalamove.com](https://lalamove.com/) | HTTPS 200 直达官网 |
-| [Transit/Lyft](Surge/Transit/Lyft.list) | `lyft.com` | [lyft.com](https://lyft.com/) | HTTPS 301 跳转至 www.lyft.com |
-| [Transit/MTR](Surge/Transit/MTR.list) | `mtr.com.hk` | [mtr.com.hk](https://mtr.com.hk/) | HTTPS 301 跳转至 www.mtr.com.hk |
-| [Transit/NS](Surge/Transit/NS.list) | `ns.nl` | [ns.nl](https://ns.nl/) | HTTPS 301 跳转至 www.ns.nl |
-| [Transit/NationalRail](Surge/Transit/NationalRail.list) | `nationalrail.co.uk` | [nationalrail.co.uk](https://nationalrail.co.uk/) | HTTPS 301 跳转至同服务入口 |
-| [Transit/OeBB](Surge/Transit/OeBB.list) | `oebb.at` | [oebb.at](https://oebb.at/) | HTTPS 302 跳转至 www.oebb.at |
-| [Transit/RATP](Surge/Transit/RATP.list) | `ratp.fr` | [ratp.fr](https://ratp.fr/) | HTTPS 301 跳转至 www.ratp.fr |
-| [Transit/Renfe](Surge/Transit/Renfe.list) | `renfe.com` | [renfe.com](https://renfe.com/) | HTTPS 302 跳转至 www.renfe.com |
-| [Transit/SMRT](Surge/Transit/SMRT.list) | `smrt.com.sg` | [smrt.com.sg](https://smrt.com.sg/) | HTTPS 301 跳转至 www.smrt.com.sg |
-| [Transit/Shenzhou](Surge/Transit/Shenzhou.list) | `zuche.com` | [zuche.com](https://zuche.com/) | HTTPS 301 跳转至 www.zuche.com |
-| [Transit/SimplyGo](Surge/Transit/SimplyGo.list) | `simplygo.com.sg` | [simplygo.com.sg](https://simplygo.com.sg/) | HTTPS 200 直达官网 |
-| [Transit/Sixt](Surge/Transit/Sixt.list) | `sixt.com` | [sixt.com](https://sixt.com/) | HTTPS 301 跳转至 www.sixt.com |
-| [Transit/Trainline](Surge/Transit/Trainline.list) | `thetrainline.com` | [thetrainline.com](https://thetrainline.com/) | HTTPS 301 跳转至 www.thetrainline.com |
 | [Transit/Uber](Surge/Transit/Uber.list) | `uber.com` | [uber.com](https://uber.com/) | HTTPS 301 跳转至 www.uber.com |
-| [Transit/Zipcar](Surge/Transit/Zipcar.list) | `zipcar.com` | [zipcar.com](https://zipcar.com/) | HTTPS 301 跳转至 www.zipcar.com |
-| [Travel/Agoda](Surge/Travel/Agoda.list) | `agoda.com` | [agoda.com](https://agoda.com/) | HTTPS 301 跳转至 www.agoda.com |
-| [Travel/Airbnb](Surge/Travel/Airbnb.list) | `airbnb.com` | [airbnb.com](https://airbnb.com/) | HTTPS 301 跳转至 www.airbnb.com |
-| [Travel/AirbnbCN](Surge/Travel/AirbnbCN.list) | `airbnb.cn` | [airbnb.cn](https://airbnb.cn/) | HTTPS 301 跳转至 www.airbnb.cn |
-| [Travel/Booking](Surge/Travel/Booking.list) | `booking.com` | [booking.com](https://booking.com/) | HTTPS 301 跳转至 www.booking.com |
-| [Travel/Expedia](Surge/Travel/Expedia.list) | `expedia.com` | [expedia.com](https://expedia.com/) | HTTPS 301 跳转至 www.expedia.com |
-| [Travel/Fliggy](Surge/Travel/Fliggy.list) | `fliggy.com` | [fliggy.com](https://fliggy.com/) | HTTPS 301 跳转至 www.fliggy.com |
-| [Travel/HWorld](Surge/Travel/HWorld.list) | `huazhu.com`、`hworld.com` | [huazhu.com](https://huazhu.com/)、[hworld.com](https://hworld.com/) | HTTPS 301 跳转至 www.huazhu.com；HTTPS 301 跳转至 www.hworld.com |
-| [Travel/Hilton](Surge/Travel/Hilton.list) | `hilton.com` | [hilton.com](https://hilton.com/) | HTTPS 301 跳转至 www.hilton.com |
-| [Travel/HiltonCN](Surge/Travel/HiltonCN.list) | `hilton.com.cn` | [hilton.com.cn](https://hilton.com.cn/) | HTTPS 301 跳转至 www.hilton.com.cn |
-| [Travel/HomeInn](Surge/Travel/HomeInn.list) | `bthhotels.com` | [bthhotels.com](https://bthhotels.com/) | HTTPS 301 跳转至 www.bthhotels.com |
-| [Travel/Hostelworld](Surge/Travel/Hostelworld.list) | `hostelworld.com` | [hostelworld.com](https://hostelworld.com/) | HTTPS 301 跳转至 www.hostelworld.com |
-| [Travel/Hotels](Surge/Travel/Hotels.list) | `hotels.com` | [hotels.com](https://hotels.com/) | HTTPS 301 跳转至 www.hotels.com |
-| [Travel/HotelsCN](Surge/Travel/HotelsCN.list) | `hotels.cn` | [hotels.cn](https://hotels.cn/) | HTTPS 301 跳转至 www.hotels.cn |
-| [Travel/Hyatt](Surge/Travel/Hyatt.list) | `hyatt.com` | [hyatt.com](https://hyatt.com/) | HTTPS 301 跳转至 www.hyatt.com |
-| [Travel/KKday](Surge/Travel/KKday.list) | `kkday.com` | [kkday.com](https://kkday.com/) | HTTPS 301 跳转至同服务入口 |
-| [Travel/Klook](Surge/Travel/Klook.list) | `klook.com` | [klook.com](https://klook.com/) | HTTPS 301 跳转至同服务入口 |
-| [Travel/Marriott](Surge/Travel/Marriott.list) | `marriott.com` | [marriott.com](https://marriott.com/) | HTTPS 301 跳转至 www.marriott.com |
-| [Travel/Qunar](Surge/Travel/Qunar.list) | `qunar.com` | [qunar.com](https://qunar.com/) | HTTPS 301 跳转至 www.qunar.com |
-| [Travel/Skyscanner](Surge/Travel/Skyscanner.list) | `skyscanner.com`、`skyscanner.net` | [skyscanner.com](https://skyscanner.com/)、[skyscanner.net](https://skyscanner.net/) | HTTPS 301 跳转至 www.skyscanner.com；HTTPS 301 跳转至 www.skyscanner.net |
-| [Travel/Tongcheng](Surge/Travel/Tongcheng.list) | `ly.com` | [ly.com](https://ly.com/) | HTTPS 301 跳转至 www.ly.com |
-| [Travel/Traveloka](Surge/Travel/Traveloka.list) | `traveloka.com` | [traveloka.com](https://traveloka.com/) | HTTPS 301 跳转至 www.traveloka.com |
-| [Travel/TripCom](Surge/Travel/TripCom.list) | `trip.com` | [trip.com](https://trip.com/) | HTTPS 301 跳转至 www.trip.com |
-| [Travel/Tujia](Surge/Travel/Tujia.list) | `tujia.com` | [tujia.com](https://tujia.com/) | HTTPS 301 跳转至 www.tujia.com |
 
 ### www 入口补齐（HTTPS 实测跳转或直达）
 
@@ -1229,7 +922,6 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Microsoft/Copilot](Surge/Microsoft/Copilot.list) | `www.copilot.com` | [www.copilot.com](https://www.copilot.com/) | HTTPS 302 跳转至 copilot.com |
 | [Productivity/ProtonMail](Surge/Productivity/ProtonMail.list) | `www.proton.me` | [www.proton.me](https://www.proton.me/) | HTTPS 301 跳转至 proton.me |
 | [Transit/Bolt](Surge/Transit/Bolt.list) | `www.bolt.eu` | [www.bolt.eu](https://www.bolt.eu/) | HTTPS 301 跳转至 bolt.eu |
-| [Transit/Citymapper](Surge/Transit/Citymapper.list) | `www.citymapper.com` | [www.citymapper.com](https://www.citymapper.com/) | HTTPS 301 跳转至 citymapper.com |
 | [Google Antigravity · Antigravity](Surge/AI/Antigravity.list) | `*.antigravity.google`、`antigravity.google.com`、`aicode.googleapis.com`、`cloudcode-pa.googleapis.com`、`daily-cloudcode-pa.googleapis.com`、`businessaicode.googleapis.com`、`businessaicode.us.rep.googleapis.com`、`businessaicode.eu.rep.googleapis.com`、`businessaicode.mtls.googleapis.com`、`antigravity-hub-auto-updater-974169037036.us-central1.run.app`、`antigravity-cli-auto-updater-974169037036.us-central1.run.app` | [antigravity.google/docs/business/networking](https://antigravity.google/docs/business/networking/) | Google Antigravity 官方网络与防火墙放行清单中的专属主机（全部通过 Google DoH 核验） |
 | [Meta Muse · Muse](Surge/AI/Muse.list) | `*.muse.ai` | [muse.ai](https://muse.ai/) | Meta 个人 AI 助手 Muse 官方域（muse.ai、www.muse.ai、api.muse.ai、auth.muse.ai 均解析至 Meta 基础设施，DoH 已核验） |
 | [Developer/GitHub](Surge/Developer/GitHub.list) | `private-user-images.githubusercontent.com`、`media.githubusercontent.com`、`desktop.githubusercontent.com`、`*.githubstatus.com`、`*.github.blog` | [docs.github.com](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-githubs-ip-addresses) | GitHub 官方附件图片、Git LFS、桌面客户端、状态页与官方博客（DoH 已核验） |
@@ -1271,9 +963,6 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [NextDNS](Surge/Network/NextDNS.list) | `*.nextdns.io` | [nextdns.io](https://nextdns.io/) | NextDNS 官方 DoH/DoT 与控制台域（DoH 已核验） |
 | [AdGuard DNS · AdGuardDNS](Surge/Network/AdGuardDNS.list) | `*.adguard-dns.com`、`*.adguard-dns.io` | [adguard-dns.io](https://adguard-dns.io/en/public-dns.html) | AdGuard 公共 DNS 官方 DoH/DoT 域（DoH 已核验） |
 | [中国电信 · ChinaTelecom](Surge/China/ChinaTelecom.list) | `*.189.cn`、`*.chinatelecom.com.cn` | [www.189.cn](https://www.189.cn/) | 中国电信官方营业厅与集团官网域（DoH 已核验） |
-| [Airlines/Peach](Surge/Airlines/Peach.list) | `flypeach.com` | [flypeach.com](https://flypeach.com/) | HTTPS 301 跳转至 www.flypeach.com（DoH 已核验） |
-| [Transit/Caocao](Surge/Transit/Caocao.list) | `caocaokeji.cn` | [caocaokeji.cn](https://caocaokeji.cn/) | HTTPS 301 跳转至 www.caocao.com.cn（DoH 已核验） |
-| [Transit/Amtrak](Surge/Transit/Amtrak.list) | `amtrak.com` | [amtrak.com](https://amtrak.com/) | HTTPS 响应指向 www.amtrak.com（DoH 与 TLS 已核验） |
 
 ## 服务覆盖复查
 
@@ -1290,13 +979,6 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 
 | 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
 | --- | --- | --- | --- |
-| [新西兰航空 · AirNewZealand](Surge/Airlines/AirNewZealand.list) | `hotels.airnewzealand.com` | [www.airnewzealand.com](https://www.airnewzealand.com/) | 官网链接或资源引用 |
-| [达美航空 · Delta](Surge/Airlines/Delta.list) | `business.delta.com`、`content.delta.com`、`shop.delta.com` | [www.delta.com](https://www.delta.com/us/en/check-in/overview) | 官网链接或资源引用 |
-| [海南航空 · HainanAir](Surge/Airlines/HainanAir.list) | `wza.hnair.com` | [www.hnair.com](https://www.hnair.com/) | 官网链接或资源引用 |
-| [日本航空 · JAL](Surge/Airlines/JAL.list) | `sp5971.jal.co.jp`、`www121.jal.co.jp` | [www.jal.co.jp](https://www.jal.co.jp/jp/en/) | 官网链接或资源引用 |
-| [乐桃航空 · Peach](Surge/Airlines/Peach.list) | `shop.flypeach.com` | [www.flypeach.com](https://www.flypeach.com/) | 官网链接或资源引用 |
-| [春秋航空 · SpringAir](Surge/Airlines/SpringAir.list) | `appmedia.springairlines.com`、`en.ch.com`、`help.ch.com`、`jp.ch.com`、`media.springairlines.com`、`pages.ch.com` | [www.ch.com](https://www.ch.com/) | 官网链接或资源引用 |
-| [航旅纵横 · Umetrip](Surge/Airlines/Umetrip.list) | `static.umetrip.com` | [www.umetrip.com.cn](https://www.umetrip.com.cn/) | 官网链接或资源引用 |
 
 ### Apple 服务核对
 
@@ -1415,11 +1097,6 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 
 | 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
 | --- | --- | --- | --- |
-| [Food/JustEat](Surge/Food/JustEat.list) | `business.just-eat.co.uk`、`couriers.just-eat.co.uk`、`giftcards.just-eat.co.uk` | [www.just-eat.co.uk](https://www.just-eat.co.uk/) | 官网链接或资源引用 |
-| [麦当劳中国 · McDonaldsChina](Surge/Food/McDonaldsChina.list) | `officiaweb-afd.mcdonalds.com.cn` | [www.mcdonalds.com.cn](https://www.mcdonalds.com.cn/) | 官网链接或资源引用 |
-| [星巴克 · Starbucks](Surge/Food/Starbucks.list) | `www.shop.starbucks.com` | [www.starbucks.com](https://www.starbucks.com/) | 官网链接或资源引用 |
-| [星巴克中国 · StarbucksChina](Surge/Food/StarbucksChina.list) | `bff.starbucks.com.cn` | [www.starbucks.com.cn](https://www.starbucks.com.cn/) | 官网链接或资源引用 |
-| [食べログ · Tabelog](Surge/Food/Tabelog.list) | `help.tabelog.com`、`magazine.tabelog.com` | [tabelog.com](https://tabelog.com/) | 官网链接或资源引用 |
 
 ### Game 服务核对
 
@@ -1537,18 +1214,6 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 
 | 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
 | --- | --- | --- | --- |
-| [中华邮政 · ChunghwaPost](Surge/Logistics/ChunghwaPost.list) | `member.post.gov.tw` | [www.post.gov.tw](https://www.post.gov.tw/) | 官网链接或资源引用 |
-| [Logistics/FedEx](Surge/Logistics/FedEx.list) | `developer.fedex.com`、`www.office.fedex.com` | [www.fedex.com](https://www.fedex.com/en-us/tracking.html) | 官网链接或资源引用 |
-| [日本邮便 · JapanPost](Surge/Logistics/JapanPost.list) | `map.japanpost.jp`、`www.int-mypage.post.japanpost.jp`、`www.japanpost.jp`、`www.life-support.post.japanpost.jp`、`www.shop.post.japanpost.jp` | [www.post.japanpost.jp](https://www.post.japanpost.jp/) | 官网链接或资源引用 |
-| [快递100 · Kuaidi100](Surge/Logistics/Kuaidi100.list) | `cdn.kuaidi100.com`、`wx.kuaidi100.com` | [www.kuaidi100.com](https://www.kuaidi100.com/) | 官网链接或资源引用 |
-| [皇家邮政 · RoyalMail](Surge/Logistics/RoyalMail.list) | `help.royalmail.com`、`shop.royalmail.com` | [www.royalmail.com](https://www.royalmail.com/) | 官网链接或资源引用 |
-| [佐川急便 · Sagawa](Surge/Logistics/Sagawa.list) | `www.e-service.sagawa-exp.co.jp`、`www2.sagawa-exp.co.jp` | [www.sagawa-exp.co.jp](https://www.sagawa-exp.co.jp/) | 官网链接或资源引用 |
-| [新加坡邮政 · SingPost](Surge/Logistics/SingPost.list) | `shop.singpost.com` | [www.singpost.com](https://www.singpost.com/) | 官网链接或资源引用 |
-| [Logistics/UPS](Surge/Logistics/UPS.list) | `developer.ups.com` | [developer.ups.com](https://developer.ups.com/api/reference?loc=en_US) | 官方开发或帮助站点 |
-| [美国邮政 · USPS](Surge/Logistics/USPS.list) | `gateway.usps.com`、`store.usps.com` | [www.usps.com](https://www.usps.com/) | 官网链接或资源引用 |
-| [雅玛多 · Yamato](Surge/Logistics/Yamato.list) | `business.kuronekoyamato.co.jp` | [www.kuronekoyamato.co.jp](https://www.kuronekoyamato.co.jp/) | 官网链接或资源引用 |
-| [韵达快递 · Yunda](Surge/Logistics/Yunda.list) | `open.yundaex.com`、`wcdn.yundaex.com` | [www.yundaex.com](https://www.yundaex.com/) | 官网链接或资源引用 |
-| [中通快递 · ZTO](Surge/Logistics/ZTO.list) | `en.zto.com` | [www.zto.com](https://www.zto.com/) | 官网链接或资源引用 |
 
 ### Media 服务核对
 
@@ -1618,21 +1283,8 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 
 | 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
 | --- | --- | --- | --- |
-| [中国气象局 · CMA](Surge/PublicService/CMA.list) | `weather.cma.cn` | [www.cma.gov.cn](https://www.cma.gov.cn/) | 官网链接或资源引用 |
 | [加拿大政府 · GovCA](Surge/PublicService/GovCA.list) | `open.canada.ca` | [www.canada.ca](https://www.canada.ca/en.html) | 官网链接或资源引用 |
 | [我的E政府 · GovTW](Surge/PublicService/GovTW.list) | `ws.www.gov.tw` | [www.gov.tw](https://www.gov.tw/) | 官网链接或资源引用 |
-| [香港天文台 · HKO](Surge/PublicService/HKO.list) | `maps.weather.gov.hk` | [www.hko.gov.hk](https://www.hko.gov.hk/en/index.html) | 官网链接或资源引用 |
-| [新加坡HealthHub · HealthHubSG](Surge/PublicService/HealthHubSG.list) | `cdn.healthhub.sg`、`ch-api.healthhub.sg`、`support.healthhub.sg` | [www.healthhub.sg](https://www.healthhub.sg/) | 官网链接或资源引用 |
-| [国家医疗保障局 · HealthcareCN](Surge/PublicService/HealthcareCN.list) | `cap.nhsa.gov.cn` | [www.nhsa.gov.cn](https://www.nhsa.gov.cn/) | 官网链接或资源引用 |
-| [国家移民管理局 · ImmigrationCN](Surge/PublicService/ImmigrationCN.list) | `en.nia.gov.cn` | [www.nia.gov.cn](https://www.nia.gov.cn/) | 官网链接或资源引用 |
-| [江苏政务服务 · JiangsuGov](Surge/PublicService/JiangsuGov.list) | `pintai3.jszwfw.gov.cn`、`ydzt.jszwfw.gov.cn` | [www.jszwfw.gov.cn](https://www.jszwfw.gov.cn/) | 官网链接或资源引用 |
-| [新加坡LifeSG · LifeSG](Surge/PublicService/LifeSG.list) | `assets.life.gov.sg` | [www.life.gov.sg](https://www.life.gov.sg/) | 官网链接或资源引用 |
-| [英国国家医疗服务 · NHS](Surge/PublicService/NHS.list) | `assets.nhs.uk` | [www.nhs.uk](https://www.nhs.uk/) | 官网链接或资源引用 |
-| [中央气象台 · NMC](Surge/PublicService/NMC.list) | `image.nmc.cn` | [www.nmc.cn](https://www.nmc.cn/) | 官网链接或资源引用 |
-| [上海一网通办 · ShanghaiGov](Surge/PublicService/ShanghaiGov.list) | `cdn.shanghai.gov.cn`、`mail.shanghai.gov.cn` | [www.shanghai.gov.cn](https://www.shanghai.gov.cn/) | 官网链接或资源引用 |
-| [新加坡 Singpass · Singpass](Surge/PublicService/Singpass.list) | `developer.singpass.gov.sg` | [www.singpass.gov.sg](https://www.singpass.gov.sg/) | 官网链接或资源引用 |
-| [国家社会保险公共服务平台 · SocialInsurance](Surge/PublicService/SocialInsurance.list) | `downloads.12333.gov.cn` | [www.12333.gov.cn](https://www.12333.gov.cn/) | 官网链接或资源引用 |
-| [中国天气网 · WeatherChina](Surge/PublicService/WeatherChina.list) | `e.weather.com.cn`、`pi.weather.com.cn` | [www.weather.com.cn](https://www.weather.com.cn/) | 官网链接或资源引用 |
 
 ### Shopping 服务核对
 
@@ -1653,33 +1305,11 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 
 | 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
 | --- | --- | --- | --- |
-| [京港地铁 · BJMTR](Surge/Transit/BJMTR.list) | `cdnwww.mtr.bj.cn` | [www.mtr.bj.cn](https://www.mtr.bj.cn/) | 官网链接或资源引用 |
-| [一嗨租车 · EHi](Surge/Transit/EHi.list) | `en.1hai.cn`、`externalimage.1hai.cn` | [www.1hai.cn](https://www.1hai.cn/) | 官网链接或资源引用 |
-| [货拉拉 · Huolala](Surge/Transit/Huolala.list) | `open.huolala.cn` | [www.huolala.cn](https://www.huolala.cn/) | 官网链接或资源引用 |
-| [JR 东日本 · JREast](Surge/Transit/JREast.list) | `shopping.jreast.co.jp` | [www.jreast.co.jp](https://www.jreast.co.jp/) | 官网链接或资源引用 |
-| [JR 西日本 · JRWest](Surge/Transit/JRWest.list) | `app.tabi-wester.westjr.co.jp`、`srh.westjr.co.jp`、`www.train-guide.westjr.co.jp` | [www.westjr.co.jp](https://www.westjr.co.jp/) | 官网链接或资源引用 |
-| [纽约大都会运输署 · MTA](Surge/Transit/MTA.list) | `consist.mta.info` | [www.mta.info](https://www.mta.info/) | 官网链接或资源引用 |
-| [荷兰铁路 · NS](Surge/Transit/NS.list) | `ocp.ns.nl`、`static-ns-nl-data.fep-p.cla.ns.nl` | [www.ns.nl](https://www.ns.nl/) | 官网链接或资源引用 |
-| [英国国家铁路 · NationalRail](Surge/Transit/NationalRail.list) | `images.nationalrail.co.uk` | [www.nationalrail.co.uk](https://www.nationalrail.co.uk/) | 官网链接或资源引用 |
-| [奥地利联邦铁路 · OeBB](Surge/Transit/OeBB.list) | `image-service.web.oebb.at`、`shop.oebb.at` | [www.oebb.at](https://www.oebb.at/) | 官网链接或资源引用 |
-| [台湾高铁 · THSR](Surge/Transit/THSR.list) | `jp.thsrc.com.tw` | [www.thsrc.com.tw](https://www.thsrc.com.tw/) | 官网链接或资源引用 |
-| [伦敦交通局 · TfL](Surge/Transit/TfL.list) | `accounts.tfl.gov.uk`、`www.tfl.gov.uk` | [oyster.tfl.gov.uk](https://oyster.tfl.gov.uk/) | 官网链接或资源引用 |
-| [Transit/Zipcar](Surge/Transit/Zipcar.list) | `media2.zipcar.com` | [www.zipcar.com](https://www.zipcar.com/) | 官网链接或资源引用 |
 
 ### Travel 服务核对
 
 | 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
 | --- | --- | --- | --- |
-| [Travel/Agoda](Surge/Travel/Agoda.list) | `cdn6.agoda.net` | [www.agoda.com](https://www.agoda.com/) | 官网链接或资源引用 |
-| [Booking.com · Booking](Surge/Travel/Booking.list) | `business.booking.com` | [www.booking.com](https://www.booking.com/) | 官网链接或资源引用 |
-| [Travel/Hostelworld](Surge/Travel/Hostelworld.list) | `prod.static-assets.hostelworld.com`、`signup.hostelworld.com` | [www.hostelworld.com](https://www.hostelworld.com/) | 官网链接或资源引用 |
-| [Hotels.com · Hotels](Surge/Travel/Hotels.list) | `id.hotels.com`、`jp.hotels.com` | [www.hotels.com](https://www.hotels.com/) | 官网链接或资源引用 |
-| [马蜂窝 · Mafengwo](Surge/Travel/Mafengwo.list) | `passport.mafengwo.cn` | [m.mafengwo.cn](https://m.mafengwo.cn/) | 官网链接或资源引用 |
-| [去哪儿 · Qunar](Surge/Travel/Qunar.list) | `hotel.qunar.com`、`i.qunar.com`、`order.qunar.com`、`qimgs.qunarzz.com`、`s.qunarzz.com`、`user.qunar.com`、`zt.dujia.qunar.com` | [train.qunar.com](https://train.qunar.com/) | 官网链接或资源引用 |
-| [去哪儿 · Qunar](Surge/Travel/Qunar.list) | `q.qunarzz.com`、`qunarzz.com`、`simg4.qunarzz.com` | [www.qunar.com](https://www.qunar.com/) | 官网链接或资源引用 |
-| [同程旅行 · Tongcheng](Surge/Travel/Tongcheng.list) | `app.ly.com`、`member.ly.com` | [www.ly.com](https://www.ly.com/) | 官网链接或资源引用 |
-| [Trip.com · TripCom](Surge/Travel/TripCom.list) | `id.trip.com`、`jp.trip.com`、`my.trip.com` | [www.trip.com](https://www.trip.com/hotels/) | 官网链接或资源引用 |
-| [途家 · Tujia](Surge/Travel/Tujia.list) | `staticfile.tujia.com` | [www.tujia.com](https://www.tujia.com/) | 官网链接或资源引用 |
 
 ## v2.0 旗舰应用补全（海外服务与公共 DNS IP）
 
@@ -2035,3 +1665,191 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Social/Viber](Surge/Social/Viber.list) | `*.viber.com`、`*.viber.me` | [viber.com](https://viber.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
 | [Social/Webex](Surge/Social/Webex.list) | `*.webex.com` | [webex.com](https://webex.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
 | [Social/Whereby](Surge/Social/Whereby.list) | `*.whereby.com` | [whereby.com](https://whereby.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+
+## v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务）
+
+将 6 个生活与公共服务分类中的单品牌/单机构独占主域升级为完整第一方后缀，并补齐航旅图片 CDN；共享政务根域（gov.cn / gov.hk / gov.sg / gov.tw / gov.uk / canada.ca / sh.gov.cn / beijing.gov.cn 等）与跨业务共享域严格保持原精确边界。
+
+| 规则文件 | 匹配范围 | 核对依据 | 说明 |
+| --- | --- | --- | --- |
+| [全日空 · ANA](Surge/Airlines/ANA.list) | `*.ana.co.jp` | [ana.co.jp](https://ana.co.jp/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [亚洲航空 · AirAsia](Surge/Airlines/AirAsia.list) | `*.airasia.com` | [airasia.com](https://airasia.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [加拿大航空 · AirCanada](Surge/Airlines/AirCanada.list) | `*.aircanada.com` | [aircanada.com](https://aircanada.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [中国国航 · AirChina](Surge/Airlines/AirChina.list) | `*.airchina.com.cn` | [airchina.com.cn](https://airchina.com.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [新西兰航空 · AirNewZealand](Surge/Airlines/AirNewZealand.list) | `*.airnewzealand.com` | [airnewzealand.com](https://airnewzealand.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [美国航空 · AmericanAir](Surge/Airlines/AmericanAir.list) | `*.aa.com` | [aa.com](https://aa.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [英国航空 · BritishAirways](Surge/Airlines/BritishAirways.list) | `*.britishairways.com` | [britishairways.com](https://britishairways.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [国泰航空 · Cathay](Surge/Airlines/Cathay.list) | `*.cathaypacific.com` | [cathaypacific.com](https://cathaypacific.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [中华航空 · ChinaAirlines](Surge/Airlines/ChinaAirlines.list) | `*.china-airlines.com` | [china-airlines.com](https://china-airlines.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [东方航空 · ChinaEastern](Surge/Airlines/ChinaEastern.list) | `*.ceair.com` | [ceair.com](https://ceair.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [南方航空 · ChinaSouthern](Surge/Airlines/ChinaSouthern.list) | `*.csair.com` | [csair.com](https://csair.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [达美航空 · Delta](Surge/Airlines/Delta.list) | `*.delta.com` | [delta.com](https://delta.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [长荣航空 · EVA](Surge/Airlines/EVA.list) | `*.evaair.com` | [evaair.com](https://evaair.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [易捷航空 · EasyJet](Surge/Airlines/EasyJet.list) | `*.easyjet.com` | [easyjet.com](https://easyjet.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [阿联酋航空 · Emirates](Surge/Airlines/Emirates.list) | `*.emirates.com` | [emirates.com](https://emirates.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Airlines/FlightAware](Surge/Airlines/FlightAware.list) | `*.flightaware.com` | [flightaware.com](https://flightaware.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Airlines/Flightradar24](Surge/Airlines/Flightradar24.list) | `*.flightradar24.com` | [flightradar24.com](https://flightradar24.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [海南航空 · HainanAir](Surge/Airlines/HainanAir.list) | `*.hainanairlines.com`、`*.hnair.com` | [hainanairlines.com](https://hainanairlines.com/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [香港航空 · HongKongAirlines](Surge/Airlines/HongKongAirlines.list) | `*.hongkongairlines.com` | [hongkongairlines.com](https://hongkongairlines.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [日本航空 · JAL](Surge/Airlines/JAL.list) | `*.jal.co.jp` | [jal.co.jp](https://jal.co.jp/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [汉莎航空 · Lufthansa](Surge/Airlines/Lufthansa.list) | `*.lufthansa.com` | [lufthansa.com](https://lufthansa.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [乐桃航空 · Peach](Surge/Airlines/Peach.list) | `*.flypeach.com` | [flypeach.com](https://flypeach.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [瑞安航空 · Ryanair](Surge/Airlines/Ryanair.list) | `*.ryanair.com` | [ryanair.com](https://ryanair.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [酷航 · Scoot](Surge/Airlines/Scoot.list) | `*.flyscoot.com` | [flyscoot.com](https://flyscoot.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [深圳航空 · ShenzhenAir](Surge/Airlines/ShenzhenAir.list) | `*.shenzhenair.com` | [shenzhenair.com](https://shenzhenair.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [四川航空 · SichuanAir](Surge/Airlines/SichuanAir.list) | `*.sichuanair.com` | [sichuanair.com](https://sichuanair.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [新加坡航空 · SingaporeAir](Surge/Airlines/SingaporeAir.list) | `*.singaporeair.com` | [singaporeair.com](https://singaporeair.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [西南航空 · Southwest](Surge/Airlines/Southwest.list) | `*.southwest.com` | [southwest.com](https://southwest.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [春秋航空 · SpringAir](Surge/Airlines/SpringAir.list) | `*.ch.com`、`*.springairlines.com` | [ch.com](https://ch.com/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [土耳其航空 · TurkishAirlines](Surge/Airlines/TurkishAirlines.list) | `*.turkishairlines.com` | [turkishairlines.com](https://turkishairlines.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [航旅纵横 · Umetrip](Surge/Airlines/Umetrip.list) | `*.umetrip.com`、`*.umetrip.com.cn` | [umetrip.com](https://umetrip.com/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [美联航 · United](Surge/Airlines/United.list) | `*.united.com` | [united.com](https://united.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [飞常准 · VariFlight](Surge/Airlines/VariFlight.list) | `*.variflight.com` | [variflight.com](https://variflight.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [厦门航空 · XiamenAir](Surge/Airlines/XiamenAir.list) | `*.xiamenair.com` | [xiamenair.com](https://xiamenair.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Airlines/Zipair](Surge/Airlines/Zipair.list) | `*.zipair.net` | [zipair.net](https://zipair.net/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Food/Deliveroo](Surge/Food/Deliveroo.list) | `*.deliveroo.co.uk` | [deliveroo.co.uk](https://deliveroo.co.uk/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [叮咚买菜 · Dingdong](Surge/Food/Dingdong.list) | `*.100.me` | [100.me](https://100.me/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [达美乐 · Dominos](Surge/Food/Dominos.list) | `*.dominos.com` | [dominos.com](https://dominos.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Food/DoorDash](Surge/Food/DoorDash.list) | `*.doordash.com` | [doordash.com](https://doordash.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [全家中国 · FamilyMart](Surge/Food/FamilyMart.list) | `*.familymart.com.cn` | [familymart.com.cn](https://familymart.com.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Food/Foodpanda](Surge/Food/Foodpanda.list) | `*.foodpanda.com`、`*.foodpanda.com.tw`、`*.foodpanda.hk`、`*.foodpanda.my`、`*.foodpanda.sg` | [foodpanda.com](https://foodpanda.com/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [Food/Grubhub](Surge/Food/Grubhub.list) | `*.grubhub.com` | [grubhub.com](https://grubhub.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [海底捞 · Haidilao](Surge/Food/Haidilao.list) | `*.haidilao.com` | [haidilao.com](https://haidilao.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [盒马 · Hema](Surge/Food/Hema.list) | `*.freshippo.com` | [freshippo.com](https://freshippo.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [喜茶 · HeyTea](Surge/Food/HeyTea.list) | `*.heytea.com` | [heytea.com](https://heytea.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Food/JustEat](Surge/Food/JustEat.list) | `*.just-eat.co.uk` | [just-eat.co.uk](https://just-eat.co.uk/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [肯德基中国 · KFCChina](Surge/Food/KFCChina.list) | `*.kfc.com.cn` | [kfc.com.cn](https://kfc.com.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [瑞幸咖啡 · Luckin](Surge/Food/Luckin.list) | `*.lkcoffee.com` | [lkcoffee.com](https://lkcoffee.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [麦当劳 · McDonalds](Surge/Food/McDonalds.list) | `*.mcdonalds.com` | [mcdonalds.com](https://mcdonalds.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [麦当劳中国 · McDonaldsChina](Surge/Food/McDonaldsChina.list) | `*.mcdonalds.com.cn` | [mcdonalds.com.cn](https://mcdonalds.com.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Food/OpenTable](Surge/Food/OpenTable.list) | `*.opentable.ca`、`*.opentable.co.uk`、`*.opentable.com` | [opentable.ca](https://opentable.ca/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [必胜客中国 · PizzaHutChina](Surge/Food/PizzaHutChina.list) | `*.pizzahut.com.cn` | [pizzahut.com.cn](https://pizzahut.com.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [星巴克 · Starbucks](Surge/Food/Starbucks.list) | `*.starbucks.com` | [starbucks.com](https://starbucks.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [星巴克中国 · StarbucksChina](Surge/Food/StarbucksChina.list) | `*.starbucks.com.cn` | [starbucks.com.cn](https://starbucks.com.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [赛百味 · Subway](Surge/Food/Subway.list) | `*.subway.com` | [subway.com](https://subway.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [食べログ · Tabelog](Surge/Food/Tabelog.list) | `*.tabelog.com` | [tabelog.com](https://tabelog.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Food/TimHortons](Surge/Food/TimHortons.list) | `*.timhortons.com` | [timhortons.com](https://timhortons.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Food/UberEats](Surge/Food/UberEats.list) | `*.ubereats.com` | [ubereats.com](https://ubereats.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [澳大利亚邮政 · AustraliaPost](Surge/Logistics/AustraliaPost.list) | `*.auspost.com.au` | [auspost.com.au](https://auspost.com.au/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [加拿大邮政 · CanadaPost](Surge/Logistics/CanadaPost.list) | `*.canadapost-postescanada.ca` | [canadapost-postescanada.ca](https://canadapost-postescanada.ca/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [中国邮政 · ChinaPost](Surge/Logistics/ChinaPost.list) | `*.chinapost.com.cn` | [chinapost.com.cn](https://chinapost.com.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [中华邮政 · ChunghwaPost](Surge/Logistics/ChunghwaPost.list) | `*.post.gov.tw` | [post.gov.tw](https://post.gov.tw/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Logistics/DHL](Surge/Logistics/DHL.list) | `*.dhl.com` | [dhl.com](https://dhl.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Logistics/DPD](Surge/Logistics/DPD.list) | `*.dpd.com` | [dpd.com](https://dpd.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [德邦快递 · Deppon](Surge/Logistics/Deppon.list) | `*.deppon.com` | [deppon.com](https://deppon.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [邮政速递 · EMS](Surge/Logistics/EMS.list) | `*.ems.com.cn` | [ems.com.cn](https://ems.com.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Logistics/FedEx](Surge/Logistics/FedEx.list) | `*.fedex.com` | [fedex.com](https://fedex.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [京东物流 · JDL](Surge/Logistics/JDL.list) | `*.jdl.com` | [jdl.com](https://jdl.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [极兔速递 · JNT](Surge/Logistics/JNT.list) | `*.jtexpress.cn`、`*.jtexpress.com` | [jtexpress.cn](https://jtexpress.cn/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [日本邮便 · JapanPost](Surge/Logistics/JapanPost.list) | `*.japanpost.jp` | [japanpost.jp](https://japanpost.jp/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [韩国邮政 · KoreaPost](Surge/Logistics/KoreaPost.list) | `*.epost.go.kr` | [epost.go.kr](https://epost.go.kr/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [快递100 · Kuaidi100](Surge/Logistics/Kuaidi100.list) | `*.kuaidi100.com` | [kuaidi100.com](https://kuaidi100.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [法国邮政 · LaPoste](Surge/Logistics/LaPoste.list) | `*.laposte.fr` | [laposte.fr](https://laposte.fr/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [皇家邮政 · RoyalMail](Surge/Logistics/RoyalMail.list) | `*.royalmail.com` | [royalmail.com](https://royalmail.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [顺丰国际 · SFInternational](Surge/Logistics/SFInternational.list) | `*.sf-international.com` | [sf-international.com](https://sf-international.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [申通快递 · STO](Surge/Logistics/STO.list) | `*.sto.cn` | [sto.cn](https://sto.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [佐川急便 · Sagawa](Surge/Logistics/Sagawa.list) | `*.sagawa-exp.co.jp` | [sagawa-exp.co.jp](https://sagawa-exp.co.jp/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [新加坡邮政 · SingPost](Surge/Logistics/SingPost.list) | `*.singpost.com` | [singpost.com](https://singpost.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [17TRACK · Tracking17](Surge/Logistics/Tracking17.list) | `*.17track.net` | [17track.net](https://17track.net/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Logistics/UPS](Surge/Logistics/UPS.list) | `*.ups.com` | [ups.com](https://ups.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [美国邮政 · USPS](Surge/Logistics/USPS.list) | `*.usps.com` | [usps.com](https://usps.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [圆通速递 · YTO](Surge/Logistics/YTO.list) | `*.yto.net.cn`、`*.yto56.com.cn` | [yto.net.cn](https://yto.net.cn/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [雅玛多 · Yamato](Surge/Logistics/Yamato.list) | `*.kuronekoyamato.co.jp` | [kuronekoyamato.co.jp](https://kuronekoyamato.co.jp/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [韵达快递 · Yunda](Surge/Logistics/Yunda.list) | `*.yundaex.com` | [yundaex.com](https://yundaex.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [中通快递 · ZTO](Surge/Logistics/ZTO.list) | `*.zto.com` | [zto.com](https://zto.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [中国气象局 · CMA](Surge/PublicService/CMA.list) | `*.cma.cn`、`*.cma.gov.cn` | [cma.cn](https://cma.cn/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [台湾气象署 · CWA](Surge/PublicService/CWA.list) | `*.cwa.gov.tw` | [cwa.gov.tw](https://cwa.gov.tw/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [PublicService/GovernmentServices](Surge/PublicService/GovernmentServices.list) | `*.gjzwfw.gov.cn` | [gjzwfw.gov.cn](https://gjzwfw.gov.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [广东政务服务网 · GuangdongGov](Surge/PublicService/GuangdongGov.list) | `*.gdzwfw.gov.cn` | [gdzwfw.gov.cn](https://gdzwfw.gov.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [香港天文台 · HKO](Surge/PublicService/HKO.list) | `*.hko.gov.hk`、`*.weather.gov.hk` | [hko.gov.hk](https://hko.gov.hk/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [新加坡HealthHub · HealthHubSG](Surge/PublicService/HealthHubSG.list) | `*.healthhub.sg` | [healthhub.sg](https://healthhub.sg/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [国家医疗保障局 · HealthcareCN](Surge/PublicService/HealthcareCN.list) | `*.nhsa.gov.cn` | [nhsa.gov.cn](https://nhsa.gov.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [智方便 · IAMSmart](Surge/PublicService/IAMSmart.list) | `*.iamsmart.gov.hk` | [iamsmart.gov.hk](https://iamsmart.gov.hk/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [国家移民管理局 · ImmigrationCN](Surge/PublicService/ImmigrationCN.list) | `*.nia.gov.cn` | [nia.gov.cn](https://nia.gov.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [日本气象厅 · JMA](Surge/PublicService/JMA.list) | `*.jma.go.jp` | [jma.go.jp](https://jma.go.jp/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [江苏政务服务 · JiangsuGov](Surge/PublicService/JiangsuGov.list) | `*.jszwfw.gov.cn` | [jszwfw.gov.cn](https://jszwfw.gov.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [中国法律服务网 · LegalAid](Surge/PublicService/LegalAid.list) | `*.12348.gov.cn` | [12348.gov.cn](https://12348.gov.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [新加坡LifeSG · LifeSG](Surge/PublicService/LifeSG.list) | `*.life.gov.sg` | [life.gov.sg](https://life.gov.sg/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [澳大利亚气象局 · MeteorologyAU](Surge/PublicService/MeteorologyAU.list) | `*.bom.gov.au` | [bom.gov.au](https://bom.gov.au/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [英国国家医疗服务 · NHS](Surge/PublicService/NHS.list) | `*.nhs.uk` | [www.nhs.uk](https://www.nhs.uk/) | 英国国家医疗服务体系 NHS 官方全站后缀（ns1.nhs.uk / DoH 核验） |
+| [中央气象台 · NMC](Surge/PublicService/NMC.list) | `*.nmc.cn` | [nmc.cn](https://nmc.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [PublicService/ShanghaiGov](Surge/PublicService/ShanghaiGov.list) | `*.shanghai.gov.cn` | [shanghai.gov.cn](https://shanghai.gov.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [新加坡 Singpass · Singpass](Surge/PublicService/Singpass.list) | `*.singpass.gov.sg` | [singpass.gov.sg](https://singpass.gov.sg/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [国家社会保险公共服务平台 · SocialInsurance](Surge/PublicService/SocialInsurance.list) | `*.12333.gov.cn` | [12333.gov.cn](https://12333.gov.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [国家电网 95598 · StateGrid](Surge/PublicService/StateGrid.list) | `*.95598.cn` | [95598.cn](https://95598.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [北京交管服务 · Traffic12123](Surge/PublicService/Traffic12123.list) | `*.122.gov.cn` | [gab.122.gov.cn](https://gab.122.gov.cn/) | 中国交管 12123 全国各省市平台完整后缀（DoH 核验） |
+| [中国天气网 · WeatherChina](Surge/PublicService/WeatherChina.list) | `*.weather.com.cn` | [weather.com.cn](https://weather.com.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [新加坡气象署 · WeatherSG](Surge/PublicService/WeatherSG.list) | `*.weather.gov.sg` | [weather.gov.sg](https://weather.gov.sg/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [美国天气预报 · WeatherUS](Surge/PublicService/WeatherUS.list) | `*.weather.gov` | [weather.gov](https://weather.gov/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [美铁 · Amtrak](Surge/Transit/Amtrak.list) | `*.amtrak.com` | [amtrak.com](https://amtrak.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [安飞士 · Avis](Surge/Transit/Avis.list) | `*.avis.com` | [avis.com](https://avis.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [湾区捷运 · BART](Surge/Transit/BART.list) | `*.bart.gov` | [bart.gov](https://bart.gov/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [京港地铁 · BJMTR](Surge/Transit/BJMTR.list) | `*.bj.cn` | [bj.cn](https://bj.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [北京公交 · BeijingBus](Surge/Transit/BeijingBus.list) | `*.bjbus.com` | [bjbus.com](https://bjbus.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [曹操出行 · Caocao](Surge/Transit/Caocao.list) | `*.caocao.com.cn`、`*.caocaokeji.cn` | [caocao.com.cn](https://caocao.com.cn/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [Transit/Citymapper](Surge/Transit/Citymapper.list) | `*.citymapper.com` | [citymapper.com](https://citymapper.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [德铁 · DeutscheBahn](Surge/Transit/DeutscheBahn.list) | `*.bahn.de` | [bahn.de](https://bahn.de/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [一嗨租车 · EHi](Surge/Transit/EHi.list) | `*.1hai.cn` | [1hai.cn](https://1hai.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [日本铁路订票 · EkiNet](Surge/Transit/EkiNet.list) | `*.eki-net.com` | [eki-net.com](https://eki-net.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Transit/Enterprise](Surge/Transit/Enterprise.list) | `*.enterprise.com` | [enterprise.com](https://enterprise.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [日本GO出租车 · GoTaxi](Surge/Transit/GoTaxi.list) | `*.goinc.jp` | [goinc.jp](https://goinc.jp/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Transit/Gojek](Surge/Transit/Gojek.list) | `*.gojek.com` | [gojek.com](https://gojek.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [赫兹 · Hertz](Surge/Transit/Hertz.list) | `*.hertz.com` | [hertz.com](https://hertz.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [货拉拉 · Huolala](Surge/Transit/Huolala.list) | `*.huolala.cn` | [huolala.cn](https://huolala.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [意大利Italo · Italo](Surge/Transit/Italo.list) | `*.italotreno.com` | [italotreno.com](https://italotreno.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [JR 东海 · JRCentral](Surge/Transit/JRCentral.list) | `*.jr-central.co.jp` | [jr-central.co.jp](https://jr-central.co.jp/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [JR 东日本 · JREast](Surge/Transit/JREast.list) | `*.jreast.co.jp` | [jreast.co.jp](https://jreast.co.jp/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [JR 西日本 · JRWest](Surge/Transit/JRWest.list) | `*.westjr.co.jp` | [westjr.co.jp](https://westjr.co.jp/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [日本铁路通票 · JapanRailPass](Surge/Transit/JapanRailPass.list) | `*.japanrailpass-reservation.net` | [japanrailpass-reservation.net](https://japanrailpass-reservation.net/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Transit/KMB](Surge/Transit/KMB.list) | `*.kmb.hk` | [kmb.hk](https://kmb.hk/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Transit/Lalamove](Surge/Transit/Lalamove.list) | `*.lalamove.com` | [lalamove.com](https://lalamove.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Transit/Lyft](Surge/Transit/Lyft.list) | `*.lyft.com` | [lyft.com](https://lyft.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [纽约大都会运输署 · MTA](Surge/Transit/MTA.list) | `*.mta.info` | [mta.info](https://mta.info/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [港铁 · MTR](Surge/Transit/MTR.list) | `*.mtr.com.hk` | [mtr.com.hk](https://mtr.com.hk/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [澳门交通事务局 · MacauTransport](Surge/Transit/MacauTransport.list) | `*.dsat.gov.mo` | [dsat.gov.mo](https://dsat.gov.mo/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [杭州地铁 · MetroHZ](Surge/Transit/MetroHZ.list) | `*.hzmetro.com` | [hzmetro.com](https://hzmetro.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [荷兰铁路 · NS](Surge/Transit/NS.list) | `*.ns.nl` | [ns.nl](https://ns.nl/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [英国国家铁路 · NationalRail](Surge/Transit/NationalRail.list) | `*.nationalrail.co.uk` | [nationalrail.co.uk](https://nationalrail.co.uk/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [奥地利联邦铁路 · OeBB](Surge/Transit/OeBB.list) | `*.oebb.at`、`*.oebbtickets.at` | [oebb.at](https://oebb.at/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [巴黎公交 · RATP](Surge/Transit/RATP.list) | `*.ratp.fr` | [ratp.fr](https://ratp.fr/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [西班牙国家铁路 · Renfe](Surge/Transit/Renfe.list) | `*.renfe.com` | [renfe.com](https://renfe.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [新加坡SMRT · SMRT](Surge/Transit/SMRT.list) | `*.smrt.com.sg` | [smrt.com.sg](https://smrt.com.sg/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [神州租车 · Shenzhou](Surge/Transit/Shenzhou.list) | `*.zuche.com`、`*.zuchecdn.com` | [zuche.com](https://zuche.com/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [新加坡SimplyGo · SimplyGo](Surge/Transit/SimplyGo.list) | `*.simplygo.com.sg` | [simplygo.com.sg](https://simplygo.com.sg/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Sixt租车 · Sixt](Surge/Transit/Sixt.list) | `*.sixt.com` | [sixt.com](https://sixt.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [新干线SmartEX · SmartEX](Surge/Transit/SmartEX.list) | `*.smart-ex.jp` | [smart-ex.jp](https://smart-ex.jp/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [移动Suica · SuicaMobile](Surge/Transit/SuicaMobile.list) | `*.mobilesuica.com` | [mobilesuica.com](https://mobilesuica.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [台湾高铁 · THSR](Surge/Transit/THSR.list) | `*.thsrc.com.tw` | [thsrc.com.tw](https://thsrc.com.tw/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [台北捷运 · TaipeiMetro](Surge/Transit/TaipeiMetro.list) | `*.metro.taipei` | [metro.taipei](https://metro.taipei/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [台湾铁路 · TaiwanRail](Surge/Transit/TaiwanRail.list) | `*.railway.gov.tw` | [railway.gov.tw](https://railway.gov.tw/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [伦敦交通局 · TfL](Surge/Transit/TfL.list) | `*.tfl.gov.uk` | [tfl.gov.uk](https://tfl.gov.uk/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [东京地铁 · TokyoMetro](Surge/Transit/TokyoMetro.list) | `*.tokyometro.jp` | [tokyometro.jp](https://tokyometro.jp/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Transit/Trainline](Surge/Transit/Trainline.list) | `*.thetrainline.com` | [thetrainline.com](https://thetrainline.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Transit/Zipcar](Surge/Transit/Zipcar.list) | `*.zipcar.com` | [zipcar.com](https://zipcar.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [雅高 · Accor](Surge/Travel/Accor.list) | `*.accor.com` | [accor.com](https://accor.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Travel/Agoda](Surge/Travel/Agoda.list) | `*.agoda.com`、`*.agoda.net` | [agoda.com](https://agoda.com/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [爱彼迎 · Airbnb](Surge/Travel/Airbnb.list) | `*.airbnb.com`、`*.muscache.com` | [airbnb.com](https://airbnb.com/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [爱彼迎中国 · AirbnbCN](Surge/Travel/AirbnbCN.list) | `*.airbnb.cn` | [airbnb.cn](https://airbnb.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Booking.com · Booking](Surge/Travel/Booking.list) | `*.booking.com`、`*.bstatic.com` | [booking.com](https://booking.com/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [Travel/Expedia](Surge/Travel/Expedia.list) | `*.expedia.com`、`*.trvl-media.com` | [expedia.com](https://expedia.com/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [飞猪 · Fliggy](Surge/Travel/Fliggy.list) | `*.fliggy.com` | [fliggy.com](https://fliggy.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [华住 · HWorld](Surge/Travel/HWorld.list) | `*.huazhu.com`、`*.hworld.com` | [huazhu.com](https://huazhu.com/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [希尔顿 · Hilton](Surge/Travel/Hilton.list) | `*.hilton.com` | [hilton.com](https://hilton.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [希尔顿中国 · HiltonCN](Surge/Travel/HiltonCN.list) | `*.hilton.com.cn` | [hilton.com.cn](https://hilton.com.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [首旅如家 · HomeInn](Surge/Travel/HomeInn.list) | `*.bthhotels.com` | [bthhotels.com](https://bthhotels.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Travel/Hostelworld](Surge/Travel/Hostelworld.list) | `*.hostelworld.com` | [hostelworld.com](https://hostelworld.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Hotels.com · Hotels](Surge/Travel/Hotels.list) | `*.hotels.com` | [hotels.com](https://hotels.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Hotels.com 中国 · HotelsCN](Surge/Travel/HotelsCN.list) | `*.hotels.cn` | [hotels.cn](https://hotels.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [凯悦 · Hyatt](Surge/Travel/Hyatt.list) | `*.hyatt.com` | [hyatt.com](https://hyatt.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [锦江 · JinJiang](Surge/Travel/JinJiang.list) | `*.jinjianghotels.com` | [jinjianghotels.com](https://jinjianghotels.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Travel/KKday](Surge/Travel/KKday.list) | `*.kkday.com` | [kkday.com](https://kkday.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [客路 · Klook](Surge/Travel/Klook.list) | `*.klook.com` | [klook.com](https://klook.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [马蜂窝 · Mafengwo](Surge/Travel/Mafengwo.list) | `*.mafengwo.cn` | [mafengwo.cn](https://mafengwo.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [万豪 · Marriott](Surge/Travel/Marriott.list) | `*.marriott.com` | [marriott.com](https://marriott.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [去哪儿 · Qunar](Surge/Travel/Qunar.list) | `*.qunar.com`、`*.qunarzz.com` | [qunar.com](https://qunar.com/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [Travel/RakutenTravel](Surge/Travel/RakutenTravel.list) | `*.rakuten.com` | [rakuten.com](https://rakuten.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [天巡 · Skyscanner](Surge/Travel/Skyscanner.list) | `*.skyscanner.com`、`*.skyscanner.net` | [skyscanner.com](https://skyscanner.com/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [同程旅行 · Tongcheng](Surge/Travel/Tongcheng.list) | `*.ly.com` | [ly.com](https://ly.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Travel/Traveloka](Surge/Travel/Traveloka.list) | `*.traveloka.com` | [traveloka.com](https://traveloka.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+| [Trip.com · TripCom](Surge/Travel/TripCom.list) | `*.trip.com`、`*.tripcdn.com` | [trip.com](https://trip.com/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
+| [途家 · Tujia](Surge/Travel/Tujia.list) | `*.tujia.com` | [tujia.com](https://tujia.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |

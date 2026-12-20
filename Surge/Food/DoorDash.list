@@ -1,4 +1,1 @@
-DOMAIN,www.doordash.com
-DOMAIN,cdn.doordash.com
-DOMAIN,identity.doordash.com
-DOMAIN,help.doordash.com
+DOMAIN-SUFFIX,doordash.com
