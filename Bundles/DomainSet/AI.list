@@ -1,9 +1,10 @@
 # FlowAtlas Bundle: AI (DOMAIN-SET)
-# Rules: 257 (DOMAIN: 230, DOMAIN-SUFFIX: 27)
-# Sources: 77 files
+# Rules: 273 (DOMAIN: 231, DOMAIN-SUFFIX: 42)
+# Sources: 90 files
 academy.claude.com
 account.siliconflow.cn
 ai.google.dev
+ai.meta.com
 aicode.googleapis.com
 aistudio.google.com
 alkalimakersuite-pa.clients6.google.com
@@ -232,14 +233,22 @@ yiyan.baidu.com
 yuanbao.tencent.com
 z.ai
 .antigravity.google
+.augmentcode.com
 .auth.openai.com
+.bolt.new
+.character.ai
 .chatgpt.com
 .claude.ai
 .claudeusercontent.com
+.cline.bot
 .codeium.com
+.cognition.ai
+.coze.cn
 .cursor.com
 .cursor.sh
+.deepl.com
 .deepseek.com
+.devin.ai
 .doubao.com
 .githubcopilot.com
 .grok.com
@@ -247,14 +256,21 @@ z.ai
 .hf.space
 .huggingface.co
 .kimi.com
+.meta.ai
 .midjourney.com
 .mistral.ai
+.modelscope.cn
 .muse.ai
 .oaistatic.com
 .oaiusercontent.com
 .perplexity.ai
 .poe.com
 .qwen.ai
+.replit.com
 .sora.com
+.stackblitz.com
+.trae.ai
+.trae.cn
 .windsurf.com
 .x.ai
+.zed.dev

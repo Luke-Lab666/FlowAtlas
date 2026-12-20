@@ -1,9 +1,10 @@
 # FlowAtlas Bundle: AI (RULE-SET)
-# Rules: 257 (DOMAIN: 230, DOMAIN-SUFFIX: 27)
-# Sources: 77 files
+# Rules: 273 (DOMAIN: 231, DOMAIN-SUFFIX: 42)
+# Sources: 90 files
 DOMAIN,academy.claude.com
 DOMAIN,account.siliconflow.cn
 DOMAIN,ai.google.dev
+DOMAIN,ai.meta.com
 DOMAIN,aicode.googleapis.com
 DOMAIN,aistudio.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
@@ -232,14 +233,22 @@ DOMAIN,yiyan.baidu.com
 DOMAIN,yuanbao.tencent.com
 DOMAIN,z.ai
 DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,augmentcode.com
 DOMAIN-SUFFIX,auth.openai.com
+DOMAIN-SUFFIX,bolt.new
+DOMAIN-SUFFIX,character.ai
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,cline.bot
 DOMAIN-SUFFIX,codeium.com
+DOMAIN-SUFFIX,cognition.ai
+DOMAIN-SUFFIX,coze.cn
 DOMAIN-SUFFIX,cursor.com
 DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,deepl.com
 DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,devin.ai
 DOMAIN-SUFFIX,doubao.com
 DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN-SUFFIX,grok.com
@@ -247,14 +256,21 @@ DOMAIN-SUFFIX,hf.co
 DOMAIN-SUFFIX,hf.space
 DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,kimi.com
+DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,midjourney.com
 DOMAIN-SUFFIX,mistral.ai
+DOMAIN-SUFFIX,modelscope.cn
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,replit.com
 DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,stackblitz.com
+DOMAIN-SUFFIX,trae.ai
+DOMAIN-SUFFIX,trae.cn
 DOMAIN-SUFFIX,windsurf.com
 DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,zed.dev

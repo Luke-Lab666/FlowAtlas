@@ -1790,3 +1790,35 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [AI/OpenAI](Surge/AI/OpenAI.list) | `*.sora.com` | [sora.com](https://sora.com/) | OpenAI Sora 官方独立域（DoH 已核验） |
 | [Apple iMessage 与 FaceTime · Messaging](Surge/Apple/Messaging.list) | `*.ess.apple.com`、`init-kt.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) | Apple iMessage 与 FaceTime 激活、注册与 Contact Key Verification 官方主机（init.ess.apple.com、identity.ess.apple.com、init-kt.apple.com 均通过 DoH 核验） |
 | [Apple 天气 · Weather](Surge/Apple/Weather.list) | `weather-data.apple.com`、`weather-edge.apple.com`、`weatherkit.apple.com` | [developer.apple.com](https://developer.apple.com/weatherkit/) | Apple 天气数据、边缘节点与 WeatherKit 官方服务主机（DoH 已核验） |
+| [Meta AI · MetaAI](Surge/AI/MetaAI.list) | `*.meta.ai`、`ai.meta.com` | [ai.meta.com](https://ai.meta.com/) | Meta AI 官方网页与研究主页（DoH 已核验） |
+| [DeepL](Surge/AI/DeepL.list) | `*.deepl.com` | [www.deepl.com](https://www.deepl.com/) | DeepL 官方翻译网页与开放 API（DoH 已核验） |
+| [Bolt.new · Bolt](Surge/AI/Bolt.list) | `*.bolt.new`、`*.stackblitz.com` | [bolt.new](https://bolt.new/) | StackBlitz Bolt.new 官方域（DoH 已核验） |
+| [Replit](Surge/AI/Replit.list) | `*.replit.com` | [replit.com](https://replit.com/) | Replit 官方开发与 AI 平台（DoH 已核验） |
+| [Zed](Surge/AI/Zed.list) | `*.zed.dev` | [zed.dev](https://zed.dev/) | Zed 编辑器与云端 AI 服务官方域（DoH 已核验） |
+| [Trae 国际版 · Trae](Surge/AI/Trae.list) | `*.trae.ai` | [www.trae.ai](https://www.trae.ai/) | Trae 国际版 AI IDE 官方域（DoH 已核验） |
+| [Cline](Surge/AI/Cline.list) | `*.cline.bot` | [cline.bot](https://cline.bot/) | Cline AI 编程助手官方域（DoH 已核验） |
+| [Augment Code · Augment](Surge/AI/Augment.list) | `*.augmentcode.com` | [www.augmentcode.com](https://www.augmentcode.com/) | Augment Code 官方域（DoH 已核验） |
+| [Devin](Surge/AI/Devin.list) | `*.devin.ai`、`*.cognition.ai` | [devin.ai](https://devin.ai/) | Cognition Devin 官方域（DoH 已核验） |
+| [Character.ai · CharacterAI](Surge/AI/CharacterAI.list) | `*.character.ai` | [character.ai](https://character.ai/) | Character.ai 官方域（DoH 已核验） |
+| [Trae 国内版 · TraeCN](Surge/AI/TraeCN.list) | `*.trae.cn` | [www.trae.cn](https://www.trae.cn/) | Trae 国内版 AI IDE 官方域（DoH 已核验） |
+| [扣子国内版 · CozeCN](Surge/AI/CozeCN.list) | `*.coze.cn` | [www.coze.cn](https://www.coze.cn/) | 字节跳动扣子国内版官方域（DoH 已核验） |
+| [魔搭社区 · ModelScope](Surge/AI/ModelScope.list) | `*.modelscope.cn` | [modelscope.cn](https://modelscope.cn/) | 阿里魔搭社区与模型推理接口官方域（DoH 已核验） |
+| [飞书国际版 · Lark](Surge/Productivity/Lark.list) | `*.larksuite.com`、`*.larkoffice.com` | [www.larksuite.com](https://www.larksuite.com/) | Lark 飞书国际版官方域（DoH 已核验） |
+| [1Password](Surge/Productivity/1Password.list) | `*.1password.com`、`*.1password.ca`、`*.1password.eu` | [1password.com](https://1password.com/) | 1Password 美/加/欧官方主域与同步入口（DoH 已核验） |
+| [Bitwarden](Surge/Productivity/Bitwarden.list) | `*.bitwarden.com`、`*.bitwarden.eu` | [bitwarden.com](https://bitwarden.com/) | Bitwarden 国际与欧洲区官方密码库域（DoH 已核验） |
+| [Linear](Surge/Productivity/Linear.list) | `*.linear.app` | [linear.app](https://linear.app/) | Linear 项目协作官方域（DoH 已核验） |
+| [Obsidian](Surge/Productivity/Obsidian.list) | `*.obsidian.md` | [obsidian.md](https://obsidian.md/) | Obsidian 官网、Sync 与 Publish 官方域（DoH 已核验） |
+| [Atlassian 与 Trello · Atlassian](Surge/Productivity/Atlassian.list) | `*.atlassian.com`、`*.atlassian.net`、`*.trello.com` | [www.atlassian.com](https://www.atlassian.com/) | Atlassian Jira/Confluence 与 Trello 官方域（atlassian.net 含云租户站点，DoH 已核验） |
+| [WPS 国际版 · WPS](Surge/Productivity/WPS.list) | `*.wps.com` | [www.wps.com](https://www.wps.com/) | WPS Office 国际版官方域（DoH 已核验） |
+| [WPS 国内版与金山文档 · WPSCN](Surge/Productivity/WPSCN.list) | `*.wps.cn`、`*.kdocs.cn` | [www.wps.cn](https://www.wps.cn/) | WPS 国内版与金山文档官方域（DoH 已核验） |
+| [语雀 · Yuque](Surge/Productivity/Yuque.list) | `*.yuque.com` | [www.yuque.com](https://www.yuque.com/) | 蚂蚁语雀知识库官方域（DoH 已核验） |
+| [Tailscale](Surge/Developer/Tailscale.list) | `*.tailscale.com`、`*.tailscale.io` | [tailscale.com](https://tailscale.com/kb/1082/firewall-ports) | Tailscale 官方控制平面、登录与日志域（DoH 已核验） |
+| [Raycast](Surge/Developer/Raycast.list) | `*.raycast.com` | [www.raycast.com](https://www.raycast.com/) | Raycast 官网与后端接口域（DoH 已核验） |
+| [Postman](Surge/Developer/Postman.list) | `*.postman.com`、`*.getpostman.com` | [www.postman.com](https://www.postman.com/) | Postman 官方主域与认证服务域（DoH 已核验） |
+| [Sentry](Surge/Developer/Sentry.list) | `*.sentry.io` | [sentry.io](https://sentry.io/) | Sentry 监控平台官方域（DoH 已核验） |
+| [Astral (uv/Ruff) · Astral](Surge/Developer/Astral.list) | `*.astral.sh` | [astral.sh](https://astral.sh/) | Astral (uv / Ruff) 官方域（DoH 已核验） |
+| [Bun](Surge/Developer/Bun.list) | `*.bun.sh`、`*.bun.com` | [bun.sh](https://bun.sh/) | Bun 运行时官方域（DoH 已核验） |
+| [Deno 与 JSR · Deno](Surge/Developer/Deno.list) | `*.deno.com`、`*.deno.land`、`*.jsr.io` | [deno.com](https://deno.com/) | Deno 与 JSR 官方包仓库域（DoH 已核验） |
+| [NextDNS](Surge/Network/NextDNS.list) | `*.nextdns.io` | [nextdns.io](https://nextdns.io/) | NextDNS 官方 DoH/DoT 与控制台域（DoH 已核验） |
+| [AdGuard DNS · AdGuardDNS](Surge/Network/AdGuardDNS.list) | `*.adguard-dns.com`、`*.adguard-dns.io` | [adguard-dns.io](https://adguard-dns.io/en/public-dns.html) | AdGuard 公共 DNS 官方 DoH/DoT 域（DoH 已核验） |
+| [中国电信 · ChinaTelecom](Surge/China/ChinaTelecom.list) | `*.189.cn`、`*.chinatelecom.com.cn` | [www.189.cn](https://www.189.cn/) | 中国电信官方营业厅与集团官网域（DoH 已核验） |

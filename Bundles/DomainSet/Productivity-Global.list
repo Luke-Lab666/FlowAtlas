@@ -1,12 +1,19 @@
 # FlowAtlas Bundle: Productivity-Global (DOMAIN-SET)
-# Rules: 23 (DOMAIN: 6, DOMAIN-SUFFIX: 17)
-# Sources: 7 files
+# Rules: 36 (DOMAIN: 6, DOMAIN-SUFFIX: 30)
+# Sources: 14 files
 account.proton.me
 mail.proton.me
 mail.protonmail.com
 proton.me
 slack-imgs.com
 www.proton.me
+.1password.ca
+.1password.com
+.1password.eu
+.atlassian.com
+.atlassian.net
+.bitwarden.com
+.bitwarden.eu
 .canva.com
 .canva.site
 .dropbox.com
@@ -14,13 +21,19 @@ www.proton.me
 .dropboxstatic.com
 .dropboxusercontent.com
 .figma.com
+.larkoffice.com
+.larksuite.com
+.linear.app
 .notion-static.com
 .notion.com
 .notion.site
 .notion.so
+.obsidian.md
 .protonmail.ch
 .slack-edge.com
 .slack-files.com
 .slack.com
+.trello.com
+.wps.com
 .zoom.com
 .zoom.us

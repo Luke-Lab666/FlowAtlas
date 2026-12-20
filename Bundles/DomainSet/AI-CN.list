@@ -1,6 +1,6 @@
 # FlowAtlas Bundle: AI-CN (DOMAIN-SET)
-# Rules: 46 (DOMAIN: 42, DOMAIN-SUFFIX: 4)
-# Sources: 16 files
+# Rules: 49 (DOMAIN: 42, DOMAIN-SUFFIX: 7)
+# Sources: 19 files
 account.siliconflow.cn
 api.hunyuan.tencent.com
 api.moonshot.ai
@@ -43,7 +43,10 @@ xinghuo.xfyun.cn
 yiyan.baidu.com
 yuanbao.tencent.com
 z.ai
+.coze.cn
 .deepseek.com
 .doubao.com
 .kimi.com
+.modelscope.cn
 .qwen.ai
+.trae.cn

@@ -1,6 +1,6 @@
 # FlowAtlas Bundle: Developer (RULE-SET)
-# Rules: 210 (DOMAIN: 180, DOMAIN-SUFFIX: 30)
-# Sources: 22 files
+# Rules: 222 (DOMAIN: 180, DOMAIN-SUFFIX: 42)
+# Sources: 29 files
 DOMAIN,avatars.githubusercontent.com
 DOMAIN,camo.githubusercontent.com
 DOMAIN,central.sonatype.com
@@ -182,13 +182,19 @@ DOMAIN,vscode.dev
 DOMAIN,www.jetbrains.net
 DOMAIN,www.vscode.dev
 DOMAIN-SUFFIX,actions.githubusercontent.com
+DOMAIN-SUFFIX,astral.sh
 DOMAIN-SUFFIX,bitbucket.io
 DOMAIN-SUFFIX,bitbucket.org
 DOMAIN-SUFFIX,brew.sh
+DOMAIN-SUFFIX,bun.com
+DOMAIN-SUFFIX,bun.sh
 DOMAIN-SUFFIX,codeberg.org
 DOMAIN-SUFFIX,crates.io
+DOMAIN-SUFFIX,deno.com
+DOMAIN-SUFFIX,deno.land
 DOMAIN-SUFFIX,docker.com
 DOMAIN-SUFFIX,docker.io
+DOMAIN-SUFFIX,getpostman.com
 DOMAIN-SUFFIX,ghcr.io
 DOMAIN-SUFFIX,github.blog
 DOMAIN-SUFFIX,github.com
@@ -200,13 +206,19 @@ DOMAIN-SUFFIX,gitlab.com
 DOMAIN-SUFFIX,go.dev
 DOMAIN-SUFFIX,golang.org
 DOMAIN-SUFFIX,jetbrains.com
+DOMAIN-SUFFIX,jsr.io
 DOMAIN-SUFFIX,npmjs.com
 DOMAIN-SUFFIX,npmjs.org
 DOMAIN-SUFFIX,nuget.org
+DOMAIN-SUFFIX,postman.com
 DOMAIN-SUFFIX,pypi.org
+DOMAIN-SUFFIX,raycast.com
 DOMAIN-SUFFIX,rust-lang.org
 DOMAIN-SUFFIX,rustup.rs
+DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,stackoverflow.com
+DOMAIN-SUFFIX,tailscale.com
+DOMAIN-SUFFIX,tailscale.io
 DOMAIN-SUFFIX,unity.com
 DOMAIN-SUFFIX,unity3d.com
 DOMAIN-SUFFIX,unrealengine.com

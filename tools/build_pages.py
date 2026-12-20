@@ -614,7 +614,7 @@ def build_data(root=check.ROOT):
 
     all_items = bundle_items + surge_items + region_items + exact_items + specific_items
     for item in bundle_items + surge_items:
-        shared = [suffix for suffix in ("hf.space", "bitbucket.io", "notion.site", "oraclecloud.com")
+        shared = [suffix for suffix in ("hf.space", "bitbucket.io", "notion.site", "oraclecloud.com", "atlassian.net")
                   if f"DOMAIN-SUFFIX,{suffix}" in item["rules"]]
         if shared:
             item["scenario"] += " " + "、".join(shared) + " 也覆盖租户或用户自建站点。"

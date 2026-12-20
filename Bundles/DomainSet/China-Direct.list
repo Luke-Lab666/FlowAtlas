@@ -1,6 +1,6 @@
 # FlowAtlas Bundle: China-Direct (DOMAIN-SET)
-# Rules: 641 (DOMAIN: 594, DOMAIN-SUFFIX: 47)
-# Sources: 187 files
+# Rules: 649 (DOMAIN: 594, DOMAIN-SUFFIX: 55)
+# Sources: 193 files
 100.me
 10086.cn
 12306.cn
@@ -595,6 +595,7 @@ zto.com
 zuche.com
 zwdt.sh.gov.cn
 zwfw.cma.gov.cn
+.189.cn
 .360buyimg.com
 .alicdn.com
 .alipan.com
@@ -603,6 +604,8 @@ zwfw.cma.gov.cn
 .bilibili.tv
 .bilivideo.cn
 .bilivideo.com
+.chinatelecom.com.cn
+.coze.cn
 .deepseek.com
 .didistatic.com
 .dingtalk.com
@@ -618,14 +621,17 @@ zwfw.cma.gov.cn
 .iq.com
 .iqiyi.com
 .iqiyipic.com
+.kdocs.cn
 .kimi.com
 .meituan.net
 .mgtv.com
+.modelscope.cn
 .music.126.net
 .music.163.com
 .music.qq.com
 .qiyi.com
 .qwen.ai
+.trae.cn
 .v.qq.com
 .video.qq.com
 .wechat.com
@@ -633,6 +639,7 @@ zwfw.cma.gov.cn
 .weibo.com
 .weixin.com
 .weixin.qq.com
+.wps.cn
 .wx.qq.com
 .xhscdn.com
 .xhslink.com
@@ -640,5 +647,6 @@ zwfw.cma.gov.cn
 .y.qq.com
 .ykimg.com
 .youku.com
+.yuque.com
 .zhihu.com
 .zhimg.com

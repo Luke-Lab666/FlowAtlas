@@ -1,6 +1,6 @@
 # FlowAtlas Bundle: Developer (DOMAIN-SET)
-# Rules: 210 (DOMAIN: 180, DOMAIN-SUFFIX: 30)
-# Sources: 22 files
+# Rules: 222 (DOMAIN: 180, DOMAIN-SUFFIX: 42)
+# Sources: 29 files
 avatars.githubusercontent.com
 camo.githubusercontent.com
 central.sonatype.com
@@ -182,13 +182,19 @@ vscode.dev
 www.jetbrains.net
 www.vscode.dev
 .actions.githubusercontent.com
+.astral.sh
 .bitbucket.io
 .bitbucket.org
 .brew.sh
+.bun.com
+.bun.sh
 .codeberg.org
 .crates.io
+.deno.com
+.deno.land
 .docker.com
 .docker.io
+.getpostman.com
 .ghcr.io
 .github.blog
 .github.com
@@ -200,13 +206,19 @@ www.vscode.dev
 .go.dev
 .golang.org
 .jetbrains.com
+.jsr.io
 .npmjs.com
 .npmjs.org
 .nuget.org
+.postman.com
 .pypi.org
+.raycast.com
 .rust-lang.org
 .rustup.rs
+.sentry.io
 .stackoverflow.com
+.tailscale.com
+.tailscale.io
 .unity.com
 .unity3d.com
 .unrealengine.com

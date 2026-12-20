@@ -1,0 +1,5 @@
+DOMAIN,controlplane.tailscale.com
+DOMAIN,log.tailscale.io
+DOMAIN,login.tailscale.com
+DOMAIN,tailscale.com
+DOMAIN,www.tailscale.com

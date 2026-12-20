@@ -1,8 +1,9 @@
 # FlowAtlas Bundle: AI-Global (DOMAIN-SET)
-# Rules: 211 (DOMAIN: 188, DOMAIN-SUFFIX: 23)
-# Sources: 61 files
+# Rules: 224 (DOMAIN: 189, DOMAIN-SUFFIX: 35)
+# Sources: 71 files
 academy.claude.com
 ai.google.dev
+ai.meta.com
 aicode.googleapis.com
 aistudio.google.com
 alkalimakersuite-pa.clients6.google.com
@@ -190,18 +191,26 @@ www.tavily.com
 www.together.ai
 www.v0.app
 .antigravity.google
+.augmentcode.com
 .auth.openai.com
+.bolt.new
+.character.ai
 .chatgpt.com
 .claude.ai
 .claudeusercontent.com
+.cline.bot
 .codeium.com
+.cognition.ai
 .cursor.com
 .cursor.sh
+.deepl.com
+.devin.ai
 .githubcopilot.com
 .grok.com
 .hf.co
 .hf.space
 .huggingface.co
+.meta.ai
 .midjourney.com
 .mistral.ai
 .muse.ai
@@ -209,6 +218,10 @@ www.v0.app
 .oaiusercontent.com
 .perplexity.ai
 .poe.com
+.replit.com
 .sora.com
+.stackblitz.com
+.trae.ai
 .windsurf.com
 .x.ai
+.zed.dev

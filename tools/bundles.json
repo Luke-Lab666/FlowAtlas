@@ -179,6 +179,7 @@
       "Surge/AI/*"
     ],
     "excludes": [
+      "Surge/AI/CozeCN.list",
       "Surge/AI/DeepSeek.list",
       "Surge/AI/Doubao.list",
       "Surge/AI/Hunyuan.list",
@@ -186,12 +187,14 @@
       "Surge/AI/Kimi-API.list",
       "Surge/AI/KlingCN.list",
       "Surge/AI/MiniMaxCN.list",
+      "Surge/AI/ModelScope.list",
       "Surge/AI/Qianwen.list",
       "Surge/AI/Qwen.list",
       "Surge/AI/Qwen-API.list",
       "Surge/AI/SiliconFlowCN.list",
       "Surge/AI/Spark.list",
       "Surge/AI/StepFun.list",
+      "Surge/AI/TraeCN.list",
       "Surge/AI/Wenxin.list",
       "Surge/AI/Yuanbao.list",
       "Surge/AI/Zhipu.list"
@@ -203,6 +206,7 @@
     "title": "国内 AI 服务",
     "description": "DeepSeek、通义千问、Kimi、豆包、文心、混元、元宝、智谱、讯飞星火与阶跃星辰",
     "includes": [
+      "Surge/AI/CozeCN.list",
       "Surge/AI/DeepSeek.list",
       "Surge/AI/Doubao.list",
       "Surge/AI/Hunyuan.list",
@@ -210,12 +214,14 @@
       "Surge/AI/Kimi-API.list",
       "Surge/AI/KlingCN.list",
       "Surge/AI/MiniMaxCN.list",
+      "Surge/AI/ModelScope.list",
       "Surge/AI/Qianwen.list",
       "Surge/AI/Qwen.list",
       "Surge/AI/Qwen-API.list",
       "Surge/AI/SiliconFlowCN.list",
       "Surge/AI/Spark.list",
       "Surge/AI/StepFun.list",
+      "Surge/AI/TraeCN.list",
       "Surge/AI/Wenxin.list",
       "Surge/AI/Yuanbao.list",
       "Surge/AI/Zhipu.list"
@@ -365,6 +371,7 @@
     "description": "跨国内服务、电商、金融银行、政务、交通航旅、外卖快递、国内云、社交、音视频、AI 与国服游戏",
     "includes": [
       "Surge/China/*",
+      "Surge/AI/CozeCN.list",
       "Surge/AI/DeepSeek.list",
       "Surge/AI/Doubao.list",
       "Surge/AI/Hunyuan.list",
@@ -372,12 +379,14 @@
       "Surge/AI/Kimi-API.list",
       "Surge/AI/KlingCN.list",
       "Surge/AI/MiniMaxCN.list",
+      "Surge/AI/ModelScope.list",
       "Surge/AI/Qianwen.list",
       "Surge/AI/Qwen.list",
       "Surge/AI/Qwen-API.list",
       "Surge/AI/SiliconFlowCN.list",
       "Surge/AI/Spark.list",
       "Surge/AI/StepFun.list",
+      "Surge/AI/TraeCN.list",
       "Surge/AI/Wenxin.list",
       "Surge/AI/Yuanbao.list",
       "Surge/AI/Zhipu.list",
@@ -410,6 +419,8 @@
       "Surge/Productivity/DingTalk.list",
       "Surge/Productivity/Feishu.list",
       "Surge/Productivity/TencentMeeting.list",
+      "Surge/Productivity/WPSCN.list",
+      "Surge/Productivity/Yuque.list",
       "Surge/Developer/Gitee.list",
       "Surge/Cloud/Aliyun.list",
       "Surge/Cloud/BaiduCloud.list",
@@ -549,7 +560,7 @@
     "name": "Productivity-Global",
     "group": "policy",
     "title": "海外效率与协作",
-    "description": "Notion、Figma、Slack、Zoom、Dropbox、Canva 与 Proton Mail",
+    "description": "Notion、Figma、Slack、Zoom、Dropbox、Canva、Proton Mail、Lark、1Password、Bitwarden、Linear、Obsidian 与 Atlassian",
     "includes": [
       "Surge/Productivity/*"
     ],
@@ -558,7 +569,9 @@
       "Surge/Productivity/BaiduPan.list",
       "Surge/Productivity/DingTalk.list",
       "Surge/Productivity/Feishu.list",
-      "Surge/Productivity/TencentMeeting.list"
+      "Surge/Productivity/TencentMeeting.list",
+      "Surge/Productivity/WPSCN.list",
+      "Surge/Productivity/Yuque.list"
     ]
   },
   {
