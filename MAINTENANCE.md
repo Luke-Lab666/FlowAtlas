@@ -24,7 +24,7 @@ python3 tools/build.py --output dist
 | Surge-Specific.zip | 可选的精确主机规则，独立于上述两个包 |
 | Surge-APNIC.zip | 分地区、分地址族的 IP 规则 |
 
-修改域名规则时，同步维护 [来源索引](SOURCES.md) 或 [待补证清单](REVIEW.md#待补证)。运行 `python3 tools/build.py --refresh` 更新 README 数量和 [规则文件目录](CATALOG.md)。新增分类时先在 README 增加分类示例行。
+修改域名规则时，同步维护 [来源索引](SOURCES.md) 或 [待补证清单](REVIEW.md#待补证)。运行 `python3 tools/build.py --refresh` 更新 README 数量和 [规则文件目录](CATALOG.md)。新增分类时先在 README 增加分类示例行。若来源表使用“服务名 · 文件名”作为链接文字，文件目录会沿用这个名称。文件名省略 .list，同一文件在各行使用相同名称。
 
 新增细分文件时，同步更新 [细分目录](SPECIFIC.md)。每份文件在表中占一行，依次填写细分文件、主库原文件、按文件顺序列出的主机、官方依据和原文链接。每个主机必须是原文件后缀下的具体子域，或该文件已在来源索引中登记的精确主机。禁止复制整份原文件、跨文件归类、重复收录同一细分主机、附加策略字段或写入后缀规则。资料内容和主机用途需要人工核对。
 

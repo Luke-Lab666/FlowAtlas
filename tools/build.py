@@ -65,6 +65,12 @@ def catalog(readme, rules, documented, meta):
     categories = re.findall(r"\[([^\]]+)\]\(Surge/(\w+)\) \|", readme)
     if {key for _, key in categories} != {name.split("/")[1] for name in counts}:
         raise ValueError("目录缺少分类")
+    labels = {}
+    sources = (ROOT / "SOURCES.md").read_text(encoding="utf-8")
+    for label, path in re.findall(r"^\| \[([^\]]+ · [^\]]+)\]\((Surge/[^)]+\.list)\)", sources, re.M):
+        if not label.endswith(" · " + Path(path).stem) or labels.get(path, label) != label:
+            raise ValueError(f"来源索引的服务名与文件不一致 {path}")
+        labels[path] = label
     lines = ["# 规则文件目录", "",
              "文件名链接到仓库内的内容，原文链接指向 main 分支的纯文本文件。"
              "待补证数量来自[复核清单](REVIEW.md#待补证)。", "",
@@ -75,7 +81,8 @@ def catalog(readme, rules, documented, meta):
                   "| --- | ---: | ---: | --- |"]
         for name in sorted(counts, key=str.casefold):
             if name.split("/")[1] == key:
-                lines.append(f"| [{Path(name).stem}]({quote(name)}) | {counts[name]} | "
+                label = labels.get(name, Path(name).stem)
+                lines.append(f"| [{label}]({quote(name)}) | {counts[name]} | "
                              f"{pending[name]} | [原文]({raw}{quote(name)}) |")
     lines += ["", "## APNIC", "", "按登记分配地区划分，详见[生成说明](Regions/README.md)。", "",
               "| 文件 | 网段 | 纯文本 |", "| --- | ---: | --- |"]

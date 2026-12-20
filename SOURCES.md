@@ -963,3 +963,260 @@
 | [Microsoft/Support](Surge/Microsoft/Support.list) | `support.microsoft.com` | [support.microsoft.com](https://support.microsoft.com/en-us/office/pop-imap-and-smtp-settings-for-outlook-com-d088b986-291d-42b8-9564-9c414e2aa040) | 微软产品支持站点。 |
 | [Microsoft/Microsoft365Portal](Surge/Microsoft/Microsoft365Portal.list) | `m365.cloud.microsoft` | [www.office.com](https://www.office.com) | Office 门户跳转目标，覆盖该主机的所有路径。 |
 | [Microsoft/Microsoft365Endpoints](Surge/Microsoft/Microsoft365Endpoints.list) | `endpoints.office.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | Microsoft 365 服务端点清单接口。 |
+
+## 第七阶段
+
+本批按精确主机收录。每行按同一条核对链接分组。入口表示官网或服务页面本身，跳转表示页面的目标主机，引用表示页面链接、静态资源、脚本配置或公开服务文档列出的主机。少数入口以相关主管部门、母公司或合作方网页上的明确链接为依据。主机可解析不代表所有地区或客户端都能使用。
+
+### 公共交通与用车
+
+| 文件 | 精确主机 | 核对链接 | 依据 |
+| --- | --- | --- | --- |
+| [美铁 · Amtrak](Surge/Transit/Amtrak.list) | `www.amtrak.com`、`login.amtrak.com` | [www.amtrak.com](https://www.amtrak.com/) | 入口、引用 |
+| [安飞士 · Avis](Surge/Transit/Avis.list) | `www.avis.com`、`images.avis.com` | [www.avis.com](https://www.avis.com/) | 入口、引用 |
+| [湾区捷运 · BART](Surge/Transit/BART.list) | `www.bart.gov` | [www.bart.gov](https://www.bart.gov/) | 入口 |
+| [北京公交 · BeijingBus](Surge/Transit/BeijingBus.list) | `www.bjbus.com` | [www.bjbus.com](https://www.bjbus.com/) | 入口 |
+| [北京市交通委 · BeijingTransport](Surge/Transit/BeijingTransport.list) | `jtw.beijing.gov.cn`、`service.jtw.beijing.gov.cn` | [jtw.beijing.gov.cn](https://jtw.beijing.gov.cn/) | 入口、引用 |
+| [京港地铁 · BJMTR](Surge/Transit/BJMTR.list) | `www.mtr.bj.cn` | [www.mtr.bj.cn](https://www.mtr.bj.cn/) | 入口 |
+| [Bolt](Surge/Transit/Bolt.list) | `bolt.eu`、`assets.homepage.bolt.eu` | [bolt.eu](https://bolt.eu/) | 入口、引用 |
+| [曹操出行 · Caocao](Surge/Transit/Caocao.list) | `www.caocaokeji.cn`、`www.caocao.com.cn`、`mobile.caocaokeji.cn`、`cdncc-frontend.caocaokeji.cn` | [www.caocaokeji.cn](https://www.caocaokeji.cn/) | 入口、跳转、引用 |
+| [Citymapper](Surge/Transit/Citymapper.list) | `citymapper.com` | [citymapper.com](https://citymapper.com/) | 入口 |
+| [德铁 · DeutscheBahn](Surge/Transit/DeutscheBahn.list) | `www.bahn.de`、`int.bahn.de`、`accounts.bahn.de`、`id.bahn.de` | [www.bahn.de](https://www.bahn.de/) | 入口、引用 |
+| [一嗨租车 · EHi](Surge/Transit/EHi.list) | `www.1hai.cn`、`booking.1hai.cn`、`ehilogin.1hai.cn`、`m.1hai.cn`、`my.1hai.cn` | [www.1hai.cn](https://www.1hai.cn/) | 入口、引用 |
+| [日本铁路订票 · EkiNet](Surge/Transit/EkiNet.list) | `www.eki-net.com` | [www.eki-net.com](https://www.eki-net.com/) | 入口 |
+| [Enterprise](Surge/Transit/Enterprise.list) | `www.enterprise.com`、`enterpriseplus.enterprise.com`、`prd-west.webapi.enterprise.com` | [www.enterprise.com](https://www.enterprise.com/) | 入口、引用 |
+| [Gojek](Surge/Transit/Gojek.list) | `www.gojek.com`、`cdn-site.gojek.com` | [www.gojek.com](https://www.gojek.com/) | 入口、引用 |
+| [日本GO出租车 · GoTaxi](Surge/Transit/GoTaxi.list) | `go.goinc.jp`、`support.go.goinc.jp` | [go.goinc.jp](https://go.goinc.jp/) | 入口、引用 |
+| [Grab](Surge/Transit/Grab.list) | `www.grab.com`、`assets.grab.com`、`grabmaps.grab.com`、`help.grab.com` | [www.grab.com](https://www.grab.com/) | 入口、引用 |
+| [赫兹 · Hertz](Surge/Transit/Hertz.list) | `www.hertz.com` | [www.hertz.com](https://www.hertz.com/) | 入口 |
+| [意大利Italo · Italo](Surge/Transit/Italo.list) | `www.italotreno.com`、`biglietti.italotreno.com` | [www.italotreno.com](https://www.italotreno.com/) | 入口、引用 |
+| [日本铁路通票 · JapanRailPass](Surge/Transit/JapanRailPass.list) | `www.japanrailpass-reservation.net` | [www.japanrailpass-reservation.net](https://www.japanrailpass-reservation.net/) | 入口 |
+| [JR 东海 · JRCentral](Surge/Transit/JRCentral.list) | `jr-central.co.jp`、`railway.jr-central.co.jp`、`traininfo.jr-central.co.jp` | [jr-central.co.jp](https://jr-central.co.jp/) | 入口、引用 |
+| [JR 东日本 · JREast](Surge/Transit/JREast.list) | `www.jreast.co.jp`、`timetables.jreast.co.jp`、`traininfo.jreast.co.jp` | [www.jreast.co.jp](https://www.jreast.co.jp/) | 入口、引用 |
+| [JR 西日本 · JRWest](Surge/Transit/JRWest.list) | `www.westjr.co.jp`、`trafficinfo.westjr.co.jp`、`delay.trafficinfo.westjr.co.jp` | [www.westjr.co.jp](https://www.westjr.co.jp/) | 入口、引用 |
+| [香港九巴 · KMB](Surge/Transit/KMB.list) | `www.kmb.hk` | [www.kmb.hk](https://www.kmb.hk/) | 入口 |
+| [香港九巴 · KMB](Surge/Transit/KMB.list) | `data.etabus.gov.hk` | [data.etabus.gov.hk](https://data.etabus.gov.hk/v1/transport/kmb/route/) | 香港政府公开的九巴路线数据 |
+| [货拉拉与 Lalamove · Lalamove](Surge/Transit/Lalamove.list) | `www.huolala.cn`、`uappweb.huolala.cn`、`dappweb.huolala.cn`、`static.huolala.cn` | [www.huolala.cn](https://www.huolala.cn/) | 入口、引用 |
+| [货拉拉与 Lalamove · Lalamove](Surge/Transit/Lalamove.list) | `www.lalamove.com` | [www.lalamove.com](https://www.lalamove.com/) | 入口 |
+| [Lyft](Surge/Transit/Lyft.list) | `www.lyft.com`、`cdn.lyft.com`、`help.lyft.com` | [www.lyft.com](https://www.lyft.com/) | 入口、引用 |
+| [Lyft](Surge/Transit/Lyft.list) | `ride.lyft.com` | [ride.lyft.com](https://ride.lyft.com/) | 入口 |
+| [澳门交通事务局 · MacauTransport](Surge/Transit/MacauTransport.list) | `www.dsat.gov.mo`、`appvics.dsat.gov.mo` | [www.dsat.gov.mo](https://www.dsat.gov.mo/) | 入口、引用 |
+| [杭州地铁 · MetroHZ](Surge/Transit/MetroHZ.list) | `www.hzmetro.com` | [www.hzmetro.com](https://www.hzmetro.com/) | 入口 |
+| [纽约大都会运输署 · MTA](Surge/Transit/MTA.list) | `www.mta.info`、`files.mta.info`、`new.mta.info` | [www.mta.info](https://www.mta.info/) | 入口、引用 |
+| [港铁 · MTR](Surge/Transit/MTR.list) | `www.mtr.com.hk` | [www.mtr.com.hk](https://www.mtr.com.hk/) | 入口 |
+| [港铁 · MTR](Surge/Transit/MTR.list) | `www.highspeed.mtr.com.hk`、`airport-express-ticket.mtr.com.hk` | [www.mtr.com.hk](https://www.mtr.com.hk/ch/customer/main/index.html) | 引用 |
+| [英国国家铁路 · NationalRail](Surge/Transit/NationalRail.list) | `www.nationalrail.co.uk`、`jpservices.nationalrail.co.uk`、`stationpicker.nationalrail.co.uk` | [www.nationalrail.co.uk](https://www.nationalrail.co.uk/) | 入口、引用 |
+| [荷兰铁路 · NS](Surge/Transit/NS.list) | `www.ns.nl` | [www.ns.nl](https://www.ns.nl/) | 入口 |
+| [奥地利联邦铁路 · OeBB](Surge/Transit/OeBB.list) | `www.oebb.at`、`fahrplan.oebb.at`、`shop.oebbtickets.at` | [www.oebb.at](https://www.oebb.at/) | 入口、引用 |
+| [巴黎公交 · RATP](Surge/Transit/RATP.list) | `www.ratp.fr`、`maratp.ratp.fr` | [www.ratp.fr](https://www.ratp.fr/) | 入口、引用 |
+| [西班牙国家铁路 · Renfe](Surge/Transit/Renfe.list) | `www.renfe.com`、`venta.renfe.com`、`api.rsv.renfe.com` | [www.renfe.com](https://www.renfe.com/) | 入口、引用 |
+| [上海市交通委 · ShanghaiTransport](Surge/Transit/ShanghaiTransport.list) | `jtw.sh.gov.cn`、`cx.jtw.sh.gov.cn` | [jtw.sh.gov.cn](https://jtw.sh.gov.cn/) | 入口、引用 |
+| [神州租车 · Shenzhou](Surge/Transit/Shenzhou.list) | `www.zuche.com`、`cars.zuchecdn.com`、`s.zuchecdn.com` | [www.zuche.com](https://www.zuche.com/) | 入口、引用 |
+| [新加坡SimplyGo · SimplyGo](Surge/Transit/SimplyGo.list) | `www.simplygo.com.sg`、`portal.simplygo.com.sg`、`concportal.simplygo.com.sg` | [www.simplygo.com.sg](https://www.simplygo.com.sg/) | 入口、引用 |
+| [Sixt租车 · Sixt](Surge/Transit/Sixt.list) | `www.sixt.com`、`img.sixt.com` | [www.sixt.com](https://www.sixt.com/) | 入口、引用 |
+| [新干线SmartEX · SmartEX](Surge/Transit/SmartEX.list) | `smart-ex.jp` | [smart-ex.jp](https://smart-ex.jp/en/) | 入口 |
+| [新加坡SMRT · SMRT](Surge/Transit/SMRT.list) | `www.smrt.com.sg`、`journey.smrt.com.sg` | [www.smrt.com.sg](https://www.smrt.com.sg/) | 入口、引用 |
+| [移动Suica · SuicaMobile](Surge/Transit/SuicaMobile.list) | `www.mobilesuica.com`、`msfaq.mobilesuica.com` | [www.jreast.co.jp](https://www.jreast.co.jp/mobilesuica/) | 引用 |
+| [台北捷运 · TaipeiMetro](Surge/Transit/TaipeiMetro.list) | `www.metro.taipei`、`m.metro.taipei`、`web.metro.taipei`、`english.metro.taipei` | [www.metro.taipei](https://www.metro.taipei/) | 入口、引用 |
+| [台湾铁路 · TaiwanRail](Surge/Transit/TaiwanRail.list) | `www.railway.gov.tw` | [www.railway.gov.tw](https://www.railway.gov.tw/) | 入口 |
+| [伦敦交通局 · TfL](Surge/Transit/TfL.list) | `tfl.gov.uk`、`api.tfl.gov.uk`、`api-portal.tfl.gov.uk` | [api.tfl.gov.uk](https://api.tfl.gov.uk/) | 引用、入口、跳转 |
+| [伦敦交通局 · TfL](Surge/Transit/TfL.list) | `oyster.tfl.gov.uk` | [oyster.tfl.gov.uk](https://oyster.tfl.gov.uk/) | 入口 |
+| [台湾高铁 · THSR](Surge/Transit/THSR.list) | `www.thsrc.com.tw`、`irs.thsrc.com.tw`、`en.thsrc.com.tw`、`tgo.thsrc.com.tw` | [www.thsrc.com.tw](https://www.thsrc.com.tw/) | 入口、引用 |
+| [东京地铁 · TokyoMetro](Surge/Transit/TokyoMetro.list) | `www.tokyometro.jp`、`ssl.tokyometro.jp` | [www.tokyometro.jp](https://www.tokyometro.jp/) | 入口、引用 |
+| [Trainline](Surge/Transit/Trainline.list) | `www.thetrainline.com`、`api.thetrainline.com`、`support.thetrainline.com` | [www.thetrainline.com](https://www.thetrainline.com/) | 入口、引用 |
+| [优步 · Uber](Surge/Transit/Uber.list) | `www.uber.com`、`auth.uber.com`、`help.uber.com`、`m.uber.com`、`riders.uber.com` | [www.ubereats.com](https://www.ubereats.com/) | Uber Eats 页面及账号配置引用，部分主机为多项业务共用 |
+| [Zipcar](Surge/Transit/Zipcar.list) | `www.zipcar.com`、`my.zipcar.com`、`support.zipcar.com` | [www.zipcar.com](https://www.zipcar.com/) | 入口、引用 |
+
+### 航空与航班
+
+| 文件 | 精确主机 | 核对链接 | 依据 |
+| --- | --- | --- | --- |
+| [亚洲航空 · AirAsia](Surge/Airlines/AirAsia.list) | `www.airasia.com`、`static.airasia.com`、`support.airasia.com` | [www.airasia.com](https://www.airasia.com/) | 入口、引用 |
+| [加拿大航空 · AirCanada](Surge/Airlines/AirCanada.list) | `www.aircanada.com` | [www.aircanada.com](https://www.aircanada.com/) | 入口 |
+| [中国国航 · AirChina](Surge/Airlines/AirChina.list) | `www.airchina.com.cn`、`ffp.airchina.com.cn` | [www.shenzhenair.com](https://www.shenzhenair.com/) | 深圳航空官网链接 |
+| [新西兰航空 · AirNewZealand](Surge/Airlines/AirNewZealand.list) | `www.airnewzealand.com`、`flightbookings.airnewzealand.com` | [www.airnewzealand.com](https://www.airnewzealand.com/) | 入口、引用 |
+| [美国航空 · AmericanAir](Surge/Airlines/AmericanAir.list) | `www.aa.com`、`cdn.aa.com` | [www.aa.com](https://www.aa.com/) | 入口、引用 |
+| [全日空 · ANA](Surge/Airlines/ANA.list) | `www.ana.co.jp`、`aswbe.ana.co.jp`、`search.ana.co.jp` | [www.ana.co.jp](https://www.ana.co.jp/) | 入口、引用 |
+| [英国航空 · BritishAirways](Surge/Airlines/BritishAirways.list) | `www.britishairways.com` | [www.britishairways.com](https://www.britishairways.com/) | 入口 |
+| [国泰航空 · Cathay](Surge/Airlines/Cathay.list) | `www.cathaypacific.com`、`api.cathaypacific.com`、`book.cathaypacific.com`、`flights.cathaypacific.com`、`assets.cathaypacific.com` | [www.cathaypacific.com](https://www.cathaypacific.com/) | 入口、引用 |
+| [中华航空 · ChinaAirlines](Surge/Airlines/ChinaAirlines.list) | `www.china-airlines.com`、`flights.china-airlines.com`、`booking.china-airlines.com`、`bookingportal.china-airlines.com`、`members.china-airlines.com` | [www.china-airlines.com](https://www.china-airlines.com/) | 入口、引用 |
+| [东方航空 · ChinaEastern](Surge/Airlines/ChinaEastern.list) | `www.ceair.com`、`sso.ceair.com`、`static.ceair.com` | [www.ceair.com](https://www.ceair.com/) | 入口、引用 |
+| [南方航空 · ChinaSouthern](Surge/Airlines/ChinaSouthern.list) | `www.csair.com`、`m.csair.com` | [www.csair.com](https://www.csair.com/) | 入口、引用 |
+| [达美航空 · Delta](Surge/Airlines/Delta.list) | `www.delta.com`、`signin.delta.com` | [www.delta.com](https://www.delta.com/) | 入口、引用 |
+| [易捷航空 · EasyJet](Surge/Airlines/EasyJet.list) | `www.easyjet.com`、`identity.easyjet.com` | [www.easyjet.com](https://www.easyjet.com/) | 入口、引用 |
+| [阿联酋航空 · Emirates](Surge/Airlines/Emirates.list) | `www.emirates.com`、`accounts.emirates.com`、`auth.emirates.com` | [www.emirates.com](https://www.emirates.com/) | 入口、引用 |
+| [长荣航空 · EVA](Surge/Airlines/EVA.list) | `www.evaair.com`、`booking.evaair.com`、`flights.evaair.com`、`eservice.evaair.com` | [www.evaair.com](https://www.evaair.com/) | 入口、引用 |
+| [FlightAware](Surge/Airlines/FlightAware.list) | `www.flightaware.com`、`login.flightaware.com` | [www.flightaware.com](https://www.flightaware.com/) | 入口、引用 |
+| [Flightradar24](Surge/Airlines/Flightradar24.list) | `www.flightradar24.com`、`my.flightradar24.com`、`images.flightradar24.com` | [www.flightradar24.com](https://www.flightradar24.com/) | 入口、引用 |
+| [海南航空 · HainanAir](Surge/Airlines/HainanAir.list) | `www.hnair.com`、`m.hnair.com`、`ffp.hnair.com`、`search.hnair.com`、`www.hainanairlines.com` | [www.hnair.com](https://www.hnair.com/) | 入口、引用 |
+| [香港航空 · HongKongAirlines](Surge/Airlines/HongKongAirlines.list) | `www.hongkongairlines.com` | [www.hnair.com](https://www.hnair.com/) | 引用 |
+| [日本航空 · JAL](Surge/Airlines/JAL.list) | `www.jal.co.jp`、`booking.jal.co.jp`、`book-i.jal.co.jp` | [www.jal.co.jp](https://www.jal.co.jp/) | 入口、引用 |
+| [汉莎航空 · Lufthansa](Surge/Airlines/Lufthansa.list) | `www.lufthansa.com`、`api.travelid.lufthansa.com` | [www.lufthansa.com](https://www.lufthansa.com/) | 入口、引用 |
+| [乐桃航空 · Peach](Surge/Airlines/Peach.list) | `www.flypeach.com`、`booking.flypeach.com`、`manage.flypeach.com`、`myaccount.flypeach.com` | [www.flypeach.com](https://www.flypeach.com/) | 入口、引用 |
+| [瑞安航空 · Ryanair](Surge/Airlines/Ryanair.list) | `www.ryanair.com`、`assets.ryanair.com` | [www.ryanair.com](https://www.ryanair.com/) | 入口、引用 |
+| [酷航 · Scoot](Surge/Airlines/Scoot.list) | `www.flyscoot.com`、`cdn.flyscoot.com` | [www.flyscoot.com](https://www.flyscoot.com/) | 入口、引用 |
+| [深圳航空 · ShenzhenAir](Surge/Airlines/ShenzhenAir.list) | `www.shenzhenair.com`、`m.shenzhenair.com`、`global.shenzhenair.com` | [www.shenzhenair.com](https://www.shenzhenair.com/) | 入口、引用 |
+| [四川航空 · SichuanAir](Surge/Airlines/SichuanAir.list) | `www.sichuanair.com`、`flights.sichuanair.com`、`m.sichuanair.com`、`vip.sichuanair.com` | [www.sichuanair.com](https://www.sichuanair.com/) | 入口、引用 |
+| [新加坡航空 · SingaporeAir](Surge/Airlines/SingaporeAir.list) | `www.singaporeair.com`、`assets.singaporeair.com` | [www.singaporeair.com](https://www.singaporeair.com/) | 入口、引用 |
+| [西南航空 · Southwest](Surge/Airlines/Southwest.list) | `www.southwest.com`、`mobile.southwest.com` | [www.southwest.com](https://www.southwest.com/) | 入口、引用 |
+| [春秋航空 · SpringAir](Surge/Airlines/SpringAir.list) | `www.ch.com`、`flights.ch.com`、`account.ch.com`、`passport.ch.com`、`ajax.springairlines.com` | [www.ch.com](https://www.ch.com/) | 入口、引用 |
+| [土耳其航空 · TurkishAirlines](Surge/Airlines/TurkishAirlines.list) | `www.turkishairlines.com` | [www.turkishairlines.com](https://www.turkishairlines.com/) | 入口 |
+| [航旅纵横 · Umetrip](Surge/Airlines/Umetrip.list) | `www.umetrip.com` | [www.umetrip.com](https://www.umetrip.com/) | 入口 |
+| [航旅纵横 · Umetrip](Surge/Airlines/Umetrip.list) | `www.umetrip.com.cn` | [www.umetrip.com.cn](https://www.umetrip.com.cn/) | 入口 |
+| [美联航 · United](Surge/Airlines/United.list) | `www.united.com` | [www.united.com](https://www.united.com/) | 入口 |
+| [飞常准 · VariFlight](Surge/Airlines/VariFlight.list) | `www.variflight.com` | [www.variflight.com](https://www.variflight.com/) | 入口 |
+| [厦门航空 · XiamenAir](Surge/Airlines/XiamenAir.list) | `www.xiamenair.com`、`flights.xiamenair.com`、`ffp.xiamenair.com`、`int-h5.xiamenair.com` | [www.xiamenair.com](https://www.xiamenair.com/) | 入口、引用 |
+| [Zipair](Surge/Airlines/Zipair.list) | `www.zipair.net`、`flights.zipair.net`、`images.zipair.net` | [www.zipair.net](https://www.zipair.net/) | 入口、引用 |
+
+### 旅行与住宿
+
+| 文件 | 精确主机 | 核对链接 | 依据 |
+| --- | --- | --- | --- |
+| [雅高 · Accor](Surge/Travel/Accor.list) | `all.accor.com` | [all.accor.com](https://all.accor.com/) | 入口 |
+| [Agoda](Surge/Travel/Agoda.list) | `www.agoda.com`、`my.agoda.com`、`pix6.agoda.net` | [www.agoda.com](https://www.agoda.com/) | 入口、引用 |
+| [爱彼迎 · Airbnb](Surge/Travel/Airbnb.list) | `www.airbnb.com`、`a0.muscache.com` | [www.airbnb.com](https://www.airbnb.com/) | 入口、引用 |
+| [爱彼迎 · Airbnb](Surge/Travel/Airbnb.list) | `www.airbnb.cn` | [www.airbnb.cn](https://www.airbnb.cn/) | 入口 |
+| [Booking.com · Booking](Surge/Travel/Booking.list) | `www.booking.com`、`account.booking.com`、`secure.booking.com` | [www.booking.com](https://www.booking.com/) | 入口、引用 |
+| [Expedia](Surge/Travel/Expedia.list) | `www.expedia.com` | [www.expedia.com](https://www.expedia.com/) | 入口 |
+| [飞猪 · Fliggy](Surge/Travel/Fliggy.list) | `www.fliggy.com`、`m.fliggy.com`、`hotel.fliggy.com`、`jipiao.fliggy.com`、`ijipiao.fliggy.com` | [www.fliggy.com](https://www.fliggy.com/) | 官网与订单页面配置 |
+| [希尔顿 · Hilton](Surge/Travel/Hilton.list) | `www.hilton.com`、`cms.hilton.com` | [www.hilton.com](https://www.hilton.com/) | 入口、引用 |
+| [希尔顿 · Hilton](Surge/Travel/Hilton.list) | `www.hilton.com.cn`、`image.hilton.com.cn`、`imgp.hilton.com.cn` | [www.hilton.com.cn](https://www.hilton.com.cn/) | 入口、引用 |
+| [首旅如家 · HomeInn](Surge/Travel/HomeInn.list) | `www.bthhotels.com`、`login2.bthhotels.com`、`webimgs.bthhotels.com` | [www.bthhotels.com](https://www.bthhotels.com/) | 入口、引用 |
+| [Hostelworld](Surge/Travel/Hostelworld.list) | `www.hostelworld.com`、`api.hostelworld.com` | [www.hostelworld.com](https://www.hostelworld.com/) | 入口、引用 |
+| [Hotels.com · Hotels](Surge/Travel/Hotels.list) | `www.hotels.com`、`zh.hotels.com`、`www.hotels.cn` | [www.hotels.com](https://www.hotels.com/) | 入口、引用 |
+| [华住 · HWorld](Surge/Travel/HWorld.list) | `www.hworld.com`、`m.hworld.com`、`signin.hworld.com`、`hweb-personalcenter.hworld.com` | [www.hworld.com](https://www.hworld.com/) | 入口、引用 |
+| [华住 · HWorld](Surge/Travel/HWorld.list) | `www.huazhu.com` | [www.huazhu.com](https://www.huazhu.com/) | 入口 |
+| [凯悦 · Hyatt](Surge/Travel/Hyatt.list) | `www.hyatt.com`、`world.hyatt.com`、`assets.hyatt.com` | [www.hyatt.com](https://www.hyatt.com/) | 入口、引用 |
+| [锦江 · JinJiang](Surge/Travel/JinJiang.list) | `www.jinjianghotels.com` | [www.jinjianghotels.com](https://www.jinjianghotels.com/) | 入口 |
+| [KKday](Surge/Travel/KKday.list) | `www.kkday.com`、`m.kkday.com`、`image.kkday.com`、`cdn.kkday.com` | [www.kkday.com](https://www.kkday.com/) | 入口、引用 |
+| [客路 · Klook](Surge/Travel/Klook.list) | `www.klook.com`、`cdn.klook.com`、`res.klook.com` | [www.klook.com](https://www.klook.com/) | 入口、引用 |
+| [马蜂窝 · Mafengwo](Surge/Travel/Mafengwo.list) | `m.mafengwo.cn` | [m.mafengwo.cn](https://m.mafengwo.cn/) | 入口 |
+| [万豪 · Marriott](Surge/Travel/Marriott.list) | `www.marriott.com`、`cache.marriott.com`、`homes-and-villas.marriott.com` | [www.marriott.com](https://www.marriott.com/) | 入口、引用 |
+| [去哪儿 · Qunar](Surge/Travel/Qunar.list) | `www.qunar.com`、`common.qunarzz.com`、`source.qunarzz.com` | [www.qunar.com](https://www.qunar.com/) | 入口、引用 |
+| [去哪儿 · Qunar](Surge/Travel/Qunar.list) | `touch.qunar.com` | [touch.qunar.com](https://touch.qunar.com/) | 入口 |
+| [去哪儿 · Qunar](Surge/Travel/Qunar.list) | `flight.qunar.com` | [flight.qunar.com](https://flight.qunar.com/) | 入口 |
+| [去哪儿 · Qunar](Surge/Travel/Qunar.list) | `train.qunar.com` | [train.qunar.com](https://train.qunar.com/) | 入口 |
+| [乐天旅行 · RakutenTravel](Surge/Travel/RakutenTravel.list) | `travel.rakuten.co.jp`、`search.travel.rakuten.co.jp`、`bus.travel.rakuten.co.jp`、`cars.travel.rakuten.co.jp`、`mypage.travel.rakuten.co.jp`、`img.travel.rakuten.co.jp` | [travel.rakuten.co.jp](https://travel.rakuten.co.jp/) | 入口、引用 |
+| [乐天旅行 · RakutenTravel](Surge/Travel/RakutenTravel.list) | `travel.rakuten.com`、`api.travel.rakuten.com` | [travel.rakuten.com](https://travel.rakuten.com/) | 入口、引用 |
+| [天巡 · Skyscanner](Surge/Travel/Skyscanner.list) | `www.skyscanner.net` | [www.skyscanner.net](https://www.skyscanner.net/) | 入口 |
+| [天巡 · Skyscanner](Surge/Travel/Skyscanner.list) | `www.skyscanner.com` | [www.skyscanner.com](https://www.skyscanner.com/) | 入口 |
+| [同程旅行 · Tongcheng](Surge/Travel/Tongcheng.list) | `www.ly.com`、`ghotel.ly.com`、`bus.ly.com`、`flights.ly.com`、`ship.ly.com`、`m.ly.com`、`passport.ly.com` | [www.ly.com](https://www.ly.com/) | 入口、引用 |
+| [Traveloka](Surge/Travel/Traveloka.list) | `www.traveloka.com`、`api-web.traveloka.com`、`img.cnt.traveloka.com` | [www.traveloka.com](https://www.traveloka.com/) | 入口、引用 |
+| [Trip.com · TripCom](Surge/Travel/TripCom.list) | `www.trip.com`、`hk.trip.com`、`pages.trip.com` | [www.trip.com](https://www.trip.com/hotels/) | 入口、引用 |
+| [途家 · Tujia](Surge/Travel/Tujia.list) | `www.tujia.com`、`m.tujia.com`、`booking.tujia.com`、`order.tujia.com`、`passport.tujia.com`、`api.tujia.com` | [www.tujia.com](https://www.tujia.com/) | 入口、引用 |
+
+### 餐饮与外卖
+
+| 文件 | 精确主机 | 核对链接 | 依据 |
+| --- | --- | --- | --- |
+| [Bolt 外卖 · BoltFood](Surge/Food/BoltFood.list) | `food.bolt.eu` | [food.bolt.eu](https://food.bolt.eu/) | 入口 |
+| [Deliveroo](Surge/Food/Deliveroo.list) | `deliveroo.co.uk` | [deliveroo.co.uk](https://deliveroo.co.uk/) | 入口 |
+| [叮咚买菜 · Dingdong](Surge/Food/Dingdong.list) | `www.100.me` | [www.100.me](https://www.100.me/) | 入口 |
+| [达美乐 · Dominos](Surge/Food/Dominos.list) | `www.dominos.com`、`order.dominos.com` | [www.dominos.com](https://www.dominos.com/) | 入口、引用 |
+| [DoorDash](Surge/Food/DoorDash.list) | `www.doordash.com`、`cdn.doordash.com`、`identity.doordash.com`、`help.doordash.com` | [www.doordash.com](https://www.doordash.com/) | 入口、引用 |
+| [全家中国 · FamilyMart](Surge/Food/FamilyMart.list) | `www.familymart.com.cn` | [www.familymart.com.cn](https://www.familymart.com.cn/) | 入口 |
+| [Foodpanda](Surge/Food/Foodpanda.list) | `www.foodpanda.com`、`www.foodpanda.com.tw`、`www.foodpanda.hk`、`www.foodpanda.sg`、`www.foodpanda.my` | [www.foodpanda.com](https://www.foodpanda.com/) | 入口、引用 |
+| [Grab 外卖 · GrabFood](Surge/Food/GrabFood.list) | `food.grab.com` | [food.grab.com](https://food.grab.com/) | 入口 |
+| [Grubhub](Surge/Food/Grubhub.list) | `www.grubhub.com`、`assets.grubhub.com`、`media-cdn.grubhub.com` | [www.grubhub.com](https://www.grubhub.com/) | 入口、引用 |
+| [海底捞 · Haidilao](Surge/Food/Haidilao.list) | `www.haidilao.com` | [www.haidilao.com](https://www.haidilao.com/) | 入口 |
+| [盒马 · Hema](Surge/Food/Hema.list) | `www.freshippo.com` | [www.freshippo.com](https://www.freshippo.com/) | 入口 |
+| [喜茶 · HeyTea](Surge/Food/HeyTea.list) | `www.heytea.com`、`www-cos-cdn.heytea.com` | [www.heytea.com](https://www.heytea.com/) | 入口、引用 |
+| [JustEat](Surge/Food/JustEat.list) | `www.just-eat.co.uk` | [www.just-eat.co.uk](https://www.just-eat.co.uk/) | 入口 |
+| [肯德基中国 · KFCChina](Surge/Food/KFCChina.list) | `www.kfc.com.cn` | [www.kfc.com.cn](https://www.kfc.com.cn/) | 入口 |
+| [瑞幸咖啡 · Luckin](Surge/Food/Luckin.list) | `www.lkcoffee.com` | [www.lkcoffee.com](https://www.lkcoffee.com/) | 入口 |
+| [麦当劳 · McDonalds](Surge/Food/McDonalds.list) | `www.mcdonalds.com` | [www.mcdonalds.com](https://www.mcdonalds.com/) | 入口 |
+| [麦当劳中国 · McDonaldsChina](Surge/Food/McDonaldsChina.list) | `www.mcdonalds.com.cn` | [www.mcdonalds.com.cn](https://www.mcdonalds.com.cn/) | 入口 |
+| [OpenTable](Surge/Food/OpenTable.list) | `www.opentable.com`、`www.opentable.co.uk`、`www.opentable.ca` | [www.opentable.com](https://www.opentable.com/) | 入口、引用 |
+| [必胜客中国 · PizzaHutChina](Surge/Food/PizzaHutChina.list) | `www.pizzahut.com.cn` | [www.pizzahut.com.cn](https://www.pizzahut.com.cn/) | 入口 |
+| [星巴克 · Starbucks](Surge/Food/Starbucks.list) | `www.starbucks.com`、`cloudassets.starbucks.com` | [www.starbucks.com](https://www.starbucks.com/) | 入口、引用 |
+| [星巴克中国 · StarbucksChina](Surge/Food/StarbucksChina.list) | `www.starbucks.com.cn`、`auth.starbucks.com.cn`、`order.starbucks.com.cn`、`cards.starbucks.com.cn`、`profile.starbucks.com.cn` | [www.starbucks.com.cn](https://www.starbucks.com.cn/) | 入口、引用 |
+| [赛百味 · Subway](Surge/Food/Subway.list) | `www.subway.com` | [www.subway.com](https://www.subway.com/) | 入口 |
+| [食べログ · Tabelog](Surge/Food/Tabelog.list) | `tabelog.com`、`s.tabelog.com`、`yoyaku.tabelog.com` | [tabelog.com](https://tabelog.com/) | 入口、引用 |
+| [TimHortons](Surge/Food/TimHortons.list) | `www.timhortons.com` | [www.timhortons.com](https://www.timhortons.com/) | 入口 |
+| [UberEats](Surge/Food/UberEats.list) | `www.ubereats.com`、`eats.uber.com`、`merchants.ubereats.com` | [www.ubereats.com](https://www.ubereats.com/) | 入口、引用 |
+
+### 快递与物流
+
+| 文件 | 精确主机 | 核对链接 | 依据 |
+| --- | --- | --- | --- |
+| [澳大利亚邮政 · AustraliaPost](Surge/Logistics/AustraliaPost.list) | `auspost.com.au`、`digitalapi.auspost.com.au` | [auspost.com.au](https://auspost.com.au/) | 入口、引用 |
+| [菜鸟快递 · CainiaoExpress](Surge/Logistics/CainiaoExpress.list) | `express.cainiao.com` | [www.cainiao.com](https://www.cainiao.com/) | 引用 |
+| [加拿大邮政 · CanadaPost](Surge/Logistics/CanadaPost.list) | `www.canadapost-postescanada.ca`、`sso-osu.canadapost-postescanada.ca` | [www.canadapost-postescanada.ca](https://www.canadapost-postescanada.ca/) | 入口、引用 |
+| [中国邮政 · ChinaPost](Surge/Logistics/ChinaPost.list) | `www.chinapost.com.cn` | [www.chinapost.com.cn](https://www.chinapost.com.cn/) | 入口 |
+| [中华邮政 · ChunghwaPost](Surge/Logistics/ChunghwaPost.list) | `www.post.gov.tw`、`ezpost.post.gov.tw`、`postserv.post.gov.tw` | [www.post.gov.tw](https://www.post.gov.tw/) | 入口、引用 |
+| [德邦快递 · Deppon](Surge/Logistics/Deppon.list) | `www.deppon.com` | [www.deppon.com](https://www.deppon.com/) | 入口 |
+| [DHL](Surge/Logistics/DHL.list) | `www.dhl.com` | [www.dhl.com](https://www.dhl.com/) | 入口 |
+| [DHL](Surge/Logistics/DHL.list) | `mydhl.express.dhl` | [mydhl.express.dhl](https://mydhl.express.dhl/) | 入口 |
+| [DPD](Surge/Logistics/DPD.list) | `www.dpd.com` | [www.dpd.com](https://www.dpd.com/) | 入口 |
+| [邮政速递 · EMS](Surge/Logistics/EMS.list) | `www.ems.com.cn` | [www.chinapost.com.cn](https://www.chinapost.com.cn/) | 引用 |
+| [FedEx](Surge/Logistics/FedEx.list) | `www.fedex.com`、`local.fedex.com` | [www.fedex.com](https://www.fedex.com/en-us/tracking.html) | 入口、引用 |
+| [日本邮便 · JapanPost](Surge/Logistics/JapanPost.list) | `www.post.japanpost.jp` | [www.post.japanpost.jp](https://www.post.japanpost.jp/) | 入口 |
+| [日本邮便 · JapanPost](Surge/Logistics/JapanPost.list) | `trackings.post.japanpost.jp` | [trackings.post.japanpost.jp](https://trackings.post.japanpost.jp/services/srv/search/input) | 入口 |
+| [京东物流 · JDL](Surge/Logistics/JDL.list) | `www.jdl.com`、`api.jdl.com` | [www.jdl.com](https://www.jdl.com/) | 入口、引用 |
+| [极兔速递 · JNT](Surge/Logistics/JNT.list) | `www.jtexpress.com` | [www.jtexpress.com](https://www.jtexpress.com/) | 入口 |
+| [极兔速递 · JNT](Surge/Logistics/JNT.list) | `www.jtexpress.cn`、`hk.jtexpress.com` | [www.jtexpress.cn](https://www.jtexpress.cn/) | 入口、引用 |
+| [韩国邮政 · KoreaPost](Surge/Logistics/KoreaPost.list) | `www.epost.go.kr` | [www.epost.go.kr](https://www.epost.go.kr/) | 入口 |
+| [快递100 · Kuaidi100](Surge/Logistics/Kuaidi100.list) | `www.kuaidi100.com`、`m.kuaidi100.com`、`api.kuaidi100.com`、`sso.kuaidi100.com` | [www.kuaidi100.com](https://www.kuaidi100.com/) | 入口、引用 |
+| [法国邮政 · LaPoste](Surge/Logistics/LaPoste.list) | `www.laposte.fr`、`moncompte.laposte.fr`、`localiser.laposte.fr` | [www.laposte.fr](https://www.laposte.fr/) | 入口、引用 |
+| [皇家邮政 · RoyalMail](Surge/Logistics/RoyalMail.list) | `www.royalmail.com`、`send.royalmail.com`、`parcel.royalmail.com` | [www.royalmail.com](https://www.royalmail.com/) | 入口、引用 |
+| [佐川急便 · Sagawa](Surge/Logistics/Sagawa.list) | `www.sagawa-exp.co.jp`、`k2k.sagawa-exp.co.jp`、`search.sagawa-exp.co.jp` | [www.sagawa-exp.co.jp](https://www.sagawa-exp.co.jp/) | 入口、引用 |
+| [顺丰香港 · SFHK](Surge/Logistics/SFHK.list) | `htm.sf-express.com`、`hk.sf-express.com` | [htm.sf-express.com](https://htm.sf-express.com/hk/tc/dynamic_function/waybill/) | 入口、引用 |
+| [顺丰国际 · SFInternational](Surge/Logistics/SFInternational.list) | `www.sf-international.com` | [www.sf-international.com](https://www.sf-international.com/) | 入口 |
+| [新加坡邮政 · SingPost](Surge/Logistics/SingPost.list) | `www.singpost.com` | [www.singpost.com](https://www.singpost.com/) | 入口 |
+| [申通快递 · STO](Surge/Logistics/STO.list) | `www.sto.cn` | [www.sto.cn](https://www.sto.cn/) | 入口 |
+| [17TRACK · Tracking17](Surge/Logistics/Tracking17.list) | `www.17track.net`、`m.17track.net`、`static.17track.net`、`res.17track.net` | [www.17track.net](https://www.17track.net/) | 入口、引用 |
+| [17TRACK · Tracking17](Surge/Logistics/Tracking17.list) | `t.17track.net` | [t.17track.net](https://t.17track.net/) | 入口 |
+| [UPS](Surge/Logistics/UPS.list) | `www.ups.com`、`assets.ups.com`、`webapis.ups.com` | [developer.ups.com](https://developer.ups.com/api/reference?loc=en_US) | 引用 |
+| [美国邮政 · USPS](Surge/Logistics/USPS.list) | `www.usps.com`、`tools.usps.com`、`postcalc.usps.com`、`reg.usps.com`、`informeddelivery.usps.com` | [www.usps.com](https://www.usps.com/) | 入口、引用 |
+| [雅玛多 · Yamato](Surge/Logistics/Yamato.list) | `www.kuronekoyamato.co.jp`、`cmypage.kuronekoyamato.co.jp` | [www.kuronekoyamato.co.jp](https://www.kuronekoyamato.co.jp/) | 入口、引用 |
+| [雅玛多 · Yamato](Surge/Logistics/Yamato.list) | `toi.kuronekoyamato.co.jp` | [toi.kuronekoyamato.co.jp](https://toi.kuronekoyamato.co.jp/cgi-bin/tneko) | 入口 |
+| [圆通速递 · YTO](Surge/Logistics/YTO.list) | `www.yto.net.cn`、`mec.yto.net.cn`、`ec-rs-cdn.yto56.com.cn` | [www.yto.net.cn](https://www.yto.net.cn/) | 入口、引用 |
+| [韵达快递 · Yunda](Surge/Logistics/Yunda.list) | `www.yundaex.com`、`web.yundaex.com` | [www.yundaex.com](https://www.yundaex.com/) | 入口、引用 |
+| [中通快递 · ZTO](Surge/Logistics/ZTO.list) | `www.zto.com`、`my.zto.com`、`mapi.zto.com`、`mtoc.zto.com`、`fscdn.zto.com` | [www.zto.com](https://www.zto.com/) | 入口、引用 |
+
+### 政务与公共服务
+
+| 文件 | 精确主机 | 核对链接 | 依据 |
+| --- | --- | --- | --- |
+| [首都之窗 · BeijingGov](Surge/PublicService/BeijingGov.list) | `www.beijing.gov.cn`、`banshi.beijing.gov.cn`、`zhengce.beijing.gov.cn` | [www.beijing.gov.cn](https://www.beijing.gov.cn/) | 入口、引用 |
+| [中国气象局 · CMA](Surge/PublicService/CMA.list) | `www.cma.gov.cn`、`data.cma.cn`、`zwfw.cma.gov.cn` | [www.cma.gov.cn](https://www.cma.gov.cn/) | 入口、引用 |
+| [台湾气象署 · CWA](Surge/PublicService/CWA.list) | `www.cwa.gov.tw` | [www.cwa.gov.tw](https://www.cwa.gov.tw/) | 入口 |
+| [台湾气象署 · CWA](Surge/PublicService/CWA.list) | `opendata.cwa.gov.tw` | [opendata.cwa.gov.tw](https://opendata.cwa.gov.tw/) | 入口 |
+| [澳大利亚 myGov · GovAU](Surge/PublicService/GovAU.list) | `www.australia.gov.au`、`my.gov.au`、`login.my.gov.au`、`apigw.my.gov.au` | [www.australia.gov.au](https://www.australia.gov.au/) | 入口、跳转、引用 |
+| [加拿大政府 · GovCA](Surge/PublicService/GovCA.list) | `www.canada.ca` | [www.canada.ca](https://www.canada.ca/) | 入口 |
+| [中国政府网 · GovCN](Surge/PublicService/GovCN.list) | `www.gov.cn`、`sousuo.www.gov.cn`、`liuyan.www.gov.cn`、`user.www.gov.cn` | [www.gov.cn](https://www.gov.cn/) | 入口、引用 |
+| [国家政务服务平台 · GovernmentServices](Surge/PublicService/GovernmentServices.list) | `gjzwfw.www.gov.cn`、`app.gjzwfw.gov.cn`、`www.gjzwfw.gov.cn` | [gjzwfw.www.gov.cn](https://gjzwfw.www.gov.cn/) | 入口、引用 |
+| [国家政务服务平台 · GovernmentServices](Surge/PublicService/GovernmentServices.list) | `login.gjzwfw.gov.cn` | [www.12333.gov.cn](https://www.12333.gov.cn/) | 引用 |
+| [香港政府一站通 · GovHK](Surge/PublicService/GovHK.list) | `www.gov.hk` | [www.gov.hk](https://www.gov.hk/) | 入口 |
+| [澳门政府入口 · GovMO](Surge/PublicService/GovMO.list) | `www.gov.mo`、`app.gov.mo`、`data.gov.mo` | [www.gov.mo](https://www.gov.mo/) | 入口、引用 |
+| [新加坡政府 · GovSG](Surge/PublicService/GovSG.list) | `www.gov.sg` | [www.gov.sg](https://www.gov.sg/) | 入口 |
+| [我的E政府 · GovTW](Surge/PublicService/GovTW.list) | `www.gov.tw`、`api.www.gov.tw` | [www.gov.tw](https://www.gov.tw/) | 入口、引用 |
+| [英国政府 · GovUK](Surge/PublicService/GovUK.list) | `www.gov.uk` | [www.gov.uk](https://www.gov.uk/) | 入口 |
+| [美国政府 · GovUS](Surge/PublicService/GovUS.list) | `www.usa.gov`、`search.usa.gov` | [www.usa.gov](https://www.usa.gov/) | 入口、引用 |
+| [广东政务服务网 · GuangdongGov](Surge/PublicService/GuangdongGov.list) | `www.gdzwfw.gov.cn`、`apps.gdzwfw.gov.cn`、`static.gdzwfw.gov.cn` | [www.gdzwfw.gov.cn](https://www.gdzwfw.gov.cn/portal/index) | 入口、引用 |
+| [国家医疗保障局 · HealthcareCN](Surge/PublicService/HealthcareCN.list) | `www.nhsa.gov.cn`、`fuwu.nhsa.gov.cn`、`code.nhsa.gov.cn` | [www.nhsa.gov.cn](https://www.nhsa.gov.cn/) | 入口、引用 |
+| [新加坡HealthHub · HealthHubSG](Surge/PublicService/HealthHubSG.list) | `www.healthhub.sg`、`eservices.healthhub.sg` | [www.healthhub.sg](https://www.healthhub.sg/) | 入口、引用 |
+| [香港天文台 · HKO](Surge/PublicService/HKO.list) | `www.hko.gov.hk` | [www.hko.gov.hk](https://www.hko.gov.hk/) | 入口 |
+| [香港天文台 · HKO](Surge/PublicService/HKO.list) | `data.weather.gov.hk` | [www.hko.gov.hk](https://www.hko.gov.hk/en/abouthko/opendata_intro.htm) | 引用 |
+| [智方便 · IAMSmart](Surge/PublicService/IAMSmart.list) | `www.iamsmart.gov.hk` | [www.iamsmart.gov.hk](https://www.iamsmart.gov.hk/) | 入口 |
+| [国家移民管理局 · ImmigrationCN](Surge/PublicService/ImmigrationCN.list) | `www.nia.gov.cn` | [www.nia.gov.cn](https://www.nia.gov.cn/) | 入口 |
+| [国家移民管理局 · ImmigrationCN](Surge/PublicService/ImmigrationCN.list) | `s.nia.gov.cn` | [s.nia.gov.cn](https://s.nia.gov.cn/) | 入口 |
+| [增值税发票查验 · InvoiceCheck](Surge/PublicService/InvoiceCheck.list) | `inv-veri.chinatax.gov.cn` | [inv-veri.chinatax.gov.cn](https://inv-veri.chinatax.gov.cn/) | 入口 |
+| [江苏政务服务 · JiangsuGov](Surge/PublicService/JiangsuGov.list) | `www.jszwfw.gov.cn`、`12345.jszwfw.gov.cn` | [www.jszwfw.gov.cn](https://www.jszwfw.gov.cn/) | 入口、引用 |
+| [日本气象厅 · JMA](Surge/PublicService/JMA.list) | `www.jma.go.jp`、`www.data.jma.go.jp` | [www.jma.go.jp](https://www.jma.go.jp/) | 入口、引用 |
+| [中国法律服务网 · LegalAid](Surge/PublicService/LegalAid.list) | `www.12348.gov.cn` | [www.12348.gov.cn](https://www.12348.gov.cn/) | 入口 |
+| [新加坡LifeSG · LifeSG](Surge/PublicService/LifeSG.list) | `www.life.gov.sg` | [www.life.gov.sg](https://www.life.gov.sg/) | 入口 |
+| [澳大利亚气象局 · MeteorologyAU](Surge/PublicService/MeteorologyAU.list) | `www.bom.gov.au`、`api.bom.gov.au` | [www.bom.gov.au](https://www.bom.gov.au/) | 入口、引用 |
+| [英国国家医疗服务 · NHS](Surge/PublicService/NHS.list) | `www.nhs.uk`、`111.nhs.uk`、`www.nhsapp.service.nhs.uk` | [www.nhs.uk](https://www.nhs.uk/) | 入口、引用 |
+| [中央气象台 · NMC](Surge/PublicService/NMC.list) | `www.nmc.cn` | [www.nmc.cn](https://www.nmc.cn/) | 入口 |
+| [上海一网通办 · ShanghaiGov](Surge/PublicService/ShanghaiGov.list) | `www.shanghai.gov.cn` | [www.shanghai.gov.cn](https://www.shanghai.gov.cn/) | 入口 |
+| [上海一网通办 · ShanghaiGov](Surge/PublicService/ShanghaiGov.list) | `zwdt.sh.gov.cn` | [zwdt.sh.gov.cn](https://zwdt.sh.gov.cn/) | 入口 |
+| [新加坡 Singpass · Singpass](Surge/PublicService/Singpass.list) | `www.singpass.gov.sg`、`app.singpass.gov.sg`、`portal.singpass.gov.sg` | [www.singpass.gov.sg](https://www.singpass.gov.sg/) | 入口、引用 |
+| [国家社会保险公共服务平台 · SocialInsurance](Surge/PublicService/SocialInsurance.list) | `si.12333.gov.cn` | [si.12333.gov.cn](https://si.12333.gov.cn/) | 入口 |
+| [国家社会保险公共服务平台 · SocialInsurance](Surge/PublicService/SocialInsurance.list) | `www.12333.gov.cn` | [www.12333.gov.cn](https://www.12333.gov.cn/) | 入口 |
+| [国家电网 95598 · StateGrid](Surge/PublicService/StateGrid.list) | `www.95598.cn` | [www.95598.cn](https://www.95598.cn/) | 入口 |
+| [国家税务总局 · TaxCN](Surge/PublicService/TaxCN.list) | `www.chinatax.gov.cn`、`etax.chinatax.gov.cn`、`12366.chinatax.gov.cn`、`fgk.chinatax.gov.cn` | [www.chinatax.gov.cn](https://www.chinatax.gov.cn/) | 入口、引用 |
+| [北京交管服务 · Traffic12123](Surge/PublicService/Traffic12123.list) | `bj.122.gov.cn` | [www.beijing.gov.cn](https://www.beijing.gov.cn/) | 北京市政府车辆违法查询链接 |
+| [中国天气网 · WeatherChina](Surge/PublicService/WeatherChina.list) | `www.weather.com.cn`、`typhoon.weather.com.cn`、`i.weather.com.cn` | [www.weather.com.cn](https://www.weather.com.cn/) | 入口、引用 |
+| [新加坡气象署 · WeatherSG](Surge/PublicService/WeatherSG.list) | `www.weather.gov.sg` | [www.weather.gov.sg](https://www.weather.gov.sg/) | 入口 |
+| [美国天气预报 · WeatherUS](Surge/PublicService/WeatherUS.list) | `forecast.weather.gov` | [www.noaa.gov](https://www.noaa.gov/) | 美国海洋和大气管理局官网链接 |

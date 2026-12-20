@@ -6,7 +6,7 @@ Surge 按顺序匹配。以 `gamejoin.roblox.com` 为例，若 RobloxJoin 排在
 
 [主库目录](CATALOG.md) · [主库依据](SOURCES.md) · [维护说明](MAINTENANCE.md)
 
-[Apple](#apple) · [Google](#google) · [Microsoft](#microsoft) · [AI](#ai) · [游戏](#游戏) · [流媒体](#流媒体) · [音乐与音频](#音乐与音频)
+[生活服务](#life) · [Apple](#apple) · [Google](#google) · [Microsoft](#microsoft) · [AI](#ai) · [游戏](#游戏) · [流媒体](#流媒体) · [音乐与音频](#音乐与音频)
 
 ## AI
 
@@ -170,3 +170,85 @@ Edge 下载主机由 WindowsUpdate 的后缀覆盖。组织登录、设备登录
 | [图片搜索入口 · BingImages](Specific/Microsoft/BingImages.list) | [Microsoft/Bing](Surge/Microsoft/Bing.list) | `images.bing.com` | [images.bing.com](https://images.bing.com) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Microsoft/BingImages.list) |
 | [演示页面资源 · SwayAssets](Specific/Microsoft/SwayAssets.list) | [Microsoft/Sway](Surge/Microsoft/Sway.list) | `eus-www.sway-cdn.com`、`wus-www.sway-cdn.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Microsoft/SwayAssets.list) |
 | [演示扩展 · SwayExtensions](Specific/Microsoft/SwayExtensions.list) | [Microsoft/Sway](Surge/Microsoft/Sway.list) | `eus-www.sway-extensions.com`、`wus-www.sway-extensions.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Microsoft/SwayExtensions.list) |
+
+## Life
+
+下表从原有服务文件中选出具体业务主机。若几个业务共享同一主机，域名规则无法进一步区分。比如优步登录主机也可能用于 Uber Eats。铁路 12306 的订票和移动端按主机区分，实际购票流程还可能访问其他主机。
+
+### 公共交通与用车
+
+| 业务 | 原文件 | 精确主机 | 依据 | 纯文本 |
+| --- | --- | --- | --- | --- |
+| [12306客运订票 · RailBooking](Specific/Life/RailBooking.list) | [China/ChinaRail](Surge/China/ChinaRail.list) | `kyfw.12306.cn` | [kyfw.12306.cn](https://kyfw.12306.cn) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/RailBooking.list) |
+| [12306移动端 · RailMobile](Specific/Life/RailMobile.list) | [China/ChinaRail](Surge/China/ChinaRail.list) | `mobile.12306.cn` | [mobile.12306.cn](https://mobile.12306.cn) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/RailMobile.list) |
+| [港铁机场快线售票 · AirportExpress](Specific/Life/AirportExpress.list) | [Transit/MTR](Surge/Transit/MTR.list) | `airport-express-ticket.mtr.com.hk` | [www.mtr.com.hk](https://www.mtr.com.hk/ch/customer/main/index.html) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/AirportExpress.list) |
+| [港铁高铁入口 · MTRHighSpeed](Specific/Life/MTRHighSpeed.list) | [Transit/MTR](Surge/Transit/MTR.list) | `www.highspeed.mtr.com.hk` | [www.mtr.com.hk](https://www.mtr.com.hk/ch/customer/main/index.html) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/MTRHighSpeed.list) |
+| [香港九巴开放数据 · KMBData](Specific/Life/KMBData.list) | [Transit/KMB](Surge/Transit/KMB.list) | `data.etabus.gov.hk` | [data.etabus.gov.hk](https://data.etabus.gov.hk/v1/transport/kmb/route/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/KMBData.list) |
+| [JR东日本时刻表 · JREastTimetable](Specific/Life/JREastTimetable.list) | [Transit/JREast](Surge/Transit/JREast.list) | `timetables.jreast.co.jp` | [www.jreast.co.jp](https://www.jreast.co.jp/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/JREastTimetable.list) |
+| [JR东日本运行信息 · JREastStatus](Specific/Life/JREastStatus.list) | [Transit/JREast](Surge/Transit/JREast.list) | `traininfo.jreast.co.jp` | [www.jreast.co.jp](https://www.jreast.co.jp/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/JREastStatus.list) |
+| [JR西日本运行信息 · JRWestStatus](Specific/Life/JRWestStatus.list) | [Transit/JRWest](Surge/Transit/JRWest.list) | `trafficinfo.westjr.co.jp`、`delay.trafficinfo.westjr.co.jp` | [www.westjr.co.jp](https://www.westjr.co.jp/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/JRWestStatus.list) |
+| [优步共享登录 · UberLogin](Specific/Life/UberLogin.list) | [Transit/Uber](Surge/Transit/Uber.list) | `auth.uber.com` | [www.ubereats.com](https://www.ubereats.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/UberLogin.list) |
+| [伦敦交通数据接口 · TfLAPI](Specific/Life/TfLAPI.list) | [Transit/TfL](Surge/Transit/TfL.list) | `api.tfl.gov.uk` | [api.tfl.gov.uk](https://api.tfl.gov.uk/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/TfLAPI.list) |
+
+### 航空与航班
+
+| 业务 | 原文件 | 精确主机 | 依据 | 纯文本 |
+| --- | --- | --- | --- | --- |
+| [国泰航空预订 · CathayBooking](Specific/Life/CathayBooking.list) | [Airlines/Cathay](Surge/Airlines/Cathay.list) | `book.cathaypacific.com` | [www.cathaypacific.com](https://www.cathaypacific.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/CathayBooking.list) |
+| [长荣航空预订 · EVABooking](Specific/Life/EVABooking.list) | [Airlines/EVA](Surge/Airlines/EVA.list) | `booking.evaair.com` | [www.evaair.com](https://www.evaair.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/EVABooking.list) |
+| [中华航空预订 · ChinaAirlinesBooking](Specific/Life/ChinaAirlinesBooking.list) | [Airlines/ChinaAirlines](Surge/Airlines/ChinaAirlines.list) | `booking.china-airlines.com`、`bookingportal.china-airlines.com` | [www.china-airlines.com](https://www.china-airlines.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/ChinaAirlinesBooking.list) |
+| [日航预订 · JALBooking](Specific/Life/JALBooking.list) | [Airlines/JAL](Surge/Airlines/JAL.list) | `booking.jal.co.jp`、`book-i.jal.co.jp` | [www.jal.co.jp](https://www.jal.co.jp/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/JALBooking.list) |
+| [乐桃航空预订 · PeachBooking](Specific/Life/PeachBooking.list) | [Airlines/Peach](Surge/Airlines/Peach.list) | `booking.flypeach.com` | [www.flypeach.com](https://www.flypeach.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/PeachBooking.list) |
+| [东航登录 · ChinaEasternLogin](Specific/Life/ChinaEasternLogin.list) | [Airlines/ChinaEastern](Surge/Airlines/ChinaEastern.list) | `sso.ceair.com` | [www.ceair.com](https://www.ceair.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/ChinaEasternLogin.list) |
+| [春秋航空账号 · SpringAirLogin](Specific/Life/SpringAirLogin.list) | [Airlines/SpringAir](Surge/Airlines/SpringAir.list) | `passport.ch.com`、`account.ch.com` | [www.ch.com](https://www.ch.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/SpringAirLogin.list) |
+
+### 旅行与住宿
+
+| 业务 | 原文件 | 精确主机 | 依据 | 纯文本 |
+| --- | --- | --- | --- | --- |
+| [携程机票 · CtripFlights](Specific/Life/CtripFlights.list) | [China/Ctrip](Surge/China/Ctrip.list) | `flights.ctrip.com` | [www.ctrip.com](https://www.ctrip.com) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/CtripFlights.list) |
+| [携程酒店 · CtripHotels](Specific/Life/CtripHotels.list) | [China/Ctrip](Surge/China/Ctrip.list) | `hotels.ctrip.com` | [hotels.ctrip.com](https://hotels.ctrip.com) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/CtripHotels.list) |
+| [携程火车票 · CtripTrains](Specific/Life/CtripTrains.list) | [China/Ctrip](Surge/China/Ctrip.list) | `trains.ctrip.com` | [www.ctrip.com](https://www.ctrip.com) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/CtripTrains.list) |
+| [携程汽车票 · CtripBus](Specific/Life/CtripBus.list) | [China/Ctrip](Surge/China/Ctrip.list) | `bus.ctrip.com` | [www.ctrip.com](https://www.ctrip.com) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/CtripBus.list) |
+| [携程用车 · CtripCars](Specific/Life/CtripCars.list) | [China/Ctrip](Surge/China/Ctrip.list) | `car.ctrip.com` | [www.ctrip.com](https://www.ctrip.com) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/CtripCars.list) |
+| [去哪儿机票 · QunarFlights](Specific/Life/QunarFlights.list) | [Travel/Qunar](Surge/Travel/Qunar.list) | `flight.qunar.com` | [flight.qunar.com](https://flight.qunar.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/QunarFlights.list) |
+| [去哪儿火车票 · QunarTrains](Specific/Life/QunarTrains.list) | [Travel/Qunar](Surge/Travel/Qunar.list) | `train.qunar.com` | [train.qunar.com](https://train.qunar.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/QunarTrains.list) |
+| [飞猪机票 · FliggyFlights](Specific/Life/FliggyFlights.list) | [Travel/Fliggy](Surge/Travel/Fliggy.list) | `jipiao.fliggy.com`、`ijipiao.fliggy.com` | [www.fliggy.com](https://www.fliggy.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/FliggyFlights.list) |
+| [飞猪酒店 · FliggyHotels](Specific/Life/FliggyHotels.list) | [Travel/Fliggy](Surge/Travel/Fliggy.list) | `hotel.fliggy.com` | [www.fliggy.com](https://www.fliggy.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/FliggyHotels.list) |
+| [同程机票 · TongchengFlights](Specific/Life/TongchengFlights.list) | [Travel/Tongcheng](Surge/Travel/Tongcheng.list) | `flights.ly.com` | [www.ly.com](https://www.ly.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/TongchengFlights.list) |
+| [同程汽车票 · TongchengBus](Specific/Life/TongchengBus.list) | [Travel/Tongcheng](Surge/Travel/Tongcheng.list) | `bus.ly.com` | [www.ly.com](https://www.ly.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/TongchengBus.list) |
+| [同程船票 · TongchengFerry](Specific/Life/TongchengFerry.list) | [Travel/Tongcheng](Surge/Travel/Tongcheng.list) | `ship.ly.com` | [www.ly.com](https://www.ly.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/TongchengFerry.list) |
+| [缤客账号 · BookingAccount](Specific/Life/BookingAccount.list) | [Travel/Booking](Surge/Travel/Booking.list) | `account.booking.com` | [www.booking.com](https://www.booking.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/BookingAccount.list) |
+| [途家预订与订单 · TujiaOrders](Specific/Life/TujiaOrders.list) | [Travel/Tujia](Surge/Travel/Tujia.list) | `booking.tujia.com`、`order.tujia.com` | [www.tujia.com](https://www.tujia.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/TujiaOrders.list) |
+
+### 餐饮与外卖
+
+| 业务 | 原文件 | 精确主机 | 依据 | 纯文本 |
+| --- | --- | --- | --- | --- |
+| [美团外卖 · MeituanDelivery](Specific/Life/MeituanDelivery.list) | [China/Meituan](Surge/China/Meituan.list) | `waimai.meituan.com` | [waimai.meituan.com](https://waimai.meituan.com) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/MeituanDelivery.list) |
+| [淘宝闪购 · TaobaoInstant](Specific/Life/TaobaoInstant.list) | [China/Eleme](Surge/China/Eleme.list) | `taobaoshangou.ele.me` | [www.ele.me](https://www.ele.me) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/TaobaoInstant.list) |
+| [星巴克中国点单 · StarbucksOrder](Specific/Life/StarbucksOrder.list) | [Food/StarbucksChina](Surge/Food/StarbucksChina.list) | `order.starbucks.com.cn` | [www.starbucks.com.cn](https://www.starbucks.com.cn/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/StarbucksOrder.list) |
+| [达美乐点单 · DominosOrder](Specific/Life/DominosOrder.list) | [Food/Dominos](Surge/Food/Dominos.list) | `order.dominos.com` | [www.dominos.com](https://www.dominos.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/DominosOrder.list) |
+| [食べログ预约 · TabelogBooking](Specific/Life/TabelogBooking.list) | [Food/Tabelog](Surge/Food/Tabelog.list) | `yoyaku.tabelog.com` | [tabelog.com](https://tabelog.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/TabelogBooking.list) |
+
+### 快递与物流
+
+| 业务 | 原文件 | 精确主机 | 依据 | 纯文本 |
+| --- | --- | --- | --- | --- |
+| [17TRACK查件 · Track17](Specific/Life/Track17.list) | [Logistics/Tracking17](Surge/Logistics/Tracking17.list) | `t.17track.net` | [t.17track.net](https://t.17track.net/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/Track17.list) |
+| [日本邮便查件 · JapanPostTracking](Specific/Life/JapanPostTracking.list) | [Logistics/JapanPost](Surge/Logistics/JapanPost.list) | `trackings.post.japanpost.jp` | [trackings.post.japanpost.jp](https://trackings.post.japanpost.jp/services/srv/search/input) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/JapanPostTracking.list) |
+| [雅玛多查件 · YamatoTracking](Specific/Life/YamatoTracking.list) | [Logistics/Yamato](Surge/Logistics/Yamato.list) | `toi.kuronekoyamato.co.jp` | [toi.kuronekoyamato.co.jp](https://toi.kuronekoyamato.co.jp/cgi-bin/tneko) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/YamatoTracking.list) |
+| [佐川急便查件 · SagawaTracking](Specific/Life/SagawaTracking.list) | [Logistics/Sagawa](Surge/Logistics/Sagawa.list) | `k2k.sagawa-exp.co.jp` | [www.sagawa-exp.co.jp](https://www.sagawa-exp.co.jp/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/SagawaTracking.list) |
+| [美国邮政运费计算 · USPSPostage](Specific/Life/USPSPostage.list) | [Logistics/USPS](Surge/Logistics/USPS.list) | `postcalc.usps.com` | [www.usps.com](https://www.usps.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/USPSPostage.list) |
+| [皇家邮政寄件 · RoyalMailSend](Specific/Life/RoyalMailSend.list) | [Logistics/RoyalMail](Surge/Logistics/RoyalMail.list) | `send.royalmail.com` | [www.royalmail.com](https://www.royalmail.com/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/RoyalMailSend.list) |
+
+### 政务与公共服务
+
+| 业务 | 原文件 | 精确主机 | 依据 | 纯文本 |
+| --- | --- | --- | --- | --- |
+| [国家政务服务平台登录 · GovLogin](Specific/Life/GovLogin.list) | [PublicService/GovernmentServices](Surge/PublicService/GovernmentServices.list) | `login.gjzwfw.gov.cn` | [www.12333.gov.cn](https://www.12333.gov.cn/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/GovLogin.list) |
+| [移民局政务服务 · ImmigrationPortal](Specific/Life/ImmigrationPortal.list) | [PublicService/ImmigrationCN](Surge/PublicService/ImmigrationCN.list) | `s.nia.gov.cn` | [s.nia.gov.cn](https://s.nia.gov.cn/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/ImmigrationPortal.list) |
+| [医保服务平台 · HealthcarePortal](Specific/Life/HealthcarePortal.list) | [PublicService/HealthcareCN](Surge/PublicService/HealthcareCN.list) | `fuwu.nhsa.gov.cn` | [www.nhsa.gov.cn](https://www.nhsa.gov.cn/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/HealthcarePortal.list) |
+| [电子税务局 · TaxPortal](Specific/Life/TaxPortal.list) | [PublicService/TaxCN](Surge/PublicService/TaxCN.list) | `etax.chinatax.gov.cn` | [www.chinatax.gov.cn](https://www.chinatax.gov.cn/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/TaxPortal.list) |
+| [香港天文台开放数据 · HKOData](Specific/Life/HKOData.list) | [PublicService/HKO](Surge/PublicService/HKO.list) | `data.weather.gov.hk` | [www.hko.gov.hk](https://www.hko.gov.hk/en/abouthko/opendata_intro.htm) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/HKOData.list) |
+| [台湾气象开放数据 · CWAData](Specific/Life/CWAData.list) | [PublicService/CWA](Surge/PublicService/CWA.list) | `opendata.cwa.gov.tw` | [opendata.cwa.gov.tw](https://opendata.cwa.gov.tw/) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Life/CWAData.list) |

@@ -4,7 +4,7 @@ Surge 分流规则库，包含按服务划分的域名规则和独立的[地区 
 
 ## 域名规则
 
-**403 份文件 · 1225 条规则**　[主库目录与原文链接](CATALOG.md) · [可选细分目录](SPECIFIC.md) · [第五阶段复核](AUDIT.md) · [查看域名依据](SOURCES.md) · [下载 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
+**601 份文件 · 1714 条规则**　[主库目录与原文链接](CATALOG.md) · [可选细分目录](SPECIFIC.md) · [第五阶段复核](AUDIT.md) · [查看域名依据](SOURCES.md) · [下载 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
 
 | 分类 | 文件 | 规则 | 示例 |
 | --- | ---: | ---: | --- |
@@ -25,15 +25,24 @@ Surge 分流规则库，包含按服务划分的域名规则和独立的[地区 
 | [云计算](Surge/Cloud) | 22 | 81 | [Aliyun](Surge/Cloud/Aliyun.list)、[AWS](Surge/Cloud/AWS.list)、[Cloudflare](Surge/Cloud/Cloudflare.list) |
 | [网络测速](Surge/SpeedTest) | 12 | 32 | [Ookla](Surge/SpeedTest/Ookla.list)、[Cloudflare](Surge/SpeedTest/Cloudflare.list)、[Fast](Surge/SpeedTest/Fast.list) |
 | [DNS 与时间服务](Surge/Network) | 11 | 32 | [AliDNS](Surge/Network/AliDNS.list)、[Google Time](Surge/Network/GoogleTime.list)、[NTP Pool](Surge/Network/NTPPool.list) |
+| [公共交通与用车](Surge/Transit) | 49 | 123 | [港铁](Surge/Transit/MTR.list)、[JR 东日本](Surge/Transit/JREast.list)、[优步](Surge/Transit/Uber.list) |
+| [航空与航班](Surge/Airlines) | 35 | 92 | [中国国航](Surge/Airlines/AirChina.list)、[东方航空](Surge/Airlines/ChinaEastern.list)、[国泰航空](Surge/Airlines/Cathay.list) |
+| [旅行与住宿](Surge/Travel) | 24 | 84 | [去哪儿](Surge/Travel/Qunar.list)、[飞猪](Surge/Travel/Fliggy.list)、[Booking.com](Surge/Travel/Booking.list) |
+| [餐饮与外卖](Surge/Food) | 25 | 47 | [盒马](Surge/Food/Hema.list)、[Uber Eats](Surge/Food/UberEats.list)、[DoorDash](Surge/Food/DoorDash.list) |
+| [快递与物流](Surge/Logistics) | 29 | 68 | [中通快递](Surge/Logistics/ZTO.list)、[京东物流](Surge/Logistics/JDL.list)、[DHL](Surge/Logistics/DHL.list) |
+| [政务与公共服务](Surge/PublicService) | 36 | 75 | [国家政务服务平台](Surge/PublicService/GovernmentServices.list)、[国家税务总局](Surge/PublicService/TaxCN.list)、[香港天文台](Surge/PublicService/HKO.list) |
+
+部分生活服务已经收录在国内服务分类，保留原有路径。可按业务查找 [铁路 12306](Surge/China/ChinaRail.list)、[滴滴](Surge/China/DiDi.list)、[携程](Surge/China/Ctrip.list)、[美团](Surge/China/Meituan.list)、[大众点评](Surge/China/Dianping.list)、[饿了么](Surge/China/Eleme.list)、[顺丰](Surge/China/SFExpress.list) 和 [菜鸟](Surge/China/Cainiao.list)。[生活服务细分目录](SPECIFIC.md#life)另列订票、酒店、外卖和物流查询等主机。
 
 原有音乐文件保留在原路径，包含 [Apple Music](Surge/Apple/AppleMusic.list)、[QQ 音乐](Surge/Media/QQMusic.list)、[网易云音乐](Surge/Media/NetEaseMusic.list)、[Spotify](Surge/Media/Spotify.list)、[SoundCloud](Surge/Media/SoundCloud.list)、[Tidal](Surge/Media/Tidal.list) 和 [Deezer](Surge/Media/Deezer.list)。
 
 ## 可选细分规则
 
-[服务细分目录](SPECIFIC.md)列出可单独匹配的主机，包括 [Spotify 登录](Specific/Music/SpotifyAuth.list)、[Xbox 多人会话](Specific/Game/XboxSessions.list)、[英雄联盟下载](Specific/Game/LeagueDownload.list)、[Twitch 播放列表](Specific/Media/TwitchPlayback.list) 和 [DeepSeek API](Specific/AI/DeepSeekAPI.list)。细分目录共 122 份文件、183 条精确规则，独立打包，不计入主库总数。
+[服务细分目录](SPECIFIC.md)列出可单独匹配的主机，包括 [Spotify 登录](Specific/Music/SpotifyAuth.list)、[Xbox 多人会话](Specific/Game/XboxSessions.list)、[英雄联盟下载](Specific/Game/LeagueDownload.list)、[Twitch 播放列表](Specific/Media/TwitchPlayback.list) 和 [DeepSeek API](Specific/AI/DeepSeekAPI.list)。细分目录共 170 份文件、237 条精确规则，独立打包，不计入主库总数。
 
 | 服务 | 细分文件 | 精确规则 | 示例 |
 | --- | ---: | ---: | --- |
+| [生活服务](SPECIFIC.md#life) | 48 | 54 | [携程酒店](Specific/Life/CtripHotels.list)、[美团外卖](Specific/Life/MeituanDelivery.list)、[日本邮便查件](Specific/Life/JapanPostTracking.list) |
 | [Apple](SPECIFIC.md#apple) | 27 | 41 | [更新下载](Specific/Apple/UpdateDownload.list)、[系统恢复](Specific/Apple/SystemRecovery.list)、[推送接口](Specific/Apple/APNsProduction.list) |
 | [Google](SPECIFIC.md#google) | 28 | 42 | [Drive 下载](Specific/Google/DriveDownload.list)、[Drive 导出](Specific/Google/DriveExport.list)、[消息长连接](Specific/Google/FCMDelivery.list) |
 | [Microsoft](SPECIFIC.md#microsoft) | 25 | 42 | [设备登录](Specific/Microsoft/DeviceSignIn.list)、[密码重置](Specific/Microsoft/PasswordReset.list)、[Edge 更新分发](Specific/Microsoft/EdgeDelivery.list) |
@@ -62,6 +71,7 @@ Surge 按顺序匹配。若原文件排在对应细分文件之前，原文件�
 
 ## 匹配范围
 
+- 新增生活服务规则按具体主机匹配。例如京东物流 api.jdl.com 和京东购物 www.jd.com 分列。政务服务只收录列出的站点，不会匹配整个 gov.cn 后缀。Uber 和 Uber Eats 等服务可能共用账号主机，无法通过域名区分同一主机上的订单和支付操作。
 第五阶段移出 accounts.google.cn 和 figmausercontent.com，将 slack-imgs.com 和 qqmusic.qq.com 收窄为精确匹配。[调整依据及 DNS 核对结果](AUDIT.md)
 
 - DNS 和时间服务文件只匹配可见的主机名。直接使用 IP 地址的请求可能无法命中。游戏会话、启动器、下载和播放器入口只覆盖列出的主机，无法据此识别所有对局、动态下载节点或音视频流。
@@ -74,7 +84,7 @@ Surge 按顺序匹配。若原文件排在对应细分文件之前，原文件�
 
 ## 来源与验证
 
-首版依据模型已有知识整理，后续按服务商官方资料逐条核对。未导入或转换第三方分流规则库。主库当前 1210 条规则有[来源记录](SOURCES.md)，包括官方文档、服务入口、页面引用、跳转、资源对照及公开 DNS 别名。另有 [15 条待补证规则](REVIEW.md#待补证)仍保留在原文件中。来源能说明主机与服务有关，不能证明后缀下所有子域都属于同一业务。尚未在 Surge 真机逐项验证。
+首版依据模型已有知识整理，后续按服务商官方资料逐条核对。未导入或转换第三方分流规则库。主库当前 1699 条规则有[来源记录](SOURCES.md)，包括官方文档、服务入口、页面引用、跳转、资源对照及公开 DNS 别名。另有 [15 条待补证规则](REVIEW.md#待补证)仍保留在原文件中。来源能说明主机与服务有关，不能证明后缀下所有子域都属于同一业务。尚未在 Surge 真机逐项验证。
 
 在仓库根目录运行 `python3 tools/check.py` 可离线检查格式、重复项、父域覆盖，以及来源索引、待补证清单与规则文件的一致性。检查不访问网络，无法判断域名是否仍在使用。
 

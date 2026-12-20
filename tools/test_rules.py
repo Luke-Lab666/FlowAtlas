@@ -23,6 +23,20 @@ class DomainTests(unittest.TestCase):
                     if name == host or (kind == "DOMAIN-SUFFIX" and name.endswith("." + host))]
 
         cases = {
+            "www.freshippo.com": "Food/Hema",
+            "www.uber.com": "Transit/Uber",
+            "www.ubereats.com": "Food/UberEats",
+            "food.grab.com": "Food/GrabFood",
+            "www.grab.com": "Transit/Grab",
+            "api.jdl.com": "Logistics/JDL",
+            "www.jd.com": "Shopping/JD",
+            "hotel.fliggy.com": "Travel/Fliggy",
+            "www.airchina.com.cn": "Airlines/AirChina",
+            "data.weather.gov.hk": "PublicService/HKO",
+            "www.gov.cn": "PublicService/GovCN",
+            "gjzwfw.www.gov.cn": "PublicService/GovernmentServices",
+            "www.sf-express.com": "China/SFExpress",
+            "hk.sf-express.com": "Logistics/SFHK",
             "www.apple.com": "Apple/AppleWeb",
             "developers.google.cn": "Google/Developers",
             "m365.cloud.microsoft": "Microsoft/Microsoft365Portal",
@@ -68,6 +82,9 @@ class DomainTests(unittest.TestCase):
         for name, path in cases.items():
             self.assertEqual(match(name), ["Surge/" + path + ".list"])
         for name in ("other.cloud.microsoft", "tenant.developers.google.cn",
+                     "www.hema.com", "x.hotel.fliggy.com", "x.api.jdl.com",
+                     "other.gov.cn", "other.www.gov.cn", "www.gov.cn.example",
+                     "unknown.uber.com", "unrelated.grab.com", "x.12306.cn",
                      "unrelated.apple.com", "www.icbc.com", "www.pdd.com", "tenant.amazonaws.com",
                      "accounts.google.cn", "figmausercontent.com", "x.figmausercontent.com",
                      "x.qqmusic.qq.com", "x.slack-imgs.com",
@@ -205,6 +222,27 @@ class DomainTests(unittest.TestCase):
             self.assertEqual(lookup.call_count, 2)
             self.assertEqual(len(rows), 2)
             self.assertIn(("specific", "DOMAIN", "cdn.example.org", "已解析"), rows)
+
+    def test_daily_services(self):
+        rules = check.load_rules()
+        sources = check.check_sources(rules)
+        details = check.check_specific(rules, sources)
+        categories = {"Transit", "Airlines", "Travel", "Food", "Logistics", "PublicService"}
+        for host, (kind, name) in rules.items():
+            if name.split("/")[1] in categories:
+                self.assertEqual(kind, "DOMAIN")
+                self.assertIn(host, sources)
+        for host, part, parent in (
+            ("kyfw.12306.cn", "RailBooking", "China/ChinaRail"),
+            ("hotels.ctrip.com", "CtripHotels", "China/Ctrip"),
+            ("waimai.meituan.com", "MeituanDelivery", "China/Meituan"),
+            ("trackings.post.japanpost.jp", "JapanPostTracking", "Logistics/JapanPost"),
+            ("login.gjzwfw.gov.cn", "GovLogin", "PublicService/GovernmentServices"),
+        ):
+            self.assertEqual(details[host], ("DOMAIN", f"Specific/Life/{part}.list"))
+            self.assertEqual(rules[host], ("DOMAIN", f"Surge/{parent}.list"))
+        catalog = (check.ROOT / "CATALOG.md").read_text(encoding="utf-8")
+        self.assertIn("[京东物流 · JDL](Surge/Logistics/JDL.list)", catalog)
 
     def test_catalog_links(self):
         text = (check.ROOT / "CATALOG.md").read_text(encoding="utf-8")
