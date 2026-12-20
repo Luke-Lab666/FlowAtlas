@@ -84,3 +84,54 @@ class ServiceCoverageTests(unittest.TestCase):
         for host, service in (("sample.apps-marketplace.apple.com", "AppStore"),
                               ("sample.gc.apple.com", "iCloud")):
             self.assertEqual(list(audit.matches(host, self.main)), [f"Surge/Apple/{service}.list"])
+
+    def test_stage16_first_party_discovery_upgrades(self):
+        for host, service in (
+            ("mail.me.com", "Apple/iCloud"),
+            ("gsp-ssl.ls.apple.com", "Apple/AppleMaps"),
+            ("www.appstore.com", "Apple/AppStore"),
+            ("r1.gvt1.com", "Google/SharedServices"),
+            ("www.chromium.org", "Google/Chrome"),
+            ("maps.google.co.jp", "Google/Search"),
+            ("api.1drv.com", "Microsoft/OneDrive"),
+            ("login.microsoftonline.com", "Microsoft/Account"),
+            ("www.hotmail.com", "Microsoft/Outlook"),
+            ("cdn.svc.ms", "Microsoft/Office"),
+            ("dev.twittercommunity.com", "Social/X"),
+            ("d3j5vwomefv46c.twitpic.com", "Social/X"),
+            ("www.grokipedia.com", "AI/Grok"),
+            ("www.grokbot.com", "AI/Grok"),
+            ("api.byteintl.com", "Media/TikTok"),
+            ("cm1.steamserver.net", "Game/SteamShared"),
+            ("images.steamusercontent.com", "Game/SteamShared"),
+            ("cdn.sstatic.net", "Developer/StackOverflow"),
+            ("api.cloudflarewarp.com", "Cloud/Cloudflare"),
+            ("m.media-amazon.com", "Shopping/Amazon"),
+            ("api.braintreepayments.com", "Finance/PayPal"),
+            ("js.stripeassets.com", "Finance/Stripe"),
+            ("api.atl-paas.net", "Productivity/Atlassian"),
+            ("www.pr.tn", "Productivity/ProtonMail"),
+            ("www.alitrip.com", "Travel/Fliggy"),
+            ("www.mtr.bj.cn", "Transit/BJMTR"),
+        ):
+            with self.subTest(host=host):
+                self.assertEqual(list(audit.matches(host, self.main)), [f"Surge/{service}.list"])
+        self.assertEqual(list(audit.matches("other.bj.cn", self.main)), [])
+
+    def test_global_bundles_contain_no_cn_domains_and_no_provincial_cn_suffixes(self):
+        for path in sorted((check.ROOT / "Bundles/RuleSet").glob("*-Global.list")):
+            for line in path.read_text(encoding="utf-8").splitlines():
+                if line.startswith("DOMAIN"):
+                    dom = line.split(",")[1]
+                    self.assertFalse(dom.endswith(".cn"), f"{path.name} leaked .cn domain: {dom}")
+        cn_provinces = {
+            "ac", "ah", "bj", "cq", "fj", "gd", "gs", "gz", "gx", "ha", "hb", "he", "hi", "hk", "hl", "hn",
+            "jl", "js", "jx", "ln", "mo", "nm", "nx", "qh", "sc", "sd", "sh", "sn", "sx", "tj", "tw", "xj", "xz", "yn", "zj",
+        }
+        for val, (kind, path) in self.main.items():
+            if kind == "DOMAIN-SUFFIX":
+                parts = val.split(".")
+                self.assertFalse(
+                    len(parts) == 2 and parts[1] == "cn" and parts[0] in cn_provinces,
+                    f"{path} uses overly broad provincial .cn suffix: {val}",
+                )

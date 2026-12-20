@@ -1,5 +1,15 @@
 # 变更记录
 
+## 未发布（main）
+
+- **全库深度发现与独立核验升级（覆盖 318 份主库服务，净增 +1,176 条规则，主库达 4,038 条）**：
+  - 结合第一方官方网络清单（Apple 101555、Microsoft 365 官方端点 JSON）、真实站点 TLS SAN / CSP 响应头 / HTTP 跳转链反查与 Google DoH / 权威 NS / 反停放页独立核验（绝不照抄第三方规则，严格剔除停放域、死域、易主域与非官方域），系统性补齐 22 个服务分类的遗漏域名与静态 CDN：
+  - **Apple / Google / Microsoft 三大生态（+235 条、收拢 101 条冗余精确主机）**：补齐 Apple（`apple.co`、`apple.news`、`apple.com.cn`、`aaplimg.com`、`beatsbydre.com`、`appstore.com`、`ls.apple.com`、`me.com`、`mac.com`、`apple-icloud.cn`、`apple-dns.net` 及 Apple Music/TV+/App Store 官方主机）、Google（45 个地区搜索 ccTLD 完整后缀、`android.com`/`googlezip.net`/`chrome.com`/`chromium.org`/`googlemail.com`/`gvt1-3.com`/`1e100.net`/`pki.goog`/`recaptcha.net`/`googlesource.com` 等，不含广告追踪域）与 Microsoft（`microsoftonline.com`、`outlook.com`、`hotmail.com`、`acompli.net`、`msn.com`、`office.net`、`msocdn.com`、`svc.ms`、`sfx.ms`、`1drv.com`、`skypeassets.com`、`lync.com`、`msftconnecttest.com`、`msftncsi.com`、`aka.ms` 等；同步升级 [OutlookPersonal](Specific/Microsoft/OutlookPersonal.list) 细分）。
+  - **社交、流媒体与音乐（69 份服务，+225 条）**：补齐 [X](Surge/Social/X.list)（`twittercommunity.com`、`twitpic.com`、`twitterflightschool.com`、`xadsacademy.com`、`twtrdns.net`，剔除 `twimg.co`/`twimg.org`/`tellapart.com`/`twitteroauth.com` 等失效或第三方域）、TikTok（CSP 实测 12 条海外字节 CDN 与 TikTok Shop 域）、Snapchat（`bitmoji.com`/`lensstudio.com`/`snapar.com`）、Pinterest（13 个地区 ccTLD）、Disney+、HBO/Max、DAZN、Crunchyroll、Paramount+、Niconico、Bilibili、Douyin、MangoTV、Huya、QQMusic、Pandora、Audible、Emby 等。
+  - **AI、开发、云计算、网络、知识库与测速（68 份服务，+211 条）**：补齐 Grok（`grokipedia.com`、`grokbot.com`）、OpenAI（`chat.com`）、Claude（`clau.de`、`claudemcpcontent.com`）、Perplexity（`pplx.ai`）、Poe（`poecdn.net`/`poeusercontent.com`）、Bolt（`webcontainer.io`）、GitHub、StackOverflow（`stackexchange.com`/`sstatic.net`）、Ubuntu/Canonical、Mozilla、NVIDIA、Cloudflare（WARP/Tunnel/Stream/Images 与 `one.one`）、HuaweiCloud、BaiduCloud、Volcengine、Vercel、OracleCloud、Hetzner、OVH、Supabase、AdGuard、Wikimedia、InternetArchive 等。
+  - **游戏、国内服务、购物、金融、办公与生活服务（152 份服务，+615 条）**：彻底补齐 Steam（`steamserver.net`/`steam-chat.com`/`steamusercontent.com`/`s.team`/`valvesoftware.com`/Akamai 镜像）、Nintendo、Xbox、Riot、Blizzard、EA、Ubisoft、WutheringWaves、Wargaming、OPPO/一加/真我、小米、华为、携程、滴滴、三大运营商、Amazon、eBay、Walmart、Taobao、JD、Costco、Rakuten、PayPal（Braintree/Venmo/Xoom）、Stripe（`link.com`）、Visa/Mastercard、国内各大银行、Atlassian、1Password、Dropbox、Linear、Proton、Lark/Feishu、WPS 及航旅/交通/外卖/物流全系地区站点。
+  - **质量防线加固**：修正 [京港地铁 · BJMTR](Surge/Transit/BJMTR.list) 过宽公共二级后缀 `bj.cn` → `mtr.bj.cn`；在 [tools/test_service_coverage.py](tools/test_service_coverage.py) 新增回归测试，强制校验所有 `*-Global` 聚合包零 `.cn` 泄漏、全库零省级公共 `.cn` 后缀。
+
 ## v2.0.0 · 四视图架构重构、业务细分重整与全库 23 分类补全
 
 - **架构精简与四视图重构（删除 `Exact/`、合并过碎系统文件、重写 `Specific/`）**：
