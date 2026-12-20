@@ -1,10 +1,23 @@
 """Tests for declarative Surge RULE-SET and DOMAIN-SET bundle generation."""
+import ipaddress as ip
 import re
 import unittest
 from urllib.parse import unquote
 
 import bundles
 import check
+
+
+def _merge_intervals(nets):
+    """Merge sorted [start, end] integer IP intervals to compare exact address-set coverage."""
+    intervals = sorted((int(n.network_address), int(n.broadcast_address)) for n in nets)
+    merged = []
+    for start, end in intervals:
+        if merged and start <= merged[-1][1] + 1:
+            merged[-1] = (merged[-1][0], max(merged[-1][1], end))
+        else:
+            merged.append((start, end))
+    return merged
 
 
 class BundleTests(unittest.TestCase):
@@ -29,6 +42,62 @@ class BundleTests(unittest.TestCase):
             ("IP-CIDR6", "2001:b28:f23d::/48"),
             ("IP-CIDR6", "2001:b28:f23f::/48"),
         ])
+
+    def test_ip_cidr_collapse_exact_equivalence(self):
+        # Adjacent aligned IPv4 & IPv6 CIDRs must collapse cleanly with identical address-set coverage.
+        raw_entries = [
+            ("IP-CIDR", "91.108.8.0/22"),
+            ("IP-CIDR", "91.108.12.0/22"),
+            ("IP-CIDR", "91.108.4.0/22"),
+            ("IP-CIDR6", "2001:b28:f23c::/48"),
+            ("IP-CIDR6", "2001:b28:f23d::/48"),
+        ]
+        ordered = bundles.deduplicate_and_sort(raw_entries)
+        self.assertEqual(ordered, [
+            ("IP-CIDR", "91.108.4.0/22"),
+            ("IP-CIDR", "91.108.8.0/21"),
+            ("IP-CIDR6", "2001:b28:f23c::/47"),
+        ])
+        self.assertEqual(
+            _merge_intervals(ip.IPv4Network(v) for k, v in raw_entries if k == "IP-CIDR"),
+            _merge_intervals(ip.IPv4Network(v) for k, v in ordered if k == "IP-CIDR"),
+        )
+        self.assertEqual(
+            _merge_intervals(ip.IPv6Network(v) for k, v in raw_entries if k == "IP-CIDR6"),
+            _merge_intervals(ip.IPv6Network(v) for k, v in ordered if k == "IP-CIDR6"),
+        )
+
+        # Verify every IP-containing compiled bundle preserves 100% exact address coverage vs untouched Surge/ sources.
+        rules = check.load_rules()
+        docs = check.check_sources(rules)
+        compiled, _ = bundles.compile_bundles(rules, docs)
+        by_file = {}
+        for value, (kind, path) in rules.items():
+            if value in docs:
+                by_file.setdefault(path, []).append((kind, value))
+
+        # Main library Surge/Social/Telegram.list stays untouched (14 raw IP CIDRs).
+        tg_raw_ips = [v for k, v in by_file["Surge/Social/Telegram.list"] if k in check.IP_KINDS]
+        self.assertEqual(len(tg_raw_ips), 14)
+
+        for item in compiled:
+            if not item["has_ip"]:
+                continue
+            src_entries = [e for path in item["sources"] for e in by_file[path]]
+            src_v4 = [ip.IPv4Network(v) for k, v in src_entries if k == "IP-CIDR"]
+            src_v6 = [ip.IPv6Network(v) for k, v in src_entries if k == "IP-CIDR6"]
+            out_v4 = [ip.IPv4Network(v) for k, v in item["ordered"] if k == "IP-CIDR"]
+            out_v6 = [ip.IPv6Network(v) for k, v in item["ordered"] if k == "IP-CIDR6"]
+            self.assertEqual(_merge_intervals(src_v4), _merge_intervals(out_v4), item["spec"]["name"])
+            self.assertEqual(_merge_intervals(src_v6), _merge_intervals(out_v6), item["spec"]["name"])
+            self.assertEqual(sum(n.num_addresses for n in src_v4), sum(n.num_addresses for n in out_v4))
+            self.assertEqual(sum(n.num_addresses for n in src_v6), sum(n.num_addresses for n in out_v6))
+
+        by_name = {item["spec"]["name"]: item for item in compiled}
+        tg_out_ips = [v for k, v in by_name["Telegram"]["ordered"] if k in check.IP_KINDS]
+        self.assertEqual(len(tg_out_ips), 11)
+        self.assertEqual(len(by_name["Telegram"]["ordered"]), 15)
+        self.assertEqual(len(by_name["Social-Global"]["ordered"]), 92)
 
     def test_domainset_rendering_and_ip_exclusion(self):
         rules = check.load_rules()

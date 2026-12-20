@@ -85,8 +85,8 @@ def deduplicate_and_sort(entries):
     ordered = (
         [("DOMAIN", host) for host in sorted(kept_domains)]
         + [("DOMAIN-SUFFIX", suf) for suf in sorted(kept_suffixes)]
-        + [("IP-CIDR", str(net)) for net in sorted(ipv4)]
-        + [("IP-CIDR6", str(net)) for net in sorted(ipv6)]
+        + [("IP-CIDR", str(net)) for net in ip.collapse_addresses(ipv4)]
+        + [("IP-CIDR6", str(net)) for net in ip.collapse_addresses(ipv6)]
     )
     return ordered
 
