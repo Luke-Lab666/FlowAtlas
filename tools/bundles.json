@@ -147,7 +147,7 @@
     "name": "Alibaba",
     "group": "ecosystem",
     "title": "阿里系国内服务",
-    "description": "合并淘宝、天猫、1688、闲鱼、支付宝、阿里云、钉钉、高德、饿了么、盒马、飞猪、菜鸟、优酷与公共 CDN",
+    "description": "合并淘宝、天猫、1688、闲鱼、支付宝、阿里云、钉钉、语雀、魔搭、高德、饿了么、盒马、飞猪、菜鸟、优酷与公共 CDN",
     "includes": [
       "Surge/China/AlibabaCDN.list",
       "Surge/China/AMap.list",
@@ -162,9 +162,11 @@
       "Surge/Cloud/Aliyun.list",
       "Surge/Productivity/AliyunDrive.list",
       "Surge/Productivity/DingTalk.list",
+      "Surge/Productivity/Yuque.list",
       "Surge/Food/Hema.list",
       "Surge/Media/Youku.list",
       "Surge/Media/Tudou.list",
+      "Surge/AI/ModelScope.list",
       "Surge/AI/Qwen.list",
       "Surge/AI/Qwen-API.list",
       "Surge/AI/Qianwen.list"

@@ -26,7 +26,7 @@
 | **Hulu 完整服务**（合并 Hulu 主站、静态资源主机与 DisneyShared 共享域） | 2 | 4 | 纯域名 | [Hulu](Bundles/RuleSet/Hulu.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Hulu.list) | [Hulu](Bundles/DomainSet/Hulu.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Hulu.list) |
 | **YouTube 全服务**（合并 YouTube 与 YouTube Kids） | 2 | 11 | 纯域名 | [YouTube](Bundles/RuleSet/YouTube.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/YouTube.list) | [YouTube](Bundles/DomainSet/YouTube.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/YouTube.list) |
 | **微信与微信支付**（合并微信主域与微信支付独立域名） | 2 | 6 | 纯域名 | [WeChat](Bundles/RuleSet/WeChat.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/WeChat.list) | [WeChat](Bundles/DomainSet/WeChat.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/WeChat.list) |
-| **阿里系国内服务**（合并淘宝、天猫、1688、闲鱼、支付宝、阿里云、钉钉、高德、饿了么、盒马、飞猪、菜鸟、优酷与公共 CDN） | 19 | 86 | 纯域名 | [Alibaba](Bundles/RuleSet/Alibaba.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Alibaba.list) | [Alibaba](Bundles/DomainSet/Alibaba.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Alibaba.list) |
+| **阿里系国内服务**（合并淘宝、天猫、1688、闲鱼、支付宝、阿里云、钉钉、语雀、魔搭、高德、饿了么、盒马、飞猪、菜鸟、优酷与公共 CDN） | 21 | 88 | 纯域名 | [Alibaba](Bundles/RuleSet/Alibaba.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Alibaba.list) | [Alibaba](Bundles/DomainSet/Alibaba.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Alibaba.list) |
 
 ## 业务聚合
 
@@ -76,10 +76,10 @@
 | Hulu | Streaming-Global | B 包含 A | 2 | [Media/DisneyShared](Surge/Media/DisneyShared.list)、[Media/Hulu](Surge/Media/Hulu.list) |
 | YouTube | Streaming-Global | B 包含 A | 2 | [Media/YouTube](Surge/Media/YouTube.list)、[Media/YouTubeKids](Surge/Media/YouTubeKids.list) |
 | WeChat | China-Direct | B 包含 A | 2 | [Finance/WeChatPay](Surge/Finance/WeChatPay.list)、[Social/WeChat](Surge/Social/WeChat.list) |
-| Alibaba | AI-CN | 部分重叠 | 3 | [AI/Qianwen](Surge/AI/Qianwen.list)、[AI/Qwen-API](Surge/AI/Qwen-API.list)、[AI/Qwen](Surge/AI/Qwen.list) |
-| Alibaba | AI | 部分重叠 | 3 | [AI/Qianwen](Surge/AI/Qianwen.list)、[AI/Qwen-API](Surge/AI/Qwen-API.list)、[AI/Qwen](Surge/AI/Qwen.list) |
+| Alibaba | AI-CN | 部分重叠 | 4 | [AI/ModelScope](Surge/AI/ModelScope.list)、[AI/Qianwen](Surge/AI/Qianwen.list)、[AI/Qwen-API](Surge/AI/Qwen-API.list) 等 |
+| Alibaba | AI | 部分重叠 | 4 | [AI/ModelScope](Surge/AI/ModelScope.list)、[AI/Qianwen](Surge/AI/Qianwen.list)、[AI/Qwen-API](Surge/AI/Qwen-API.list) 等 |
 | Alibaba | Streaming-CN | 部分重叠 | 2 | [Media/Tudou](Surge/Media/Tudou.list)、[Media/Youku](Surge/Media/Youku.list) |
-| Alibaba | China-Direct | B 包含 A | 19 | [AI/Qianwen](Surge/AI/Qianwen.list)、[AI/Qwen-API](Surge/AI/Qwen-API.list)、[AI/Qwen](Surge/AI/Qwen.list) 等 |
+| Alibaba | China-Direct | B 包含 A | 21 | [AI/ModelScope](Surge/AI/ModelScope.list)、[AI/Qianwen](Surge/AI/Qianwen.list)、[AI/Qwen-API](Surge/AI/Qwen-API.list) 等 |
 | AI-Global | AI | B 包含 A | 71 | [AI/Anthropic-API](Surge/AI/Anthropic-API.list)、[AI/Anthropic](Surge/AI/Anthropic.list)、[AI/Antigravity](Surge/AI/Antigravity.list) 等 |
 | AI-CN | AI | B 包含 A | 19 | [AI/CozeCN](Surge/AI/CozeCN.list)、[AI/DeepSeek](Surge/AI/DeepSeek.list)、[AI/Doubao](Surge/AI/Doubao.list) 等 |
 | AI-CN | China-Direct | B 包含 A | 19 | [AI/CozeCN](Surge/AI/CozeCN.list)、[AI/DeepSeek](Surge/AI/DeepSeek.list)、[AI/Doubao](Surge/AI/Doubao.list) 等 |

@@ -1,6 +1,6 @@
 # FlowAtlas Bundle: Alibaba (RULE-SET)
-# Rules: 86 (DOMAIN: 79, DOMAIN-SUFFIX: 7)
-# Sources: 19 files
+# Rules: 88 (DOMAIN: 79, DOMAIN-SUFFIX: 9)
+# Sources: 21 files
 DOMAIN,1688.com
 DOMAIN,account.alibabacloud.com
 DOMAIN,account.aliyun.com
@@ -84,6 +84,8 @@ DOMAIN-SUFFIX,alicdn.com
 DOMAIN-SUFFIX,alipan.com
 DOMAIN-SUFFIX,aliyundrive.com
 DOMAIN-SUFFIX,dingtalk.com
+DOMAIN-SUFFIX,modelscope.cn
 DOMAIN-SUFFIX,qwen.ai
 DOMAIN-SUFFIX,ykimg.com
 DOMAIN-SUFFIX,youku.com
+DOMAIN-SUFFIX,yuque.com
