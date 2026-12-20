@@ -2161,3 +2161,13 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Google/Cloud](Surge/Google/Cloud.list) | `*.apigee.com`、`*.apigee.net`、`*.dialogflow.com`、`*.looker.com`、`*.mandiant.com`、`*.chronicle.security` | [cloud.google.com](https://cloud.google.com/) | Google Cloud 旗下 Apigee / Dialogflow / Looker / Mandiant / Chronicle 官方域补全（DoH 核验） |
 | [Cloud/Firebase](Surge/Cloud/Firebase.list) | `*.firebase.com` | [firebase.google.com](https://firebase.google.com/) | Firebase 官方品牌域补全（DoH / NS 核验） |
 | [AI/DeepMind](Surge/AI/DeepMind.list) | `*.deepmind.com` | [deepmind.google](https://deepmind.google/) | Google DeepMind 官方 .com 域补全（DoH / NS 核验） |
+
+## 第十七阶段 · Google 功能域补充（方案 C 核对）
+
+对照 Google 实际流量/旧规则差异复核，补入经 DoH 与权威 NS 独立核验的 4 个非广告第一方功能域。
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [谷歌共享服务 · SharedServices](Surge/Google/SharedServices.list) | `*.bdn.dev`、`*.floonet.goog` | [about.google](https://about.google/products/) | Google 下载重定向域 bdn.dev（YouTube TLS SAN / ns*.google.com）与联邦学习服务端域 floonet.goog（ns*.google.com，DoH 核验） |
+| [Google/Search](Surge/Google/Search.list) | `*.googleflights.net` | [www.google.com/travel/flights](https://www.google.com/travel/flights) | Google Flights QPX 机票引擎域 googleflights.net（ns*.googledomains.com，DoH 核验） |
+| [Cloud/Firebase](Surge/Cloud/Firebase.list) | `*.crashlytics.com` | [firebase.google.com/products/crashlytics](https://firebase.google.com/products/crashlytics) | Firebase Crashlytics 官方 SDK 配置与崩溃上报域（ns*.google.com，DoH 核验） |

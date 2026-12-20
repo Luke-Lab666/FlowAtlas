@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Google (DOMAIN-SET)
-# Rules: 315 (DOMAIN: 5, DOMAIN-SUFFIX: 310)
+# Rules: 319 (DOMAIN: 5, DOMAIN-SUFFIX: 314)
 # Sources: 24 files
 developer.android.google.cn
 developer.chrome.google.cn
@@ -20,6 +20,7 @@ forms.gle
 .apigee.com
 .apigee.net
 .bazel.build
+.bdn.dev
 .blog.google
 .blogger.com
 .blogspot.com
@@ -32,6 +33,7 @@ forms.gle
 .chromium.org
 .chronicle.security
 .cloud.google
+.crashlytics.com
 .crisisresponse.google
 .dart.dev
 .deja.com
@@ -44,6 +46,7 @@ forms.gle
 .feedburner.com
 .firebase.com
 .fitbit.com
+.floonet.goog
 .flutter.dev
 .fuchsia.dev
 .g.co
@@ -250,6 +253,7 @@ forms.gle
 .googlecommerce.com
 .googledrive.com
 .googlefiber.com
+.googleflights.net
 .googleinsidesearch.com
 .googlemail.com
 .googleplay.com

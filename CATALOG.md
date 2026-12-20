@@ -139,8 +139,8 @@
 | [Photos](Surge/Google/Photos.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Photos.list) |
 | [Play](Surge/Google/Play.list) | 14 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Play.list) |
 | [Scholar](Surge/Google/Scholar.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Scholar.list) |
-| [Search](Surge/Google/Search.list) | 247 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Search.list) |
-| [谷歌共享服务 · SharedServices](Surge/Google/SharedServices.list) | 56 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/SharedServices.list) |
+| [Search](Surge/Google/Search.list) | 248 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Search.list) |
+| [谷歌共享服务 · SharedServices](Surge/Google/SharedServices.list) | 58 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/SharedServices.list) |
 | [Translate](Surge/Google/Translate.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Translate.list) |
 | [Wallet](Surge/Google/Wallet.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Wallet.list) |
 | [谷歌办公套件 · Workspace](Surge/Google/Workspace.list) | 13 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Workspace.list) |
@@ -561,7 +561,7 @@
 | [百度智能云 · BaiduCloud](Surge/Cloud/BaiduCloud.list) | 6 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Cloud/BaiduCloud.list) |
 | [Cloudflare](Surge/Cloud/Cloudflare.list) | 18 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Cloud/Cloudflare.list) |
 | [DigitalOcean](Surge/Cloud/DigitalOcean.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Cloud/DigitalOcean.list) |
-| [Firebase](Surge/Cloud/Firebase.list) | 16 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Cloud/Firebase.list) |
+| [Firebase](Surge/Cloud/Firebase.list) | 17 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Cloud/Firebase.list) |
 | [FlyIO](Surge/Cloud/FlyIO.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Cloud/FlyIO.list) |
 | [Heroku](Surge/Cloud/Heroku.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Cloud/Heroku.list) |
 | [Hetzner](Surge/Cloud/Hetzner.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Cloud/Hetzner.list) |

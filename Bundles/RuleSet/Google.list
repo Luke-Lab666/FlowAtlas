@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Google (RULE-SET)
-# Rules: 315 (DOMAIN: 5, DOMAIN-SUFFIX: 310)
+# Rules: 319 (DOMAIN: 5, DOMAIN-SUFFIX: 314)
 # Sources: 24 files
 DOMAIN,developer.android.google.cn
 DOMAIN,developer.chrome.google.cn
@@ -20,6 +20,7 @@ DOMAIN-SUFFIX,angular.io
 DOMAIN-SUFFIX,apigee.com
 DOMAIN-SUFFIX,apigee.net
 DOMAIN-SUFFIX,bazel.build
+DOMAIN-SUFFIX,bdn.dev
 DOMAIN-SUFFIX,blog.google
 DOMAIN-SUFFIX,blogger.com
 DOMAIN-SUFFIX,blogspot.com
@@ -32,6 +33,7 @@ DOMAIN-SUFFIX,chromestatus.com
 DOMAIN-SUFFIX,chromium.org
 DOMAIN-SUFFIX,chronicle.security
 DOMAIN-SUFFIX,cloud.google
+DOMAIN-SUFFIX,crashlytics.com
 DOMAIN-SUFFIX,crisisresponse.google
 DOMAIN-SUFFIX,dart.dev
 DOMAIN-SUFFIX,deja.com
@@ -44,6 +46,7 @@ DOMAIN-SUFFIX,families.google
 DOMAIN-SUFFIX,feedburner.com
 DOMAIN-SUFFIX,firebase.com
 DOMAIN-SUFFIX,fitbit.com
+DOMAIN-SUFFIX,floonet.goog
 DOMAIN-SUFFIX,flutter.dev
 DOMAIN-SUFFIX,fuchsia.dev
 DOMAIN-SUFFIX,g.co
@@ -250,6 +253,7 @@ DOMAIN-SUFFIX,googlecloud.com
 DOMAIN-SUFFIX,googlecommerce.com
 DOMAIN-SUFFIX,googledrive.com
 DOMAIN-SUFFIX,googlefiber.com
+DOMAIN-SUFFIX,googleflights.net
 DOMAIN-SUFFIX,googleinsidesearch.com
 DOMAIN-SUFFIX,googlemail.com
 DOMAIN-SUFFIX,googleplay.com

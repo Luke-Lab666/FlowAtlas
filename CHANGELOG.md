@@ -2,8 +2,8 @@
 
 ## 未发布（main）
 
-- **Google 全球官方域补全与生态全家桶根后缀升格（主库达 4,242 条）**：
-  - 依据 Google 官方 `supported_domains` 清单与 Google DoH / 权威 NS 独立核验，补齐全部剩余 **139 个海外 Google 地区搜索 ccTLD**（覆盖全球 186 个非 `.cn` 地区站）及 **54 个** Google 旗下第一方产品域（`widevine.com`、`google.org`、`google.net`、`google.io`、`gvt5-7/9.com`、`gmodules.com`、`recaptcha.com`、`virustotal.com`、`apigee.com`、`looker.com`、`mandiant.com`、`chronicle.security`、`dialogflow.com`、`firebase.com`、`deepmind.com`、`v8.dev`、`lit.dev` 及 `.google` 品牌域；严格排除停放域、死域、非官方域与广告追踪域）。
+- **Google 全球官方域补全与生态全家桶根后缀升格（主库达 4,246 条）**：
+  - 依据 Google 官方 `supported_domains` 清单与 Google DoH / 权威 NS 独立核验，补齐全部剩余 **139 个海外 Google 地区搜索 ccTLD**（覆盖全球 186 个非 `.cn` 地区站）及 **58 个** Google 旗下第一方产品与功能域（`bdn.dev`、`floonet.goog`、`googleflights.net`、`crashlytics.com`、`widevine.com`、`google.org`、`google.net`、`google.io`、`gvt5-7/9.com`、`gmodules.com`、`recaptcha.com`、`virustotal.com`、`apigee.com`、`looker.com`、`mandiant.com`、`chronicle.security`、`dialogflow.com`、`firebase.com`、`deepmind.com`、`v8.dev`、`lit.dev` 及 `.google` 品牌域；严格排除停放域、死域、非官方域与广告追踪域）。
   - [tools/bundles.py](tools/bundles.py) 与 [tools/bundles.json](tools/bundles.json) 新增声明式 `promote_suffixes` 根后缀升格机制（内置多租户根域黑名单与来源依据校验）：在不破坏主库原子拆分边界的前提下，编译 `Google`、`Apple`、`Microsoft`、`OpenAI`、`Claude`、`Steam`、`GitHub`（及对应上游策略包 `AI-Global`/`AI`/`Game-Global`/`Developer`）时自动将拆散的自有第一方根域升格为完整 `DOMAIN-SUFFIX`（如 `google.com`/`googleapis.com`/`gstatic.com`/`ggpht.com`/`googleusercontent.com`/`goo.gl`、`apple.com`/`cdn-apple.com`、`microsoft.com`/`live.com`/`office.com`/`windows.com` 等），彻底消除全家桶聚合包的子域遗漏，同时保持纯域名 `DOMAIN-SET` 省内存优势。
   - [site/index.html](site/index.html)、[site/styles.css](site/styles.css) 与 [site/app.js](site/app.js) 补全标准 `color-scheme` 与 `darkreader-lock` 声明，避免 Safari/浏览器强制深色插件误反色浅色模式。
 
