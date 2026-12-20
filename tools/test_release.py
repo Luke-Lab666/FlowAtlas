@@ -43,9 +43,11 @@ class CatalogTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 verify_links.index(self.root)
 
+    @patch.object(verify_links, 'getproxies', return_value={'https': 'http://localhost'})
+    @patch.object(verify_links, 'proxy_bypass', return_value=False)
     @patch.object(verify_links.time, 'sleep')
     @patch.object(verify_links, 'build_opener')
-    def test_online_comparison(self, opener, sleep):
+    def test_online_comparison(self, opener, sleep, bypass, proxies):
         data = self.path.read_bytes()
         with patch.object(verify_links, 'ROOT', self.root):
             for status, body, expected in ((200, data, True), (200, data[:-1], False),

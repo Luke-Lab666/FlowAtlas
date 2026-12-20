@@ -1,6 +1,6 @@
 # 维护与验证
 
-在仓库根目录使用 Python 3.9 或更新版本（推荐 3.11+），全部工具只依赖标准库。
+在仓库根目录使用 Python 3.9 或更新版本（推荐 3.11+），Python 工具只依赖标准库。网页 IP 搜索的回归测试使用 Node.js 内置模块，本地未安装时跳过该项，Pages 部署前会运行。
 
 ## GitHub 自动检查
 
@@ -16,7 +16,11 @@
 
 ### GitHub Pages 站点构建
 
-[Deploy FlowAtlas Pages](https://github.com/Luke-Lab666/FlowAtlas/actions/workflows/pages.yml) 在推送到 main 或手动触发时运行 `tools/test_pages.py` 与 `python3 tools/build_pages.py --output _site`，将静态检索页部署至 GitHub Pages（产物目录 `_site/` 已加入 `.gitignore`，不提交到仓库）。本地预览可执行：
+[Deploy FlowAtlas Pages](https://github.com/Luke-Lab666/FlowAtlas/actions/workflows/pages.yml) 在推送到 main 或手动触发时运行全量单元测试、边界检查、构建及摘要验证，再运行 `python3 tools/build_pages.py --output _site`，将静态检索页部署至 GitHub Pages（产物目录 `_site/` 已加入 `.gitignore`，不提交到仓库）。部署完成后逐份比对镜像内容。
+
+构建器先写入临时目录。目标须为空、新路径或本工具生成且内容未更改的目录。旧版未标记的输出目录请先另行保存。仓库内仅允许输出到 `_site` 或 `dist/` 下的独立子目录。站点版本取自 CHANGELOG 首个版本标题，Git 提交单独显示。
+
+本地预览命令如下。
 
 ```sh
 python3 tools/build_pages.py --output _site
@@ -37,7 +41,7 @@ python3 tools/audit.py --csv dist/coverage.csv
 | 文件 | 内容 |
 | --- | --- |
 | Surge-Rules.zip | 主库原子规则（域名与带 `no-resolve` 的第一方服务 IP） |
-| Surge-Bundles.zip | [聚合版 RULE-SET](BUNDLES.md)（生态全家桶与策略组聚合） |
+| Surge-Bundles.zip | [聚合版 RULE-SET](BUNDLES.md)（生态全家桶与业务聚合） |
 | Surge-DomainSet.zip | [聚合版 DOMAIN-SET](BUNDLES.md)（纯域名聚合包的 Surge 原生高效格式） |
 | Surge-Exact.zip | [精确版](EXACT.md)，按服务汇总已核对的具体主机，全部使用 `DOMAIN` |
 | Surge-Specific.zip | 可选的精确主机规则，独立于上述规则包 |
@@ -68,15 +72,18 @@ python3 tools/audit.py --csv dist/coverage.csv
 
 ## 在线复核
 
+DoH 报告分别显示 NXDOMAIN、无地址记录及解析异常。后缀的活区标识须由对应名称的 SOA 应答确认。
+
 ```sh
 mkdir -p dist
 python3 tools/verify_links.py --online --csv dist/links.csv
+python3 tools/verify_links.py --pages --csv dist/pages.csv
 python3 tools/service_ips.py --service telegram --latest
 python3 tools/dns_report.py --doh google --csv dns-report.csv --samples-csv dist/samples.csv
 python3 tools/regions.py --latest
 ```
 
-订阅核对只读取本仓库 main 分支的原文链接（复用持久 HTTPS 长连接，拒绝跳转）。HTTP 状态必须为 200，内容须与本地文件逐字节相同。连续三次未通过会记录异常，命令以非零状态结束。发布前请确认本地规则已推送到 main。省略 `--online` 和 `--csv` 可只核对本地目录。
+订阅核对读取本仓库 main 分支的原文链接或 Pages 镜像，遵循 HTTPS_PROXY 和 NO_PROXY 设置（直连时复用 HTTPS 长连接，所有请求均拒绝跳转）。HTTP 状态必须为 200，内容须与本地文件逐字节相同。连续三次未通过会记录异常，命令以非零状态结束。发布前请确认本地规则已推送到 main。不带参数运行可只核对本地目录。
 
 官方服务 IP 核对命令直接读取第一方公布的 CIDR（如 `https://core.telegram.org/resources/cidr.txt`），与主库比对差异；确认变更后附加 `--write` 并同步更新 `SOURCES.md`，再执行 `python3 tools/build.py --refresh`。
 
@@ -94,7 +101,12 @@ python3 tools/build.py --refresh --output dist
 git diff --stat
 ```
 
-如需在本地为 ARIN 或 RIPE 生成其他国家/地区规则，可指定 `--registry arin --codes US,CA --output dist/ARIN` 或 `--registry ripe --codes GB,DE,NL --output dist/RIPE`。
+ARIN 和 RIPE 的序列号原样保留，另记报告结束日期。以下命令使用独立输出目录。复现时可用 `--source` 指向保存的原始文件，并核对清单摘要。
+
+```sh
+python3 tools/regions.py --latest --registry arin --codes US,CA --output dist/ARIN --write
+python3 tools/regions.py --latest --registry ripe --codes GB,DE,NL --output dist/RIPE --write
+```
 
 ### 图标对照
 
@@ -110,8 +122,10 @@ python3 tools/surge_trace.py /path/to/recent.json --top 30 --csv dist/missed.csv
 
 脚本会调用 `audit.py` 的匹配逻辑，输出：
 1. 总体命中率与未命中高频目标（直接作为第一手补全候选）；
-2. **同应用分裂告警**（同一进程内部分域名命中、部分漏网，便于第一时间发现登录或风控断裂点）；
+2. **同应用分裂告警**（同一进程内部分域名命中、部分漏网，便于核对缺失主机）；
 3. 规则文件命中排行与 `--unused` 零命中统计。
+
+回放结果分别统计服务、地区、本地或特殊地址和未命中请求。服务命中率按服务命中数除以总请求数计算。
 
 ## Surge 真机验证
 

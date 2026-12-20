@@ -166,9 +166,13 @@ class PagesTests(unittest.TestCase):
 
                 if item["view"] == "regions":
                     self.assertTrue(actual_has_ip, item["id"])
-                    self.assertIn("[Rule] 末尾", item["example"], item["id"])
-                    for ex in active_example_lines:
-                        self.assertTrue(ex.endswith(",no-resolve"), f"region {item['id']} must append no-resolve: {ex}")
+                    self.assertEqual(item["rules"], disk_lines[:40])
+                    if "-IPv" in item["id"]:
+                        self.assertEqual(extra["networks"][item["id"]], disk_lines)
+                for ex in active_example_lines:
+                    kind, url = ex.split(",")
+                    self.assertIn(url, (item["domainSetUrl"], item["domainSetMirrorUrl"])
+                                  if kind == "DOMAIN-SET" else (item["mirrorUrl"], item["rawUrl"]))
 
             # Hard invariant: ZERO URL may ever be offered as both DOMAIN-SET and RULE-SET
             self.assertTrue(all_ds_urls, "expected non-empty DOMAIN-SET URL set")
@@ -187,7 +191,7 @@ class PagesTests(unittest.TestCase):
                 self.assertEqual(item["rules"], disk_lines, item["id"])
 
             # No private paths, emojis, or module install links leaked into built text assets
-            for rel in ("index.html", "styles.css", "app.js", "favicon.svg", "data/index.json", "data/extra.json"):
+            for rel in ("index.html", "styles.css", "app.js", "networks.js", "favicon.svg", "data/index.json", "data/extra.json"):
                 text = (out / rel).read_text(encoding="utf-8")
                 self.assertNotIn("/Users/", text, rel)
                 self.assertNotIn("surge:///install-module", text, rel)

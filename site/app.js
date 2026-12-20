@@ -11,11 +11,11 @@
   };
   const VIEW_NOTES = {
     all: '正在跨全部五个视图搜索（结果已标注来源视图与类型）。点击上方任意视图标签可收窄范围。',
-    bundles: '聚合包从主库已补证规则自动编译、去重并折叠相邻 IP。纯域名聚合包优先复制 DOMAIN-SET（省内存）；含官方服务 IP 的包仅用 RULE-SET。',
+    bundles: '聚合包从主库已补证规则自动编译、去重并折叠相邻 IP。纯域名包有两种格式，含服务 IP 的包仅有 RULE-SET。',
     surge: '主库按 23 个业务场景划分原子规则，全部为 RULE-SET 格式，包含精确主机、域名后缀与带 no-resolve 的第一方官方服务 IP。',
     exact: '精确版仅保留明确核对的单个主机（RULE-SET 格式），不匹配未列出的子域或动态节点。',
-    specific: '细分版提取自已补证主库的单一业务主机（RULE-SET 格式），须排在主配置对应聚合包或主库之前方可单独生效。',
-    regions: 'APNIC 地区分配网段（RULE-SET 格式）。复制引用已附带 no-resolve，请放于主配置 [Rule] 末尾做兜底。',
+    specific: '细分版提取自已补证主库的单一业务主机（RULE-SET 格式），与原文件有交集。',
+    regions: 'APNIC 地区分配网段（RULE-SET 格式）。支持按完整网段或 IP 地址查找，结果表示登记地区。',
   };
 
   const state = {
@@ -158,8 +158,21 @@
           return res.json();
         })
         .then((data) => {
+          // Index split files once and reuse their lines for combined views.
+          for (const item of state.primary.regions) {
+            const files = data.networks;
+            const base = item.id.slice(0, -5);
+            item.fullRules = files[item.id] || [
+              ...files[base + '-IPv4.list'], ...files[base + '-IPv6.list'],
+            ];
+            if (item.fullRules.length !== item.count) throw new Error('地区索引与目录版本不一致');
+          }
           state.extra = data;
           return data;
+        }).catch((error) => {
+          state.extraPromise = null;
+          $('resultsSummary').textContent = '扩展索引加载失败，请重新搜索。';
+          throw error;
         });
     }
     return state.extraPromise;
@@ -184,52 +197,6 @@
     return [];
   }
 
-  function policyForItem(item) {
-    return item.example.includes(',DIRECT') ? 'DIRECT' : 'PROXY';
-  }
-
-  function domainSetLine(item, useRaw = false) {
-    if (!item.hasDomainSet || !item.domainSetUrl) return null;
-    const target = useRaw ? item.domainSetUrl : (item.domainSetMirrorUrl || item.domainSetUrl);
-    return `DOMAIN-SET,${target},${policyForItem(item)}`;
-  }
-
-  function ruleSetLine(item, useRaw = false) {
-    const target = useRaw ? item.rawUrl : (item.mirrorUrl || item.rawUrl);
-    const policy = policyForItem(item);
-    if (item.view === 'regions') {
-      return `RULE-SET,${target},${policy},no-resolve`;
-    }
-    return `RULE-SET,${target},${policy}`;
-  }
-
-  function buildDailyCombo(useRaw = false) {
-    const prefix = useRaw
-      ? 'https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/'
-      : ((state.primary && state.primary.summary && state.primary.summary.listMirrorBase)
-        || 'https://luke-lab666.github.io/FlowAtlas/lists/');
-    const label = useRaw ? 'GitHub Raw 备选' : 'Pages 镜像（默认）';
-    return [
-      `# FlowAtlas 日常主力组合（10 条 · ${label}，请将策略名改为你的策略组）`,
-      `# 1. 可选细分规则（须排在对应聚合包或主库之前）`,
-      `RULE-SET,${prefix}Specific/Apple/SystemRecovery.list,DIRECT`,
-      `# 2. 高频海外纯域名聚合包（DOMAIN-SET，与下方 China-Direct 互斥无重叠）`,
-      `DOMAIN-SET,${prefix}Bundles/DomainSet/AI-Global.list,PROXY_AI`,
-      `DOMAIN-SET,${prefix}Bundles/DomainSet/Streaming-Global.list,PROXY_MEDIA`,
-      `DOMAIN-SET,${prefix}Bundles/DomainSet/Developer.list,PROXY`,
-      `DOMAIN-SET,${prefix}Bundles/DomainSet/Game-Global.list,PROXY_GAME`,
-      `# 3. 含第一方官方 IP 的聚合包（RULE-SET，文件内 IP 已附 no-resolve 且网段已折叠）`,
-      `RULE-SET,${prefix}Bundles/RuleSet/Social-Global.list,PROXY`,
-      `# 4. 跨区生态（按需选 DIRECT 或代理策略组）`,
-      `DOMAIN-SET,${prefix}Bundles/DomainSet/Apple.list,DIRECT`,
-      `DOMAIN-SET,${prefix}Bundles/DomainSet/Microsoft.list,DIRECT`,
-      `# 5. 国内直连总包（已含 Streaming-CN / AI-CN / Game-CN，勿重复叠加）`,
-      `DOMAIN-SET,${prefix}Bundles/DomainSet/China-Direct.list,DIRECT`,
-      `# 6. 地区 IP 放主配置 [Rule] 末尾做兜底（带 no-resolve；如需域名解析兜底可去掉 ,no-resolve）`,
-      `RULE-SET,${prefix}Regions/APNIC/CN.list,DIRECT,no-resolve`,
-    ].join('\n');
-  }
-
   function renderTypeBadges(item) {
     const out = [];
     if (item.format === 'DOMAIN-SET') {
@@ -237,7 +204,7 @@
     } else {
       out.push('<span class="badge">RULE-SET</span>');
     }
-    if (item.hasIp) {
+    if (item.hasIp && item.view !== 'regions') {
       out.push('<span class="badge badge-accent">含官方 IP</span>');
     }
     return out.join('');
@@ -248,7 +215,7 @@
     $('mSurge').textContent = summary.surgeFileCount.toLocaleString();
     $('mRules').textContent = summary.surgeRuleCount.toLocaleString();
     $('mRegions').textContent = summary.regionFileCount.toLocaleString();
-    $('versionTag').textContent = `${summary.version} · ${summary.updatedDate}`;
+    $('versionTag').textContent = `${summary.version} · ${summary.revision || "源码包"} · ${summary.updatedDate}`;
 
     if (summary.latestAudit && summary.latestAudit.url) {
       const link = $('latestAuditLink');
@@ -267,14 +234,14 @@
       const desc = item.shortDesc || item.scenario;
       const actionsHtml = item.hasDomainSet
         ? `
-          <button type="button" class="btn btn-primary btn-sm" data-copy-ds="${escapeHtml(item.id)}">复制 DOMAIN-SET 引用（推荐，省内存）</button>
+          <button type="button" class="btn btn-primary btn-sm" data-copy-ds="${escapeHtml(item.id)}">复制 DOMAIN-SET 地址</button>
           <div class="rec-secondary-row">
-            <button type="button" class="btn btn-sm" data-copy-rs="${escapeHtml(item.id)}">复制 RULE-SET 引用</button>
+            <button type="button" class="btn btn-sm" data-copy-rs="${escapeHtml(item.id)}">复制 RULE-SET 地址</button>
             <button type="button" class="btn btn-sm" data-view-rule="${escapeHtml(item.id)}">查看规则</button>
           </div>
         `
         : `
-          <button type="button" class="btn btn-primary btn-sm" data-copy-rs="${escapeHtml(item.id)}">复制 RULE-SET 引用</button>
+          <button type="button" class="btn btn-primary btn-sm" data-copy-rs="${escapeHtml(item.id)}">复制 RULE-SET 地址</button>
           <div class="rec-secondary-row is-single">
             <button type="button" class="btn btn-sm" data-view-rule="${escapeHtml(item.id)}">查看规则</button>
           </div>
@@ -293,7 +260,10 @@
         </article>
       `;
     }).join('');
-    $('comboSnippet').textContent = buildDailyCombo(false);
+    $('overlapList').innerHTML = state.primary.summary.overlaps.map(({ a, b, relation, files }) => {
+      const names = files.map((path) => escapeHtml(path.slice(6, -5))).join('、');
+      return `<li><details><summary>${escapeHtml(a)} / ${escapeHtml(b)} · ${escapeHtml(relation)} · ${files.length} 份</summary>${names}</details></li>`;
+    }).join('');
   }
 
   function syncRecommendedVisibility() {
@@ -304,6 +274,7 @@
 
   function matchSingleView(rawItems) {
     const q = state.query.trim().toLowerCase();
+    const matches = ruleMatcher(q);
     const matched = [];
     for (const item of rawItems) {
       if (state.filter === 'ip' && !item.hasIp) continue;
@@ -312,7 +283,7 @@
       let matchedRule = null;
       if (q) {
         const hay = `${item.title} ${item.name} ${item.subtitle} ${item.categoryLabel} ${item.scenario}`.toLowerCase();
-        matchedRule = item.rules.find((r) => r.toLowerCase().includes(q)) || null;
+        matchedRule = (item.fullRules || item.rules).find(matches) || null;
         if (!hay.includes(q) && !matchedRule) continue;
       }
       matched.push({ item, matchedRule });
@@ -405,7 +376,7 @@
       badges.push(`<span class="badge badge-view">${escapeHtml(VIEW_LABELS[item.view])}</span>`);
     }
     badges.push(`<span class="badge">${escapeHtml(item.categoryLabel)}</span>`);
-    if (item.hasIp) badges.push('<span class="badge badge-accent">含官方 IP</span>');
+    if (item.hasIp && item.view !== 'regions') badges.push('<span class="badge badge-accent">含官方 IP</span>');
     if (item.staleHosts && item.staleHosts.length) {
       badges.push(`<span class="badge badge-warn">暂未解析 ${item.staleHosts.length}</span>`);
     }
@@ -417,7 +388,7 @@
       : '<span class="badge">RULE-SET</span>';
     const actionsHtml = item.hasDomainSet
       ? `
-        <button type="button" class="btn btn-sm btn-primary" data-copy-ds="${escapeHtml(item.id)}" title="复制 DOMAIN-SET 引用（推荐，省内存）">复制 DOMAIN-SET</button>
+        <button type="button" class="btn btn-sm btn-primary" data-copy-ds="${escapeHtml(item.id)}" title="复制 DOMAIN-SET 地址">复制 DOMAIN-SET</button>
         <button type="button" class="btn btn-sm" data-copy-rs="${escapeHtml(item.id)}">复制 RULE-SET</button>
         <a class="btn btn-sm" href="${escapeHtml(item.domainSetMirrorUrl || item.mirrorUrl)}" target="_blank" rel="noopener" data-stop="1">原文</a>
       `
@@ -547,17 +518,16 @@
   }
 
   function copyDomainSet(item, useRaw = false) {
-    const line = domainSetLine(item, useRaw);
+    const line = useRaw ? item.domainSetUrl : item.domainSetMirrorUrl;
     if (!line) return;
     const src = useRaw ? 'GitHub Raw' : 'Pages 镜像';
-    copyText(line, `已复制 ${item.name} 的 DOMAIN-SET 引用（${src}）`);
+    copyText(line, `已复制 ${item.name} 的 DOMAIN-SET 地址（${src}）`);
   }
 
   function copyRuleSet(item, useRaw = false) {
-    const line = ruleSetLine(item, useRaw);
+    const line = useRaw ? item.rawUrl : item.mirrorUrl;
     const src = useRaw ? 'GitHub Raw' : 'Pages 镜像';
-    const note = item.view === 'regions' ? '，已附带 no-resolve，请放 [Rule] 末尾' : '';
-    copyText(line, `已复制 ${item.name} 的 RULE-SET 引用（${src}${note}）`);
+    copyText(line, `已复制 ${item.name} 的 RULE-SET 地址（${src}）`);
   }
 
   function updateCopyButtons(item, matchedCount) {
@@ -589,10 +559,14 @@
 
     const rows = [];
     const matchedLines = [];
-    item.rules.forEach((line, idx) => {
-      if (inQ && !line.toLowerCase().includes(inQ)) return;
+    const matches = ruleMatcher(inQ);
+    const highlight = ruleMatcher(highlightQ);
+    const lines = inQ && item.fullRules ? item.fullRules : item.rules;
+    lines.forEach((line, idx) => {
+      if (inQ && !matches(line)) return;
       matchedLines.push(line);
-      const isHit = Boolean(highlightQ) && line.toLowerCase().includes(highlightQ);
+      if (item.truncated && matchedLines.length > 40) return;
+      const isHit = Boolean(highlightQ) && highlight(line);
       const val = (line.split(',')[1] || '');
       const isStale = staleSet.has(val);
       rows.push(`
@@ -607,6 +581,9 @@
       `);
     });
 
+    if (matchedLines.length > rows.length) {
+      rows.push(`<li class="line-item">共 ${matchedLines.length} 条匹配，预览前 40 条。复制筛选结果可取得全部匹配。</li>`);
+    }
     state.filteredLines = matchedLines;
     updateCopyButtons(item, matchedLines.length);
 
@@ -617,8 +594,9 @@
 
   function openDetail(item, { pushHistory = true } = {}) {
     state.activeItem = item;
-    state.inFileQuery = '';
-    $('inFileFilter').value = '';
+    const q = state.query.trim().toLowerCase();
+    state.inFileQuery = q && item.truncated && item.fullRules?.some(ruleMatcher(q)) ? q : '';
+    $('inFileFilter').value = state.inFileQuery;
     $('inFileFilter').hidden = item.rules.length <= 12;
 
     const meta = [
@@ -634,8 +612,8 @@
     const actionButtons = [];
     if (item.hasDomainSet) {
       actionButtons.push(
-        `<button type="button" class="btn btn-primary btn-sm" id="copyDsBtn">复制 DOMAIN-SET 引用（推荐，省内存）</button>`,
-        `<button type="button" class="btn btn-sm" id="copyRsBtn">复制 RULE-SET 引用</button>`,
+        `<button type="button" class="btn btn-primary btn-sm" id="copyDsBtn">复制 DOMAIN-SET 地址</button>`,
+        `<button type="button" class="btn btn-sm" id="copyRsBtn">复制 RULE-SET 地址</button>`,
         `<a class="btn btn-sm" href="${escapeHtml(item.domainSetMirrorUrl)}" target="_blank" rel="noopener">DOMAIN-SET 镜像</a>`,
         `<a class="btn btn-sm" href="${escapeHtml(item.mirrorUrl)}" target="_blank" rel="noopener">RULE-SET 镜像</a>`,
         `<a class="btn btn-sm" href="${escapeHtml(item.domainSetUrl)}" target="_blank" rel="noopener">DOMAIN-SET Raw</a>`,
@@ -645,7 +623,7 @@
       );
     } else {
       actionButtons.push(
-        `<button type="button" class="btn btn-primary btn-sm" id="copyRsBtn">复制 RULE-SET 引用</button>`,
+        `<button type="button" class="btn btn-primary btn-sm" id="copyRsBtn">复制 RULE-SET 地址</button>`,
         `<button type="button" class="btn btn-sm" id="copyRawRsBtn">复制 GitHub Raw 备选</button>`,
         `<a class="btn btn-sm" href="${escapeHtml(item.mirrorUrl)}" target="_blank" rel="noopener">镜像原文</a>`,
         `<a class="btn btn-sm" href="${escapeHtml(item.rawUrl)}" target="_blank" rel="noopener">GitHub Raw</a>`,
@@ -655,16 +633,9 @@
     }
     $('detailActions').innerHTML = actionButtons.join('');
 
-    const usageNote = $('drawerUsageNote');
-    if (item.view === 'regions') {
-      usageNote.innerHTML = '地区 IP 复制行默认带 <code>no-resolve</code>，请粘贴到主配置 <code>[Rule]</code> 末尾做兜底，并把策略名改为你的策略组。';
-    } else if (item.view === 'specific') {
-      usageNote.innerHTML = '细分规则须粘贴在对应聚合包或主库之前方可单独生效，并把示例策略名改为你的策略组。';
-    } else if (item.hasDomainSet) {
-      usageNote.innerHTML = '纯域名聚合包同时提供 <code>DOMAIN-SET</code>（推荐，省内存）与 <code>RULE-SET</code>，对应链接不可混用；复制后写入主配置 <code>[Rule]</code> 并替换策略名。';
-    } else {
-      usageNote.innerHTML = '复制 <code>RULE-SET</code> 引用行写入主配置 <code>[Rule]</code>，并把示例策略名替换为你的策略组名。';
-    }
+    $('drawerUsageNote').textContent = item.hasDomainSet
+      ? '复制按钮只复制对应格式的 URL。下方正文按 RULE-SET 格式展示。'
+      : '此文件使用 RULE-SET 格式。复制按钮只复制订阅 URL。';
 
     if ($('copyDsBtn')) {
       $('copyDsBtn').addEventListener('click', () => copyDomainSet(item, false));
@@ -678,7 +649,10 @@
       copyText(window.location.href, '已复制本规则直达分享链接');
     });
 
-    $('detailScenario').textContent = item.scenario;
+    const shared = item.view === 'bundles' ? state.primary.summary.overlaps
+      .filter((pair) => pair.a === item.name || pair.b === item.name)
+      .map((pair) => `${pair.a === item.name ? pair.b : pair.a}（${pair.files.length} 份）`) : [];
+    $('detailScenario').textContent = item.scenario + (shared.length ? ' 共同来源文件涉及 ' + shared.join('、') + '。' : '');
     if (item.matchSample) {
       $('detailSample').hidden = false;
       $('detailSample').innerHTML = `典型命中示例：<code>${escapeHtml(item.matchSample)}</code>`;
@@ -704,7 +678,7 @@
     const truncNote = $('detailTruncateNote');
     if (item.truncated) {
       truncNote.hidden = false;
-      truncNote.innerHTML = `该地区文件共 ${item.count.toLocaleString()} 条网段，此处展示前 ${item.rules.length} 条预览，完整列表请打开 <a href="${escapeHtml(item.mirrorUrl)}" target="_blank" rel="noopener">镜像原文</a> 或 <a href="${escapeHtml(item.rawUrl)}" target="_blank" rel="noopener">GitHub Raw</a>。`;
+      truncNote.innerHTML = `该地区文件共 ${item.count.toLocaleString()} 条网段，筛选会检索完整文件。未筛选时展示前 ${item.rules.length} 条预览，完整列表请打开 <a href="${escapeHtml(item.mirrorUrl)}" target="_blank" rel="noopener">镜像原文</a> 或 <a href="${escapeHtml(item.rawUrl)}" target="_blank" rel="noopener">GitHub Raw</a>。`;
     } else {
       truncNote.hidden = true;
     }
@@ -739,7 +713,7 @@
         state.viewBeforeSearch = view;
       }
     }
-    if ((view === 'all' || view === 'exact' || view === 'specific') && !state.extra) {
+    if ((view === 'all' || view === 'exact' || view === 'specific' || view === 'regions') && !state.extra) {
       $('resultsSummary').textContent = '正在加载扩展规则索引…';
       try {
         await ensureExtra();
@@ -785,6 +759,8 @@
       state.view === 'all'
       || state.view === 'exact'
       || state.view === 'specific'
+      || state.view === 'regions'
+      || ruleId.startsWith('Regions/')
       || Boolean(q)
       || ruleId.startsWith('Exact/')
       || ruleId.startsWith('Specific/')
@@ -837,13 +813,6 @@
       }
     });
 
-    $('copyComboMirrorBtn').addEventListener('click', () => {
-      copyText(buildDailyCombo(false) + '\n', '已复制 10 条日常主力配置（Pages 镜像）');
-    });
-    $('copyComboRawBtn').addEventListener('click', () => {
-      copyText(buildDailyCombo(true) + '\n', '已复制 10 条日常主力配置（GitHub Raw 备选）');
-    });
-
     $('viewTabs').addEventListener('click', (e) => {
       const btn = e.target.closest('.tab');
       if (btn) switchView(btn.dataset.view, { fromUser: true });
@@ -882,11 +851,11 @@
           state.view = 'all';
           state.category = 'all';
         }
-        renderTable({ resetPaging: true });
         if (!state.extra) {
-          await ensureExtra();
-          renderTable({ resetPaging: true });
+          $('resultsSummary').textContent = '正在加载完整索引…';
+          try { await ensureExtra(); } catch (_) { return; }
         }
+        renderTable({ resetPaging: true });
       } else {
         state.pinnedViewDuringSearch = false;
         if (state.view === 'all') {
@@ -973,7 +942,7 @@
     $('drawerBackdrop').addEventListener('click', () => closeDetail({ syncHistory: true }));
 
     $('copyExampleBtn').addEventListener('click', () => {
-      if (state.activeItem) copyText(state.activeItem.example, '已复制 Surge 配置示例');
+      if (state.activeItem) copyText(state.activeItem.example, '已复制文件类型与地址清单');
     });
 
     $('copyFilteredRulesBtn').addEventListener('click', () => {

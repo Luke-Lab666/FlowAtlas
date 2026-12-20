@@ -1,6 +1,13 @@
 # 变更记录
 
-## 第十三阶段 · Surge 实战化与聚合发布
+## v1.1.1 · 规则目录和维护工具修复
+
+- 订阅按钮只复制 URL。删除预设策略组合，保留全部订阅路径和规则内容。增加聚合包交集说明及多租户后缀提示。
+- 地区 IP 搜索覆盖全部网段，支持单个 IPv4、IPv6 地址反查。详情仍默认预览前 40 行。
+- Pages 构建拒绝覆盖未识别的非空目录。展示源码版本和提交，部署前运行完整离线测试，部署后核对镜像。
+- 修复 ARIN、RIPE 序列号识别、DNS 结果分类、代理环境中的在线比对和 IPv6 日志解析。分别统计业务、地区、本地与未命中请求。
+
+## v1.1.0 · 第十三阶段 · Surge 实战化与聚合发布
 
 - 新增 [聚合规则目录](BUNDLES.md) 与声明式清单 [tools/bundles.json](tools/bundles.json)，自动编译 32 份 `RULE-SET`（14 份生态全家桶 + 18 份策略组聚合，100% 覆盖主库 683 份服务文件）与 29 份 Surge 原生纯域名 `DOMAIN-SET`。
 - 主库支持第一方官方服务 IP（强制 `no-resolve`），接入 [Telegram 官方 CIDR](Surge/Social/Telegram.list) 与 Cloudflare / Google / AliDNS / Quad9 官方 DNS IP，新增 [tools/service_ips.py](tools/service_ips.py) 同步校验。

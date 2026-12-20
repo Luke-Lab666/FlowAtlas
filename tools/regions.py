@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import ipaddress as ip
 import json
+import re
 import time
 import urllib.request
 from collections import Counter, defaultdict
@@ -42,16 +43,23 @@ def check_networks(entries):
         last[net.version] = net, code
 
 
-def parse(raw, *, registry="apnic", codes=None):
+def _parse(raw, *, registry="apnic", codes=None):
     expected_reg = REGISTRIES[registry][0] if registry in REGISTRIES else registry
     target_codes = tuple(codes) if codes is not None else CODES
     lines = (line.split("|") for line in raw.decode("ascii").splitlines()
              if line and not line.startswith("#"))
-    header = next(lines)
+    header = next(lines, [])
+    if len(header) != 7:
+        raise ValueError("注册机构报告表头缺失或不完整")
     version, reg, serial, total = header[0], header[1], header[2], header[3]
     if version not in ("2", "2.3") or reg != expected_reg:
         raise ValueError("数据格式或注册机构不符")
-    datetime.strptime(serial, "%Y%m%d")
+    if not re.fullmatch(r"[0-9]+", serial):
+        raise ValueError("注册机构序列号无效")
+    if registry == "apnic":
+        datetime.strptime(serial, "%Y%m%d")
+    # RIR serials can be opaque timestamps. The sixth field is the report end date.
+    datetime.strptime(header[5], "%Y%m%d")
     expected, seen, groups = {}, Counter(), defaultdict(list)
     for fields in lines:
         if fields[0] != expected_reg:
@@ -68,16 +76,25 @@ def parse(raw, *, registry="apnic", codes=None):
     if dict(seen) != expected or sum(seen.values()) != int(total):
         raise ValueError(f"{expected_reg.upper()} 汇总与明细不符")
     check_networks((net, cc) for (cc, _), nets in groups.items() for net in nets)
+    return serial, groups, header[5]
+
+
+def parse(raw, *, registry="apnic", codes=None):
+    serial, groups, _ = _parse(raw, registry=registry, codes=codes)
     return serial, groups
 
 
 def generate(raw, *, registry="apnic", codes=None):
     target_codes = tuple(codes) if codes is not None else CODES
     base_url = REGISTRIES[registry][1] if registry in REGISTRIES else URL
-    serial, groups = parse(raw, registry=registry, codes=target_codes)
+    serial, groups, report_end = _parse(raw, registry=registry, codes=target_codes)
     files = {}
     meta = {"serial": serial, "source": base_url + serial,
             "source_sha256": hashlib.sha256(raw).hexdigest(), "files": {}}
+    if registry != "apnic":
+        meta["registry"] = registry
+        meta["report_end"] = report_end
+        meta["source"] = base_url + "latest"
     for cc in target_codes:
         parts = []
         total_prefixes = 0
@@ -136,7 +153,7 @@ def check(root=ROOT, *, codes=None):
         if data != expected_data or info["prefixes"] != expected_count or info["sha256"] != hashlib.sha256(data).hexdigest():
             raise ValueError(f"合并地区文件与分协议文件不符 {name}")
     check_networks(entries)
-    print("APNIC", meta["serial"], dict(Counter(net.version for net, _ in entries)))
+    print(meta.get("registry", "apnic").upper(), meta["serial"], dict(Counter(net.version for net, _ in entries)))
     return meta
 
 
@@ -165,6 +182,12 @@ def main():
     parser.add_argument("--write", action="store_true", help="Write validated candidate files")
     args = parser.parse_args()
     codes = tuple(c.strip().upper() for c in args.codes.split(",") if c.strip()) if args.codes else CODES
+    if not codes or len(set(codes)) != len(codes) or any(not re.fullmatch("[A-Z]{2}", c) for c in codes):
+        parser.error("地区代码应为不重复的两位字母")
+    if args.write and (args.registry != "apnic" or set(codes) != set(CODES)):
+        dest = args.output.resolve()
+        if dest == ROOT or ROOT in dest.parents or dest in ROOT.parents:
+            parser.error("其他注册机构或自定义地区集合须使用独立的 --output 目录")
     if args.source:
         raw = args.source.read_bytes()
     elif args.latest:
@@ -176,6 +199,9 @@ def main():
         return
     files = generate(raw, registry=args.registry, codes=codes)
     if args.write:
+        old = {p.name for p in args.output.glob("*.list")}
+        if old - files.keys():
+            parser.error("输出目录含其他地区文件，请使用独立的 --output 目录")
         args.output.mkdir(parents=True, exist_ok=True)
         for name, content in files.items():
             (args.output / name).write_bytes(content)

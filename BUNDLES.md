@@ -5,15 +5,15 @@
 - 纯域名聚合包同时提供 `RULE-SET` 与更省内存的 Surge 原生 `DOMAIN-SET`（精确域写 `host`，后缀写 `.suffix`）。
 - 包含官方服务 IP 的聚合包（如 `Telegram`、`Social-Global`、`Network-DNS`）仅提供 `RULE-SET`，并统一在 IP 行附加 `no-resolve`，避免误用 `DOMAIN-SET` 导致丢规则或触发多余 DNS 解析。
 
-[生态全家桶](#生态全家桶) · [策略组聚合](#策略组聚合)
+[生态全家桶](#生态全家桶) · [业务聚合](#业务聚合)
 
 ## 生态全家桶
 
-按同一厂商或产品生态合并入口、认证、API 与资源主机，降低拆单订阅导致的风控或漏匹配。
+按同一厂商或产品生态合并入口、认证、API 与资源主机。
 
 | 聚合包 | 来源文件 | 规则数 | 类型 | RULE-SET | DOMAIN-SET |
 | --- | ---: | ---: | --- | --- | --- |
-| **OpenAI 全家桶**（合并 ChatGPT、认证登录、开放 API 与官网，避免登录与对话走不同策略触发风控） | 4 | 18 | 纯域名 | [OpenAI](Bundles/RuleSet/OpenAI.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/OpenAI.list) | [OpenAI](Bundles/DomainSet/OpenAI.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/OpenAI.list) |
+| **OpenAI 全家桶**（合并 ChatGPT、认证登录、开放 API 与官网） | 4 | 18 | 纯域名 | [OpenAI](Bundles/RuleSet/OpenAI.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/OpenAI.list) | [OpenAI](Bundles/DomainSet/OpenAI.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/OpenAI.list) |
 | **Claude 与 Anthropic 全家桶**（合并 Claude 客户端、Anthropic 官网与开发者控制台及 API） | 3 | 18 | 纯域名 | [Claude](Bundles/RuleSet/Claude.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Claude.list) | [Claude](Bundles/DomainSet/Claude.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Claude.list) |
 | **Google Gemini 与 AI 生态**（合并 Gemini、AI Studio、Gemini Enterprise、DeepMind、NotebookLM 与 Google Labs） | 5 | 11 | 纯域名 | [Gemini](Bundles/RuleSet/Gemini.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Gemini.list) | [Gemini](Bundles/DomainSet/Gemini.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Gemini.list) |
 | **Apple 全服务**（合并全部 Apple 系统、iCloud、App Store、音乐、地图、推送、更新与官网商城） | 36 | 124 | 纯域名 | [Apple](Bundles/RuleSet/Apple.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Apple.list) | [Apple](Bundles/DomainSet/Apple.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Apple.list) |
@@ -28,9 +28,9 @@
 | **微信与微信支付**（合并微信主域与微信支付独立域名） | 2 | 6 | 纯域名 | [WeChat](Bundles/RuleSet/WeChat.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/WeChat.list) | [WeChat](Bundles/DomainSet/WeChat.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/WeChat.list) |
 | **阿里系国内服务**（合并淘宝、天猫、1688、闲鱼、支付宝、阿里云、钉钉、高德、饿了么、盒马、飞猪、菜鸟、优酷与公共 CDN） | 19 | 86 | 纯域名 | [Alibaba](Bundles/RuleSet/Alibaba.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Alibaba.list) | [Alibaba](Bundles/DomainSet/Alibaba.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Alibaba.list) |
 
-## 策略组聚合
+## 业务聚合
 
-按典型 Surge 策略组场景组合多个服务，适合以 5~15 条规则快速搭建完整分流。
+按业务类别组合多个服务。China-Direct 沿用历史文件名，不指定连接策略。
 
 | 聚合包 | 来源文件 | 规则数 | 类型 | RULE-SET | DOMAIN-SET |
 | --- | ---: | ---: | --- | --- | --- |
@@ -43,7 +43,7 @@
 | **海外开发与包仓库**（GitHub、GitLab、Docker、NPM、PyPI、Crates、Homebrew、JetBrains、Stack Overflow 等（不含 Gitee）） | 22 | 205 | 纯域名 | [Developer](Bundles/RuleSet/Developer.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Developer.list) | [Developer](Bundles/DomainSet/Developer.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Developer.list) |
 | **海外游戏平台**（Steam、PlayStation、Xbox、Nintendo、Epic、Blizzard、Riot、Roblox、GOG 等（不含纯国服）） | 43 | 127 | 纯域名 | [Game-Global](Bundles/RuleSet/Game-Global.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Game-Global.list) | [Game-Global](Bundles/DomainSet/Game-Global.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Game-Global.list) |
 | **国内游戏平台**（蒸汽平台、WeGame、王者荣耀、国服英雄联盟/无畏契约/魔兽/我的世界与腾讯游戏） | 8 | 15 | 纯域名 | [Game-CN](Bundles/RuleSet/Game-CN.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Game-CN.list) | [Game-CN](Bundles/DomainSet/Game-CN.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Game-CN.list) |
-| **中国大陆常用服务直连汇总**（跨国内服务、电商、金融银行、政务、交通航旅、外卖快递、国内云、社交、音视频、AI 与国服游戏） | 175 | 604 | 纯域名 | [China-Direct](Bundles/RuleSet/China-Direct.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/China-Direct.list) | [China-Direct](Bundles/DomainSet/China-Direct.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/China-Direct.list) |
+| **中国大陆常用服务汇总**（跨国内服务、电商、金融银行、政务、交通航旅、外卖快递、国内云、社交、音视频、AI 与国服游戏） | 175 | 604 | 纯域名 | [China-Direct](Bundles/RuleSet/China-Direct.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/China-Direct.list) | [China-Direct](Bundles/DomainSet/China-Direct.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/China-Direct.list) |
 | **海外云平台与托管**（AWS、Cloudflare、Vercel、Supabase、DigitalOcean、Fly.io、Hetzner、Oracle Cloud 等海外云控制台与接口） | 14 | 57 | 纯域名 | [Cloud-Global](Bundles/RuleSet/Cloud-Global.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Cloud-Global.list) | [Cloud-Global](Bundles/DomainSet/Cloud-Global.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Cloud-Global.list) |
 | **海外效率与协作**（Notion、Figma、Slack、Zoom、Dropbox、Canva 与 Proton Mail） | 7 | 23 | 纯域名 | [Productivity-Global](Bundles/RuleSet/Productivity-Global.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Productivity-Global.list) | [Productivity-Global](Bundles/DomainSet/Productivity-Global.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Productivity-Global.list) |
 | **知识库与学术教育**（Wikipedia、Wikimedia、arXiv、Internet Archive、Coursera、Duolingo 与 Khan Academy） | 8 | 11 | 纯域名 | [Knowledge](Bundles/RuleSet/Knowledge.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Knowledge.list) | [Knowledge](Bundles/DomainSet/Knowledge.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Knowledge.list) |
@@ -52,3 +52,38 @@
 | **网络测速服务**（合并全部测速入口（Ookla、Cloudflare、Fast、MLab、NPerf、SpeedtestCN 等）） | 12 | 36 | 纯域名 | [SpeedTest](Bundles/RuleSet/SpeedTest.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/SpeedTest.list) | [SpeedTest](Bundles/DomainSet/SpeedTest.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/SpeedTest.list) |
 | **海外航旅出行与公共服务**（合并非中国大陆的航空、酒店旅行、公共交通、外卖餐饮、国际物流与港澳台及海外政务服务） | 136 | 427 | 纯域名 | [Life-Global](Bundles/RuleSet/Life-Global.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Life-Global.list) | [Life-Global](Bundles/DomainSet/Life-Global.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Life-Global.list) |
 | **公共 DNS 与时间服务**（合并全部 DNS 与 NTP 服务（含官方公开 DNS IP，no-resolve）） | 11 | 51 | 含 IP | [Network-DNS](Bundles/RuleSet/Network-DNS.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Network-DNS.list) | 含 IP，请用 RULE-SET |
+
+## 聚合包交集
+
+按共同主库文件统计。包含关系和部分重叠都可能使同一请求命中多个包，Surge 按顺序取首个匹配。
+
+| A | B | 关系 | 共同文件数 | 共同来源 |
+| --- | --- | --- | ---: | --- |
+| OpenAI | AI-Global | B 包含 A | 4 | [AI/ChatGPT](Surge/AI/ChatGPT.list)、[AI/OpenAI-API](Surge/AI/OpenAI-API.list)、[AI/OpenAI-Auth](Surge/AI/OpenAI-Auth.list) 等 |
+| OpenAI | AI | B 包含 A | 4 | [AI/ChatGPT](Surge/AI/ChatGPT.list)、[AI/OpenAI-API](Surge/AI/OpenAI-API.list)、[AI/OpenAI-Auth](Surge/AI/OpenAI-Auth.list) 等 |
+| Claude | AI-Global | B 包含 A | 3 | [AI/Anthropic-API](Surge/AI/Anthropic-API.list)、[AI/Anthropic](Surge/AI/Anthropic.list)、[AI/Claude](Surge/AI/Claude.list) |
+| Claude | AI | B 包含 A | 3 | [AI/Anthropic-API](Surge/AI/Anthropic-API.list)、[AI/Anthropic](Surge/AI/Anthropic.list)、[AI/Claude](Surge/AI/Claude.list) |
+| Gemini | AI-Global | B 包含 A | 5 | [AI/DeepMind](Surge/AI/DeepMind.list)、[AI/Gemini](Surge/AI/Gemini.list)、[AI/GeminiEnterprise](Surge/AI/GeminiEnterprise.list) 等 |
+| Gemini | AI | B 包含 A | 5 | [AI/DeepMind](Surge/AI/DeepMind.list)、[AI/Gemini](Surge/AI/Gemini.list)、[AI/GeminiEnterprise](Surge/AI/GeminiEnterprise.list) 等 |
+| Google | Developer | 部分重叠 | 1 | [Developer/GoogleMaven](Surge/Developer/GoogleMaven.list) |
+| Microsoft | Developer | 部分重叠 | 1 | [Developer/VSCode](Surge/Developer/VSCode.list) |
+| Microsoft | Network-DNS | 部分重叠 | 1 | [Network/WindowsTime](Surge/Network/WindowsTime.list) |
+| GitHub | Developer | B 包含 A | 4 | [Developer/GitHub](Surge/Developer/GitHub.list)、[Developer/GitHubActionsCompute](Surge/Developer/GitHubActionsCompute.list)、[Developer/GitHubActionsStorage](Surge/Developer/GitHubActionsStorage.list) 等 |
+| Steam | Game-Global | B 包含 A | 5 | [Game/SteamCommunity](Surge/Game/SteamCommunity.list)、[Game/SteamDownload](Surge/Game/SteamDownload.list)、[Game/SteamShared](Surge/Game/SteamShared.list) 等 |
+| Telegram | Social-Global | B 包含 A | 1 | [Social/Telegram](Surge/Social/Telegram.list) |
+| Disney | Hulu | 部分重叠 | 1 | [Media/DisneyShared](Surge/Media/DisneyShared.list) |
+| Disney | Streaming-Global | B 包含 A | 3 | [Media/DisneyPlayback](Surge/Media/DisneyPlayback.list)、[Media/DisneyPlus](Surge/Media/DisneyPlus.list)、[Media/DisneyShared](Surge/Media/DisneyShared.list) |
+| Hulu | Streaming-Global | B 包含 A | 2 | [Media/DisneyShared](Surge/Media/DisneyShared.list)、[Media/Hulu](Surge/Media/Hulu.list) |
+| YouTube | Streaming-Global | B 包含 A | 2 | [Media/YouTube](Surge/Media/YouTube.list)、[Media/YouTubeKids](Surge/Media/YouTubeKids.list) |
+| WeChat | China-Direct | B 包含 A | 2 | [Finance/WeChatPay](Surge/Finance/WeChatPay.list)、[Social/WeChat](Surge/Social/WeChat.list) |
+| Alibaba | AI-CN | 部分重叠 | 3 | [AI/Qianwen](Surge/AI/Qianwen.list)、[AI/Qwen-API](Surge/AI/Qwen-API.list)、[AI/Qwen](Surge/AI/Qwen.list) |
+| Alibaba | AI | 部分重叠 | 3 | [AI/Qianwen](Surge/AI/Qianwen.list)、[AI/Qwen-API](Surge/AI/Qwen-API.list)、[AI/Qwen](Surge/AI/Qwen.list) |
+| Alibaba | Streaming-CN | 部分重叠 | 2 | [Media/Tudou](Surge/Media/Tudou.list)、[Media/Youku](Surge/Media/Youku.list) |
+| Alibaba | China-Direct | B 包含 A | 19 | [AI/Qianwen](Surge/AI/Qianwen.list)、[AI/Qwen-API](Surge/AI/Qwen-API.list)、[AI/Qwen](Surge/AI/Qwen.list) 等 |
+| AI-Global | AI | B 包含 A | 59 | [AI/Anthropic-API](Surge/AI/Anthropic-API.list)、[AI/Anthropic](Surge/AI/Anthropic.list)、[AI/AssemblyAI](Surge/AI/AssemblyAI.list) 等 |
+| AI-CN | AI | B 包含 A | 13 | [AI/DeepSeek](Surge/AI/DeepSeek.list)、[AI/Doubao](Surge/AI/Doubao.list)、[AI/Hunyuan](Surge/AI/Hunyuan.list) 等 |
+| AI-CN | China-Direct | B 包含 A | 13 | [AI/DeepSeek](Surge/AI/DeepSeek.list)、[AI/Doubao](Surge/AI/Doubao.list)、[AI/Hunyuan](Surge/AI/Hunyuan.list) 等 |
+| AI | China-Direct | 部分重叠 | 13 | [AI/DeepSeek](Surge/AI/DeepSeek.list)、[AI/Doubao](Surge/AI/Doubao.list)、[AI/Hunyuan](Surge/AI/Hunyuan.list) 等 |
+| Streaming-CN | China-Direct | B 包含 A | 20 | [Media/AcFun](Surge/Media/AcFun.list)、[Media/Bilibili](Surge/Media/Bilibili.list)、[Media/CCTV](Surge/Media/CCTV.list) 等 |
+| Game-CN | China-Direct | B 包含 A | 8 | [Game/HonorOfKings](Surge/Game/HonorOfKings.list)、[Game/LoLCN](Surge/Game/LoLCN.list)、[Game/MinecraftCN](Surge/Game/MinecraftCN.list) 等 |
+| China-Direct | SpeedTest | 部分重叠 | 1 | [SpeedTest/SpeedtestCN](Surge/SpeedTest/SpeedtestCN.list) |

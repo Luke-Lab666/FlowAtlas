@@ -41,28 +41,29 @@ def lookup_doh(item, provider="google", timeout=8):
     for attempt in range(2):
         try:
             statuses = []
-            has_addr = False
             for qtype in ("A", "AAAA"):
                 payload = doh_query(endpoint, host, qtype, timeout=timeout)
-                statuses.append(payload.get("Status"))
-                if any(ans.get("type") in (1, 28) for ans in payload.get("Answer", [])):
-                    has_addr = True
-                    break
-            if has_addr:
-                result = "已解析"
-                break
-            if kind == "DOMAIN-SUFFIX":
+                status = payload.get("Status")
+                if status not in (0, 3):
+                    raise ValueError("DNS 查询失败")
+                statuses.append(status)
+                if status == 0 and any(a.get("type") in (1, 28) for a in payload.get("Answer", [])):
+                    return path, kind, host, "已解析"
+            suffix = kind == "DOMAIN-SUFFIX"
+            if statuses == [3, 3]:
+                result = "后缀NXDOMAIN" if suffix else "主机NXDOMAIN"
+            elif statuses != [0, 0]:
+                raise ValueError("DNS 响应不一致")
+            elif suffix:
                 soa = doh_query(endpoint, host, "SOA", timeout=timeout)
-                if soa.get("Status") == 3:
-                    result = "后缀NXDOMAIN"
-                elif soa.get("Answer") or soa.get("Authority"):
-                    result = "根域无记录(活区)"
-                else:
-                    result = "根域无记录"
-                break
-            if all(s in (0, 3) for s in statuses):
+                if soa.get("Status") != 0:
+                    raise ValueError("SOA 查询失败")
+                active = any(a.get("type") == 6 and a.get("name", "").rstrip(".").lower() == host
+                             for a in soa.get("Answer", []))
+                result = "根域无记录(活区)" if active else "根域无记录"
+            else:
                 result = "主机无记录"
-                break
+            break
         except (OSError, ValueError):
             result = "解析异常"
         if not attempt:

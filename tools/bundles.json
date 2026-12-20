@@ -3,7 +3,7 @@
     "name": "OpenAI",
     "group": "ecosystem",
     "title": "OpenAI 全家桶",
-    "description": "合并 ChatGPT、认证登录、开放 API 与官网，避免登录与对话走不同策略触发风控",
+    "description": "合并 ChatGPT、认证登录、开放 API 与官网",
     "includes": [
       "Surge/AI/ChatGPT.list",
       "Surge/AI/OpenAI.list",
@@ -348,7 +348,7 @@
   {
     "name": "China-Direct",
     "group": "policy",
-    "title": "中国大陆常用服务直连汇总",
+    "title": "中国大陆常用服务汇总",
     "description": "跨国内服务、电商、金融银行、政务、交通航旅、外卖快递、国内云、社交、音视频、AI 与国服游戏",
     "includes": [
       "Surge/China/*",

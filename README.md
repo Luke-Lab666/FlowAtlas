@@ -4,21 +4,21 @@
 
 [在线浏览与检索（Pages）](https://luke-lab666.github.io/FlowAtlas/) · [发布与下载](https://github.com/Luke-Lab666/FlowAtlas/releases) · [聚合规则目录](BUNDLES.md) · [第十三阶段核验](docs/audits/AUDIT-13.md) · [变更记录](CHANGELOG.md)
 
-## 怎么选与怎么用
+## 查找与订阅
 
-1. **唯一推荐用法 — 复制引用写入主配置 `[Rule]`**：打开 [在线检索站](https://luke-lab666.github.io/FlowAtlas/) 或 [聚合规则目录](BUNDLES.md)，直接复制 **8～12 条** `DOMAIN-SET` / `RULE-SET` 粘贴进主配置的 `[Rule]`，并将示例策略名替换为你的策略组名。规则文件同时提供 **Pages 镜像（默认）**（`https://luke-lab666.github.io/FlowAtlas/lists/...`）与 **GitHub Raw（备选）**（`https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/...`），均由仓库规则文件自动构建。
-2. **规则类型与顺序原则**：纯域名聚合包优先用 `DOMAIN-SET`（省内存）；含官方服务 IP 的聚合包、主库、精确版、细分版、地区 IP 一律用 `RULE-SET`（不可混用）。细分版排在对应聚合包/主库之前，地区 IP 放 `[Rule]` 末尾做兜底并默认带 `no-resolve`。
-3. **固定版本或离线使用**：GitHub Raw 订阅可将链接中的 `/main/` 替换为发布标签（例如 `/v1.1.0/`）；离线使用可在 [Releases](https://github.com/Luke-Lab666/FlowAtlas/releases) 下载对应 ZIP 并用 `SHA256SUMS` 校验。
+[在线目录](https://luke-lab666.github.io/FlowAtlas/)支持按服务、主机、网段或 IP 地址查找规则。复制按钮只返回对应格式的文件 URL。纯域名聚合包有两种格式，`DOMAIN-SET` 和 `RULE-SET` 各有独立地址。带规则类型或 IP 的文件使用 `RULE-SET`。
+
+Pages 镜像和 GitHub Raw 原文随 main 更新。固定版本可将 Raw 链接中的 `/main/` 替换为已发布的版本标签，也可从 [Releases](https://github.com/Luke-Lab666/FlowAtlas/releases) 下载并核对 SHA256SUMS。
 
 ## 目录导航
 
 | 路径 | 用途 | 适用场景 |
 | --- | --- | --- |
-| [Bundles/](Bundles/) · [目录](BUNDLES.md) | 生态全家桶与策略组聚合包（`RuleSet/` 与 `DomainSet/`） | 日常主力订阅，覆盖全部主库服务且自动去重 |
+| [Bundles/](Bundles/) · [目录](BUNDLES.md) | 生态全家桶与业务聚合包（`RuleSet/` 与 `DomainSet/`） | 按生态或业务归类，包内去重 |
 | [Surge/](Surge/) · [目录](CATALOG.md) | 按 23 类服务划分的原子规则（含 `no-resolve` 官方服务 IP） | 需要精确挑选单个服务时引用 |
 | [Exact/](Exact/) · [目录](EXACT.md) | 严格单主机版（仅 `DOMAIN`，自动派生） | 不希望通配后缀误伤同域其他业务时使用 |
-| [Specific/](Specific/) · [目录](SPECIFIC.md) | 业务细分主机（登录、下载、推流、API 等，仅 `DOMAIN`） | 置于主库/聚合包之前，为单一子功能单独指派策略 |
-| [Regions/](Regions/) · [说明](Regions/README.md) | APNIC 8 地区 IPv4 / IPv6 与合并版 `CC.list` | 放在域名规则之后，按登记地区做直连或分流兜底 |
+| [Specific/](Specific/) · [目录](SPECIFIC.md) | 业务细分主机（登录、下载、推流、API 等，仅 `DOMAIN`） | 区分具体业务主机 |
+| [Regions/](Regions/) · [说明](Regions/README.md) | APNIC 8 地区 IPv4 / IPv6 与合并版 `CC.list` | 按地址登记地区分类 |
 | [site/](site/) · [tools/](tools/) | GitHub Pages 前端源码与全标准库校验/构建/抓包回放脚本 | 本地校验、刷新索引、构建 Pages 与回放 Surge 日志 |
 | 核验与溯源文档 | [SOURCES.md](SOURCES.md)、[REVIEW.md](REVIEW.md)、[MAINTENANCE.md](MAINTENANCE.md)、[CHANGELOG.md](CHANGELOG.md) 及 [docs/audits/](docs/audits/) 历史核验归档、[LICENSE](LICENSE) | 查阅每条规则的第一方出处、过时/未解析标注与历史审计 |
 
@@ -26,7 +26,7 @@
 
 | 目录 | 匹配范围 |
 | --- | --- |
-| [聚合版](BUNDLES.md) | 生态全家桶与策略组聚合，同时提供 `RULE-SET` 与纯域名 `DOMAIN-SET` |
+| [聚合版](BUNDLES.md) | 生态全家桶与业务聚合，同时提供 `RULE-SET` 与纯域名 `DOMAIN-SET` |
 | [主库](CATALOG.md) | 按服务划分，包含精确域名、域名后缀与第一方官方服务 IP（`no-resolve`） |
 | [精确版](EXACT.md) | 按服务汇总明确列出的主机，仅含 `DOMAIN` |
 | [细分版](SPECIFIC.md) | 单独列出登录、下载等具体业务主机，仅含 `DOMAIN` |
@@ -39,46 +39,11 @@
 [聚合规则目录与原文链接](BUNDLES.md)由 [tools/bundles.json](tools/bundles.json) 从主库已补证规则自动编译，自动去重、吸收冗余主机并稳定排序。聚合包共 32 份 `RULE-SET`、29 份纯域名 `DOMAIN-SET`。
 
 - **生态全家桶**：[OpenAI](Bundles/RuleSet/OpenAI.list)（合入 ChatGPT + Auth + API + 官网）、[Claude](Bundles/RuleSet/Claude.list)、[Gemini](Bundles/RuleSet/Gemini.list)、[Apple](Bundles/RuleSet/Apple.list)、[Google](Bundles/RuleSet/Google.list)、[Microsoft](Bundles/RuleSet/Microsoft.list)、[GitHub](Bundles/RuleSet/GitHub.list)、[Steam](Bundles/RuleSet/Steam.list)、[Telegram](Bundles/RuleSet/Telegram.list)、[Disney](Bundles/RuleSet/Disney.list)、[Hulu](Bundles/RuleSet/Hulu.list)、[YouTube](Bundles/RuleSet/YouTube.list)、[WeChat](Bundles/RuleSet/WeChat.list)、[Alibaba](Bundles/RuleSet/Alibaba.list)。
-- **策略组聚合**：[AI-Global](Bundles/RuleSet/AI-Global.list)、[AI-CN](Bundles/RuleSet/AI-CN.list)、[Streaming-Global](Bundles/RuleSet/Streaming-Global.list)、[Streaming-CN](Bundles/RuleSet/Streaming-CN.list)、[Social-Global](Bundles/RuleSet/Social-Global.list)、[Developer](Bundles/RuleSet/Developer.list)、[Game-Global](Bundles/RuleSet/Game-Global.list)、[Game-CN](Bundles/RuleSet/Game-CN.list)、[Cloud-Global](Bundles/RuleSet/Cloud-Global.list)、[Productivity-Global](Bundles/RuleSet/Productivity-Global.list)、[Knowledge](Bundles/RuleSet/Knowledge.list)、[Finance-Global](Bundles/RuleSet/Finance-Global.list)、[Shopping-Global](Bundles/RuleSet/Shopping-Global.list)、[SpeedTest](Bundles/RuleSet/SpeedTest.list)、[Life-Global](Bundles/RuleSet/Life-Global.list)、[China-Direct](Bundles/RuleSet/China-Direct.list)、[Network-DNS](Bundles/RuleSet/Network-DNS.list)（主库全部 683 份服务文件实现 100% 聚合覆盖）。
+- **业务聚合**：[AI-Global](Bundles/RuleSet/AI-Global.list)、[AI-CN](Bundles/RuleSet/AI-CN.list)、[Streaming-Global](Bundles/RuleSet/Streaming-Global.list)、[Streaming-CN](Bundles/RuleSet/Streaming-CN.list)、[Social-Global](Bundles/RuleSet/Social-Global.list)、[Developer](Bundles/RuleSet/Developer.list)、[Game-Global](Bundles/RuleSet/Game-Global.list)、[Game-CN](Bundles/RuleSet/Game-CN.list)、[Cloud-Global](Bundles/RuleSet/Cloud-Global.list)、[Productivity-Global](Bundles/RuleSet/Productivity-Global.list)、[Knowledge](Bundles/RuleSet/Knowledge.list)、[Finance-Global](Bundles/RuleSet/Finance-Global.list)、[Shopping-Global](Bundles/RuleSet/Shopping-Global.list)、[SpeedTest](Bundles/RuleSet/SpeedTest.list)、[Life-Global](Bundles/RuleSet/Life-Global.list)、[China-Direct](Bundles/RuleSet/China-Direct.list)、[Network-DNS](Bundles/RuleSet/Network-DNS.list)（主库全部 683 份服务文件实现 100% 聚合覆盖）。
 
-### 互斥组合与日常推荐顺序（10 条以内）
+### 聚合包交集
 
-> **避免重复叠加与顺序原则**：
-> - **唯一推荐用法**：复制 `DOMAIN-SET` / `RULE-SET` 引用行直接写进主配置 `[Rule]`，把示例策略名换成你自己的策略组名。
-> - 订阅了 **`China-Direct`** 后，**不要再叠加 `Streaming-CN`、`AI-CN`、`Game-CN`**（`China-Direct` 已完整包含三者）。
-> - 订阅了 **`AI-Global`** 后，**无需再叠加 `OpenAI`、`Claude`、`Gemini`**（仅当你希望为其中某一家单独指定不同策略组时，将该生态包放在 `AI-Global` 之前）。
-> - 订阅了 **`Social-Global`** 后，**无需再叠加 `Telegram`**（前者已包含折叠后的 Telegram 官方 IP 段与域名）。
-> - **细分版放前面、地区 IP 放最后**：细分规则须排在对应聚合包/主库之前；地区 IP 放在 `[Rule]` 末尾做兜底（默认附带 `no-resolve`；若希望国内 IP 对未解析域名触发本地 DNS 判定直连，可去掉 `,no-resolve`）。
-
-以下 **10 条日常主力组合** 按优先级与命中热度排序，**默认使用 Pages 镜像**（`https://luke-lab666.github.io/FlowAtlas/lists/...`），如需切换 **GitHub Raw（备选）**，只需把前缀 `https://luke-lab666.github.io/FlowAtlas/lists/` 替换为 `https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/`；策略名请按你的配置自行替换：
-
-```ini
-[Rule]
-# 1. 需要单独指定策略的细分规则放最前（可选，按需增减）
-RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Specific/Apple/SystemRecovery.list,DIRECT
-
-# 2. 高频海外纯域名聚合包（DOMAIN-SET；以下与下方 China-Direct 互斥无重叠）
-DOMAIN-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/DomainSet/AI-Global.list,PROXY_AI
-DOMAIN-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/DomainSet/Streaming-Global.list,PROXY_MEDIA
-DOMAIN-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/DomainSet/Developer.list,PROXY
-DOMAIN-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/DomainSet/Game-Global.list,PROXY_GAME
-
-# 3. 含第一方官方服务 IP 的聚合包用 RULE-SET（文件内 IP 行已附带 no-resolve 且相邻网段已折叠）
-RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/RuleSet/Social-Global.list,PROXY
-
-# 4. 跨区生态（按自身网络习惯选 DIRECT 或代理策略组）
-DOMAIN-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/DomainSet/Apple.list,DIRECT
-DOMAIN-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/DomainSet/Microsoft.list,DIRECT
-
-# 5. 国内直连总包（已含 Streaming-CN / AI-CN / Game-CN，请勿重复叠加）
-DOMAIN-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/DomainSet/China-Direct.list,DIRECT
-
-# 6. 地区 IP 放主配置 [Rule] 末尾做兜底（默认附带 no-resolve；国内域名兜底直连可按需去掉 ,no-resolve）
-RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Regions/APNIC/CN.list,DIRECT,no-resolve
-
-# GitHub Raw 备选前缀示例：
-# DOMAIN-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/AI-Global.list,PROXY_AI
-```
+[共同来源文件表](BUNDLES.md#聚合包交集)区分包含关系与部分重叠。例如 Developer 和 Microsoft 都包含 VS Code 的规则。同一请求匹配多个文件时，Surge 取首个匹配。China-Direct 是保留的历史文件名，不指定策略。
 
 ## 域名规则
 
@@ -163,12 +128,14 @@ Surge 按顺序匹配。若原文件排在对应细分文件之前，原文件�
 
 ## 匹配范围
 
+- `hf.space`、`bitbucket.io`、`notion.site` 和 `oraclecloud.com` 等后缀也覆盖客户资源和用户自建站点。精确版仅列明具体主机。
+
 - `Surge/` 主库以实战可用为导向，覆盖官网入口、已核验的裸域跳转、厂商专属静态资源后缀与第一方官方服务 IP（如 [Telegram](Surge/Social/Telegram.list) 与四大公共 DNS，文件内均附带 `no-resolve`）。严格单主机需求请使用 [精确版](EXACT.md)。
 - 新增生活服务规则按具体主机匹配。例如京东物流 api.jdl.com 和京东购物 www.jd.com 分列。政务服务只收录列出的站点，不会匹配整个 gov.cn 后缀。Uber 和 Uber Eats 等服务可能共用账号主机，无法通过域名区分同一主机上的订单和支付操作。
 - 测速文件覆盖已核对的入口和接口，动态分配的测速节点可能不在其中（例如 Fast.com 的实际测速数据流经 Netflix OCA）。
 - 微信支付文件收录 pay.wechatpay.cn 和 gtimg.wechatpay.cn。pay.weixin.qq.com 仍由微信后缀覆盖，另列[微信支付入口](Specific/Social/WeChatPay.list)。金融文件只按主机名分类，不能识别交易内容。
 - `DOMAIN` 只匹配指定主机。`DOMAIN-SUFFIX` 匹配指定域名本身及其所有层级的子域。
-- 每份原子文件覆盖该服务的一组规则；登录、共享资源和第三方依赖可能分属其他文件，建议日常优先订阅[聚合版](BUNDLES.md)。
+- 每份原子文件覆盖该服务的一组规则；登录、共享资源和第三方依赖可能分属其他文件。
 - 例如，ChatGPT 客户端入口、OpenAI 身份认证和 API 分列在 [ChatGPT](Surge/AI/ChatGPT.list)、[OpenAI-Auth](Surge/AI/OpenAI-Auth.list) 和 [OpenAI-API](Surge/AI/OpenAI-API.list)，完整组合见 [OpenAI 聚合包](Bundles/RuleSet/OpenAI.list)。
 - Hulu 也使用 `disney-plus.net`，该规则已从 DisneyPlus 移入 [DisneyShared](Surge/Media/DisneyShared.list)，完整播放聚合见 [Disney](Bundles/RuleSet/Disney.list) 与 [Hulu](Bundles/RuleSet/Hulu.list)。其他范围变动详见[调整记录](REVIEW.md#原规则调整)。
 

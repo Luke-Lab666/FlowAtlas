@@ -4,18 +4,9 @@
 
 每份文件按 APNIC 报告中的地区代码和地址族划分，并为每个地区同步生成合并了 IPv4 与 IPv6 的单文件（如 `CN.list`）。首批包含中国大陆（CN）、中国香港（HK）、中国澳门（MO）、中国台湾（TW）、日本（JP）、韩国（KR）、新加坡（SG）和澳大利亚（AU）。其他注册机构登记的同代码地址不在本批范围内。
 
-## `no-resolve` 使用说明
+## 匹配范围
 
-本目录下的 `.list` 文件不包含 `,no-resolve` 选项，便于在 Surge 配置中按规则位置灵活控制：
-
-- **国内 IP 兜底直连**（放在全部域名规则之后，有意触发本地 DNS 以判断解析结果是否归属国内）：
-  ```ini
-  RULE-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/CN.list,DIRECT
-  ```
-- **境外地区 IP 或防本地 DNS 泄露场景**（只匹配裸 IP 连接，不对未解析域名触发本地 DNS 查询）：
-  ```ini
-  RULE-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/JP.list,PROXY_JP,no-resolve
-  ```
+地区文件仅含 IP 网段，不指定策略或 DNS 选项。`no-resolve` 表示不为匹配 IP 规则而额外解析主机名。地区代码反映地址分配记录，不能确定实际服务器位置。
 
 ## 生成方法
 

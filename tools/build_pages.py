@@ -1,5 +1,7 @@
 """Generate static GitHub Pages site (_site/) from FlowAtlas rules using Python stdlib only."""
 import argparse
+import hashlib
+import tempfile
 import json
 import re
 import shutil
@@ -15,7 +17,7 @@ import regions
 
 REPO_BLOB = "https://github.com/Luke-Lab666/FlowAtlas/blob/main/"
 PAGES_LISTS_BASE = "https://luke-lab666.github.io/FlowAtlas/lists/"
-SITE_ASSETS = ("index.html", "styles.css", "app.js", "favicon.svg", "og.png")
+SITE_ASSETS = ("index.html", "styles.css", "app.js", "networks.js", "favicon.svg", "og.png")
 VERSION_RE = re.compile(r"^v\d+\.\d+\.\d+$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 RECOMMENDED_BUNDLES = (
@@ -57,12 +59,6 @@ SPECIFIC_GROUPS = {
     "google": "Google 细分",
     "microsoft": "Microsoft 细分",
 }
-DIRECT_CATEGORIES = {
-    "China", "PublicService", "Transit", "Airlines", "Food", "Logistics", "Travel",
-}
-CN_DIRECT_BUNDLES = {"AI-CN", "Streaming-CN", "Game-CN", "China-Direct", "WeChat", "Alibaba"}
-
-
 def load_stale_dns_hosts(root):
     """Parse DNS-unresolvable official hosts directly from docs/audits/AUDIT-11.md."""
     audit_path = root / "docs/audits/AUDIT-11.md"
@@ -129,23 +125,17 @@ def find_latest_audit(root):
     }
 
 
+def revision(root):
+    if (root / ".git").exists():
+        return subprocess.check_output(["git", "rev-parse", "--short=10", "HEAD"],
+                                       cwd=root, text=True).strip()
+    return None
+
+
 def detect_release_meta(root, fallback_serial):
-    """Read latest semantic version tag and commit date; fail if unparseable."""
-    version = None
+    """Get the declared source version, independent of local tag availability."""
     updated_date = None
     if (root / ".git").exists():
-        try:
-            tags = subprocess.check_output(
-                ["git", "tag", "--list", "v*", "--sort=-v:refname"],
-                cwd=root,
-                stderr=subprocess.DEVNULL,
-            ).decode("utf-8").splitlines()
-            for tag in tags:
-                if VERSION_RE.fullmatch(tag.strip()):
-                    version = tag.strip()
-                    break
-        except (OSError, subprocess.CalledProcessError):
-            version = None
         try:
             date_out = subprocess.check_output(
                 ["git", "log", "-1", "--format=%cs"],
@@ -157,14 +147,13 @@ def detect_release_meta(root, fallback_serial):
         except (OSError, subprocess.CalledProcessError):
             updated_date = None
 
-    if not version:
-        changelog = root / "CHANGELOG.md"
-        if not changelog.exists():
-            raise ValueError("缺少 CHANGELOG.md 且无 Git 版本标签，无法确定版本号")
-        m = re.search(r"^##\s+(v\d+\.\d+\.\d+)\b", changelog.read_text(encoding="utf-8"), re.M)
-        if not m:
-            raise ValueError("未能从 Git 标签或 CHANGELOG.md 解析出有效版本号（形如 v1.1.0）")
-        version = m.group(1)
+    changelog = root / "CHANGELOG.md"
+    if not changelog.exists():
+        raise ValueError("缺少 CHANGELOG.md，无法确定版本号")
+    m = re.search(r"^##\s+(v\d+\.\d+\.\d+)\b", changelog.read_text(encoding="utf-8"), re.M)
+    if not m:
+        raise ValueError("无法从 CHANGELOG.md 解析版本号")
+    version = m.group(1)
 
     if not updated_date:
         if not re.fullmatch(r"\d{8}", str(fallback_serial)):
@@ -265,14 +254,12 @@ def sample_input_for(lines):
     raise ValueError("未能从规则中生成示例命中目标")
 
 
-def make_policy(view, category, name):
-    if view == "bundles":
-        return "DIRECT" if name in CN_DIRECT_BUNDLES else "PROXY"
-    if view == "regions":
-        return "DIRECT" if name.startswith("CN") else "PROXY"
-    if category in DIRECT_CATEGORIES:
-        return "DIRECT"
-    return "PROXY"
+def addresses(mirror, raw, ds_mirror=None, ds_raw=None):
+    """Type and URL only. No configuration lines or policy defaults."""
+    pairs = [("RULE-SET", mirror), ("RULE-SET", raw)]
+    if ds_mirror:
+        pairs[:0] = [("DOMAIN-SET", ds_mirror), ("DOMAIN-SET", ds_raw)]
+    return "\n".join(f"{kind},{url}" for kind, url in pairs)
 
 
 def assert_format_invariants(all_items, list_mirrors):
@@ -320,8 +307,8 @@ def assert_format_invariants(all_items, list_mirrors):
             if not s or s.startswith("#"):
                 continue
             parts = s.split(",")
-            if len(parts) < 2:
-                continue
+            if len(parts) != 2 or parts[0] not in ("DOMAIN-SET", "RULE-SET"):
+                raise ValueError(f"类型与地址格式错误 {item_id}")
             prefix, url = parts[0], parts[1]
             if prefix == "DOMAIN-SET":
                 if has_non_ds_kind:
@@ -356,6 +343,8 @@ def build_data(root=check.ROOT):
     latest_audit = find_latest_audit(root)
     version, updated_date = detect_release_meta(root, meta_regions["serial"])
 
+    # Keep each address family once. The browser also searches the combined files.
+    network_index = {}
     # 1. Bundles
     bundle_items = []
     for item in compiled_bundles:
@@ -363,28 +352,12 @@ def build_data(root=check.ROOT):
         rs_path = item["ruleset"]
         ds_path = item["domainset"]
         lines, counts, stale = parse_rule_lines(bundle_outputs[rs_path], stale_hosts)
-        policy = make_policy("bundles", spec["group"], spec["name"])
         rs_url = check.RAW + quote(rs_path)
         rs_mirror = pages_list_url(rs_path)
         ds_url = (check.RAW + quote(ds_path)) if ds_path else None
         ds_mirror = pages_list_url(ds_path) if ds_path else None
-        if ds_url and ds_mirror:
-            example = (
-                f"# 推荐：纯域名聚合包使用 DOMAIN-SET（省内存，默认 Pages 镜像；策略名请改为你的策略组）\n"
-                f"DOMAIN-SET,{ds_mirror},{policy}\n"
-                f"# 备选：DOMAIN-SET 的 GitHub Raw 地址\n"
-                f"DOMAIN-SET,{ds_url},{policy}\n"
-                f"# 如需 RULE-SET 格式（与 DOMAIN-SET 不可混用链接）\n"
-                f"RULE-SET,{rs_mirror},{policy}"
-            )
-        else:
-            example = (
-                f"# 含第一方官方服务 IP（文件内已附 no-resolve），仅限 RULE-SET（默认 Pages 镜像；策略名请改为你的策略组）\n"
-                f"RULE-SET,{rs_mirror},{policy}\n"
-                f"# 备选：GitHub Raw 地址\n"
-                f"RULE-SET,{rs_url},{policy}"
-            )
-        group_label = "生态全家桶" if spec["group"] == "ecosystem" else "策略组聚合"
+        example = addresses(rs_mirror, rs_url, ds_mirror, ds_url)
+        group_label = "生态全家桶" if spec["group"] == "ecosystem" else "业务聚合"
         bundle_items.append({
             "id": rs_path,
             "view": "bundles",
@@ -424,7 +397,6 @@ def build_data(root=check.ROOT):
         title = service_labels.get(rel, stem)
         lines, counts, stale = parse_rule_lines(text, stale_hosts)
         has_ip = bool(counts.get("IP-CIDR") or counts.get("IP-CIDR6"))
-        policy = make_policy("surge", cat, stem)
         raw_url = check.RAW + quote(rel)
         mirror_url = pages_list_url(rel)
         parts = []
@@ -435,7 +407,7 @@ def build_data(root=check.ROOT):
         if has_ip:
             ip_total = counts.get("IP-CIDR", 0) + counts.get("IP-CIDR6", 0)
             parts.append(f"{ip_total} 条官方服务 IP（no-resolve）")
-        scenario = f"归属「{cat_label}」分类，包含{'、'.join(parts)}。适合单独挑选该服务写入主配置 [Rule]，或直接订阅对应聚合包。"
+        scenario = f"归属「{cat_label}」分类，包含{'、'.join(parts)}。"
         if stem == "SteamDownload":
             scenario += " Steam 下载节点动态分配，仅保留主库后缀匹配。"
         surge_items.append({
@@ -458,12 +430,7 @@ def build_data(root=check.ROOT):
             "mirrorUrl": mirror_url,
             "rawUrl": raw_url,
             "githubUrl": REPO_BLOB + quote(rel),
-            "example": (
-                f"# 写入主配置 [Rule]（默认 Pages 镜像；策略名请改为你的策略组）\n"
-                f"RULE-SET,{mirror_url},{policy}\n"
-                f"# 备选：GitHub Raw 地址\n"
-                f"RULE-SET,{raw_url},{policy}"
-            ),
+            "example": addresses(mirror_url, raw_url),
             "matchSample": sample_input_for(lines),
         })
 
@@ -485,7 +452,7 @@ def build_data(root=check.ROOT):
             breakdown = {"IP-CIDR6": info["prefixes"]}
         else:
             proto = "合并版 IPv4 + IPv6"
-            kind_desc = "IPv4 与 IPv6 合并单文件（推荐）"
+            kind_desc = "IPv4 与 IPv6 合并单文件"
             breakdown = {
                 "IP-CIDR": meta_regions["files"][f"{cc}-IPv4.list"]["prefixes"],
                 "IP-CIDR6": meta_regions["files"][f"{cc}-IPv6.list"]["prefixes"],
@@ -493,24 +460,12 @@ def build_data(root=check.ROOT):
         all_lines = (root / rel).read_text(encoding="ascii").splitlines()
         if not all_lines:
             raise ValueError(f"地区文件为空 {rel}")
+        if "-IPv" in name:
+            network_index[rel] = all_lines
         preview = all_lines[:40]
         raw_url = check.RAW + quote(rel)
         mirror_url = pages_list_url(rel)
-        policy = make_policy("regions", cc, name[:-5])
-        if cc == "CN":
-            example = (
-                f"# 放于主配置 [Rule] 末尾做兜底（带 no-resolve，默认 Pages 镜像；如需对未解析域名触发本地 DNS 判定国内 IP，可去掉 ,no-resolve）\n"
-                f"RULE-SET,{mirror_url},{policy},no-resolve\n"
-                f"# 备选：GitHub Raw 地址\n"
-                f"RULE-SET,{raw_url},{policy},no-resolve"
-            )
-        else:
-            example = (
-                f"# 放于主配置 [Rule] 末尾做兜底（带 no-resolve 避免对未解析域名触发本地 DNS 查询，默认 Pages 镜像）\n"
-                f"RULE-SET,{mirror_url},{policy},no-resolve\n"
-                f"# 备选：GitHub Raw 地址\n"
-                f"RULE-SET,{raw_url},{policy},no-resolve"
-            )
+        example = addresses(mirror_url, raw_url)
         region_items.append({
             "id": rel,
             "view": "regions",
@@ -521,7 +476,7 @@ def build_data(root=check.ROOT):
             "subtitle": rel,
             "scenario": (
                 f"APNIC 快照 {meta_regions['serial']} 登记分配给 {cc_label}（{cc}）的地址段，{kind_desc}。"
-                "仅表示登记分配地区，不代表物理机房位置。请放于主配置 [Rule] 末尾做兜底并附带 no-resolve。"
+                "仅表示登记分配地区，不代表物理机房位置。"
             ),
             "format": "RULE-SET",
             "hasDomainSet": False,
@@ -550,7 +505,6 @@ def build_data(root=check.ROOT):
         lines, counts, stale = parse_rule_lines(content, stale_hosts)
         raw_url = check.RAW + quote(rel)
         mirror_url = pages_list_url(rel)
-        policy = make_policy("exact", cat, stem)
         exact_items.append({
             "id": rel,
             "view": "exact",
@@ -571,12 +525,7 @@ def build_data(root=check.ROOT):
             "mirrorUrl": mirror_url,
             "rawUrl": raw_url,
             "githubUrl": REPO_BLOB + quote(rel),
-            "example": (
-                f"# 写入主配置 [Rule]（默认 Pages 镜像；策略名请改为你的策略组）\n"
-                f"RULE-SET,{mirror_url},{policy}\n"
-                f"# 备选：GitHub Raw 地址\n"
-                f"RULE-SET,{raw_url},{policy}"
-            ),
+            "example": addresses(mirror_url, raw_url),
             "matchSample": sample_input_for(lines),
         })
 
@@ -599,7 +548,7 @@ def build_data(root=check.ROOT):
             "title": info["title"],
             "name": stem,
             "subtitle": rel,
-            "scenario": f"从主库「{info['parentLabel']}」（{info['parentPath']}）提取的单一业务精确主机。在 Surge 中须置于对应主库/聚合包之前方可单独生效。",
+            "scenario": f"从主库「{info['parentLabel']}」（{info['parentPath']}）提取的单一业务精确主机。与原文件有交集，Surge 按顺序取首个匹配。",
             "format": "RULE-SET",
             "hasDomainSet": False,
             "hasRuleSet": True,
@@ -611,12 +560,7 @@ def build_data(root=check.ROOT):
             "mirrorUrl": mirror_url,
             "rawUrl": raw_url,
             "githubUrl": REPO_BLOB + quote(rel),
-            "example": (
-                f"# 须排在对应主库或聚合包之前（默认 Pages 镜像；策略名请改为你的策略组）\n"
-                f"RULE-SET,{mirror_url},PROXY\n"
-                f"# 备选：GitHub Raw 地址\n"
-                f"RULE-SET,{raw_url},PROXY"
-            ),
+            "example": addresses(mirror_url, raw_url),
             "matchSample": sample_input_for(lines),
         })
 
@@ -658,10 +602,17 @@ def build_data(root=check.ROOT):
         list_mirrors[rel] = (root / rel).read_bytes()
 
     all_items = bundle_items + surge_items + region_items + exact_items + specific_items
+    for item in bundle_items + surge_items:
+        shared = [suffix for suffix in ("hf.space", "bitbucket.io", "notion.site", "oraclecloud.com")
+                  if f"DOMAIN-SUFFIX,{suffix}" in item["rules"]]
+        if shared:
+            item["scenario"] += " " + "、".join(shared) + " 也覆盖租户或用户自建站点。"
     assert_format_invariants(all_items, list_mirrors)
 
     summary = {
         "version": version,
+        "revision": revision(root),
+        "overlaps": list(bundles.overlaps(compiled_bundles)),
         "updatedDate": updated_date,
         "latestAudit": latest_audit,
         "bundleRuleSetCount": len(bundle_items),
@@ -690,21 +641,72 @@ def build_data(root=check.ROOT):
     extra = {
         "exact": exact_items,
         "specific": specific_items,
+        "networks": network_index,
     }
     return primary, extra, list_mirrors
 
 
+MARKER = ".flowatlas-build"
+
+
+def tree_digest(out):
+    digest = hashlib.sha256()
+    for path in sorted(out.rglob("*")):
+        if path.is_symlink():
+            raise ValueError(f"输出目录中存在符号链接 {path}")
+        if path == out / MARKER:
+            continue
+        digest.update(path.relative_to(out).as_posix().encode() + b"\0")
+        if path.is_file():
+            digest.update(hashlib.sha256(path.read_bytes()).digest())
+        elif not path.is_dir():
+            raise ValueError(f"输出目录中存在特殊文件 {path}")
+    return digest.hexdigest()
+
+
+def check_destination(out, root):
+    allowed_in_repo = out == root / "_site" or root / "dist" in out.parents
+    if out == root or out in root.parents or (root in out.parents and not allowed_in_repo):
+        raise ValueError("仓库内只允许使用 _site 或 dist 下的独立子目录")
+    if out.exists():
+        marker = out / MARKER
+        if not out.is_dir() or (any(out.iterdir()) and (
+                marker.is_symlink() or not marker.is_file() or
+                marker.read_text(encoding="ascii") != tree_digest(out))):
+            raise ValueError("目标非空且不是未修改的 FlowAtlas 构建产物，请指定新的输出目录")
+
+
 def build_site(output, root=check.ROOT):
+    if Path(output).is_symlink():
+        raise ValueError("输出目录不能是符号链接")
+    out = Path(output).resolve()
+    check_destination(out, root.resolve())
+    out.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=out.parent, prefix=".flowatlas-") as tmp:
+        stage = Path(tmp) / "new"
+        stage.mkdir()
+        summary = write_site(stage, root)
+        (stage / MARKER).write_text(tree_digest(stage), encoding="ascii")
+        check_destination(out, root.resolve())
+        previous = Path(tmp) / "old"
+        if out.exists():
+            out.rename(previous)
+        try:
+            stage.rename(out)
+        except BaseException:
+            if previous.exists():
+                previous.rename(out)
+            raise
+    return summary
+
+
+def write_site(out, root):
     site_src = root / "site"
     missing_assets = [asset for asset in SITE_ASSETS if not (site_src / asset).is_file()]
     if missing_assets:
         raise ValueError(f"site/ 缺少必需资源文件: {missing_assets}")
 
     primary, extra, list_mirrors = build_data(root)
-    out = Path(output)
-    if out.exists():
-        shutil.rmtree(out)
-    out.mkdir(parents=True, exist_ok=True)
     for asset in SITE_ASSETS:
         shutil.copyfile(site_src / asset, out / asset)
     (out / ".nojekyll").write_text("", encoding="ascii")

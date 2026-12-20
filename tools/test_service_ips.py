@@ -89,18 +89,18 @@ class ServiceIPTests(unittest.TestCase):
             if host == "apexless.example":
                 if qtype in ("A", "AAAA"):
                     return {"Status": 0}
-                return {"Status": 0, "Answer": [{"type": 6, "data": "ns1.example."}]}
+                return {"Status": 0, "Answer": [{"type": 6, "name": host + ".", "data": "ns1.example."}]}
             return {"Status": 3}
 
         with patch.object(dns_report, "doh_query", side_effect=fake_doh), patch("time.sleep"):
             self.assertEqual(dns_report.lookup_doh(("live.example", ("DOMAIN", "p")))[-1], "已解析")
             self.assertEqual(dns_report.lookup_doh(("apexless.example", ("DOMAIN-SUFFIX", "p")))[-1], "根域无记录(活区)")
             self.assertEqual(dns_report.lookup_doh(("dead.example", ("DOMAIN-SUFFIX", "p")))[-1], "后缀NXDOMAIN")
-            self.assertEqual(dns_report.lookup_doh(("dead.example", ("DOMAIN", "p")))[-1], "主机无记录")
+            self.assertEqual(dns_report.lookup_doh(("dead.example", ("DOMAIN", "p")))[-1], "主机NXDOMAIN")
 
     def test_multi_rir_parse_arin_and_ripe(self):
         arin_raw = (
-            b"2.3|arin|20261220|2|19971222|20261220|-0500\n"
+            b"2.3|arin|1797688822887|2|19971222|20261220|-0500\n"
             b"arin|*|ipv4|*|1|summary\n"
             b"arin|*|ipv6|*|1|summary\n"
             b"arin|US|ipv4|8.8.8.0|256|20200101|allocated|opaque-id-1\n"

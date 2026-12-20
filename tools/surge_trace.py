@@ -51,7 +51,8 @@ def load_trace(path):
     suffix = Path(path).suffix.lower()
     records = []
 
-    if suffix in (".json", ".jsonl") or raw.startswith("{") or raw.startswith("["):
+    json_like = raw.startswith("{") or (raw.startswith("[") and raw[1:].lstrip().startswith(("{", "]")))
+    if suffix in (".json", ".jsonl") or (suffix not in (".txt", ".csv") and json_like):
         items = []
         try:
             parsed = json.loads(raw)
@@ -192,8 +193,12 @@ def analyze(records, rules, *, include_regions=True, region_root=regions.ROOT):
     all_files = sorted({path for _, path in rules.values()})
     unused_files = [path for path in all_files if path not in hits_by_file]
 
+    local = hits_by_file["LAN/LOCAL"]
+    regional = sum(n for path, n in hits_by_file.items() if path.startswith("Regions/"))
     return {
         "total": len(records),
+        "coverage": {"service": len(matched) - local - regional, "region": regional,
+                     "local": local, "missed": len(missed)},
         "matched": matched,
         "missed": missed,
         "hits_by_file": hits_by_file,
@@ -219,10 +224,12 @@ def main():
     report = analyze(records, rules, include_regions=not args.no_regions)
 
     total = report["total"]
-    m_cnt = len(report["matched"])
+    counts = report["coverage"]
+    m_cnt = counts["service"]
     u_cnt = len(report["missed"])
     rate = (m_cnt * 100.0 / total) if total else 0.0
-    print(f"回放视图: {args.folder} | 总请求: {total} | 命中: {m_cnt} ({rate:.1f}%) | 未命中: {u_cnt}")
+    print(f"回放视图: {args.folder} | 总请求: {total} | 服务命中: {m_cnt} ({rate:.1f}%)"
+          f" | 地区命中: {counts['region']} | 局域网或特殊地址: {counts['local']} | 未命中: {u_cnt}")
 
     if report["split_apps"]:
         print(f"\n[同应用分裂告警] {len(report['split_apps'])} 个进程存在部分命中、部分漏网：")

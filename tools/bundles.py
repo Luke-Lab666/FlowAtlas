@@ -2,6 +2,7 @@
 import fnmatch
 import ipaddress as ip
 import json
+from itertools import combinations
 import re
 from collections import Counter, defaultdict
 from urllib.parse import quote
@@ -13,8 +14,8 @@ LABEL_RE = re.compile(r"^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$")
 DOMAIN_SET_KINDS = frozenset({"DOMAIN", "DOMAIN-SUFFIX"})
 RULE_SET_ONLY_KINDS = frozenset({"DOMAIN-KEYWORD", "DOMAIN-WILDCARD", "IP-CIDR", "IP-CIDR6"})
 GROUPS = (
-    ("ecosystem", "生态全家桶", "按同一厂商或产品生态合并入口、认证、API 与资源主机，降低拆单订阅导致的风控或漏匹配。"),
-    ("policy", "策略组聚合", "按典型 Surge 策略组场景组合多个服务，适合以 5~15 条规则快速搭建完整分流。"),
+    ("ecosystem", "生态全家桶", "按同一厂商或产品生态合并入口、认证、API 与资源主机。"),
+    ("policy", "业务聚合", "按业务类别组合多个服务。China-Direct 沿用历史文件名，不指定连接策略。"),
 )
 
 
@@ -177,6 +178,19 @@ def compile_bundles(rules, documented, *, root=None):
     return results, outputs
 
 
+def overlaps(compiled):
+    """Compare bundle membership by atomic file, independent of output syntax."""
+    for a, b in combinations(compiled, 2):
+        left, right = set(a["sources"]), set(b["sources"])
+        shared = left & right
+        if not shared:
+            continue
+        relation = ("来源相同" if left == right else "A 包含 B" if shared == right
+                    else "B 包含 A" if shared == left else "部分重叠")
+        yield {"a": a["spec"]["name"], "b": b["spec"]["name"],
+               "relation": relation, "files": sorted(shared)}
+
+
 def catalog(compiled):
     rs_count = len(compiled)
     ds_count = sum(item["domainset"] is not None for item in compiled)
@@ -217,4 +231,12 @@ def catalog(compiled):
                 f"| **{spec['title']}**（{spec['description']}） | {len(item['sources'])} | "
                 f"{len(item['ordered'])} | {kind_label} | {rs_cell} | {ds_cell} |"
             )
+    lines += ["", "## 聚合包交集", "",
+              "按共同主库文件统计。包含关系和部分重叠都可能使同一请求命中多个包，Surge 按顺序取首个匹配。",
+              "", "| A | B | 关系 | 共同文件数 | 共同来源 |", "| --- | --- | --- | ---: | --- |"]
+    for pair in overlaps(compiled):
+        files = pair["files"]
+        examples = "、".join(f"[{p[6:-5]}]({quote(p)})" for p in files[:3])
+        lines.append(f"| {pair['a']} | {pair['b']} | {pair['relation']} | {len(files)} | "
+                     f"{examples}{' 等' if len(files) > 3 else ''} |")
     return "\n".join(lines) + "\n"

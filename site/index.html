@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FlowAtlas — Surge 分流规则检索与引用目录</title>
-  <meta name="description" content="独立整理、零第三方规则导入的 Surge 分流规则库：跨全库全局检索，区分 DOMAIN-SET 与 RULE-SET，复制引用写入主配置 [Rule] 即用。">
+  <meta name="description" content="独立整理、零第三方规则导入的 Surge 分流规则库：跨全库全局检索，区分 DOMAIN-SET 与 RULE-SET，按格式复制订阅地址。">
   <meta property="og:type" content="website">
   <meta property="og:title" content="FlowAtlas — Surge 分流规则检索与引用目录">
   <meta property="og:description" content="全第一方来源核对、零第三方导入。提供纯域名 DOMAIN-SET 聚合包、含官方 IP 的 RULE-SET、23 类主库与 APNIC 地区 IP。">
@@ -14,7 +14,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="FlowAtlas — Surge 分流规则检索与引用目录">
-  <meta name="twitter:description" content="全第一方来源核对、零第三方导入。支持全局检索、URL 分享直达与一键复制 DOMAIN-SET / RULE-SET 引用。">
+  <meta name="twitter:description" content="全第一方来源核对、零第三方导入。支持全局检索、URL 分享直达与一键复制 DOMAIN-SET / RULE-SET 地址。">
   <meta name="twitter:image" content="https://luke-lab666.github.io/FlowAtlas/og.png">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <script>
@@ -59,7 +59,7 @@
           <span>地区 <strong id="mRegions">--</strong></span>
         </div>
       </div>
-      <p class="intro-lead">第一方来源独立整理、零第三方导入。复制引用行写入主配置 <code>[Rule]</code> 即可使用，策略名请替换为你的策略组名。</p>
+      <p class="intro-lead">第一方来源独立整理、零第三方导入。检索主机、IP 或网段，按文件格式复制订阅地址。</p>
     </section>
 
     <section class="search-sticky" id="stickySearch" aria-label="全局搜索">
@@ -79,38 +79,26 @@
       </div>
     </section>
 
-    <section class="recommended" id="recommendedSection" aria-label="推荐聚合包">
+    <section class="recommended" id="recommendedSection" aria-label="常用聚合包">
       <div class="rec-header">
         <div class="rec-title-row">
           <h2>常用聚合包</h2>
           <span class="rec-count" id="recCount"></span>
         </div>
-        <p class="usage-note">唯一推荐用法：复制引用写进主配置 <code>[Rule]</code>，策略名改为自己的策略组；细分版排在聚合包前，地区 IP 放最后。</p>
+        <p class="usage-note">复制按钮仅复制对应格式的 URL。两种格式的文件内容不同。</p>
       </div>
       <div class="rec-grid" id="recommendedGrid"></div>
       <details class="combo-guide" id="comboGuide">
         <summary class="combo-summary">
           <span class="combo-summary-main">
-            <strong>日常主力组合（10 条推荐顺序）与互斥说明</strong>
-            <span class="combo-summary-hint">装了 <code>China-Direct</code> 勿再叠 <code>Streaming-CN</code> / <code>AI-CN</code> / <code>Game-CN</code> · 默认走 Pages 镜像（含 GitHub Raw 备选）</span>
+            <strong>聚合包的包含关系与重叠范围</strong>
+            <span class="combo-summary-hint">按共同来源文件统计，点击查看相交的服务。</span>
           </span>
-          <span class="combo-toggle-text">展开查看</span>
+          <span class="combo-toggle-text"></span>
         </summary>
         <div class="combo-body">
-          <ul class="combo-rules">
-            <li><strong>唯一推荐用法</strong>：直接复制 <code>DOMAIN-SET</code> / <code>RULE-SET</code> 粘贴到主配置 <code>[Rule]</code>，把示例策略名换成你自己的策略组名。</li>
-            <li><strong>国内直连互斥</strong>：启用 <code>China-Direct</code> 后不要再叠加 <code>Streaming-CN</code>、<code>AI-CN</code>、<code>Game-CN</code>（已完整包含，重复叠加会增加遍历与内存）。</li>
-            <li><strong>海外 AI / 社交互斥</strong>：启用 <code>AI-Global</code> 后无需再叠 <code>OpenAI</code> / <code>Claude</code> / <code>Gemini</code>（仅单独拆节点时前置）；启用 <code>Social-Global</code> 后无需再叠 <code>Telegram</code>。</li>
-            <li><strong>顺序规则</strong>：细分版须排在对应聚合包/主库之前；地区 IP 放主配置 <code>[Rule]</code> 末尾做兜底（默认附带 <code>no-resolve</code>）。</li>
-          </ul>
-          <div class="combo-snippet-head">
-            <span class="combo-snippet-title">建议顺序（共 10 条 · 默认 Pages 镜像，策略名按需替换）</span>
-            <div class="combo-snippet-actions">
-              <button type="button" class="btn btn-sm btn-primary" id="copyComboMirrorBtn">复制 10 条配置（Pages 镜像）</button>
-              <button type="button" class="btn btn-sm" id="copyComboRawBtn">复制 GitHub Raw 备选</button>
-            </div>
-          </div>
-          <pre class="code-block"><code id="comboSnippet"></code></pre>
+          <p class="usage-note">同一主机可能出现在多个聚合包中。Surge 按规则顺序取首个匹配。</p>
+          <ul class="combo-rules" id="overlapList"></ul>
         </div>
       </details>
     </section>
@@ -141,13 +129,13 @@
         <section class="results" aria-label="规则列表">
           <div class="results-bar">
             <span class="results-summary" id="resultsSummary">正在加载规则索引…</span>
-            <span class="results-hint">点击任意条目查看规则正文、配置示例与分享链接</span>
+            <span class="results-hint">点击任意条目查看规则正文、订阅地址与分享链接</span>
           </div>
           <div class="rule-table-wrap">
             <table class="rule-table" id="ruleTable">
               <thead>
                 <tr>
-                  <th class="col-title">规则集与适用场景</th>
+                  <th class="col-title">规则集与匹配范围</th>
                   <th class="col-format">类型</th>
                   <th class="col-count">条目</th>
                   <th class="col-actions">操作</th>
@@ -194,7 +182,7 @@
 
     <div class="drawer-body" id="drawerBody">
       <section class="detail-section">
-        <h3>适用场景</h3>
+        <h3>匹配范围</h3>
         <p class="detail-text" id="detailScenario"></p>
         <p class="detail-sample" id="detailSample" hidden></p>
         <div class="stale-box" id="detailStale" hidden></div>
@@ -202,8 +190,8 @@
 
       <section class="detail-section">
         <div class="section-head">
-          <h3>Surge 配置示例</h3>
-          <button type="button" class="btn btn-sm" id="copyExampleBtn">复制示例</button>
+          <h3>文件类型与订阅地址</h3>
+          <button type="button" class="btn btn-sm" id="copyExampleBtn">复制地址清单</button>
         </div>
         <pre class="code-block"><code id="detailExample"></code></pre>
       </section>
@@ -237,6 +225,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
+  <script src="./networks.js" defer></script>
   <script src="./app.js" defer></script>
 </body>
 </html>

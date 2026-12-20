@@ -10,7 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 from http.client import HTTPException
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
-from urllib.request import HTTPRedirectHandler, build_opener
+from urllib.request import HTTPRedirectHandler, build_opener, getproxies, proxy_bypass
 
 from check import ROOT, RAW
 
@@ -96,6 +96,10 @@ def fetch_raw(url, limit):
     """Fetch via persistent HTTPSConnection when available (no redirects)."""
     parts = urlsplit(url)
     host = parts.hostname
+    if getproxies().get("https") and not proxy_bypass(host):
+        req = build_opener(NoRedirect)
+        with req.open(url, timeout=15) as response:
+            return response.status, response.read(limit)
     port = parts.port or 443
     target = parts.path + (f"?{parts.query}" if parts.query else "")
     conn, pool, key = _get_conn(host, port)
@@ -117,18 +121,11 @@ def fetch_raw(url, limit):
 def compare(item):
     name, url = item
     data = (ROOT / name).read_bytes()
-    use_opener = build_opener is not _ORIG_BUILD_OPENER
-    opener = build_opener(NoRedirect) if use_opener else None
     for delay in (0, 2, 5):
         if delay:
             time.sleep(delay)
         try:
-            if use_opener:
-                with opener.open(url, timeout=15) as response:
-                    status_code = response.status
-                    body = response.read(len(data) + 1)
-            else:
-                status_code, body = fetch_raw(url, len(data) + 1)
+            status_code, body = fetch_raw(url, len(data) + 1)
             if status_code == 200 and body == data:
                 status = "一致"
                 break
@@ -138,20 +135,23 @@ def compare(item):
     return name, url, hashlib.sha256(data).hexdigest(), status
 
 
-_ORIG_BUILD_OPENER = build_opener
-
-
 def main():
     parser = argparse.ArgumentParser()
+    parser.add_argument("--pages", action="store_true", help="在线核对 Pages 镜像")
     parser.add_argument("--online", action="store_true", help="逐个下载 main 分支原文并比对")
     parser.add_argument("--csv", type=Path, help="保存在线核对结果")
     args = parser.parse_args()
+    if args.pages:
+        from build_pages import pages_list_url
+        args.online = True
     if args.csv and not args.online:
         parser.error("--csv 需要 --online")
     links = index()
     print(f"目录与规则文件一致，共 {len(links)} 个原文链接", flush=True)
     if not args.online:
         return
+    if args.pages:
+        links = {name: pages_list_url(name) for name in links}
     rows = []
     with ThreadPoolExecutor(8) as pool:
         for row in pool.map(compare, links.items()):
