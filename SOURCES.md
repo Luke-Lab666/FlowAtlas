@@ -1335,3 +1335,84 @@
 | [Media/Bilibili](Surge/Media/Bilibili.list) | `*.bilivideo.cn` | [哔哩哔哩下载中心](https://app.bilibili.com/)响应头 Content-Security-Policy-Report-Only 的 default-src 明确列出该通配域。这是报告模式的资源域声明，未确认具体播放请求或根域可用性。 |
 
 [精确版补充主机表](tools/exact_hosts.csv)单独列出从已核对后缀中选出的具体主机、原文件及核对链接。精确版不增加主库的规则总数。
+
+## 第十一阶段
+
+Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.com、humb.apple.com 和 itunes.apple.com 归入共享文件。GitHub Actions 存储主机取自 Meta API 的 domains.actions 和 domains.actions_inbound.full_domains 两份清单的交集，按完整名称匹配。Microsoft 365 采用全球版清单中的具体服务地址。[核对记录](AUDIT-11.md)
+
+### Apple
+
+| 规则文件 | 精确主机 | 依据 |
+| --- | --- | --- |
+| [Apple/DeviceSetup](Surge/Apple/DeviceSetup.list) | `static.ips.apple.com`、`tbsc.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) |
+| [Apple/SoftwareUpdate](Surge/Apple/SoftwareUpdate.list) | `xp.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) |
+| [Apple/SharedServices](Surge/Apple/SharedServices.list) | `gs.apple.com`、`humb.apple.com`、`itunes.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) |
+| [Apple/DeviceManagement](Surge/Apple/DeviceManagement.list) | `identity.apple.com`、`vpp.itunes.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) |
+| [Apple/Business](Surge/Apple/Business.list) | `axm-app.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) |
+| [Apple/Education](Surge/Apple/Education.list) | `play.itunes.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) |
+| [Apple/Diagnostics](Surge/Apple/Diagnostics.list) | `diagassets.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) |
+| [Apple/GarageBand](Surge/Apple/GarageBand.list) | `audiocontentdownload.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) |
+| [Apple/Wallpaper](Surge/Apple/Wallpaper.list) | `sylvan.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) |
+| [Apple/EncryptedDNS](Surge/Apple/EncryptedDNS.list) | `doh.dns.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) |
+| [Apple/RCS](Surge/Apple/RCS.list) | `apple-native-relay.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) |
+| [Apple/TapToPay](Surge/Apple/TapToPay.list) | `pos-device.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) |
+| [Apple/IDVerifier](Surge/Apple/IDVerifier.list) | `smp-device-content.apple.com`、`idv.cdn-apple.com`、`idv-prod1.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) |
+
+### AI
+
+| 规则文件 | 精确主机 | 依据 |
+| --- | --- | --- |
+| [AI/OpenAI](Surge/AI/OpenAI.list) | `cdn.openai.com` | [help.openai.com](https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps) |
+| [AI/GeminiEnterprise](Surge/AI/GeminiEnterprise.list) | `enterprise.gemini.google.com` | [cloud.google.com](https://cloud.google.com/) |
+
+### Developer
+
+| 规则文件 | 精确主机 | 依据 |
+| --- | --- | --- |
+| [Developer/GitHub](Surge/Developer/GitHub.list) | `github-cloud.githubusercontent.com` | [docs.github.com](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) |
+| [Developer/GitHubAttestations](Surge/Developer/GitHubAttestations.list) | `fulcio.githubapp.com`、`timestamp.githubapp.com` | [api.github.com](https://api.github.com/meta) |
+| [Developer/GoogleMaven](Surge/Developer/GoogleMaven.list) | `maven.google.com` | [docs.github.com](https://docs.github.com/en/copilot/reference/copilot-allowlist-reference) |
+| [Developer/GitHubActionsStorage](Surge/Developer/GitHubActionsStorage.list) | `productionresultssa0.blob.core.windows.net`、`productionresultssa1.blob.core.windows.net`、`productionresultssa2.blob.core.windows.net`、`productionresultssa3.blob.core.windows.net`、`productionresultssa4.blob.core.windows.net`、`productionresultssa5.blob.core.windows.net`、`productionresultssa6.blob.core.windows.net`、`productionresultssa7.blob.core.windows.net`、`productionresultssa8.blob.core.windows.net`、`productionresultssa9.blob.core.windows.net` | [api.github.com](https://api.github.com/meta) |
+| [Developer/GitHubActionsStorage](Surge/Developer/GitHubActionsStorage.list) | `productionresultssa10.blob.core.windows.net`、`productionresultssa11.blob.core.windows.net`、`productionresultssa12.blob.core.windows.net`、`productionresultssa13.blob.core.windows.net`、`productionresultssa14.blob.core.windows.net`、`productionresultssa15.blob.core.windows.net`、`productionresultssa16.blob.core.windows.net`、`productionresultssa17.blob.core.windows.net`、`productionresultssa18.blob.core.windows.net`、`productionresultssa19.blob.core.windows.net` | [api.github.com](https://api.github.com/meta) |
+| [Developer/GitHubActionsStorage](Surge/Developer/GitHubActionsStorage.list) | `productionresultssa30.blob.core.windows.net`、`productionresultssa31.blob.core.windows.net`、`productionresultssa32.blob.core.windows.net`、`productionresultssa33.blob.core.windows.net`、`productionresultssa34.blob.core.windows.net`、`productionresultssa35.blob.core.windows.net`、`productionresultssa36.blob.core.windows.net`、`productionresultssa37.blob.core.windows.net`、`productionresultssa38.blob.core.windows.net`、`productionresultssa39.blob.core.windows.net` | [api.github.com](https://api.github.com/meta) |
+| [Developer/GitHubActionsStorage](Surge/Developer/GitHubActionsStorage.list) | `productionresultssa40.blob.core.windows.net`、`productionresultssa41.blob.core.windows.net`、`productionresultssa42.blob.core.windows.net`、`productionresultssa43.blob.core.windows.net`、`productionresultssa44.blob.core.windows.net`、`productionresultssa45.blob.core.windows.net`、`productionresultssa46.blob.core.windows.net`、`productionresultssa47.blob.core.windows.net`、`productionresultssa48.blob.core.windows.net`、`productionresultssa49.blob.core.windows.net` | [api.github.com](https://api.github.com/meta) |
+| [Developer/GitHubActionsStorage](Surge/Developer/GitHubActionsStorage.list) | `productionresultssa100.blob.core.windows.net`、`productionresultssa101.blob.core.windows.net`、`productionresultssa102.blob.core.windows.net`、`productionresultssa103.blob.core.windows.net`、`productionresultssa104.blob.core.windows.net`、`productionresultssa105.blob.core.windows.net`、`productionresultssa106.blob.core.windows.net`、`productionresultssa107.blob.core.windows.net`、`productionresultssa108.blob.core.windows.net`、`productionresultssa109.blob.core.windows.net` | [api.github.com](https://api.github.com/meta) |
+| [Developer/GitHubActionsStorage](Surge/Developer/GitHubActionsStorage.list) | `productionresultssa110.blob.core.windows.net`、`productionresultssa111.blob.core.windows.net`、`productionresultssa112.blob.core.windows.net`、`productionresultssa113.blob.core.windows.net`、`productionresultssa114.blob.core.windows.net`、`productionresultssa115.blob.core.windows.net`、`productionresultssa116.blob.core.windows.net`、`productionresultssa117.blob.core.windows.net`、`productionresultssa118.blob.core.windows.net`、`productionresultssa119.blob.core.windows.net` | [api.github.com](https://api.github.com/meta) |
+| [Developer/GitHubActionsStorage](Surge/Developer/GitHubActionsStorage.list) | `productionresultssa120.blob.core.windows.net`、`productionresultssa121.blob.core.windows.net`、`productionresultssa122.blob.core.windows.net`、`productionresultssa123.blob.core.windows.net`、`productionresultssa124.blob.core.windows.net`、`productionresultssa125.blob.core.windows.net`、`productionresultssa126.blob.core.windows.net`、`productionresultssa127.blob.core.windows.net`、`productionresultssa128.blob.core.windows.net`、`productionresultssa129.blob.core.windows.net` | [api.github.com](https://api.github.com/meta) |
+| [Developer/GitHubActionsStorage](Surge/Developer/GitHubActionsStorage.list) | `productionresultssa130.blob.core.windows.net`、`productionresultssa131.blob.core.windows.net`、`productionresultssa132.blob.core.windows.net`、`productionresultssa133.blob.core.windows.net`、`productionresultssa134.blob.core.windows.net`、`productionresultssa135.blob.core.windows.net`、`productionresultssa136.blob.core.windows.net`、`productionresultssa137.blob.core.windows.net`、`productionresultssa138.blob.core.windows.net`、`productionresultssa139.blob.core.windows.net` | [api.github.com](https://api.github.com/meta) |
+| [Developer/GitHubActionsStorage](Surge/Developer/GitHubActionsStorage.list) | `productionresultssa140.blob.core.windows.net`、`productionresultssa141.blob.core.windows.net`、`productionresultssa142.blob.core.windows.net`、`productionresultssa143.blob.core.windows.net`、`productionresultssa144.blob.core.windows.net`、`productionresultssa145.blob.core.windows.net`、`productionresultssa146.blob.core.windows.net`、`productionresultssa147.blob.core.windows.net`、`productionresultssa148.blob.core.windows.net`、`productionresultssa149.blob.core.windows.net` | [api.github.com](https://api.github.com/meta) |
+| [Developer/GitHubActionsStorage](Surge/Developer/GitHubActionsStorage.list) | `productionresultssa150.blob.core.windows.net`、`productionresultssa151.blob.core.windows.net`、`productionresultssa152.blob.core.windows.net`、`productionresultssa153.blob.core.windows.net`、`productionresultssa154.blob.core.windows.net`、`productionresultssa155.blob.core.windows.net`、`productionresultssa156.blob.core.windows.net`、`productionresultssa157.blob.core.windows.net`、`productionresultssa158.blob.core.windows.net`、`productionresultssa159.blob.core.windows.net` | [api.github.com](https://api.github.com/meta) |
+| [Developer/GitHubActionsStorage](Surge/Developer/GitHubActionsStorage.list) | `productionresultssa160.blob.core.windows.net`、`productionresultssa161.blob.core.windows.net`、`productionresultssa162.blob.core.windows.net`、`productionresultssa163.blob.core.windows.net`、`productionresultssa164.blob.core.windows.net`、`productionresultssa165.blob.core.windows.net`、`productionresultssa166.blob.core.windows.net`、`productionresultssa167.blob.core.windows.net`、`productionresultssa168.blob.core.windows.net`、`productionresultssa169.blob.core.windows.net` | [api.github.com](https://api.github.com/meta) |
+| [Developer/GitHubActionsStorage](Surge/Developer/GitHubActionsStorage.list) | `productionresultssa170.blob.core.windows.net`、`productionresultssa171.blob.core.windows.net`、`productionresultssa172.blob.core.windows.net`、`productionresultssa173.blob.core.windows.net`、`productionresultssa174.blob.core.windows.net`、`productionresultssa175.blob.core.windows.net`、`productionresultssa176.blob.core.windows.net`、`productionresultssa177.blob.core.windows.net`、`productionresultssa178.blob.core.windows.net`、`productionresultssa179.blob.core.windows.net` | [api.github.com](https://api.github.com/meta) |
+| [Developer/GitHubActionsStorage](Surge/Developer/GitHubActionsStorage.list) | `productionresultssa180.blob.core.windows.net`、`productionresultssa181.blob.core.windows.net`、`productionresultssa182.blob.core.windows.net`、`productionresultssa183.blob.core.windows.net`、`productionresultssa184.blob.core.windows.net`、`productionresultssa185.blob.core.windows.net`、`productionresultssa186.blob.core.windows.net`、`productionresultssa187.blob.core.windows.net`、`productionresultssa188.blob.core.windows.net`、`productionresultssa189.blob.core.windows.net` | [api.github.com](https://api.github.com/meta) |
+| [Developer/GitHubActionsStorage](Surge/Developer/GitHubActionsStorage.list) | `productionresultssa190.blob.core.windows.net`、`productionresultssa191.blob.core.windows.net`、`productionresultssa192.blob.core.windows.net`、`productionresultssa193.blob.core.windows.net`、`productionresultssa194.blob.core.windows.net`、`productionresultssa195.blob.core.windows.net`、`productionresultssa196.blob.core.windows.net`、`productionresultssa197.blob.core.windows.net`、`productionresultssa198.blob.core.windows.net`、`productionresultssa199.blob.core.windows.net` | [api.github.com](https://api.github.com/meta) |
+| [Developer/GitHubActionsCompute](Surge/Developer/GitHubActionsCompute.list) | `hosted-compute-request-orchestrator-prod-iad-01.githubapp.com`、`hosted-compute-request-orchestrator-prod-iad-02.githubapp.com`、`hosted-compute-request-orchestrator-prod-eus-01.githubapp.com`、`hosted-compute-request-orchestrator-prod-eus-02.githubapp.com`、`hosted-compute-request-orchestrator-gccus02-01.githubapp.com`、`hosted-compute-request-orchestrator-gccus02-02.githubapp.com` | [api.github.com](https://api.github.com/meta) |
+
+### Google
+
+| 规则文件 | 精确主机 | 依据 |
+| --- | --- | --- |
+| [Google/Admin](Surge/Google/Admin.list) | `admin.google.com` | [support.google.com](https://support.google.com/a/answer/182076?hl=en) |
+| [Google/Chat](Surge/Google/Chat.list) | `chat.google.com` | [support.google.com](https://support.google.com/chat/answer/7653601?hl=en) |
+| [Google/Chat](Surge/Google/Chat.list) | `chat.googleapis.com` | [developers.google.com](https://developers.google.com/workspace/chat/api/reference/rest) |
+| [Google/Accounts](Surge/Google/Accounts.list) | `myaccount.google.com` | [myaccount.google.com](https://myaccount.google.com/) |
+| [Google/Cloud](Surge/Google/Cloud.list) | `status.cloud.google.com` | [status.cloud.google.com](https://status.cloud.google.com/) |
+| [Google/Maps](Surge/Google/Maps.list) | `mapsplatform.google.com` | [cloud.google.com](https://cloud.google.com/) |
+| [Google/Wallet](Surge/Google/Wallet.list) | `pay.google.com`、`wallet.google.com` | [pay.google.com](https://pay.google.com/) |
+
+### Finance
+
+| 规则文件 | 精确主机 | 依据 |
+| --- | --- | --- |
+| [Finance/BankOfCommunications](Surge/Finance/BankOfCommunications.list) | `creditcard.bankcomm.com`、`open.bankcomm.com` | [www.bankcomm.com](https://www.bankcomm.com/BankCommSite/default.shtml) |
+| [Finance/BankOfCommunications](Surge/Finance/BankOfCommunications.list) | `open.bankcomm.cn` | [open.bankcomm.com](https://open.bankcomm.com/) |
+
+### Microsoft
+
+| 规则文件 | 精确主机 | 依据 |
+| --- | --- | --- |
+| [Microsoft/Microsoft365Admin](Surge/Microsoft/Microsoft365Admin.list) | `admin.microsoft.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) |
+| [Microsoft/Microsoft365Security](Surge/Microsoft/Microsoft365Security.list) | `compliance.microsoft.com`、`defender.microsoft.com`、`protection.office.com`、`purview.microsoft.com`、`security.microsoft.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) |
+| [Microsoft/Account](Surge/Microsoft/Account.list) | `account.activedirectory.windowsazure.com`、`accounts.accesscontrol.windows.net`、`adminwebservice.microsoftonline.com`、`autologon.microsoftazuread-sso.com`、`clientconfig.microsoftonline-p.net`、`companymanager.microsoftonline.com`、`nexus.microsoftonline-p.com`、`enterpriseregistration.windows.net` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) |
+| [Microsoft/Office](Surge/Microsoft/Office.list) | `activation.sls.microsoft.com`、`officespeech.platform.bing.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) |
+| [Microsoft/Certificates](Surge/Microsoft/Certificates.list) | `crl.microsoft.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) |

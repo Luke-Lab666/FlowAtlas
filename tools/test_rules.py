@@ -230,7 +230,8 @@ class DomainTests(unittest.TestCase):
         queries = dns_report.query_rules(rules)
         hosts = exact.collect(rules, check.check_sources(rules), details)
         self.assertEqual(queries.keys(), rules.keys() | details.keys() | hosts.keys())
-        self.assertEqual(queries["api.github.com"], ("DOMAIN", "Exact/Developer/GitHub.list"))
+        self.assertEqual(queries["api.github.com"], ("DOMAIN", "Specific/Developer/GitHubAPI.list"))
+        self.assertEqual(queries["cli.github.com"], ("DOMAIN", "Exact/Developer/GitHub.list"))
         self.assertEqual(queries["github.com"], rules["github.com"])
         for host in rules.keys() & details.keys():
             self.assertEqual(queries[host], rules[host])

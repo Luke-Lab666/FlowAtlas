@@ -4,23 +4,23 @@ Surge 分流规则库，包含按服务划分的域名规则和独立的[地区 
 
 ## 域名规则
 
-**663 份文件 · 1876 条规则**　[主库目录与原文链接](CATALOG.md) · [精确版目录](EXACT.md) · [可选细分目录](SPECIFIC.md) · [第九阶段复核](AUDIT-9.md) · [第五阶段复核](AUDIT.md) · [查看域名依据](SOURCES.md) · [下载 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
+**682 份文件 · 2067 条规则**　[主库目录与原文链接](CATALOG.md) · [精确版目录](EXACT.md) · [可选细分目录](SPECIFIC.md) · [全库复核](AUDIT-11.md) · [查看域名依据](SOURCES.md) · [下载 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
 
 | 分类 | 文件 | 规则 | 示例 |
 | --- | ---: | ---: | --- |
-| [AI](Surge/AI) | 71 | 192 | [ChatGPT](Surge/AI/ChatGPT.list)、[Claude](Surge/AI/Claude.list)、[GitHub Copilot](Surge/AI/GitHubCopilot.list) |
-| [Apple](Surge/Apple) | 27 | 103 | [Apple Intelligence](Surge/Apple/AppleIntelligence.list)、[Siri](Surge/Apple/Siri.list)、[系统更新](Surge/Apple/SoftwareUpdate.list) |
-| [Google](Surge/Google) | 21 | 71 | [Drive](Surge/Google/Drive.list)、[Meet](Surge/Google/Meet.list)、[FCM](Surge/Google/FCM.list) |
-| [Microsoft](Surge/Microsoft) | 19 | 82 | [OneDrive](Surge/Microsoft/OneDrive.list)、[Teams](Surge/Microsoft/Teams.list)、[SharePoint](Surge/Microsoft/SharePoint.list) |
+| [AI](Surge/AI) | 72 | 194 | [ChatGPT](Surge/AI/ChatGPT.list)、[Claude](Surge/AI/Claude.list)、[GitHub Copilot](Surge/AI/GitHubCopilot.list) |
+| [Apple](Surge/Apple) | 35 | 119 | [Apple Intelligence](Surge/Apple/AppleIntelligence.list)、[Siri](Surge/Apple/Siri.list)、[系统更新](Surge/Apple/SoftwareUpdate.list) |
+| [Google](Surge/Google) | 24 | 77 | [Drive](Surge/Google/Drive.list)、[Meet](Surge/Google/Meet.list)、[FCM](Surge/Google/FCM.list) |
+| [Microsoft](Surge/Microsoft) | 22 | 99 | [OneDrive](Surge/Microsoft/OneDrive.list)、[Teams](Surge/Microsoft/Teams.list)、[SharePoint](Surge/Microsoft/SharePoint.list) |
 | [流媒体](Surge/Media) | 68 | 179 | [YouTube](Surge/Media/YouTube.list)、[Netflix](Surge/Media/Netflix.list) |
 | [音乐与音频](Surge/Music) | 20 | 57 | [酷狗](Surge/Music/Kugou.list)、[喜马拉雅](Surge/Music/Ximalaya.list)、[Bandcamp](Surge/Music/Bandcamp.list) |
-| [社交](Surge/Social) | 27 | 85 | [Discord](Surge/Social/Discord.list)、[Telegram](Surge/Social/Telegram.list) |
-| [开发](Surge/Developer) | 19 | 55 | [GitHub](Surge/Developer/GitHub.list)、[Docker](Surge/Developer/Docker.list) |
+| [社交](Surge/Social) | 27 | 84 | [Discord](Surge/Social/Discord.list)、[Telegram](Surge/Social/Telegram.list) |
+| [开发](Surge/Developer) | 23 | 204 | [GitHub](Surge/Developer/GitHub.list)、[Docker](Surge/Developer/Docker.list) |
 | [游戏](Surge/Game) | 51 | 119 | [Steam 商店](Surge/Game/SteamStore.list)、[Steam 社区](Surge/Game/SteamCommunity.list) |
-| [办公](Surge/Productivity) | 12 | 31 | [Notion](Surge/Productivity/Notion.list)、[Slack](Surge/Productivity/Slack.list) |
+| [办公](Surge/Productivity) | 12 | 30 | [Notion](Surge/Productivity/Notion.list)、[Slack](Surge/Productivity/Slack.list) |
 | [知识与教育](Surge/Knowledge) | 8 | 11 | [Wikipedia](Surge/Knowledge/Wikipedia.list)、[arXiv](Surge/Knowledge/Arxiv.list) |
 | [国内服务](Surge/China) | 27 | 80 | [Baidu](Surge/China/Baidu.list)、[ChinaRail](Surge/China/ChinaRail.list)、[AMap](Surge/China/AMap.list) |
-| [金融与支付](Surge/Finance) | 26 | 84 | [Alipay](Surge/Finance/Alipay.list)、[WeChatPay](Surge/Finance/WeChatPay.list)、[Stripe](Surge/Finance/Stripe.list) |
+| [金融与支付](Surge/Finance) | 26 | 87 | [Alipay](Surge/Finance/Alipay.list)、[WeChatPay](Surge/Finance/WeChatPay.list)、[Stripe](Surge/Finance/Stripe.list) |
 | [购物](Surge/Shopping) | 24 | 93 | [Taobao](Surge/Shopping/Taobao.list)、[JD](Surge/Shopping/JD.list)、[Amazon](Surge/Shopping/Amazon.list) |
 | [云计算](Surge/Cloud) | 22 | 81 | [Aliyun](Surge/Cloud/Aliyun.list)、[AWS](Surge/Cloud/AWS.list)、[Cloudflare](Surge/Cloud/Cloudflare.list) |
 | [网络测速](Surge/SpeedTest) | 12 | 32 | [Ookla](Surge/SpeedTest/Ookla.list)、[Cloudflare](Surge/SpeedTest/Cloudflare.list)、[Fast](Surge/SpeedTest/Fast.list) |
@@ -38,25 +38,26 @@ Surge 分流规则库，包含按服务划分的域名规则和独立的[地区 
 
 ## 精确主机规则
 
-[精确版目录与原文链接](EXACT.md)按服务列出已核对的具体主机。精确版共 662 份文件、2108 个主机，只含 `DOMAIN`，与主库分开统计。每份文件合并该服务的已补证精确规则、细分主机和[补充主机](tools/exact_hosts.csv)。
+[精确版目录与原文链接](EXACT.md)按服务列出已核对的具体主机。精确版共 681 份文件、2359 个主机，只含 `DOMAIN`，与主库分开统计。每份文件合并该服务的已补证精确规则、细分主机和[补充主机](tools/exact_hosts.csv)。
 
 例如 [Notion 精确版](Exact/Productivity/Notion.list)包含 www.notion.so 和 api.notion.com，未列出的 notion.site 站点不会命中。[Steam 下载](Surge/Game/SteamDownload.list)使用动态节点，仅保留主库后缀版。[第十阶段复核](AUDIT-10.md)
 
 ## 可选细分规则
 
-[服务细分目录](SPECIFIC.md)列出可单独匹配的主机，包括 [Spotify 登录](Specific/Music/SpotifyAuth.list)、[Xbox 多人会话](Specific/Game/XboxSessions.list)、[英雄联盟下载](Specific/Game/LeagueDownload.list)、[Twitch 播放列表](Specific/Media/TwitchPlayback.list) 和 [DeepSeek API](Specific/AI/DeepSeekAPI.list)。细分目录共 335 份文件、434 条精确规则，独立打包，不计入主库总数。
+[服务细分目录](SPECIFIC.md)列出可单独匹配的主机，包括 [Spotify 登录](Specific/Music/SpotifyAuth.list)、[Xbox 多人会话](Specific/Game/XboxSessions.list)、[英雄联盟下载](Specific/Game/LeagueDownload.list)、[Twitch 播放列表](Specific/Media/TwitchPlayback.list) 和 [DeepSeek API](Specific/AI/DeepSeekAPI.list)。细分目录共 355 份文件、505 条精确规则，独立打包，不计入主库总数。
 
 | 服务 | 细分文件 | 精确规则 | 示例 |
 | --- | ---: | ---: | --- |
 | [游戏](SPECIFIC.md#游戏) | 50 | 58 | [Steam 安装包](Specific/Game/SteamInstaller.list)、[PS5 更新](Specific/Game/PS5Update.list)、[Roblox 语音接口](Specific/Game/RobloxVoice.list) |
 | [流媒体](SPECIFIC.md#流媒体) | 57 | 66 | [哔哩哔哩播放授权](Specific/Media/BilibiliDRM.list)、[虎牙 HLS](Specific/Media/HuyaHLS.list)、[YouTube 直播推流](Specific/Media/YouTubeUpload.list) |
-| [社交通讯](SPECIFIC.md#social) | 35 | 48 | [Signal 通话转发](Specific/Social/SignalSFU.list)、[Discord 事件网关](Specific/Social/DiscordGateway.list)、[Telegram 机器人](Specific/Social/TelegramBots.list) |
+| [开发](SPECIFIC.md#developer) | 10 | 61 | [GitHub API](Specific/Developer/GitHubAPI.list)、[发布附件](Specific/Developer/GitHubReleases.list)、[工作流调度](Specific/Developer/GitHubActionsControl.list) |
+| [社交通讯](SPECIFIC.md#social) | 39 | 52 | [Signal 通话转发](Specific/Social/SignalSFU.list)、[Discord 事件网关](Specific/Social/DiscordGateway.list)、[Telegram 机器人](Specific/Social/TelegramBots.list) |
 | [AI](SPECIFIC.md#ai) | 57 | 65 | [OpenAI API](Specific/AI/OpenAIAPI.list)、[Claude 控制台](Specific/AI/ClaudeConsole.list)、[硅基流动国内接口](Specific/AI/SiliconFlowAPI.list) |
 | [音乐与音频](SPECIFIC.md#音乐与音频) | 8 | 18 | [Spotify 登录](Specific/Music/SpotifyAuth.list)、[SoundCloud 播放器](Specific/Music/SoundCloudPlayer.list) |
 | [生活服务](SPECIFIC.md#life) | 48 | 54 | [携程酒店](Specific/Life/CtripHotels.list)、[美团外卖](Specific/Life/MeituanDelivery.list)、[日本邮便查件](Specific/Life/JapanPostTracking.list) |
-| [Apple](SPECIFIC.md#apple) | 27 | 41 | [更新下载](Specific/Apple/UpdateDownload.list)、[系统恢复](Specific/Apple/SystemRecovery.list)、[推送接口](Specific/Apple/APNsProduction.list) |
-| [Google](SPECIFIC.md#google) | 28 | 42 | [Drive 下载](Specific/Google/DriveDownload.list)、[Drive 导出](Specific/Google/DriveExport.list)、[消息长连接](Specific/Google/FCMDelivery.list) |
-| [Microsoft](SPECIFIC.md#microsoft) | 25 | 42 | [设备登录](Specific/Microsoft/DeviceSignIn.list)、[密码重置](Specific/Microsoft/PasswordReset.list)、[Edge 更新分发](Specific/Microsoft/EdgeDelivery.list) |
+| [Apple](SPECIFIC.md#apple) | 29 | 43 | [更新下载](Specific/Apple/UpdateDownload.list)、[系统恢复](Specific/Apple/SystemRecovery.list)、[推送接口](Specific/Apple/APNsProduction.list) |
+| [Google](SPECIFIC.md#google) | 30 | 44 | [Drive 下载](Specific/Google/DriveDownload.list)、[Drive 导出](Specific/Google/DriveExport.list)、[消息长连接](Specific/Google/FCMDelivery.list) |
+| [Microsoft](SPECIFIC.md#microsoft) | 27 | 44 | [设备登录](Specific/Microsoft/DeviceSignIn.list)、[密码重置](Specific/Microsoft/PasswordReset.list)、[Edge 更新分发](Specific/Microsoft/EdgeDelivery.list) |
 
 部分主机承载多种业务。通话、对局和直播中动态分配的服务器可能不在表内。同一主机下的不同请求路径也无法用域名规则区分。
 
@@ -85,11 +86,9 @@ Surge 按顺序匹配。若原文件排在对应细分文件之前，原文件�
 ## 匹配范围
 
 - 新增生活服务规则按具体主机匹配。例如京东物流 api.jdl.com 和京东购物 www.jd.com 分列。政务服务只收录列出的站点，不会匹配整个 gov.cn 后缀。Uber 和 Uber Eats 等服务可能共用账号主机，无法通过域名区分同一主机上的订单和支付操作。
-第五阶段移出 accounts.google.cn 和 figmausercontent.com，将 slack-imgs.com 和 qqmusic.qq.com 收窄为精确匹配。[调整依据及 DNS 核对结果](AUDIT.md)
-
 - DNS 和时间服务文件只匹配可见的主机名。直接使用 IP 地址的请求可能无法命中。游戏会话、启动器、下载和播放器入口只覆盖列出的主机，无法据此识别所有对局、动态下载节点或音视频流。
 - 国内服务、金融与支付、购物、云计算和网络测速按精确主机匹配。比如 www.amazon.com 属于购物，aws.amazon.com 属于云计算。测速文件覆盖已核对的入口和接口，动态分配的测速节点可能不在其中。
-- 微信支付文件收录 pay.wechatpay.cn 和 gtimg.wechatpay.cn。pay.weixin.qq.com 仍由既有的微信后缀覆盖。金融文件只按主机名分类，不能识别交易内容。
+- 微信支付文件收录 pay.wechatpay.cn 和 gtimg.wechatpay.cn。pay.weixin.qq.com 仍由微信后缀覆盖，另列[微信支付入口](Specific/Social/WeChatPay.list)。金融文件只按主机名分类，不能识别交易内容。
 - `DOMAIN` 只匹配指定主机。`DOMAIN-SUFFIX` 匹配指定域名本身及其所有层级的子域。
 - 每份文件覆盖该服务的一组域名。登录、共享资源和第三方依赖可能分属其他文件或未收录。共用同一主机的不同 URL 路径无法用这两种规则区分。
 - 例如，ChatGPT 客户端入口、OpenAI 身份认证和 API 分列在 [ChatGPT](Surge/AI/ChatGPT.list)、[OpenAI-Auth](Surge/AI/OpenAI-Auth.list) 和 [OpenAI-API](Surge/AI/OpenAI-API.list)。
@@ -97,7 +96,9 @@ Surge 按顺序匹配。若原文件排在对应细分文件之前，原文件�
 
 ## 来源与验证
 
-首版依据模型已有知识整理，后续按服务商官方资料逐条核对。未导入或转换第三方分流规则库。主库当前 1868 条规则有[来源记录](SOURCES.md)，包括官方文档、服务入口、页面引用、跳转、资源对照及公开 DNS 别名。另有 [8 条待补证规则](REVIEW.md#待补证)仍保留在原文件中。来源能说明主机与服务有关，不能证明后缀下所有子域都属于同一业务。尚未在 Surge 真机逐项验证。
+首版依据模型已有知识整理，后续按服务商官方资料逐条核对。未导入或转换第三方分流规则库。主库当前 2067 条规则有[来源记录](SOURCES.md)，包括官方文档、服务入口、页面引用、跳转、资源对照及公开 DNS 别名。[待补证记录](REVIEW.md#待补证)保留历次复核结论。来源能说明主机与服务有关，不能证明后缀下所有子域都属于同一业务。尚未在 Surge 真机逐项验证。
+
+[第十一阶段](AUDIT-11.md)移出了 8 条缺少业务依据的规则。4 个有官方依据的主机仍未取得地址，保留在主库和精确版。旧版本改动见[变更记录](CHANGELOG.md)。
 
 在仓库根目录运行 `python3 tools/check.py` 可离线检查格式、重复项、父域覆盖，以及来源索引、待补证清单与规则文件的一致性。检查不访问网络，无法判断域名是否仍在使用。
 

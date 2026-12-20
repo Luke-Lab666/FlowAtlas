@@ -12,6 +12,14 @@ DOMAIN,device.login.microsoftonline.com
 DOMAIN,ccs.login.microsoftonline.com
 DOMAIN,passwordreset.microsoftonline.com
 DOMAIN,api.passwordreset.microsoftonline.com
+DOMAIN,account.activedirectory.windowsazure.com
+DOMAIN,accounts.accesscontrol.windows.net
+DOMAIN,adminwebservice.microsoftonline.com
+DOMAIN,autologon.microsoftazuread-sso.com
+DOMAIN,clientconfig.microsoftonline-p.net
+DOMAIN,companymanager.microsoftonline.com
+DOMAIN,nexus.microsoftonline-p.com
+DOMAIN,enterpriseregistration.windows.net
 DOMAIN,acctcdn.msauth.net
 DOMAIN,acctcdn.msftauth.net
 DOMAIN,aadcdn.msauth.net

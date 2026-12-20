@@ -6,3 +6,5 @@ DOMAIN,axm-servicediscovery.apple.com
 DOMAIN,axm-adm-enroll.apple.com
 DOMAIN,axm-adm-mdm.apple.com
 DOMAIN,axm-adm-scep.apple.com
+DOMAIN,identity.apple.com
+DOMAIN,vpp.itunes.apple.com

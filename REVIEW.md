@@ -49,15 +49,4 @@
 
 ## 待补证
 
-以下规则仍在对应文件中，保持原有匹配。所列链接是已经检查过的资料，不足以确认目标主机。无法从一个首页或一次请求推断域名已停用。后续可依据新的官方说明或经授权的实际请求复核。
-
-| 组别 | 规则文件 | 待查规则 | 查阅资料 | 尚缺依据 |
-| --- | --- | --- | --- | --- |
-| A | [Developer/Gitee](Surge/Developer/Gitee.list) | `DOMAIN-SUFFIX,gitee.io` | [Gitee 官方博客](https://blog.gitee.com/2018/07/05/hexo_hugo/) | 旧文确认 Pages 服务，尚未确认当前使用 gitee.io 托管的范围。 |
-| B | [Apple/AppleMaps](Surge/Apple/AppleMaps.list) | `DOMAIN,gsp-ssl.ls.apple.com` | [maps.apple.com](https://maps.apple.com) | 地图网页未列出这两个位置服务主机，需区分地图和系统定位。 |
-| B | [Apple/AppleMaps](Surge/Apple/AppleMaps.list) | `DOMAIN,gspe35-ssl.ls.apple.com` | [maps.apple.com](https://maps.apple.com) | 地图网页未列出这两个位置服务主机，需区分地图和系统定位。 |
-| B | [Apple/iCloud](Surge/Apple/iCloud.list) | `DOMAIN-SUFFIX,icloud.net` | [www.icloud.com](https://www.icloud.com/) | [SOA](https://dns.google/resolve?name=icloud.net&type=SOA) 指向 Apple 的域名管理系统，尚缺 iCloud 业务请求依据。 |
-| B | [Google/Drive](Surge/Google/Drive.list) | `DOMAIN,drive.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis/drive/v3/rest) | 控制台使用同名服务标识，但 Drive v3 发现文档指向共享的 www.googleapis.com。 |
-| B | [Google/Translate](Surge/Google/Translate.list) | `DOMAIN,translate.googleusercontent.com` | [docs.cloud.google.com](https://docs.cloud.google.com/translate/docs/reference/rest) | 网页翻译跳转使用 translate.goog，尚未确认这个旧主机。 |
-| C | [Productivity/Zoom](Surge/Productivity/Zoom.list) | `DOMAIN-SUFFIX,zoomcdn.net` | [support.zoom.com](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060548) | 官方防火墙说明中的同名地址清单文件并不能证明域名归属。 |
-| E | [Social/Discord](Surge/Social/Discord.list) | `DOMAIN-SUFFIX,discordcdn.com` | [docs.discord.com](https://docs.discord.com/developers/reference) | 官方文档列出 cdn.discordapp.com，未确认另一个独立后缀。 |
+第十一阶段再次核对后，原先待补证的 8 条已从主库移出，保留[逐条记录与原文件链接](AUDIT-11.md#移出主库的规则)。当前主库没有待补证项。是否能解析和是否有业务依据分开记录。

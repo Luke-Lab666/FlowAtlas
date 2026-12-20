@@ -18,3 +18,11 @@ DOMAIN-SUFFIX,msauth.net
 DOMAIN-SUFFIX,msauthimages.net
 DOMAIN-SUFFIX,msftauth.net
 DOMAIN-SUFFIX,msftauthimages.net
+DOMAIN,account.activedirectory.windowsazure.com
+DOMAIN,accounts.accesscontrol.windows.net
+DOMAIN,adminwebservice.microsoftonline.com
+DOMAIN,autologon.microsoftazuread-sso.com
+DOMAIN,clientconfig.microsoftonline-p.net
+DOMAIN,companymanager.microsoftonline.com
+DOMAIN,nexus.microsoftonline-p.com
+DOMAIN,enterpriseregistration.windows.net

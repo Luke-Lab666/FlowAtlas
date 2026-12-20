@@ -99,9 +99,15 @@ def load_samples(rules):
 
 def check_sources(rules):
     documented = set()
+    section_source = None
+    reference = re.compile(r"\]\(https://[^/\s)]+(?:/[^\s)]*)?\)")
     for line in (ROOT / "SOURCES.md").read_text(encoding="utf-8").splitlines():
+        if line.startswith("#"):
+            section_source = reference.search(line) if line.startswith("## [") else None
         if not line.startswith("| ["):
             continue
+        if not section_source and not reference.search(line):
+            raise ValueError(f"来源索引缺少 HTTPS 核对链接 {line}")
         link = re.search(r"\]\((Surge/[^)]+\.list)\)", line)
         names = re.findall(r"`([^`]+)`", line)
         if not link or not names:

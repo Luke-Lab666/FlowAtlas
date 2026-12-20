@@ -16,3 +16,4 @@ DOMAIN,mavenregistryv2prod.blob.core.windows.net
 DOMAIN,npmregistryv2prod.blob.core.windows.net
 DOMAIN,nugetregistryv2prod.blob.core.windows.net
 DOMAIN,rubygemsregistryv2prod.blob.core.windows.net
+DOMAIN,github-cloud.githubusercontent.com
