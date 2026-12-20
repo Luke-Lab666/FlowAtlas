@@ -251,7 +251,7 @@ class PagesTests(unittest.TestCase):
             "rawUrl": f"{check.RAW}Bundles/RuleSet/Demo.list",
             "domainSetMirrorUrl": f"{base}Bundles/RuleSet/Demo.list",
             "domainSetUrl": f"{check.RAW}Bundles/RuleSet/Demo.list",
-            "example": f"DOMAIN-SET,{base}Bundles/RuleSet/Demo.list,PROXY",
+            "example": f"DOMAIN-SET,{base}Bundles/RuleSet/Demo.list",
         }]
         with self.assertRaises(ValueError):
             build_pages.assert_format_invariants(bad_reuse, {"Bundles/RuleSet/Demo.list": b"DOMAIN,example.com\n"})
@@ -267,7 +267,7 @@ class PagesTests(unittest.TestCase):
                 "rawUrl": f"{check.RAW}Bundles/RuleSet/Bad.list",
                 "domainSetMirrorUrl": f"{base}Bundles/DomainSet/Bad.list",
                 "domainSetUrl": f"{check.RAW}Bundles/DomainSet/Bad.list",
-                "example": f"DOMAIN-SET,{base}Bundles/DomainSet/Bad.list,PROXY",
+                "example": f"DOMAIN-SET,{base}Bundles/DomainSet/Bad.list",
             }]
             with self.assertRaises(ValueError):
                 build_pages.assert_format_invariants(bad_kind_item, {"Bundles/DomainSet/Bad.list": b"example.com\n"})
@@ -282,7 +282,61 @@ class PagesTests(unittest.TestCase):
             "rawUrl": f"{check.RAW}Bundles/RuleSet/Fake.list",
             "domainSetMirrorUrl": f"{base}Bundles/DomainSet/Fake.list",
             "domainSetUrl": f"{check.RAW}Bundles/DomainSet/Fake.list",
-            "example": f"DOMAIN-SET,{base}Bundles/DomainSet/Fake.list,PROXY",
+            "example": f"DOMAIN-SET,{base}Bundles/DomainSet/Fake.list",
         }]
         with self.assertRaises(ValueError):
             build_pages.assert_format_invariants(disguised_item, {"Bundles/DomainSet/Fake.list": b"DOMAIN,example.com\n"})
+
+        # 4. Cross-item example URL overlap (same URL offered as DOMAIN-SET in one item and RULE-SET in another)
+        cross_overlap = [
+            {
+                "id": "Bundles/RuleSet/A.list",
+                "format": "DOMAIN-SET",
+                "hasDomainSet": True,
+                "rules": ["DOMAIN,a.example.com"],
+                "mirrorUrl": f"{base}Bundles/RuleSet/A.list",
+                "rawUrl": f"{check.RAW}Bundles/RuleSet/A.list",
+                "domainSetMirrorUrl": f"{base}Bundles/DomainSet/A.list",
+                "domainSetUrl": f"{check.RAW}Bundles/DomainSet/A.list",
+                "example": f"DOMAIN-SET,{base}Bundles/DomainSet/A.list\nRULE-SET,{base}Bundles/RuleSet/A.list",
+            },
+            {
+                "id": "Surge/Test/B.list",
+                "format": "RULE-SET",
+                "hasDomainSet": False,
+                "rules": ["DOMAIN,b.example.com"],
+                "mirrorUrl": f"{base}Bundles/DomainSet/A.list",
+                "rawUrl": f"{check.RAW}Surge/Test/B.list",
+                "example": f"RULE-SET,{base}Bundles/DomainSet/A.list",
+            },
+        ]
+        with self.assertRaises(ValueError):
+            build_pages.assert_format_invariants(
+                cross_overlap,
+                {
+                    "Bundles/RuleSet/A.list": b"DOMAIN,a.example.com\n",
+                    "Bundles/DomainSet/A.list": b"a.example.com\n",
+                    "Surge/Test/B.list": b"DOMAIN,b.example.com\n",
+                },
+            )
+
+        # 5. Full mirror content (beyond preview) containing IP must reject DOMAIN-SET label
+        hidden_ip = [{
+            "id": "Bundles/RuleSet/Trunc.list",
+            "format": "DOMAIN-SET",
+            "hasDomainSet": True,
+            "rules": ["DOMAIN,a.example.com"],
+            "mirrorUrl": f"{base}Bundles/RuleSet/Trunc.list",
+            "rawUrl": f"{check.RAW}Bundles/RuleSet/Trunc.list",
+            "domainSetMirrorUrl": f"{base}Bundles/DomainSet/Trunc.list",
+            "domainSetUrl": f"{check.RAW}Bundles/DomainSet/Trunc.list",
+            "example": f"DOMAIN-SET,{base}Bundles/DomainSet/Trunc.list",
+        }]
+        with self.assertRaises(ValueError):
+            build_pages.assert_format_invariants(
+                hidden_ip,
+                {
+                    "Bundles/RuleSet/Trunc.list": b"DOMAIN,a.example.com\nIP-CIDR,1.1.1.1/32,no-resolve\n",
+                    "Bundles/DomainSet/Trunc.list": b"a.example.com\n",
+                },
+            )

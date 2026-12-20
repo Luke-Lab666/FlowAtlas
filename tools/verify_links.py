@@ -10,7 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 from http.client import HTTPException
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
-from urllib.request import HTTPRedirectHandler, build_opener, getproxies, proxy_bypass
+from urllib.request import HTTPRedirectHandler, Request, build_opener, getproxies, proxy_bypass
 
 from check import ROOT, RAW
 
@@ -97,8 +97,9 @@ def fetch_raw(url, limit):
     parts = urlsplit(url)
     host = parts.hostname
     if getproxies().get("https") and not proxy_bypass(host):
-        req = build_opener(NoRedirect)
-        with req.open(url, timeout=15) as response:
+        opener = build_opener(NoRedirect)
+        req = Request(url, headers={"User-Agent": USER_AGENT})
+        with opener.open(req, timeout=15) as response:
             return response.status, response.read(limit)
     port = parts.port or 443
     target = parts.path + (f"?{parts.query}" if parts.query else "")

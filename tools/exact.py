@@ -18,12 +18,13 @@ def owner(host, rules, documented):
     raise ValueError(f"精确主机缺少已补证的主库规则 {host}")
 
 
-def collect(rules, documented, details):
+def collect(rules, documented, details, *, root=None):
+    base = check.ROOT if root is None else root
     by_host = {h: path for h, (kind, path) in rules.items()
                if kind == "DOMAIN" and h in documented}
     for h in details:
         by_host[h] = owner(h, rules, documented)
-    with (check.ROOT / "tools/exact_hosts.csv").open(encoding="utf-8", newline="") as f:
+    with (base / "tools/exact_hosts.csv").open(encoding="utf-8", newline="") as f:
         rows = csv.reader(f)
         if next(rows, None) != ["file", "host", "reference"]:
             raise ValueError("精确主机表头错误")

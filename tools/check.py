@@ -30,12 +30,13 @@ def parse_cidr(kind, cidr):
     return net
 
 
-def load_rules(folder="Surge"):
+def load_rules(folder="Surge", *, root=None):
+    base = ROOT if root is None else root
     rules = {}
     ip_entries = []
     allow_ip = folder == "Surge"
-    for path in sorted((ROOT / folder).rglob("*.list")):
-        name = path.relative_to(ROOT).as_posix()
+    for path in sorted((base / folder).rglob("*.list")):
+        name = path.relative_to(base).as_posix()
         lines = path.read_text(encoding="utf-8").splitlines()
         if not lines:
             raise ValueError(f"{name} 为空")
@@ -77,9 +78,10 @@ def load_rules(folder="Surge"):
     return rules
 
 
-def check_specific(rules, documented):
+def check_specific(rules, documented, *, root=None):
     """A detail must narrow one base file without copying pending hosts."""
-    details = load_rules("Specific")
+    base = ROOT if root is None else root
+    details = load_rules("Specific", root=base)
     by_parent = defaultdict(set)
     for host, (kind, name) in rules.items():
         if kind in DOMAIN_KINDS:
@@ -90,7 +92,7 @@ def check_specific(rules, documented):
             raise ValueError(f"{name} 只允许精确匹配 {host}")
         by_file[name].append(host)
 
-    for line in (ROOT / "SPECIFIC.md").read_text(encoding="utf-8").splitlines():
+    for line in (base / "SPECIFIC.md").read_text(encoding="utf-8").splitlines():
         if not line.startswith("| ["):
             continue
         paths = re.findall(r"\]\(((?:Specific|Surge)/[^)]+\.list)\)", line)
@@ -120,10 +122,11 @@ def check_specific(rules, documented):
     return details
 
 
-def load_samples(rules):
+def load_samples(rules, *, root=None):
     """Only probe documented, strict subdomains of base suffix rules."""
+    base = ROOT if root is None else root
     samples = {}
-    with (ROOT / "tools/dns_samples.csv").open(encoding="utf-8", newline="") as stream:
+    with (base / "tools/dns_samples.csv").open(encoding="utf-8", newline="") as stream:
         rows = csv.reader(stream)
         if next(rows, None) != ["suffix", "sample", "reference"]:
             raise ValueError("DNS 样本表头错误")
@@ -139,11 +142,12 @@ def load_samples(rules):
     return samples
 
 
-def check_sources(rules):
+def check_sources(rules, *, root=None):
+    base = ROOT if root is None else root
     documented = set()
     section_source = None
     reference = re.compile(r"\]\(https://[^/\s)]+(?:/[^\s)]*)?\)")
-    for line in (ROOT / "SOURCES.md").read_text(encoding="utf-8").splitlines():
+    for line in (base / "SOURCES.md").read_text(encoding="utf-8").splitlines():
         if line.startswith("# ") or line.startswith("## "):
             section_source = reference.search(line) if line.startswith("## [") else None
         if not line.startswith("| ["):
@@ -176,10 +180,11 @@ def check_sources(rules):
     return documented
 
 
-def check_pending(rules, documented):
+def check_pending(rules, documented, *, root=None):
     """每条未收录来源的规则都应有一条可追溯的复核记录。"""
+    base = ROOT if root is None else root
     pending = set()
-    review = (ROOT / "REVIEW.md").read_text(encoding="utf-8")
+    review = (base / "REVIEW.md").read_text(encoding="utf-8")
     for line in review.splitlines():
         if "`DOMAIN" not in line and "`IP-CIDR" not in line:
             continue

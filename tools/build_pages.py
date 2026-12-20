@@ -8,7 +8,7 @@ import shutil
 import subprocess
 from collections import Counter, defaultdict
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
 import bundles
 import check
@@ -269,7 +269,14 @@ def assert_format_invariants(all_items, list_mirrors):
 
     for item in all_items:
         item_id = item["id"]
-        rule_kinds = {line.split(",")[0] for line in item["rules"] if "," in line}
+        if item_id in list_mirrors:
+            raw_lines = [
+                l.strip() for l in list_mirrors[item_id].decode("utf-8").splitlines()
+                if l.strip() and not l.strip().startswith("#")
+            ]
+        else:
+            raw_lines = item["rules"]
+        rule_kinds = {line.split(",")[0] for line in raw_lines if "," in line}
         has_non_ds_kind = bool(rule_kinds & bundles.RULE_SET_ONLY_KINDS) or bool(
             rule_kinds - bundles.DOMAIN_SET_KINDS
         )
@@ -292,7 +299,7 @@ def assert_format_invariants(all_items, list_mirrors):
                 raise ValueError(f"禁止复用 RULE-SET 地址冒充 DOMAIN-SET: {item_id}")
             ds_urls.add(ds_mirror)
             ds_urls.add(ds_raw)
-            ds_rel = ds_mirror[len(PAGES_LISTS_BASE):]
+            ds_rel = unquote(ds_mirror[len(PAGES_LISTS_BASE):])
             if ds_rel not in list_mirrors:
                 raise ValueError(f"DOMAIN-SET 镜像文件缺失: {ds_rel}")
             for line in list_mirrors[ds_rel].decode("utf-8").splitlines():
@@ -323,13 +330,13 @@ def assert_format_invariants(all_items, list_mirrors):
 
 
 def build_data(root=check.ROOT):
-    rules = check.load_rules()
-    docs = check.check_sources(rules)
-    check.check_pending(rules, docs)
-    details = check.check_specific(rules, docs)
-    meta_regions = regions.check()
+    rules = check.load_rules(root=root)
+    docs = check.check_sources(rules, root=root)
+    check.check_pending(rules, docs, root=root)
+    details = check.check_specific(rules, docs, root=root)
+    meta_regions = regions.check(root / "Regions/APNIC")
     compiled_bundles, bundle_outputs = bundles.compile_bundles(rules, docs, root=root)
-    exact_hosts = exact.collect(rules, docs, details)
+    exact_hosts = exact.collect(rules, docs, details, root=root)
     exact_files = exact.files(exact_hosts)
 
     surge_paths = sorted(p.relative_to(root).as_posix() for p in (root / "Surge").rglob("*.list"))
@@ -358,6 +365,11 @@ def build_data(root=check.ROOT):
         ds_mirror = pages_list_url(ds_path) if ds_path else None
         example = addresses(rs_mirror, rs_url, ds_mirror, ds_url)
         group_label = "生态全家桶" if spec["group"] == "ecosystem" else "业务聚合"
+        compile_desc = (
+            f"合并 {len(item['sources'])} 份主库文件，自动去重、吸收冗余并折叠相邻 IP 网段。"
+            if item["has_ip"]
+            else f"合并 {len(item['sources'])} 份主库文件，自动去重并吸收冗余主机。"
+        )
         bundle_items.append({
             "id": rs_path,
             "view": "bundles",
@@ -366,10 +378,10 @@ def build_data(root=check.ROOT):
             "title": spec["title"],
             "name": spec["name"],
             "subtitle": ds_path if ds_path else rs_path,
-            "scenario": f"{spec['description']}。合并 {len(item['sources'])} 份主库文件，自动去重、吸收冗余并折叠相邻 IP 网段。",
+            "scenario": f"{spec['description']}。{compile_desc}",
             "shortDesc": spec["description"],
-            "format": "RULE-SET" if item["has_ip"] else "DOMAIN-SET",
-            "hasDomainSet": bool(ds_path and not item["has_ip"]),
+            "format": "DOMAIN-SET" if ds_path else "RULE-SET",
+            "hasDomainSet": bool(ds_path),
             "hasRuleSet": True,
             "hasIp": item["has_ip"],
             "staleHosts": stale,
@@ -379,7 +391,6 @@ def build_data(root=check.ROOT):
             "sourceCount": len(item["sources"]),
             "domainSetMirrorUrl": ds_mirror,
             "domainSetUrl": ds_url,
-            "domainSetGithubUrl": (REPO_BLOB + quote(ds_path)) if ds_path else None,
             "mirrorUrl": rs_mirror,
             "rawUrl": rs_url,
             "githubUrl": REPO_BLOB + quote(rs_path),

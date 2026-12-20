@@ -140,7 +140,7 @@ def match_target(target, rules, region_nets=None):
         addr = None
 
     if addr is not None:
-        if addr.is_private or addr.is_loopback or addr.is_link_local or addr.is_multicast:
+        if not addr.is_global:
             return "LAN/LOCAL"
         hits = list(audit.matches_ip(addr, rules))
         if hits:

@@ -2,6 +2,8 @@ name: FlowAtlas checks
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
   schedule:
     - cron: '17 4 * * 1'
@@ -31,11 +33,11 @@ jobs:
         if: steps.offline.outcome == 'success' && github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
         run: python3 tools/verify_links.py --online
       - name: Compare official Telegram CIDR list
-        if: always() && !cancelled() && steps.offline.outcome == 'success' && github.event_name != 'push'
+        if: always() && !cancelled() && steps.offline.outcome == 'success' && github.event_name != 'push' && github.event_name != 'pull_request'
         run: python3 tools/service_ips.py --service telegram --latest
       - name: Report DNS observations
-        if: always() && !cancelled() && steps.offline.outcome == 'success' && github.event_name != 'push'
+        if: always() && !cancelled() && steps.offline.outcome == 'success' && github.event_name != 'push' && github.event_name != 'pull_request'
         run: python3 tools/dns_report.py --doh google
       - name: Compare latest APNIC report
-        if: always() && !cancelled() && steps.offline.outcome == 'success' && github.event_name != 'push'
+        if: always() && !cancelled() && steps.offline.outcome == 'success' && github.event_name != 'push' && github.event_name != 'pull_request'
         run: python3 tools/regions.py --latest
