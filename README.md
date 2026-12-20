@@ -1,8 +1,26 @@
 # FlowAtlas
 
-Surge 分流规则库，包含按服务划分的域名与服务 IP 规则、可直接订阅的聚合规则包，以及独立的[地区 IP 规则](#地区-ip-规则)。不含广告过滤、策略名称或连接建议。
+独立整理、零第三方规则导入的 **Surge 分流规则库**。所有域名与服务 IP 均按服务商官方文档、公开 CIDR 清单或实测 HTTPS 响应逐条核对留档；地区 IP 由 APNIC 官方分配报告生成。不含广告过滤、策略名称或连接建议。
 
-[发布与下载](https://github.com/Luke-Lab666/FlowAtlas/releases) · [聚合规则目录](BUNDLES.md) · [第十三阶段核验](AUDIT-13.md) · [变更记录](CHANGELOG.md)
+[在线浏览与检索（Pages）](https://luke-lab666.github.io/FlowAtlas/) · [发布与下载](https://github.com/Luke-Lab666/FlowAtlas/releases) · [聚合规则目录](BUNDLES.md) · [第十三阶段核验](AUDIT-13.md) · [变更记录](CHANGELOG.md)
+
+## 怎么选与怎么用
+
+1. **按场景直接引用（推荐）**：打开 [在线检索站](https://luke-lab666.github.io/FlowAtlas/) 或 [聚合规则目录](BUNDLES.md)，直接用 5～15 条 `DOMAIN-SET` / `RULE-SET` 搭完日常分流；纯域名聚合包优先用 `DOMAIN-SET`，含官方服务 IP 的聚合包用 `RULE-SET`。
+2. **复制单条或整份规则到自己的配置**：在 [GitHub Pages](https://luke-lab666.github.io/FlowAtlas/) 按分类或关键词搜索，一键复制单条规则、整份规则或 Surge 引用行，粘贴到自己的 `[Rule]` 或内联 `[Ruleset]`。
+3. **固定版本或离线使用**：在线订阅可将链接中的 `/main/` 替换为发布标签（例如 `/v1.1.0/`）；离线使用可在 [Releases](https://github.com/Luke-Lab666/FlowAtlas/releases) 下载对应 ZIP 并用 `SHA256SUMS` 校验。
+
+## 目录导航
+
+| 路径 | 用途 | 适用场景 |
+| --- | --- | --- |
+| [Bundles/](Bundles/) · [目录](BUNDLES.md) | 生态全家桶与策略组聚合包（`RuleSet/` 与 `DomainSet/`） | 日常主力订阅，覆盖全部主库服务且自动去重 |
+| [Surge/](Surge/) · [目录](CATALOG.md) | 按 23 类服务划分的原子规则（含 `no-resolve` 官方服务 IP） | 需要精确挑选单个服务时引用 |
+| [Exact/](Exact/) · [目录](EXACT.md) | 严格单主机版（仅 `DOMAIN`，自动派生） | 不希望通配后缀误伤同域其他业务时使用 |
+| [Specific/](Specific/) · [目录](SPECIFIC.md) | 业务细分主机（登录、下载、推流、API 等，仅 `DOMAIN`） | 置于主库/聚合包之前，为单一子功能单独指派策略 |
+| [Regions/](Regions/) · [说明](Regions/README.md) | APNIC 8 地区 IPv4 / IPv6 与合并版 `CC.list` | 放在域名规则之后，按登记地区做直连或分流兜底 |
+| [site/](site/) · [tools/](tools/) | GitHub Pages 前端源码与全标准库校验/构建/抓包回放脚本 | 本地校验、刷新索引、构建 Pages 与回放 Surge 日志 |
+| 核验与溯源文档 | [SOURCES.md](SOURCES.md)、[REVIEW.md](REVIEW.md)、[MAINTENANCE.md](MAINTENANCE.md)、[CHANGELOG.md](CHANGELOG.md) 及历史 `AUDIT*.md` | 查阅每条规则的第一方出处、过时/未解析标注与历史审计 |
 
 ## 订阅目录
 
