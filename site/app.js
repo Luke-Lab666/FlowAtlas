@@ -1,5 +1,16 @@
 (() => {
+  const PAGE_SIZE = 50;
+  const VIEWS = ['bundles', 'surge', 'exact', 'specific', 'regions'];
+  const VIEW_LABELS = {
+    all: '全库结果',
+    bundles: '聚合包',
+    surge: '主库服务',
+    exact: '精确版',
+    specific: '细分版',
+    regions: '地区 IP',
+  };
   const VIEW_NOTES = {
+    all: '正在跨全部五个视图搜索（结果已标注来源视图）。点击上方任意视图标签可收窄范围。',
     bundles: '聚合包从主库已补证规则自动编译、去重并稳定排序。纯域名聚合包推荐在 Surge 中使用 DOMAIN-SET；含官方服务 IP 的包请使用 RULE-SET。',
     surge: '主库按 23 个业务场景划分原子规则，包含精确主机、域名后缀与带 no-resolve 的第一方官方服务 IP。',
     exact: '精确版仅保留明确核对的单个主机（全部为 DOMAIN），不匹配未列出的子域或动态节点。',
@@ -12,11 +23,16 @@
     extra: null,
     extraPromise: null,
     view: 'bundles',
+    viewBeforeSearch: 'bundles',
+    pinnedViewDuringSearch: false,
     category: 'all',
     filter: 'all',
     query: '',
+    renderedCount: PAGE_SIZE,
+    currentVisible: [],
     activeItem: null,
     inFileQuery: '',
+    filteredLines: [],
   };
 
   const $ = (id) => document.getElementById(id);
@@ -35,7 +51,7 @@
     el.textContent = msg;
     el.hidden = false;
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => { el.hidden = true; }, 1800);
+    toastTimer = setTimeout(() => { el.hidden = true; }, 1900);
   }
 
   async function copyText(text, label) {
@@ -77,6 +93,62 @@
     });
   }
 
+  function syncSearchPlaceholder() {
+    const input = $('searchInput');
+    const isMobile = window.matchMedia && window.matchMedia('(max-width: 680px)').matches;
+    input.placeholder = isMobile
+      ? '搜服务名、域名或 IP'
+      : '搜索服务名、域名、IP 或场景（自动跨全部视图搜索）';
+  }
+
+  function updateScrollFade(wrapId, scrollerEl) {
+    const wrap = $(wrapId);
+    if (!wrap || !scrollerEl) return;
+    const maxScroll = scrollerEl.scrollWidth - scrollerEl.clientWidth;
+    if (maxScroll <= 2) {
+      wrap.classList.remove('can-scroll-left', 'can-scroll-right');
+      return;
+    }
+    wrap.classList.toggle('can-scroll-left', scrollerEl.scrollLeft > 2);
+    wrap.classList.toggle('can-scroll-right', scrollerEl.scrollLeft < maxScroll - 2);
+  }
+
+  function bindScrollFades() {
+    const pairs = [
+      ['tabsWrap', $('viewTabs')],
+      ['catWrap', $('categoryList')],
+    ];
+    for (const [wrapId, el] of pairs) {
+      el.addEventListener('scroll', () => updateScrollFade(wrapId, el), { passive: true });
+    }
+    window.addEventListener('resize', () => {
+      syncSearchPlaceholder();
+      for (const [wrapId, el] of pairs) updateScrollFade(wrapId, el);
+    });
+  }
+
+  function buildUrl() {
+    const params = new URLSearchParams();
+    if (state.view && state.view !== 'bundles') params.set('view', state.view);
+    if (state.query.trim()) params.set('q', state.query.trim());
+    if (state.category && state.category !== 'all') params.set('cat', state.category);
+    if (state.filter && state.filter !== 'all') params.set('filter', state.filter);
+    if (state.activeItem) params.set('rule', state.activeItem.id);
+    const qs = params.toString();
+    return qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+  }
+
+  function syncUrl(push = false) {
+    const target = buildUrl();
+    const current = window.location.pathname + window.location.search;
+    if (target === current) return;
+    if (push) {
+      window.history.pushState(null, '', target);
+    } else {
+      window.history.replaceState(null, '', target);
+    }
+  }
+
   async function ensureExtra() {
     if (state.extra) return state.extra;
     if (!state.extraPromise) {
@@ -100,30 +172,33 @@
     if (view === 'regions') return state.primary.regions;
     if (view === 'exact') return state.extra ? state.extra.exact : [];
     if (view === 'specific') return state.extra ? state.extra.specific : [];
+    if (view === 'all') {
+      return [
+        ...state.primary.bundles,
+        ...state.primary.surge,
+        ...(state.extra ? state.extra.exact : []),
+        ...(state.extra ? state.extra.specific : []),
+        ...state.primary.regions,
+      ];
+    }
     return [];
   }
 
-  function renderMetrics(summary) {
+  function renderHeaderMeta(summary) {
     $('mBundles').textContent = summary.bundleRuleSetCount.toLocaleString();
     $('mSurge').textContent = summary.surgeFileCount.toLocaleString();
     $('mRules').textContent = summary.surgeRuleCount.toLocaleString();
     $('mRegions').textContent = summary.regionFileCount.toLocaleString();
-    $('versionTag').textContent = `APNIC ${summary.apnicSerial}`;
+    $('versionTag').textContent = `${summary.version} · ${summary.updatedDate}`;
 
-    const tabCounts = {
-      bundles: summary.bundleRuleSetCount,
-      surge: summary.surgeFileCount,
-      exact: summary.exactFileCount,
-      specific: summary.specificFileCount,
-      regions: summary.regionFileCount,
-    };
-    document.querySelectorAll('[data-count]').forEach((el) => {
-      const key = el.getAttribute('data-count');
-      if (tabCounts[key] !== undefined) el.textContent = tabCounts[key];
-    });
+    if (summary.latestAudit && summary.latestAudit.url) {
+      const link = $('latestAuditLink');
+      link.href = summary.latestAudit.url;
+      link.textContent = `最新核验 (${summary.latestAudit.name})`;
+    }
   }
 
-  function filterItems(rawItems) {
+  function matchSingleView(rawItems) {
     const q = state.query.trim().toLowerCase();
     const matched = [];
     for (const item of rawItems) {
@@ -133,24 +208,70 @@
       let matchedRule = null;
       if (q) {
         const hay = `${item.title} ${item.name} ${item.subtitle} ${item.categoryLabel} ${item.scenario}`.toLowerCase();
-        if (!hay.includes(q)) {
-          matchedRule = item.rules.find((r) => r.toLowerCase().includes(q)) || null;
-          if (!matchedRule) continue;
-        } else {
-          matchedRule = item.rules.find((r) => r.toLowerCase().includes(q)) || null;
-        }
+        matchedRule = item.rules.find((r) => r.toLowerCase().includes(q)) || null;
+        if (!hay.includes(q) && !matchedRule) continue;
       }
       matched.push({ item, matchedRule });
     }
     return matched;
   }
 
+  function computeAllViewMatches() {
+    const byView = {};
+    let totalAll = 0;
+    for (const v of VIEWS) {
+      const hits = matchSingleView(itemsForView(v));
+      byView[v] = hits;
+      totalAll += hits.length;
+    }
+    return { byView, totalAll };
+  }
+
+  function syncTabUI(byView, totalAll) {
+    const hasQuery = Boolean(state.query.trim());
+    const tabAll = $('tabAll');
+    tabAll.hidden = !hasQuery && state.view !== 'all';
+
+    const summary = state.primary.summary;
+    const baseCounts = {
+      bundles: summary.bundleRuleSetCount,
+      surge: summary.surgeFileCount,
+      exact: summary.exactFileCount,
+      specific: summary.specificFileCount,
+      regions: summary.regionFileCount,
+    };
+
+    document.querySelectorAll('#viewTabs .tab').forEach((btn) => {
+      const v = btn.dataset.view;
+      const active = v === state.view;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-selected', String(active));
+      const countEl = btn.querySelector('[data-count]');
+      if (!countEl) return;
+      if (v === 'all') {
+        countEl.textContent = totalAll;
+      } else if (hasQuery || state.filter !== 'all') {
+        if ((v === 'exact' || v === 'specific') && !state.extra) {
+          countEl.textContent = '…';
+        } else {
+          countEl.textContent = byView[v].length;
+        }
+      } else {
+        countEl.textContent = baseCounts[v];
+      }
+    });
+    updateScrollFade('tabsWrap', $('viewTabs'));
+  }
+
   function renderCategories(allMatching) {
     const counts = new Map();
     const labels = new Map();
+    const useViewAsCat = state.view === 'all';
     for (const { item } of allMatching) {
-      counts.set(item.category, (counts.get(item.category) || 0) + 1);
-      labels.set(item.category, item.categoryLabel);
+      const key = useViewAsCat ? item.view : item.category;
+      const label = useViewAsCat ? VIEW_LABELS[item.view] : item.categoryLabel;
+      counts.set(key, (counts.get(key) || 0) + 1);
+      labels.set(key, label);
     }
 
     if (state.category !== 'all' && !counts.has(state.category)) {
@@ -158,7 +279,7 @@
     }
 
     const list = $('categoryList');
-    const entries = [['all', '全部分类', allMatching.length]];
+    const entries = [['all', useViewAsCat ? '全部视图' : '全部分类', allMatching.length]];
     for (const [key, count] of counts.entries()) {
       entries.push([key, labels.get(key), count]);
     }
@@ -171,6 +292,7 @@
         </button>
       </li>
     `).join('');
+    requestAnimationFrame(() => updateScrollFade('catWrap', list));
   }
 
   function primarySurgeLine(item) {
@@ -184,91 +306,176 @@
     return `RULE-SET,${item.rawUrl},${policy}`;
   }
 
-  function renderTable() {
+  function renderRowHtml({ item, matchedRule }, showViewBadge) {
+    const badges = [];
+    if (showViewBadge) {
+      badges.push(`<span class="badge badge-view">${escapeHtml(VIEW_LABELS[item.view])}</span>`);
+    }
+    badges.push(`<span class="badge">${escapeHtml(item.categoryLabel)}</span>`);
+    if (item.hasIp) badges.push('<span class="badge badge-accent">含 IP</span>');
+    if (item.staleHosts && item.staleHosts.length) {
+      badges.push(`<span class="badge badge-warn">暂未解析 ${item.staleHosts.length}</span>`);
+    }
+    const matchHtml = matchedRule
+      ? `<div class="row-match">命中：${escapeHtml(matchedRule)}</div>`
+      : '';
+    return `
+      <tr data-id="${escapeHtml(item.id)}" tabindex="0">
+        <td class="col-title">
+          <div class="row-head">
+            <span class="row-title">${escapeHtml(item.title)}</span>
+            ${badges.join('')}
+          </div>
+          <div class="row-path">${escapeHtml(item.subtitle)}</div>
+          <p class="row-scenario">${escapeHtml(item.scenario)}</p>
+          ${matchHtml}
+        </td>
+        <td class="col-format">
+          <span class="badge">${escapeHtml(item.format)}</span>
+        </td>
+        <td class="col-count">
+          <span class="count-num">${item.count.toLocaleString()}</span>
+        </td>
+        <td class="col-actions">
+          <div class="row-actions">
+            <button type="button" class="btn btn-sm" data-copy-ref="${escapeHtml(item.id)}">复制引用</button>
+            <a class="btn btn-sm" href="${escapeHtml(item.rawUrl)}" target="_blank" rel="noopener" data-stop="1">原文</a>
+          </div>
+        </td>
+      </tr>
+    `;
+  }
+
+  function renderPageRows(reset = true) {
+    const tbody = $('ruleTbody');
+    const visible = state.currentVisible;
+    const showViewBadge = state.view === 'all';
+    const sliceEnd = Math.min(state.renderedCount, visible.length);
+
+    if (reset) {
+      tbody.innerHTML = visible.slice(0, sliceEnd).map((entry) => renderRowHtml(entry, showViewBadge)).join('');
+    } else {
+      const start = tbody.children.length;
+      if (start < sliceEnd) {
+        tbody.insertAdjacentHTML(
+          'beforeend',
+          visible.slice(start, sliceEnd).map((entry) => renderRowHtml(entry, showViewBadge)).join('')
+        );
+      }
+    }
+
+    const bar = $('loadMoreBar');
+    if (sliceEnd < visible.length) {
+      const remain = visible.length - sliceEnd;
+      const nextStep = Math.min(PAGE_SIZE, remain);
+      bar.hidden = false;
+      $('loadMoreInfo').textContent = `已显示 ${sliceEnd} / ${visible.length} 份规则集`;
+      $('loadMoreBtn').textContent = `加载更多 ${nextStep} 份`;
+    } else {
+      bar.hidden = true;
+    }
+  }
+
+  function renderTable({ resetPaging = true, syncHistory = true } = {}) {
+    if (resetPaging) state.renderedCount = PAGE_SIZE;
     $('viewNote').textContent = VIEW_NOTES[state.view] || '';
-    const rawItems = itemsForView(state.view);
-    const allMatching = filterItems(rawItems);
+
+    const { byView, totalAll } = computeAllViewMatches();
+    syncTabUI(byView, totalAll);
+
+    const allMatching = state.view === 'all'
+      ? VIEWS.flatMap((v) => byView[v])
+      : byView[state.view];
+
     renderCategories(allMatching);
 
     const visible = state.category === 'all'
       ? allMatching
-      : allMatching.filter(({ item }) => item.category === state.category);
+      : allMatching.filter(({ item }) => (state.view === 'all' ? item.view : item.category) === state.category);
 
+    state.currentVisible = visible;
     const totalRules = visible.reduce((sum, { item }) => sum + item.count, 0);
-    $('resultsSummary').textContent = `显示 ${visible.length} 份规则集 · 合计 ${totalRules.toLocaleString()} 条规则`;
+    const scopeText = state.view === 'all' ? '全库匹配' : VIEW_LABELS[state.view];
+    $('resultsSummary').textContent = `${scopeText} · ${visible.length} 份规则集 · 合计 ${totalRules.toLocaleString()} 条规则`;
 
-    const tbody = $('ruleTbody');
+    const wrap = $('ruleTable').closest('.rule-table-wrap');
     const empty = $('emptyState');
-    const wrap = tbody.closest('.rule-table-wrap');
 
     if (visible.length === 0) {
-      tbody.innerHTML = '';
+      $('ruleTbody').innerHTML = '';
       wrap.hidden = true;
+      $('loadMoreBar').hidden = true;
       empty.hidden = false;
-      return;
+
+      const others = VIEWS.filter((v) => v !== state.view && byView[v].length > 0);
+      const otherBox = $('otherViewHits');
+      if (others.length > 0) {
+        const sumOthers = others.reduce((acc, v) => acc + byView[v].length, 0);
+        $('emptyTitle').textContent = `当前视图（${VIEW_LABELS[state.view]}）无匹配结果`;
+        $('emptyDesc').textContent = `其他视图共找到 ${sumOthers} 份匹配，点击可直接切换：`;
+        otherBox.hidden = false;
+        otherBox.innerHTML = others.map((v) => `
+          <button type="button" class="btn btn-primary" data-jump-view="${v}">
+            ${escapeHtml(VIEW_LABELS[v])}（${byView[v].length}）
+          </button>
+        `).join('');
+      } else {
+        $('emptyTitle').textContent = '当前条件下没有匹配的规则';
+        $('emptyDesc').textContent = '尝试缩短关键词、切换到其他视图，或清空筛选条件。';
+        otherBox.hidden = true;
+        otherBox.innerHTML = '';
+      }
+    } else {
+      wrap.hidden = false;
+      empty.hidden = true;
+      renderPageRows(true);
     }
 
-    wrap.hidden = false;
-    empty.hidden = true;
-
-    tbody.innerHTML = visible.map(({ item, matchedRule }) => {
-      const badges = [];
-      if (item.hasIp) badges.push('<span class="badge badge-accent">含 IP</span>');
-      if (item.staleHosts && item.staleHosts.length) {
-        badges.push(`<span class="badge badge-warn">暂未解析 ${item.staleHosts.length}</span>`);
-      }
-      const matchHtml = matchedRule
-        ? `<div class="row-match">命中：${escapeHtml(matchedRule)}</div>`
-        : '';
-      return `
-        <tr data-id="${escapeHtml(item.id)}" tabindex="0">
-          <td class="col-title">
-            <div class="row-head">
-              <span class="row-title">${escapeHtml(item.title)}</span>
-              <span class="badge">${escapeHtml(item.categoryLabel)}</span>
-              ${badges.join('')}
-            </div>
-            <div class="row-path">${escapeHtml(item.subtitle)}</div>
-            <p class="row-scenario">${escapeHtml(item.scenario)}</p>
-            ${matchHtml}
-          </td>
-          <td class="col-format">
-            <span class="badge">${escapeHtml(item.format)}</span>
-          </td>
-          <td class="col-count">
-            <span class="count-num">${item.count.toLocaleString()}</span>
-          </td>
-          <td class="col-actions">
-            <div class="row-actions">
-              <button type="button" class="btn btn-sm" data-copy-ref="${escapeHtml(item.id)}">复制引用</button>
-              <a class="btn btn-sm" href="${escapeHtml(item.rawUrl)}" target="_blank" rel="noopener" data-stop="1">原文</a>
-            </div>
-          </td>
-        </tr>
-      `;
-    }).join('');
+    if (syncHistory) syncUrl(false);
   }
 
   function findItemById(id) {
-    for (const view of ['bundles', 'surge', 'regions', 'exact', 'specific']) {
+    for (const view of VIEWS) {
       const found = itemsForView(view).find((x) => x.id === id);
       if (found) return found;
     }
     return null;
   }
 
+  function updateCopyButtons(item, matchedCount) {
+    const inQ = state.inFileQuery.trim();
+    const filteredBtn = $('copyFilteredRulesBtn');
+    const allBtn = $('copyAllRulesBtn');
+    const totalStored = item.rules.length;
+
+    if (inQ) {
+      filteredBtn.hidden = false;
+      filteredBtn.textContent = `复制筛选结果（${matchedCount} 条）`;
+      filteredBtn.disabled = matchedCount === 0;
+      allBtn.textContent = item.truncated
+        ? `复制预览 ${totalStored} 条（未筛选）`
+        : `复制全部 ${totalStored} 条（未筛选）`;
+    } else {
+      filteredBtn.hidden = true;
+      allBtn.textContent = item.truncated
+        ? `复制预览（前 ${totalStored} / 共 ${item.count.toLocaleString()} 条）`
+        : `复制全部（${totalStored} 条）`;
+    }
+  }
+
   function renderDetailLines(item) {
-    const q = (state.inFileQuery || state.query).trim().toLowerCase();
+    const highlightQ = (state.inFileQuery || state.query).trim().toLowerCase();
     const inQ = state.inFileQuery.trim().toLowerCase();
     const staleSet = new Set(item.staleHosts || []);
     const list = $('detailLines');
 
     const rows = [];
+    const matchedLines = [];
     item.rules.forEach((line, idx) => {
       if (inQ && !line.toLowerCase().includes(inQ)) return;
-      const isHit = Boolean(q) && line.toLowerCase().includes(q);
-      const parts = line.split(',');
-      const val = parts[1] || '';
+      matchedLines.push(line);
+      const isHit = Boolean(highlightQ) && line.toLowerCase().includes(highlightQ);
+      const val = (line.split(',')[1] || '');
       const isStale = staleSet.has(val);
       rows.push(`
         <li class="line-item${isHit ? ' is-hit' : ''}">
@@ -282,18 +489,22 @@
       `);
     });
 
+    state.filteredLines = matchedLines;
+    updateCopyButtons(item, matchedLines.length);
+
     list.innerHTML = rows.length
       ? rows.join('')
       : '<li class="line-item"><span class="detail-text">当前文件内无匹配条目</span></li>';
   }
 
-  function openDetail(item) {
+  function openDetail(item, { pushHistory = true } = {}) {
     state.activeItem = item;
     state.inFileQuery = '';
     $('inFileFilter').value = '';
     $('inFileFilter').hidden = item.rules.length <= 12;
 
     const meta = [
+      `<span class="badge badge-view">${escapeHtml(VIEW_LABELS[item.view])}</span>`,
       `<span class="badge">${escapeHtml(item.categoryLabel)}</span>`,
       `<span class="badge badge-accent">${escapeHtml(item.format)}</span>`,
       `<span class="badge">${item.count.toLocaleString()} 条</span>`,
@@ -305,12 +516,13 @@
 
     const actionButtons = [
       `<button type="button" class="btn btn-primary" id="copyPrimaryRefBtn">复制 Surge 引用</button>`,
-      `<a class="btn" href="${escapeHtml(item.rawUrl)}" target="_blank" rel="noopener">查看 Raw 原文</a>`,
+      `<button type="button" class="btn" id="copyShareLinkBtn">复制分享链接</button>`,
+      `<a class="btn" href="${escapeHtml(item.rawUrl)}" target="_blank" rel="noopener">Raw 原文</a>`,
       `<a class="btn" href="${escapeHtml(item.githubUrl)}" target="_blank" rel="noopener">GitHub 文件</a>`,
     ];
     if (item.domainSetUrl) {
       actionButtons.splice(
-        1,
+        2,
         0,
         `<a class="btn" href="${escapeHtml(item.domainSetUrl)}" target="_blank" rel="noopener">DOMAIN-SET 原文</a>`
       );
@@ -319,6 +531,10 @@
 
     $('copyPrimaryRefBtn').addEventListener('click', () => {
       copyText(primarySurgeLine(item), '已复制 Surge 引用行');
+    });
+    $('copyShareLinkBtn').addEventListener('click', () => {
+      syncUrl(false);
+      copyText(window.location.href, '已复制本规则直达分享链接');
     });
 
     $('detailScenario').textContent = item.scenario;
@@ -348,10 +564,8 @@
     if (item.truncated) {
       truncNote.hidden = false;
       truncNote.innerHTML = `该地区文件共 ${item.count.toLocaleString()} 条网段，此处展示前 ${item.rules.length} 条预览，完整列表请打开 <a href="${escapeHtml(item.rawUrl)}" target="_blank" rel="noopener">Raw 原文</a>。`;
-      $('copyAllRulesBtn').textContent = '复制预览条目';
     } else {
       truncNote.hidden = true;
-      $('copyAllRulesBtn').textContent = '复制全部规则';
     }
 
     renderDetailLines(item);
@@ -360,25 +574,30 @@
     $('detailDrawer').classList.add('is-open');
     $('detailDrawer').setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
+
+    syncUrl(pushHistory);
   }
 
-  function closeDetail() {
+  function closeDetail({ syncHistory = true } = {}) {
     state.activeItem = null;
     $('drawerBackdrop').hidden = true;
     $('detailDrawer').classList.remove('is-open');
     $('detailDrawer').setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
+    if (syncHistory) syncUrl(false);
   }
 
-  async function switchView(view) {
+  async function switchView(view, { fromUser = true, syncHistory = true } = {}) {
     state.view = view;
     state.category = 'all';
-    document.querySelectorAll('#viewTabs .tab').forEach((btn) => {
-      const active = btn.dataset.view === view;
-      btn.classList.toggle('is-active', active);
-      btn.setAttribute('aria-selected', String(active));
-    });
-    if ((view === 'exact' || view === 'specific') && !state.extra) {
+    if (fromUser) {
+      if (state.query.trim()) {
+        state.pinnedViewDuringSearch = view !== 'all';
+      } else if (view !== 'all') {
+        state.viewBeforeSearch = view;
+      }
+    }
+    if ((view === 'all' || view === 'exact' || view === 'specific') && !state.extra) {
       $('resultsSummary').textContent = '正在加载扩展规则索引…';
       try {
         await ensureExtra();
@@ -387,57 +606,168 @@
         return;
       }
     }
-    renderTable();
+    renderTable({ resetPaging: true, syncHistory });
+  }
+
+  async function applyUrlState() {
+    const params = new URLSearchParams(window.location.search);
+    const q = params.get('q') || '';
+    const viewParam = params.get('view');
+    const cat = params.get('cat') || 'all';
+    const filter = params.get('filter') || 'all';
+    const ruleId = params.get('rule') || '';
+
+    state.query = q;
+    $('searchInput').value = q;
+    $('clearSearch').hidden = !q;
+
+    state.filter = ['all', 'ip', 'stale'].includes(filter) ? filter : 'all';
+    document.querySelectorAll('.filter-btn').forEach((b) => {
+      b.classList.toggle('is-active', b.dataset.filter === state.filter);
+    });
+
+    const validViews = ['all', ...VIEWS];
+    if (viewParam && validViews.includes(viewParam)) {
+      state.view = viewParam;
+      state.pinnedViewDuringSearch = Boolean(q) && viewParam !== 'all';
+      if (viewParam !== 'all') state.viewBeforeSearch = viewParam;
+    } else if (q) {
+      state.view = 'all';
+      state.pinnedViewDuringSearch = false;
+    } else {
+      state.view = 'bundles';
+    }
+    state.category = cat;
+
+    const needsExtra = (
+      state.view === 'all'
+      || state.view === 'exact'
+      || state.view === 'specific'
+      || Boolean(q)
+      || ruleId.startsWith('Exact/')
+      || ruleId.startsWith('Specific/')
+    );
+    if (needsExtra && !state.extra) {
+      await ensureExtra();
+    }
+
+    renderTable({ resetPaging: true, syncHistory: false });
+
+    if (ruleId) {
+      const target = findItemById(ruleId);
+      if (target) {
+        openDetail(target, { pushHistory: false });
+      }
+    } else if (state.activeItem) {
+      closeDetail({ syncHistory: false });
+    }
+  }
+
+  function setupInfiniteScroll() {
+    if (!('IntersectionObserver' in window)) return;
+    const observer = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting) && state.renderedCount < state.currentVisible.length) {
+        state.renderedCount += PAGE_SIZE;
+        renderPageRows(false);
+      }
+    }, { rootMargin: '220px 0px' });
+    observer.observe($('loadMoreBar'));
   }
 
   function bindEvents() {
     $('viewTabs').addEventListener('click', (e) => {
       const btn = e.target.closest('.tab');
-      if (btn) switchView(btn.dataset.view);
+      if (btn) switchView(btn.dataset.view, { fromUser: true });
     });
 
     $('categoryList').addEventListener('click', (e) => {
       const btn = e.target.closest('.cat-btn');
       if (!btn) return;
       state.category = btn.dataset.cat;
-      renderTable();
+      renderTable({ resetPaging: true });
     });
 
-    document.querySelector('.filter-group').addEventListener('click', (e) => {
+    document.querySelector('.filter-group').addEventListener('click', async (e) => {
       const btn = e.target.closest('.filter-btn');
       if (!btn) return;
       state.filter = btn.dataset.filter;
       document.querySelectorAll('.filter-btn').forEach((b) => {
         b.classList.toggle('is-active', b === btn);
       });
-      renderTable();
+      if (state.filter !== 'all' && !state.extra) {
+        await ensureExtra();
+      }
+      renderTable({ resetPaging: true });
     });
 
     const searchInput = $('searchInput');
-    searchInput.addEventListener('input', () => {
+    searchInput.addEventListener('input', async () => {
+      const prevEmpty = !state.query.trim();
       state.query = searchInput.value;
+      const nowEmpty = !state.query.trim();
       $('clearSearch').hidden = !state.query;
-      renderTable();
+
+      if (!nowEmpty) {
+        if (prevEmpty && !state.pinnedViewDuringSearch) {
+          if (state.view !== 'all') state.viewBeforeSearch = state.view;
+          state.view = 'all';
+          state.category = 'all';
+        }
+        renderTable({ resetPaging: true });
+        if (!state.extra) {
+          await ensureExtra();
+          renderTable({ resetPaging: true });
+        }
+      } else {
+        state.pinnedViewDuringSearch = false;
+        if (state.view === 'all') {
+          state.view = state.viewBeforeSearch || 'bundles';
+          state.category = 'all';
+        }
+        renderTable({ resetPaging: true });
+      }
     });
 
     $('clearSearch').addEventListener('click', () => {
       searchInput.value = '';
       state.query = '';
+      state.pinnedViewDuringSearch = false;
       $('clearSearch').hidden = true;
-      renderTable();
+      if (state.view === 'all') {
+        state.view = state.viewBeforeSearch || 'bundles';
+        state.category = 'all';
+      }
+      renderTable({ resetPaging: true });
       searchInput.focus();
+    });
+
+    $('otherViewHits').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-jump-view]');
+      if (btn) switchView(btn.dataset.jumpView, { fromUser: true });
     });
 
     $('resetFilters').addEventListener('click', () => {
       searchInput.value = '';
       state.query = '';
+      state.pinnedViewDuringSearch = false;
+      if (state.view === 'all') state.view = state.viewBeforeSearch || 'bundles';
       state.category = 'all';
       state.filter = 'all';
       $('clearSearch').hidden = true;
       document.querySelectorAll('.filter-btn').forEach((b) => {
         b.classList.toggle('is-active', b.dataset.filter === 'all');
       });
-      renderTable();
+      renderTable({ resetPaging: true });
+    });
+
+    $('loadMoreBtn').addEventListener('click', () => {
+      state.renderedCount += PAGE_SIZE;
+      renderPageRows(false);
+    });
+
+    $('showAllBtn').addEventListener('click', () => {
+      state.renderedCount = state.currentVisible.length;
+      renderPageRows(false);
     });
 
     $('ruleTbody').addEventListener('click', (e) => {
@@ -452,7 +782,7 @@
       const row = e.target.closest('tr[data-id]');
       if (!row) return;
       const item = findItemById(row.dataset.id);
-      if (item) openDetail(item);
+      if (item) openDetail(item, { pushHistory: true });
     });
 
     $('ruleTbody').addEventListener('keydown', (e) => {
@@ -460,19 +790,32 @@
       const row = e.target.closest('tr[data-id]');
       if (!row) return;
       const item = findItemById(row.dataset.id);
-      if (item) openDetail(item);
+      if (item) openDetail(item, { pushHistory: true });
     });
 
-    $('closeDrawer').addEventListener('click', closeDetail);
-    $('drawerBackdrop').addEventListener('click', closeDetail);
+    $('closeDrawer').addEventListener('click', () => closeDetail({ syncHistory: true }));
+    $('drawerBackdrop').addEventListener('click', () => closeDetail({ syncHistory: true }));
 
     $('copyExampleBtn').addEventListener('click', () => {
       if (state.activeItem) copyText(state.activeItem.example, '已复制 Surge 配置示例');
     });
 
+    $('copyFilteredRulesBtn').addEventListener('click', () => {
+      if (state.activeItem && state.filteredLines.length) {
+        copyText(
+          state.filteredLines.join('\n') + '\n',
+          `已复制筛选结果（${state.filteredLines.length} 条）`
+        );
+      }
+    });
+
     $('copyAllRulesBtn').addEventListener('click', () => {
       if (state.activeItem) {
-        copyText(state.activeItem.rules.join('\n') + '\n', `已复制 ${state.activeItem.rules.length} 条规则`);
+        const suffix = state.inFileQuery.trim() ? '（未筛选）' : '';
+        copyText(
+          state.activeItem.rules.join('\n') + '\n',
+          `已复制 ${state.activeItem.rules.length} 条规则${suffix}`
+        );
       }
     });
 
@@ -493,9 +836,13 @@
       });
     });
 
+    window.addEventListener('popstate', () => {
+      if (state.primary) applyUrlState();
+    });
+
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && state.activeItem) {
-        closeDetail();
+        closeDetail({ syncHistory: true });
       } else if (e.key === '/' && document.activeElement !== searchInput && !state.activeItem) {
         e.preventDefault();
         searchInput.focus();
@@ -505,13 +852,16 @@
 
   async function boot() {
     initTheme();
+    syncSearchPlaceholder();
+    bindScrollFades();
     bindEvents();
+    setupInfiniteScroll();
     try {
       const res = await fetch('./data/index.json');
       if (!res.ok) throw new Error('HTTP ' + res.status);
       state.primary = await res.json();
-      renderMetrics(state.primary.summary);
-      renderTable();
+      renderHeaderMeta(state.primary.summary);
+      await applyUrlState();
     } catch (err) {
       $('resultsSummary').textContent = `索引加载失败：${err.message}`;
     }
