@@ -930,7 +930,7 @@
 
 ## 第五阶段复核
 
-以下依据只证明记录中的关联。对照资源通过逐字节比较。播放器脚本的版本路径和页面响应头可能变化，后续复查可从入口重新定位。DNS 别名记录来自域名管理方，经 Google Public DNS 查询。详见[复核结果](AUDIT.md)。
+以下依据只证明记录中的关联。对照资源通过逐字节比较。播放器脚本的版本路径和页面响应头可能变化，后续复查可从入口重新定位。DNS 别名记录来自域名管理方，经 Google Public DNS 查询。详见[复核结果](docs/audits/AUDIT.md)。
 
 | 规则文件 | 匹配范围 | 依据 | 核对结果 |
 | --- | --- | --- | --- |
@@ -1316,7 +1316,7 @@
 
 ## 第九阶段复核
 
-证据范围与调整记录见[第九阶段复核](AUDIT-9.md)。图标比对使用原始文件字节。响应头、跳转与 DNS 别名可能随时间或地区变化。
+证据范围与调整记录见[第九阶段复核](docs/audits/AUDIT-9.md)。图标比对使用原始文件字节。响应头、跳转与 DNS 别名可能随时间或地区变化。
 
 | 规则文件 | 匹配范围 | 依据与核对结果 |
 | --- | --- | --- |
@@ -1338,7 +1338,7 @@
 
 ## 第十一阶段
 
-Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.com、humb.apple.com 和 itunes.apple.com 归入共享文件。GitHub Actions 存储主机取自 Meta API 的 domains.actions 和 domains.actions_inbound.full_domains 两份清单的交集，按完整名称匹配。Microsoft 365 采用全球版清单中的具体服务地址。[核对记录](AUDIT-11.md)
+Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.com、humb.apple.com 和 itunes.apple.com 归入共享文件。GitHub Actions 存储主机取自 Meta API 的 domains.actions 和 domains.actions_inbound.full_domains 两份清单的交集，按完整名称匹配。Microsoft 365 采用全球版清单中的具体服务地址。[核对记录](docs/audits/AUDIT-11.md)
 
 ### Apple
 

@@ -13,13 +13,13 @@
 | huluim.com | 收窄 | 仅保留 assets.huluim.com。另补登录页直接引用的 assetshuluimcom-a.akamaihd.net，其他 Akamai 客户域名不在此规则内。 |
 | twitchcdn.net | 收窄 | 仅保留 jtvnw.twitchcdn.net。原来的 jtvnw.net 后缀继续覆盖网页直接请求的 static-cdn.jtvnw.net。 |
 
-上述三处收窄后，根域和未列出的子域不再命中对应规则。另补 Google 翻译对不同网页生成的 translate.goog 子域，原站请求仍按原站域名匹配。所有变动都保留原文件路径。[核对依据](SOURCES.md#第九阶段复核)按规则文件列出。
+上述三处收窄后，根域和未列出的子域不再命中对应规则。另补 Google 翻译对不同网页生成的 translate.goog 子域，原站请求仍按原站域名匹配。所有变动都保留原文件路径。[核对依据](../../SOURCES.md#第九阶段复核)按规则文件列出。
 
-[余下 9 条记录](REVIEW.md#待补证)保留待查状态。Apple 位置服务的 DNS 别名不能区分系统定位与地图。Google API 的服务标识也不能单独证明客户端会连接该地址。网页翻译的新跳转域无法为旧的 translate.googleusercontent.com 补证。
+[余下 9 条记录](../../REVIEW.md#待补证)保留待查状态。Apple 位置服务的 DNS 别名不能区分系统定位与地图。Google API 的服务标识也不能单独证明客户端会连接该地址。网页翻译的新跳转域无法为旧的 translate.googleusercontent.com 补证。
 
 ## 图标对照
 
-从 [Netflix 首页](https://www.netflix.com/)和 [Hulu 登录页](https://auth.hulu.com/web/login)取得资源路径，比较同一路径在候选主机上的响应内容。Hulu 另对照了官网图标。运行 [verify_assets.py](tools/verify_assets.py) 可重做比对。
+从 [Netflix 首页](https://www.netflix.com/)和 [Hulu 登录页](https://auth.hulu.com/web/login)取得资源路径，比较同一路径在候选主机上的响应内容。Hulu 另对照了官网图标。运行 [verify_assets.py](../../tools/verify_assets.py) 可重做比对。
 
 | 服务 | 内容相同的文件数 | 本次 SHA-256 |
 | --- | ---: | --- |
@@ -38,4 +38,4 @@
 | ebank.95559.com.cn | 无 A 或 AAAA 记录 | [交通银行官网](https://www.bankcomm.com/BankCommSite/default.shtml)仍链接到此主机下的 CEBS 页面。 |
 | playground-assets-cdn.apple.com、playground-cdn.apple.com | 无 A 或 AAAA 记录 | [Apple 企业网络清单](https://support.apple.com/en-us/101555)仍列出两条 Swift Playgrounds 主机。 |
 
-以上记录区分资料出处和可解析性。保留规则不代表目前可连接。后缀规则另看[子域样本](tools/dns_samples.csv)。本轮加入 LivePhotosKit、暴雪目录与 Google 网页翻译的样本。Hulu 资源主机已改为精确规则，移出样本表。未进行 Surge 真机验证。
+以上记录区分资料出处和可解析性。保留规则不代表目前可连接。后缀规则另看[子域样本](../../tools/dns_samples.csv)。本轮加入 LivePhotosKit、暴雪目录与 Google 网页翻译的样本。Hulu 资源主机已改为精确规则，移出样本表。未进行 Surge 真机验证。

@@ -76,7 +76,8 @@ class PagesTests(unittest.TestCase):
     def test_stale_hosts_parsed_from_audit_file(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            (root / "AUDIT-11.md").write_text(
+            (root / "docs/audits").mkdir(parents=True, exist_ok=True)
+            (root / "docs/audits/AUDIT-11.md").write_text(
                 "## 仍在官方资料中的未解析主机\n\n"
                 "| 主机 | DNS 复查 | 依据 |\n"
                 "| --- | --- | --- |\n"

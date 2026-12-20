@@ -4,10 +4,10 @@
 
 | 目录 | 文件 | 文件内条目 | 匹配类型 |
 | --- | ---: | ---: | --- |
-| [主库](CATALOG.md) | 682 | 2,067 | DOMAIN、DOMAIN-SUFFIX |
-| [精确版](EXACT.md) | 681 | 2,359 | DOMAIN |
-| [细分版](SPECIFIC.md) | 355 | 505 | DOMAIN |
-| [地区 IP](CATALOG.md#apnic) | 16 | 26,086 | IP-CIDR、IP-CIDR6 |
+| [主库](../../CATALOG.md) | 682 | 2,067 | DOMAIN、DOMAIN-SUFFIX |
+| [精确版](../../EXACT.md) | 681 | 2,359 | DOMAIN |
+| [细分版](../../SPECIFIC.md) | 355 | 505 | DOMAIN |
+| [地区 IP](../../CATALOG.md#apnic) | 16 | 26,086 | IP-CIDR、IP-CIDR6 |
 
 ## Surge 语法
 
@@ -27,7 +27,7 @@
 
 ## 已知限制
 
-- 尚未在 Surge iOS 或 Mac 客户端验证外部规则集导入、更新或实际流量命中。[真机测试表](MAINTENANCE.md#surge-真机验证)保留未测状态。
+- 尚未在 Surge iOS 或 Mac 客户端验证外部规则集导入、更新或实际流量命中。[真机测试表](../../MAINTENANCE.md#surge-真机验证)保留未测状态。
 - [四个有官方依据的主机](AUDIT-11.md#仍在官方资料中的未解析主机)在复核时未取得 DNS 地址，继续保留。订阅文件可下载不能证明每个业务主机都可用。
 - 主库全部规则均有来源记录，因此本版 Surge-Sourced.zip 和 Surge-Rules.zip 内容相同。Steam 下载节点使用动态子域，精确版未列该文件。
-- APNIC 文件记录地址分配地区，不能确定实际服务器位置。详见[数据说明](Regions/README.md)。
+- APNIC 文件记录地址分配地区，不能确定实际服务器位置。详见[数据说明](../../Regions/README.md)。

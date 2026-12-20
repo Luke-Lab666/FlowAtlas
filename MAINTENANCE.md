@@ -98,7 +98,7 @@ git diff --stat
 
 ### 图标对照
 
-运行 `python3 tools/verify_assets.py` 单独复查[第九阶段的 Hulu 和 Netflix 图标](AUDIT-9.md#图标对照)。脚本只下载表中对应的公开资源，拒绝跳转，检查文件头和大小，再逐字节比较同组文件。
+运行 `python3 tools/verify_assets.py` 单独复查[第九阶段的 Hulu 和 Netflix 图标](docs/audits/AUDIT-9.md#图标对照)。脚本只下载表中对应的公开资源，拒绝跳转，检查文件头和大小，再逐字节比较同组文件。
 
 ## 本地 Surge 抓包回放（零第三方依赖）
 
@@ -115,7 +115,7 @@ python3 tools/surge_trace.py /path/to/recent.json --top 30 --csv dist/missed.csv
 
 ## Surge 真机验证
 
-[官方解析器检查和原文比对](AUDIT-12.md)无法验证客户端的实际行为。以下记录留待 Surge 客户端测试。记录平台、Surge 版本、命中的文件、覆盖冲突和测试日期。测试用例只说明匹配范围。
+[官方解析器检查和原文比对](docs/audits/AUDIT-12.md)无法验证客户端的实际行为。以下记录留待 Surge 客户端测试。记录平台、Surge 版本、命中的文件、覆盖冲突和测试日期。测试用例只说明匹配范围。
 
 | 输入 | 预期匹配 | 真机结果 |
 | --- | --- | --- |

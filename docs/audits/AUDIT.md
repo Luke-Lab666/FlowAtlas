@@ -9,9 +9,9 @@
 | 保留原匹配并补充依据 | 11 | Steam 4 条、YouTube 2 条、抖音 2 条、哔哩哔哩 1 条、百度网盘 1 条、Google 搜索建议 1 条 |
 | 收窄为精确主机 | 2 | slack-imgs.com、qqmusic.qq.com 继续匹配，其他子域不再由这两条规则覆盖 |
 | 移出 | 2 | accounts.google.cn 和 figmausercontent.com，核对过程见下表 |
-| 保留待查 | 15 | [逐项记录及缺少的依据](REVIEW.md#待补证) |
+| 保留待查 | 15 | [逐项记录及缺少的依据](../../REVIEW.md#待补证) |
 
-[13 条新增依据](SOURCES.md#第五阶段复核)逐项列出了网页、播放器脚本、公开 DNS 记录或资源对照链接。原有文件路径均保留。可选细分规则、地区 IP 规则没有变化。
+[13 条新增依据](../../SOURCES.md#第五阶段复核)逐项列出了网页、播放器脚本、公开 DNS 记录或资源对照链接。原有文件路径均保留。可选细分规则、地区 IP 规则没有变化。
 
 ## 5 个在两处都未取得地址的精确主机
 
@@ -26,14 +26,14 @@
 
 通过 Google Public DNS 复查，以下 9 个主机均取得 IPv4 地址。保留现有精确规则。
 
-- [GitHub Meta API](https://api.github.com/meta) 和 [Copilot 清单](https://docs.github.com/en/copilot/reference/copilot-allowlist-reference)列出了 [GitHubCopilot.list](Surge/AI/GitHubCopilot.list) 中本轮结果不同的六个 webpubsub.azure.com 主机，分别是默认、centralus、centralus-02、eastasia、westus 和 westus3。
+- [GitHub Meta API](https://api.github.com/meta) 和 [Copilot 清单](https://docs.github.com/en/copilot/reference/copilot-allowlist-reference)列出了 [GitHubCopilot.list](../../Surge/AI/GitHubCopilot.list) 中本轮结果不同的六个 webpubsub.azure.com 主机，分别是默认、centralus、centralus-02、eastasia、westus 和 westus3。
 - 京东的 api.m.jd.com、jr.jd.com 与百度网盘的 d.pcs.baidu.com 均可沿别名链解析。百度网盘另有[开放平台](https://yun.baidu.com/union/)页面引用。
 
 ## 67 个根域未取得地址的后缀
 
 | 处理 | 个数 | 依据 |
 | --- | ---: | --- |
-| 有可解析的子域样本 | 46 | [样本表](tools/dns_samples.csv)列出每个后缀的一个子域和查阅链接。复核时通过 Google Public DNS 取得 A 或 AAAA 记录。 |
+| 有可解析的子域样本 | 46 | [样本表](../../tools/dns_samples.csv)列出每个后缀的一个子域和查阅链接。复核时通过 Google Public DNS 取得 A 或 AAAA 记录。 |
 | 保留，缺少可复查的具体子域 | 20 | 分组见下文。通配清单、资源许可和域名管理记录的证明范围各不相同。 |
 | 移出 figmausercontent.com | 1 | [SOA](https://dns.google/resolve?name=figmausercontent.com&type=SOA) 和 [NS](https://dns.google/resolve?name=figmausercontent.com&type=NS) 均返回 NXDOMAIN，权威区为 .com。[Verisign 注册查询](https://rdap.verisign.com/com/v1/domain/figmausercontent.com)返回 404，且没有找到 Figma 官方使用依据。保留 figma.com 后缀。 |
 
@@ -44,4 +44,4 @@
 - 抖音直播的内容安全策略列出 douyincdn.com、douyinvod.com。[Steam 支持文档](https://help.steampowered.com/en/faqs/view/2EA8-4D75-DA21-31EB)列出 steamcontent.com。
 - bilivideo.cn、blzstatic.com、icloud.net、twitchcdn.net、zoomcdn.net 仍待补证。另有 huluim.com 虽然能解析到子域，仍缺少当前业务引用，也保留在待补证清单中。
 
-查询结果随地区、时间和解析器变化。根域无地址时，子域仍可能有地址。样本仅用于观测，不能证明整个后缀的业务归属，也不能确认 Surge 真机命中。后续[在线检查](MAINTENANCE.md#在线复核)对规则和样本分别计数。
+查询结果随地区、时间和解析器变化。根域无地址时，子域仍可能有地址。样本仅用于观测，不能证明整个后缀的业务归属，也不能确认 Surge 真机命中。后续[在线检查](../../MAINTENANCE.md#在线复核)对规则和样本分别计数。

@@ -2,7 +2,7 @@
 
 独立整理、零第三方规则导入的 **Surge 分流规则库**。所有域名与服务 IP 均按服务商官方文档、公开 CIDR 清单或实测 HTTPS 响应逐条核对留档；地区 IP 由 APNIC 官方分配报告生成。不含广告过滤、策略名称或连接建议。
 
-[在线浏览与检索（Pages）](https://luke-lab666.github.io/FlowAtlas/) · [发布与下载](https://github.com/Luke-Lab666/FlowAtlas/releases) · [聚合规则目录](BUNDLES.md) · [第十三阶段核验](AUDIT-13.md) · [变更记录](CHANGELOG.md)
+[在线浏览与检索（Pages）](https://luke-lab666.github.io/FlowAtlas/) · [发布与下载](https://github.com/Luke-Lab666/FlowAtlas/releases) · [聚合规则目录](BUNDLES.md) · [第十三阶段核验](docs/audits/AUDIT-13.md) · [变更记录](CHANGELOG.md)
 
 ## 怎么选与怎么用
 
@@ -20,7 +20,7 @@
 | [Specific/](Specific/) · [目录](SPECIFIC.md) | 业务细分主机（登录、下载、推流、API 等，仅 `DOMAIN`） | 置于主库/聚合包之前，为单一子功能单独指派策略 |
 | [Regions/](Regions/) · [说明](Regions/README.md) | APNIC 8 地区 IPv4 / IPv6 与合并版 `CC.list` | 放在域名规则之后，按登记地区做直连或分流兜底 |
 | [site/](site/) · [tools/](tools/) | GitHub Pages 前端源码与全标准库校验/构建/抓包回放脚本 | 本地校验、刷新索引、构建 Pages 与回放 Surge 日志 |
-| 核验与溯源文档 | [SOURCES.md](SOURCES.md)、[REVIEW.md](REVIEW.md)、[MAINTENANCE.md](MAINTENANCE.md)、[CHANGELOG.md](CHANGELOG.md) 及历史 `AUDIT*.md` | 查阅每条规则的第一方出处、过时/未解析标注与历史审计 |
+| 核验与溯源文档 | [SOURCES.md](SOURCES.md)、[REVIEW.md](REVIEW.md)、[MAINTENANCE.md](MAINTENANCE.md)、[CHANGELOG.md](CHANGELOG.md) 及 [docs/audits/](docs/audits/) 历史核验归档、[LICENSE](LICENSE) | 查阅每条规则的第一方出处、过时/未解析标注与历史审计 |
 
 ## 订阅目录
 
@@ -65,7 +65,7 @@ RULE-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/AP
 
 ## 域名规则
 
-**683 份文件 · 2472 条规则**　[主库原文链接](CATALOG.md) · [第十三阶段核验](AUDIT-13.md) · [域名依据](SOURCES.md) · [完整仓库 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
+**683 份文件 · 2472 条规则**　[主库原文链接](CATALOG.md) · [第十三阶段核验](docs/audits/AUDIT-13.md) · [域名依据](SOURCES.md) · [完整仓库 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
 
 | 分类 | 文件 | 规则 | 示例 |
 | --- | ---: | ---: | --- |
@@ -101,7 +101,7 @@ RULE-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/AP
 
 [精确版目录与原文链接](EXACT.md)按服务列出已核对的具体主机。精确版共 682 份文件、2749 个主机，只含 `DOMAIN`，与主库分开统计。每份文件合并该服务的已补证精确规则、细分主机和[补充主机](tools/exact_hosts.csv)，并按字典序稳定排序。
 
-例如 [Notion 精确版](Exact/Productivity/Notion.list)包含 www.notion.so 和 api.notion.com，未列出的 notion.site 站点不会命中。[Steam 下载](Surge/Game/SteamDownload.list)使用动态节点，仅保留主库后缀版。[第十阶段复核](AUDIT-10.md)
+例如 [Notion 精确版](Exact/Productivity/Notion.list)包含 www.notion.so 和 api.notion.com，未列出的 notion.site 站点不会命中。[Steam 下载](Surge/Game/SteamDownload.list)使用动态节点，仅保留主库后缀版。[第十阶段复核](docs/audits/AUDIT-10.md)
 
 ## 可选细分规则
 
@@ -157,9 +157,9 @@ Surge 按顺序匹配。若原文件排在对应细分文件之前，原文件�
 
 ## 来源与验证
 
-首版依据模型已有知识整理，后续按服务商官方资料逐条核对。未导入或转换第三方分流规则库。主库当前 2472 条规则有[来源记录](SOURCES.md)，包括官方文档、官方 CIDR 清单、服务入口、HTTPS 跳转实测、页面引用、资源对照及公开 DNS 别名。[待补证记录](REVIEW.md#待补证)保留历次复核结论。来源能说明主机与服务有关，不能证明后缀下所有子域都属于同一业务。[v1.0.0 已通过 Surge 官方解析器语法检查](AUDIT-12.md)，第十三阶段实测与聚合扩展见[核验记录](AUDIT-13.md)，尚未在 Surge 真机逐项验证。
+首版依据模型已有知识整理，后续按服务商官方资料逐条核对。未导入或转换第三方分流规则库。主库当前 2472 条规则有[来源记录](SOURCES.md)，包括官方文档、官方 CIDR 清单、服务入口、HTTPS 跳转实测、页面引用、资源对照及公开 DNS 别名。[待补证记录](REVIEW.md#待补证)保留历次复核结论。来源能说明主机与服务有关，不能证明后缀下所有子域都属于同一业务。[v1.0.0 已通过 Surge 官方解析器语法检查](docs/audits/AUDIT-12.md)，第十三阶段实测与聚合扩展见[核验记录](docs/audits/AUDIT-13.md)，尚未在 Surge 真机逐项验证。
 
-[第十一阶段](AUDIT-11.md)移出了 8 条缺少业务依据的规则。4 个有官方依据的主机仍未取得地址，保留在主库和精确版。旧版本改动见[变更记录](CHANGELOG.md)。
+[第十一阶段](docs/audits/AUDIT-11.md)移出了 8 条缺少业务依据的规则。4 个有官方依据的主机仍未取得地址，保留在主库和精确版。旧版本改动见[变更记录](CHANGELOG.md)。
 
 在仓库根目录运行 `python3 tools/check.py` 可离线检查格式、重复项、父域与 IP 重叠，以及来源索引与规则文件的一致性。使用 `python3 tools/surge_trace.py <你的 Surge 导出日志>` 可在本地离线回放真实请求日志，定位漏网域名和同应用策略分裂。
 

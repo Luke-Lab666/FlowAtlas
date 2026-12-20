@@ -6,17 +6,17 @@
 - 主库支持第一方官方服务 IP（强制 `no-resolve`），接入 [Telegram 官方 CIDR](Surge/Social/Telegram.list) 与 Cloudflare / Google / AliDNS / Quad9 官方 DNS IP，新增 [tools/service_ips.py](tools/service_ips.py) 同步校验。
 - 实测核验并补齐 294 处 HTTPS 裸域、63 处 `www.*` 入口及 JD、阿里公共 CDN、美团/点评、滴滴、AWS 控制台、Oracle Cloud、Gemini、ProtonMail、Disney+ 等高频实战缺口（371 个新增域名全部通过 Google DoH 解析核验，新增聚合包与服务 IP 已通过 Surge 官方解析器 `6012000` 校验）。
 - `Regions/APNIC/` 为 8 个地区同步新增 IPv4+IPv6 合并版（如 `CN.list`），`tools/regions.py` 扩展支持本地处理 ARIN/RIPE 统计文件并补充 `no-resolve` 接入说明。
-- 修复 `build.py` / `check.py` / `verify_links.py` 细节，为 `dns_report.py` 增加 DoH 观测模式，新增本地离线抓包回放工具 [tools/surge_trace.py](tools/surge_trace.py)。详见 [第十三阶段核验](AUDIT-13.md)。
+- 修复 `build.py` / `check.py` / `verify_links.py` 细节，为 `dns_report.py` 增加 DoH 观测模式，新增本地离线抓包回放工具 [tools/surge_trace.py](tools/surge_trace.py)。详见 [第十三阶段核验](docs/audits/AUDIT-13.md)。
 
 ## v1.0.0 · 第十二阶段
 
-- [核验记录](AUDIT-12.md)列出 Surge 官方解析器和 1,734 个订阅链接的检查结果。未进行真机测试。
+- [核验记录](docs/audits/AUDIT-12.md)列出 Surge 官方解析器和 1,734 个订阅链接的检查结果。未进行真机测试。
 - 整理订阅入口与细分目录，保留全部规则路径和内容。增加域名大小写、末尾根点、匹配顺序和 IP 样例测试。
 - 打包前自动检查目录和文本格式。手动运行 main 分支工作流时逐份比对线上原文，不自动改写规则。
 
 ## 第十一阶段 · 全库复核
 
-- [移出 8 条业务依据不足的旧规则](AUDIT-11.md#移出主库的规则)。原文件路径不变，保留旧版本链接。另有 4 个主机仍未取得地址，因官方资料仍列出而保留。
+- [移出 8 条业务依据不足的旧规则](docs/audits/AUDIT-11.md#移出主库的规则)。原文件路径不变，保留旧版本链接。另有 4 个主机仍未取得地址，因官方资料仍列出而保留。
 - 新增 19 份主库文件和 199 个精确主机。主库现有 682 份文件、2,067 条规则，均登记了出处。没有覆盖整个公共云的存储域名。
 - 新增 20 份细分文件、71 条规则，涉及 GitHub、微信、Apple、Google 与 Microsoft。精确版同步更新，地区 IP 规则未变。
 - 增加跨版本归属检查、边界测试和来源链接检查。尚未在 Surge 真机验证。
@@ -24,12 +24,12 @@
 ## 第十阶段 · 精确主机版与托管域名复核
 
 - 新增独立[精确版](EXACT.md)，共 662 份文件、2,108 个主机。只使用 DOMAIN，保留主库的分类和文件名。Steam 下载节点动态分配，精确版省略该文件。
-- [复核 9 条历史记录](AUDIT-10.md)，根据哔哩哔哩下载中心的资源域声明补齐 bilivideo.cn 的依据。主库现在有 1,868 条规则有出处，8 条待补证。原主库、细分与地区 IP 规则文件不变。
+- [复核 9 条历史记录](docs/audits/AUDIT-10.md)，根据哔哩哔哩下载中心的资源域声明补齐 bilivideo.cn 的依据。主库现在有 1,868 条规则有出处，8 条待补证。原主库、细分与地区 IP 规则文件不变。
 - 新增精确版生成、校验和打包，DNS 复核合并同名主机。未进行 Surge 真机测试。
 
 ## 第九阶段 · 历史规则与匹配范围复核
 
-- [复核 15 条待补证规则](AUDIT-9.md)。Apple Music、暴雪和 Netflix 的 3 条原规则补齐依据。Netflix 图片、Hulu 和 Twitch 的 3 个后缀改为 5 个精确主机，原后缀下其他主机不再匹配。9 条仍待补证。
+- [复核 15 条待补证规则](docs/audits/AUDIT-9.md)。Apple Music、暴雪和 Netflix 的 3 条原规则补齐依据。Netflix 图片、Hulu 和 Twitch 的 3 个后缀改为 5 个精确主机，原后缀下其他主机不再匹配。9 条仍待补证。
 - 新增 Hulu 登录页引用的专用资源主机和 Google 网页翻译的 translate.goog 后缀。保留原文件路径，细分与地区 IP 文件不变。
 - 细分规则只能从已有来源的主库条目中提取。增加图标对照脚本与匹配边界测试。子域样本由 46 个调整为 48 个。未进行 Surge 真机测试。
 
@@ -56,7 +56,7 @@
 
 - 复核 30 条待查规则，补充 13 条依据，移出 2 条，仍有 15 条待查。主库现有 1,216 条规则，1,201 条有依据。
 - 移出 accounts.google.cn 和 figmausercontent.com。slack-imgs.com、qqmusic.qq.com 由后缀改为精确主机。原有文件路径不变。
-- [复核记录](AUDIT.md)列出精确主机和根域的解析异常。新增 46 个子域样本，定期检查会单独报告样本结果。未进行 Surge 真机测试。
+- [复核记录](docs/audits/AUDIT.md)列出精确主机和根域的解析异常。新增 46 个子域样本，定期检查会单独报告样本结果。未进行 Surge 真机测试。
 
 ## 第四阶段 · 音乐、游戏、流媒体、AI 与基础网络
 

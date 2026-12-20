@@ -29,12 +29,12 @@
 
 ## 漏项与归属
 
-[新增依据](SOURCES.md#第十一阶段)逐项列出 199 个精确主机。主库净增 191 条。20 份新增细分文件覆盖 71 个主机，其中 11 个原已在精确版的补充表中，改由细分文件提供。
+[新增依据](../../SOURCES.md#第十一阶段)逐项列出 199 个精确主机。主库净增 191 条。20 份新增细分文件覆盖 71 个主机，其中 11 个原已在精确版的补充表中，改由细分文件提供。
 
-- GitHub Actions 的 [140 个存储主机](Surge/Developer/GitHubActionsStorage.list)同时出现在 [GitHub Meta API](https://api.github.com/meta) 的 actions 和 actions_inbound.full_domains 中。清单内编号为 0 至 19、30 至 49 和 100 至 199。未补齐空号，未扩展到整个 blob.core.windows.net。另列 [6 个调度主机](Surge/Developer/GitHubActionsCompute.list)和[工作流细分](SPECIFIC.md#developer)。
-- [Apple 共享服务](Surge/Apple/SharedServices.list)保留设备设置与更新共用的 gs.apple.com、设置与身份验证等场景共用的 humb.apple.com、商店内容与运营商更新共用的 itunes.apple.com。专用的课堂、应用管理、RCS 与设备收款主机各自归类。
-- [Google Chat](Surge/Google/Chat.list)收录聊天网页和接口。Microsoft 365 管理、安全和设备注册分开处理。新规则没有覆盖整个 googleapis.com 或 microsoft.com。
-- [微信支付入口](Specific/Social/WeChatPay.list)、[企业微信](Specific/Social/WeChatWork.list)、[公众平台](Specific/Social/WeChatPublic.list)、[开放平台](Specific/Social/WeChatOpen.list)均在原微信后缀内。pay.wechatpay.cn 仍归[微信支付](Surge/Finance/WeChatPay.list)。细分与主库之间有意保留覆盖关系。
+- GitHub Actions 的 [140 个存储主机](../../Surge/Developer/GitHubActionsStorage.list)同时出现在 [GitHub Meta API](https://api.github.com/meta) 的 actions 和 actions_inbound.full_domains 中。清单内编号为 0 至 19、30 至 49 和 100 至 199。未补齐空号，未扩展到整个 blob.core.windows.net。另列 [6 个调度主机](../../Surge/Developer/GitHubActionsCompute.list)和[工作流细分](../../SPECIFIC.md#developer)。
+- [Apple 共享服务](../../Surge/Apple/SharedServices.list)保留设备设置与更新共用的 gs.apple.com、设置与身份验证等场景共用的 humb.apple.com、商店内容与运营商更新共用的 itunes.apple.com。专用的课堂、应用管理、RCS 与设备收款主机各自归类。
+- [Google Chat](../../Surge/Google/Chat.list)收录聊天网页和接口。Microsoft 365 管理、安全和设备注册分开处理。新规则没有覆盖整个 googleapis.com 或 microsoft.com。
+- [微信支付入口](../../Specific/Social/WeChatPay.list)、[企业微信](../../Specific/Social/WeChatWork.list)、[公众平台](../../Specific/Social/WeChatPublic.list)、[开放平台](../../Specific/Social/WeChatOpen.list)均在原微信后缀内。pay.wechatpay.cn 仍归[微信支付](../../Surge/Finance/WeChatPay.list)。细分与主库之间有意保留覆盖关系。
 
 ## 离线检查
 

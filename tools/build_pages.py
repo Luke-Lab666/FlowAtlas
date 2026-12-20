@@ -17,7 +17,7 @@ REPO_BLOB = "https://github.com/Luke-Lab666/FlowAtlas/blob/main/"
 
 def load_stale_dns_hosts(root):
     """Parse DNS-unresolvable official hosts directly from AUDIT-11.md."""
-    audit_path = root / "AUDIT-11.md"
+    audit_path = root / "docs/audits/AUDIT-11.md"
     if not audit_path.exists():
         return {}
     in_section = False
