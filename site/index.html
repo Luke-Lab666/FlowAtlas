@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark" id="colorSchemeMeta">
+  <meta name="darkreader-lock">
   <title>FlowAtlas — Surge 分流规则检索与引用目录</title>
   <meta name="description" content="独立整理、零第三方规则导入的 Surge 分流规则库：跨全库全局检索，区分 DOMAIN-SET 与 RULE-SET，按格式复制订阅地址。">
   <meta property="og:type" content="website">
@@ -24,6 +26,8 @@
         const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
         const theme = saved === 'light' || saved === 'dark' ? saved : (prefersDark ? 'dark' : 'light');
         document.documentElement.dataset.theme = theme;
+        const meta = document.getElementById('colorSchemeMeta');
+        if (meta) meta.content = theme === 'dark' ? 'dark' : 'only light';
       } catch (_) {}
     })();
   </script>

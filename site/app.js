@@ -91,6 +91,8 @@
     const isDark = document.documentElement.dataset.theme === 'dark';
     $('themeLabel').textContent = isDark ? '浅色' : '深色';
     $('themeToggle').setAttribute('aria-pressed', String(isDark));
+    const meta = $('colorSchemeMeta');
+    if (meta) meta.content = isDark ? 'dark' : 'only light';
   }
 
   function initTheme() {
