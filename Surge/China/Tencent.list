@@ -4,3 +4,8 @@ DOMAIN,downv6.qq.com
 DOMAIN,kf.qq.com
 DOMAIN,support.qq.com
 DOMAIN,www.tencent.com
+DOMAIN-SUFFIX,tencent.com.cn
+DOMAIN-SUFFIX,tencent.cn
+DOMAIN-SUFFIX,sogou.com
+DOMAIN-SUFFIX,sogoucdn.com
+DOMAIN-SUFFIX,soso.com

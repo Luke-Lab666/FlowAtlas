@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Game-CN (DOMAIN-SET)
-# Rules: 18 (DOMAIN: 9, DOMAIN-SUFFIX: 9)
+# Rules: 24 (DOMAIN: 9, DOMAIN-SUFFIX: 15)
 # Sources: 11 files
 game.qq.com
 lol.qq.com
@@ -12,10 +12,16 @@ wow.blizzard.cn
 wow.res.netease.com
 .bh3.com
 .bhsr.com
+.juequling.com
+.mihayou.com
 .mihoyo.com
 .miyoushe.com
+.pwrd.com
 .steamchina.com
 .taptap.cn
+.wanmei.com
 .wegame.com
 .wegame.com.cn
+.wmsjsteam.com
+.yuanshen.cn
 .yuanshen.com

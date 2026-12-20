@@ -1,24 +1,45 @@
 # FlowAtlas Bundle: Steam (DOMAIN-SET)
-# Rules: 21 (DOMAIN: 19, DOMAIN-SUFFIX: 2)
+# Rules: 42 (DOMAIN: 28, DOMAIN-SUFFIX: 14)
 # Sources: 5 files
 api.steampowered.com
+avatars.akamai.steamstatic.com
 avatars.fastly.steamstatic.com
 avatars.steamstatic.com
+cdn.akamai.steamstatic.com
 cdn.fastly.steamstatic.com
 checkout.steampowered.com
+clan.akamai.steamstatic.com
 clan.fastly.steamstatic.com
+clientconfig.akamai.steamstatic.com
+community.akamai.steamstatic.com
 community.fastly.steamstatic.com
 community.steamstatic.com
 help.steampowered.com
 login.steampowered.com
+media.steampowered.com
 partner.steam-api.com
 partner.steamgames.com
 partner.steampowered.com
+shared.akamai.steamstatic.com
 shared.fastly.steamstatic.com
 steamcdn-a.akamaihd.net
+store.akamai.steamstatic.com
 store.fastly.steamstatic.com
 store.steampowered.com
 store.steamstatic.com
+video.akamai.steamstatic.com
 video.fastly.steamstatic.com
+.counter-strike.net
+.dota2.com
+.playdeadlock.com
+.s.team
+.steam-chat.com
+.steam.tv
+.steambeta.net
 .steamcommunity.com
 .steamcontent.com
+.steamdeck.com
+.steamserver.net
+.steamusercontent.com
+.underlords.com
+.valvesoftware.com

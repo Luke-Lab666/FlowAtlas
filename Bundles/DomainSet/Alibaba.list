@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Alibaba (DOMAIN-SET)
-# Rules: 112 (DOMAIN: 52, DOMAIN-SUFFIX: 60)
+# Rules: 126 (DOMAIN: 52, DOMAIN-SUFFIX: 74)
 # Sources: 21 files
 account.aliyun.com
 aliyun.com
@@ -55,18 +55,23 @@ wanwang.aliyun.com
 www.aliyun.com
 .1688.com
 .alibaba-dme.com
+.alibaba.com
 .alibabacloud.com
 .alicdn.com
 .alicloud.com
+.aliimg.com
 .alipan.com
 .alipay-eco.com
 .alipay.cn
 .alipay.com
+.alipaydev.com
+.alipaydns.com
 .alipayobjects.com
 .aliyun-inc.com
 .aliyun.cn
 .aliyuncdn.com
 .aliyundrive.com
+.aliyundrive.net
 .amap.com
 .amapauto.com
 .antfin-inc.com
@@ -81,6 +86,8 @@ www.aliyun.com
 .ddurl.to
 .dingtalk.cn
 .dingtalk.com
+.dingtalk.com.cn
+.dingtalk.jp
 .dingtalk.net
 .dingtalkapps.com
 .ele.me
@@ -95,13 +102,19 @@ www.aliyun.com
 .hichina.com
 .hujing-dme.com
 .iytcdn.com
+.juhuasuan.com
+.koubei.com
 .kumiao.com
 .laiwang.com
 .modelscope.cn
+.mybank.cn
 .qianwen.com
 .qwen.ai
+.qwenwork.cn
 .soku.com
+.tao.co
 .taobao.com
+.taobao.org
 .taobaocdn.com
 .taopiaopiao.com
 .tb.cn
@@ -113,3 +126,4 @@ www.aliyun.com
 .youku.com
 .youku.tv
 .yuque.com
+.zmxy.com.cn

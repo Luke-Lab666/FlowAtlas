@@ -508,7 +508,6 @@
 | [快手 · Kuaishou](Surge/China/Kuaishou.list) | `live.kuaishou.com` | [live.kuaishou.com](https://live.kuaishou.com) | 官网入口 |
 | [China/Kuaishou](Surge/China/Kuaishou.list) | `www.kuaishou.com` | [www.kuaishou.com](https://www.kuaishou.com) | 官网入口 |
 | [网易邮箱 · NetEaseMail](Surge/China/NetEaseMail.list) | `email.163.com` | [email.163.com](https://email.163.com) | 官网入口 |
-| [China/NetEaseMail](Surge/China/NetEaseMail.list) | `mail.126.com` | [mail.126.com](https://mail.126.com) | 官网入口 |
 | [China/NetEaseMail](Surge/China/NetEaseMail.list) | `mail.163.com` | [mail.163.com](https://mail.163.com) | 官网入口 |
 | [网易新闻 · NetEaseNews](Surge/China/NetEaseNews.list) | `m.163.com`、`3g.163.com`、`channel.m.163.com` | [m.163.com](https://m.163.com/) | 官网或文档列出的主机 |
 | [腾讯 QQ · QQ](Surge/China/QQ.list) | `im.qq.com` | [im.qq.com](https://im.qq.com/index) | 官网入口 |
@@ -536,7 +535,6 @@
 | 规则文件 | 精确主机 | 来源 | 核对方式 |
 | --- | --- | --- | --- |
 | [亚马逊 · Amazon](Surge/Shopping/Amazon.list) | `www.amazon.com` | [www.aboutamazon.ca](https://www.aboutamazon.ca/) | 官网或文档列出的主机 |
-| [Shopping/Amazon](Surge/Shopping/Amazon.list) | `m.media-amazon.com` | [www.amazon.cn](https://www.amazon.cn) | 官网或文档列出的主机 |
 | [Apple 官方商城 · AppleStore](Surge/Shopping/AppleStore.list) | `store.apple.com`、`secure.store.apple.com`、`store.storeimages.cdn-apple.com`、`store.storevideos.cdn-apple.com` | [www.apple.com](https://www.apple.com/store) | 官网或文档列出的主机 |
 | [Shopping/JD](Surge/Shopping/JD.list) | `*.360buyimg.com` | [www.jd.com](https://www.jd.com) | 官网页面引用多组 360buyimg 静态资源分片 |
 | [Shopping/Rakuten](Surge/Shopping/Rakuten.list) | `www.rakuten.co.jp` | [www.rakuten.co.jp](https://www.rakuten.co.jp) | 官网入口 |
@@ -1004,8 +1002,7 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [华为 · Huawei](Surge/China/Huawei.list) | `consumer.huawei.com`、`developer.huawei.com`、`info.support.huawei.com`、`support.huawei.com`、`www-file.huawei.com` | [www.huawei.com](https://www.huawei.com/cn/) | 官网链接或资源引用 |
 | [网易账号 · NetEaseAccount](Surge/China/NetEaseAccount.list) | `dl.reg.163.com`、`q.reg.163.com`、`reg.163.com`、`urswebzj.nosdn.127.net` | [email.163.com](https://email.163.com) | 官网链接或资源引用 |
 | [网易账号 · NetEaseAccount](Surge/China/NetEaseAccount.list) | `urswebzj-v6.nosdn.127.net` | [mail.yeah.net](https://mail.yeah.net) | 官网链接或资源引用 |
-| [网易邮箱 · NetEaseMail](Surge/China/NetEaseMail.list) | `ir3.mail.163.com`、`mimg.127.net`、`passport.126.com`、`r.mail.163.com`、`scanlogin.mail.163.com` | [email.163.com](https://email.163.com) | 官网链接或资源引用 |
-| [网易邮箱 · NetEaseMail](Surge/China/NetEaseMail.list) | `scanlogin.mail.126.com` | [mail.126.com](https://mail.126.com) | 官网链接或资源引用 |
+| [网易邮箱 · NetEaseMail](Surge/China/NetEaseMail.list) | `ir3.mail.163.com`、`mimg.127.net`、`r.mail.163.com`、`scanlogin.mail.163.com` | [email.163.com](https://email.163.com) | 官网链接或资源引用 |
 | [网易邮箱 · NetEaseMail](Surge/China/NetEaseMail.list) | `iplocator.mail.163.com` | [mail.yeah.net](https://mail.yeah.net) | 官网链接或资源引用 |
 | [腾讯 QQ · QQ](Surge/China/QQ.list) | `aq.qq.com`、`qun.qq.com`、`qzonestyle.gtimg.cn`、`sqimg.qq.com`、`vip.qq.com`、`zc.qq.com` | [im.qq.com](https://im.qq.com/download) | 官网链接或资源引用 |
 | [腾讯 QQ · QQ](Surge/China/QQ.list) | `qq-web.cdn-go.cn`、`static-res.qq.com` | [im.qq.com](https://im.qq.com/index) | 官网链接或资源引用 |
@@ -1979,3 +1976,105 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Knowledge/Duolingo](Surge/Knowledge/Duolingo.list) | `*.duolingo.net` | [www.duolingo.com](https://www.duolingo.com/) | Duolingo 官方附属域补全（DoH 核验） |
 | [Knowledge/Coursera](Surge/Knowledge/Coursera.list) | `*.coursera.com` | [www.coursera.org](https://www.coursera.org/) | Coursera .com 官方跳转域补全（DoH 核验） |
 | [SpeedTest/Ookla](Surge/SpeedTest/Ookla.list) | `*.speedtestcustom.com`、`*.downdetector.com`、`*.downdetector.co.uk`、`*.ookla.net` | [www.speedtest.net](https://www.speedtest.net/) | Ookla Speedtest Custom 与旗下 Downdetector 官方域补全（DoH 核验） |
+
+## 第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity）
+
+基于 TLS SAN、CSP 响应头、权威 NS 与活区 DoH 独立核验，补齐游戏、国内服务、购物、金融与效率办公 5 大类 92 份服务的第一方域名与 CDN，剔除停放域与非官方域。
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [Steam 共享资源 · SteamShared](Surge/Game/SteamShared.list) | `*.steamserver.net`、`*.steam.tv`、`*.steambeta.net`、`*.steam-chat.com`、`*.steamusercontent.com`、`*.s.team`、`*.valvesoftware.com`、`*.steamdeck.com`、`*.dota2.com`、`*.counter-strike.net`、`*.underlords.com`、`*.playdeadlock.com`、`shared.akamai.steamstatic.com`、`cdn.akamai.steamstatic.com`、`video.akamai.steamstatic.com`、`clientconfig.akamai.steamstatic.com`、`media.steampowered.com` | [store.steampowered.com](https://store.steampowered.com/) | Steam CSP 实测及 Valve 第一方核心域（steamserver.net / steam-chat / steamusercontent / s.team / Akamai 镜像，同 Valve Akamai NS，DoH 核验） |
+| [Steam 商店 · SteamStore](Surge/Game/SteamStore.list) | `store.akamai.steamstatic.com` | [store.steampowered.com](https://store.steampowered.com/) | Steam 商店 Akamai 静态资源节点补全（DoH 核验） |
+| [Steam 社区 · SteamCommunity](Surge/Game/SteamCommunity.list) | `community.akamai.steamstatic.com`、`avatars.akamai.steamstatic.com`、`clan.akamai.steamstatic.com` | [steamcommunity.com](https://steamcommunity.com/) | Steam 社区 Akamai 静态资源节点补全（DoH 核验） |
+| [蒸汽平台 · SteamChina](Surge/Game/SteamChina.list) | `*.wmsjsteam.com`、`*.pwrd.com`、`*.wanmei.com` | [store.steamchina.com](https://store.steamchina.com/) | 蒸汽平台国服域 wmsjsteam.com（同 Valve Akamai NS）与运营方完美世界官方域补全（DoH 核验） |
+| [索尼 PlayStation · PlayStation](Surge/Game/PlayStation.list) | `*.gaikai.com`、`*.playstation.com.hk`、`*.playstation.com.tw` | [www.playstation.com](https://www.playstation.com/) | PlayStation 云游戏底层域 gaikai.com 与港台官方站点补全（SIE NS，DoH 核验） |
+| [任天堂 · Nintendo](Surge/Game/Nintendo.list) | `*.nintendo.co.il`、`*.nintendo.at`、`*.nintendo.be`、`*.nintendo.ch`、`*.nintendo.pt`、`*.nintendo.se`、`*.nintendo.co.za`、`*.pokemon.com`、`*.pokemon.co.jp` | [www.nintendo.com](https://www.nintendo.com/) | Nintendo 各地区站点与 Pokemon 官方域补全（DoH 核验） |
+| [Game/Xbox](Surge/Game/Xbox.list) | `*.xbox.co`、`*.xbox.org`、`*.elderscrollsonline.com`、`*.callofduty.com`、`*.activision.com` | [www.xbox.com](https://www.xbox.com/) | Xbox 官方短域及微软游戏旗下 Bethesda / Activision 第一方域补全（azure-dns / akam.net，DoH 核验） |
+| [Game/RiotGames](Surge/Game/RiotGames.list) | `*.lolstatic.com`、`*.lolusercontent.com`、`*.tellstones.com`、`*.playtellstones.com`、`*.riotgames.jp` | [www.riotgames.com](https://www.riotgames.com/) | Riot Games TLS SAN 实测静态资源与日本站域补全（riotdns.com，DoH 核验） |
+| [暴雪战网 · Blizzard](Surge/Game/Blizzard.list) | `*.playhearthstone.com`、`*.diabloimmortal.com`、`*.blizzcon.com` | [www.blizzard.com](https://www.blizzard.com/) | 暴雪娱乐炉石/暗黑不朽/暴雪嘉年华官方域补全（DoH 核验） |
+| [Game/EA](Surge/Game/EA.list) | `*.dragonagekeep.com`、`*.pogo.com`、`*.eafullcircle.com`、`*.eainnovation.net`、`*.needforspeed.com` | [www.ea.com](https://www.ea.com/) | EA TLS SAN 实测与旗下游戏官方域补全（同 EA Akamai NS，DoH 核验） |
+| [Game/Ubisoft](Surge/Game/Ubisoft.list) | `*.ubi.li`、`*.ubisoft.org`、`*.rainbow6.com`、`*.assassinscreed.com`、`*.trackmania.com` | [www.ubisoft.com](https://www.ubisoft.com/) | Ubisoft 官方短链 ubi.li、ubisoft.org 及旗下旗舰游戏域补全（DoH 核验） |
+| [Game/EpicGames](Surge/Game/EpicGames.list) | `*.psyonix.com`、`*.harmonixmusic.com` | [www.epicgames.com](https://www.epicgames.com/) | Epic Games 旗下 Psyonix / Harmonix 官方域补全（DoH 核验） |
+| [Game/Minecraft](Surge/Game/Minecraft.list) | `*.minecraftshop.com`、`*.minecraft.com`、`*.minecraft-services.net` | [www.minecraft.net](https://www.minecraft.net/) | Minecraft 官方商店与服务端点域补全（azure-dns，DoH 核验） |
+| [Game/Roblox](Surge/Game/Roblox.list) | `*.robloxdev.com` | [www.roblox.com](https://www.roblox.com/) | Roblox 开发者官方域补全（nspx*.roblox.net，DoH 核验） |
+| [Game/Rockstar](Surge/Game/Rockstar.list) | `*.rockstarwarehouse.com`、`*.take2games.com`、`*.2k.com` | [www.rockstargames.com](https://www.rockstargames.com/) | Rockstar / Take-Two / 2K 同权威 NS 集群官方域补全（vandalay-industries.net，DoH 核验） |
+| [米哈游国际服（原神/星铁/绝区零） · HoYoverse](Surge/Game/HoYoverse.list) | `*.starrails.com`、`*.genshinimpact.com`、`*.hoyoverse.net` | [www.hoyoverse.com](https://www.hoyoverse.com/) | HoYoverse 国际服游戏官方域补全（DoH 核验） |
+| [米哈游国服 · MiHoYo](Surge/Game/MiHoYo.list) | `*.juequling.com`、`*.mihayou.com`、`*.yuanshen.cn` | [www.mihoyo.com](https://www.mihoyo.com/) | 米哈游国服绝区零/原神官方域补全（DoH 核验） |
+| [鸣潮 · WutheringWaves](Surge/Game/WutheringWaves.list) | `*.kurogame.com`、`*.kurogame.net`、`*.aki-game.com`、`*.aki-game.net`、`*.kurogames.net` | [www.kurogames.com](https://www.kurogames.com/) | 库洛游戏 / 鸣潮（Aki）官方服务与资源域补全（DoH 核验） |
+| [Game/GOG](Surge/Game/GOG.list) | `*.gogalaxy.com`、`*.cdprojektred.com`、`*.cyberpunk.net`、`*.thewitcher.com` | [www.gog.com](https://www.gog.com/) | GOG Galaxy 与母公司 CD PROJEKT RED 旗下游戏官方域补全（DoH 核验） |
+| [Game/Bungie](Surge/Game/Bungie.list) | `*.bungie.com`、`*.bungiestore.com` | [www.bungie.net](https://www.bungie.net/) | Bungie 官方主域与商店域补全（DoH 核验） |
+| [Game/SquareEnix](Surge/Game/SquareEnix.list) | `*.square-enix.co.jp`、`*.sqex.to`、`*.finalfantasy.com`、`*.dragonquest.jp`、`*.playonline.com` | [www.square-enix.com](https://www.square-enix.com/) | Square Enix 日本站、短链与旗下经典游戏官方域补全（DoH 核验） |
+| [Game/FinalFantasyXIV](Surge/Game/FinalFantasyXIV.list) | `*.ffxiv.com` | [www.finalfantasyxiv.com](https://www.finalfantasyxiv.com/) | 最终幻想 14 官方短域 ffxiv.com 补全（DoH 核验） |
+| [Game/Warframe](Surge/Game/Warframe.list) | `*.digitalextremes.com`、`*.soulframe.com` | [www.warframe.com](https://www.warframe.com/) | Warframe 开发商 Digital Extremes 官方域补全（DoH 核验） |
+| [战舰世界 · WorldOfWarships](Surge/Game/WorldOfWarships.list) | `*.wargaming.net`、`*.wargaming.com`、`*.worldoftanks.com`、`*.worldoftanks.eu`、`*.worldoftanks.asia`、`*.wgcdn.co` | [wargaming.net](https://wargaming.net/) | Wargaming 官方平台、CDN（wgcdn.co）与坦克世界域补全（ns*.wargaming.net，DoH 核验） |
+| [Game/PUBG](Surge/Game/PUBG.list) | `*.krafton.com`、`*.pubg.io`、`*.battlegroundsgame.com` | [www.pubg.com](https://www.pubg.com/) | PUBG 与母公司 KRAFTON 官方域补全（DoH 核验） |
+| [绝地求生手游 · PUBGMobile](Surge/Game/PUBGMobile.list) | `*.igamecj.com` | [www.pubgmobile.com](https://www.pubgmobile.com/) | PUBG Mobile 国际服联机与更新后端域 igamecj.com 补全（DoH 核验） |
+| [百度 · Baidu](Surge/China/Baidu.list) | `*.baidu.cn`、`*.baidu.com.cn`、`*.baifubao.com`、`*.apollo.auto` | [www.baidu.com](https://www.baidu.com/) | 百度 TLS SAN 实测国内备用域、度小满/百付宝与 Apollo 域补全（ns*.baidu.com，DoH 核验） |
+| [华为 · Huawei](Surge/China/Huawei.list) | `*.hisilicon.com`、`*.dbankcloud.com`、`*.dbankcloud.cn`、`*.dbankedge.cn`、`*.dbankedge.net`、`*.huawei.com.cn`、`*.huawei.cn` | [www.huawei.com](https://www.huawei.com/) | 华为终端云服务（dbankcloud/dbankedge）、海思与国内域补全（huawei/huaweicloud-dns，DoH 核验） |
+| [荣耀 · Honor](Surge/China/Honor.list) | `*.hihonor.com`、`*.hihonorcloud.com`、`*.honor.cn` | [www.honor.com](https://www.honor.com/) | 荣耀商城与荣耀云服务官方域补全（DoH 核验） |
+| [OPPO手机 · OPPO](Surge/China/OPPO.list) | `*.allawnfs.com`、`*.allawno.com`、`*.allawnofs.com`、`*.allawntech.com`、`*.heytapmobi.com`、`*.heytapcs.com`、`*.heytapdownload.com`、`*.myoppo.com`、`*.oneplus.com`、`*.oneplus.cn`、`*.oneplus.net`、`*.opstatics.com`、`*.realme.com`、`*.realmemobile.com` | [www.oppo.com](https://www.oppo.com/) | OPPO TLS SAN 实测欢太云（allawn* / heytap*）与同生态一加/真我官方域补全（DoH 核验） |
+| [vivo手机 · Vivo](Surge/China/Vivo.list) | `*.iqoo.com`、`*.vivoglobal.cn`、`*.vivo.cn` | [www.vivo.com](https://www.vivo.com/) | vivo 官网实测引用子品牌 iQOO 与国内域补全（DoH 核验） |
+| [小米云服务 · XiaomiCloud](Surge/China/XiaomiCloud.list) | `*.xiaomi.cn`、`*.mi-idc.com`、`*.mi.cn`、`*.mifile.cn`、`*.mioffice.cn`、`*.mipay.com`、`*.mitvos.com`、`*.xiaomicp.com`、`*.xiaomiev.com`、`*.xiaomiyoupin.com`、`*.duokan.com` | [www.mi.com](https://www.mi.com/) | 小米生态（米家/小米汽车/小米有品/小米电视/小米钱包/多看/云服务）官方域补全（DoH 核验） |
+| [携程 · Ctrip](Surge/China/Ctrip.list) | `*.ctrip.com.hk`、`*.ctrip.sg`、`*.ctrip.my`、`*.ctrip.co.kr`、`*.ctrip.co.id`、`*.ctrip.net`、`*.tripcdn.cn`、`*.ctrip-ttd.hk` | [www.ctrip.com](https://www.ctrip.com/) | 携程 TLS SAN 实测区域域与国内静态 CDN tripcdn.cn 补全（ns*.xiecheng.com，DoH 核验） |
+| [美团 · Meituan](Surge/China/Meituan.list) | `*.meituan.org.cn`、`*.neixin.cn` | [www.meituan.com](https://www.meituan.com/) | 美团官方附属域补全（DoH 核验） |
+| [滴滴出行 · DiDi](Surge/China/DiDi.list) | `*.didi.cn`、`*.didialift.com`、`*.didiauto.com`、`*.didiyun.com`、`*.kuaidadi.com` | [www.didiglobal.com](https://www.didiglobal.com/) | 滴滴出行官方域补全（ns*.didiwuxian.com，DoH 核验） |
+| [快手 · Kuaishou](Surge/China/Kuaishou.list) | `*.kuaishouzt.com`、`*.kuaishoupay.com`、`*.kwaishop.com`、`*.chenzhongtech.com` | [www.kuaishou.com](https://www.kuaishou.com/) | 快手小店/支付/主体域补全（DoH 核验） |
+| [腾讯 QQ · QQ](Surge/China/QQ.list) | `tim.qq.com`、`imtt.qq.com` | [im.qq.com](https://im.qq.com/) | QQ TIM 与腾讯 TBS/浏览器内核服务主机补全（DoH 核验） |
+| [QQ 邮箱 · QQMail](Surge/China/QQMail.list) | `*.foxmail.com` | [mail.qq.com](https://mail.qq.com/) | Foxmail 官方域补全（ns*.qq.com，DoH 核验） |
+| [腾讯共享服务 · Tencent](Surge/China/Tencent.list) | `*.tencent.com.cn`、`*.tencent.cn`、`*.sogou.com`、`*.sogoucdn.com`、`*.soso.com` | [www.tencent.com](https://www.tencent.com/) | 腾讯国内官网域及旗下搜狗/搜搜官方域补全（DoH 核验） |
+| [顺丰速运 · SFExpress](Surge/China/SFExpress.list) | `*.sf-express.com.cn`、`*.sf-financial.com` | [www.sf-express.com](https://www.sf-express.com/) | 顺丰国内备用域与顺丰金融官方域补全（DoH 核验） |
+| [中国移动 · ChinaMobile](Surge/China/ChinaMobile.list) | `*.chinamobile.com`、`*.chinamobileltd.com`、`*.139.com` | [www.10086.cn](https://www.10086.cn/) | 中国移动官网与 139 邮箱官方域补全（mailns*.10086.cn，DoH 核验） |
+| [中国电信 · ChinaTelecom](Surge/China/ChinaTelecom.list) | `*.chinatelecom.cn`、`*.chinatelecom-h.com`、`*.21cn.com`、`*.ct10000.com` | [www.189.cn](https://www.189.cn/) | 中国电信官网、天翼 21CN 与 10000 客服官方域补全（DoH 核验） |
+| [中国联通 · ChinaUnicom](Surge/China/ChinaUnicom.list) | `*.chinaunicom.com`、`*.chinaunicom.cn`、`*.chinaunicom.com.cn`、`*.wo.cn`、`*.wo.com.cn`、`*.10010.cn` | [www.10010.com](https://www.10010.com/) | 中国联通官网与沃邮箱/沃云官方域补全（ns*.bta.net.cn，DoH 核验） |
+| [豆瓣 · Douban](Surge/China/Douban.list) | `*.douban.fm`、`*.douban.cn` | [www.douban.com](https://www.douban.com/) | 豆瓣 FM 与短域补全（DoH 核验） |
+| [IT之家 · ITHome](Surge/China/ITHome.list) | `*.ruanmei.com`、`*.lapin365.com` | [www.ithome.com](https://www.ithome.com/) | IT 之家母公司软媒与辣品官方域补全（DoH 核验） |
+| [网易邮箱 · NetEaseMail](Surge/China/NetEaseMail.list) | `*.126.com`、`*.188.com`、`vip.163.com`、`ym.163.com`、`qiye.163.com` | [mail.163.com](https://mail.163.com/) | 网易 126/188 邮箱升级完整后缀及 VIP/企业邮箱主机补全（ns*.166.com / nease.net，DoH 核验） |
+| [迅雷 · Xunlei](Surge/China/Xunlei.list) | `*.xunlei.cn`、`*.kanimg.com`、`*.onethingcloud.com`、`*.onethingpcs.com` | [www.xunlei.com](https://www.xunlei.com/) | 迅雷及网心云官方域补全（DoH 核验） |
+| [亚马逊 · Amazon](Surge/Shopping/Amazon.list) | `*.amzn.com`、`*.amzn.asia`、`*.amazon.com.mx`、`*.amazon.com.br`、`*.amazon.nl`、`*.amazon.se`、`*.amazon.pl`、`*.amazon.ae`、`*.amazon.sa`、`*.amazon.com.tr`、`*.amazon.com.be`、`*.amazon.eg`、`*.media-amazon.com`、`*.images-amazon.com`、`*.aboutamazon.com`、`*.wholefoodsmarket.com`、`*.zappos.com`、`*.woot.com`、`*.goodreads.com`、`*.imdb.com` | [www.amazon.com](https://www.amazon.com/) | Amazon 全球各站点、媒体资源 CDN（media-amazon/images-amazon）及旗下 IMDb/Goodreads/Whole Foods 补全（DoH 核验） |
+| [Shopping/eBay](Surge/Shopping/eBay.list) | `*.ebay.at`、`*.ebay.be`、`*.ebay.ch`、`*.ebay.co.il`、`*.ebay.co.nz`、`*.ebay.com.hk`、`*.ebay.com.my`、`*.ebay.com.ph`、`*.ebay.com.sg`、`*.ebay.es`、`*.ebay.fr`、`*.ebay.ie`、`*.ebay.it`、`*.ebay.nl`、`*.ebay.pl`、`*.ebayinc.com`、`*.ebaydesc.com` | [www.ebay.com](https://www.ebay.com/) | eBay TLS SAN 实测全球各地区站点与商品描述域 ebaydesc.com 补全（ns*.ebaydns.com，DoH 核验） |
+| [速卖通 · AliExpress](Surge/Shopping/AliExpress.list) | `*.aliexpress-media.com`、`*.aliexpress.fr`、`*.aliexpress.ru` | [www.aliexpress.com](https://www.aliexpress.com/) | AliExpress TLS SAN 实测媒体资源与地区域补全（alibabadns，DoH 核验） |
+| [Shopping/Walmart](Surge/Shopping/Walmart.list) | `*.wal-mart.com`、`*.samsclub.com`、`*.wal.co`、`*.walmart.net`、`*.walmart.ca`、`*.walmart.com.mx`、`*.walmart.pharmacy` | [www.walmart.com](https://www.walmart.com/) | Walmart TLS SAN / CSP 实测及山姆会员店、北美站官方域补全（pdnswm*.ultradns，DoH 核验） |
+| [淘宝 · Taobao](Surge/Shopping/Taobao.list) | `*.aliimg.com`、`*.juhuasuan.com`、`*.tao.co`、`*.alibaba.com`、`*.taobao.org` | [www.taobao.com](https://www.taobao.com/) | 淘宝 TLS SAN 实测图片 CDN、聚划算、国际站与短域补全（ns*.taobao.com / alibabadns，DoH 核验） |
+| [京东 · JD](Surge/Shopping/JD.list) | `*.jd.cn`、`*.jdx.com`、`*.baitiao.com`、`*.7fresh.com`、`*.buyjingxi.com`、`*.chinabank.com.cn`、`*.joybuy.com`、`*.jdwl.com`、`*.yiyaojd.com`、`*.jdhealth.com` | [www.jd.com](https://www.jd.com/) | 京东 TLS SAN 实测发现的白条/七鲜/京喜/京东健康/网银在线/物流官方域补全（ns*.jdcache.com / jd.com，DoH 核验） |
+| [拼多多 · Pinduoduo](Surge/Shopping/Pinduoduo.list) | `*.duoduocdn.com` | [www.pinduoduo.com](https://www.pinduoduo.com/) | 拼多多静态资源 CDN 补全（DoH 核验） |
+| [Shopping/Shein](Surge/Shopping/Shein.list) | `*.shein.co.uk`、`*.shein.com.mx`、`*.shein.com.hk`、`*.shein.de`、`*.shein.fr`、`*.shein.tw`、`*.shein.es`、`*.shein.se`、`*.sheincorp.com` | [www.shein.com](https://www.shein.com/) | SHEIN 全球主要地区官方站点与集团域补全（已剔除停放/非官方域，DoH 核验） |
+| [Shopping/Costco](Surge/Shopping/Costco.list) | `*.costco.ca`、`*.costco.co.uk`、`*.costco.co.jp`、`*.costco.com.au`、`*.costco.com.mx`、`*.costco.com.tw`、`*.costco.co.kr`、`*.costco.fr`、`*.costco.es`、`*.costcotravel.com`、`*.costcobusinessdelivery.com` | [www.costco.com](https://www.costco.com/) | Costco 全球各地区站点与商业配送/旅游官方域补全（DoH 核验） |
+| [Shopping/BestBuy](Surge/Shopping/BestBuy.list) | `*.bestbuy.ca`、`*.bbycastatic.ca`、`*.geeksquad.com` | [www.bestbuy.com](https://www.bestbuy.com/) | Best Buy 加拿大站、静态 CDN 与 Geek Squad 官方域补全（DoH 核验） |
+| [Shopping/Etsy](Surge/Shopping/Etsy.list) | `*.etsy.me` | [www.etsy.com](https://www.etsy.com/) | Etsy 官方短链域补全（DoH 核验） |
+| [Shopping/Rakuten](Surge/Shopping/Rakuten.list) | `*.r10s.jp`、`*.rakuten-static.com`、`*.rakuten.ne.jp`、`*.rakuten.jp` | [www.rakuten.co.jp](https://www.rakuten.co.jp/) | 日本乐天静态资源 CDN（r10s.jp / rakuten-static.com）与官方域补全（ns*.rakuten.co.jp，DoH 核验） |
+| [苏宁易购 · Suning](Surge/Shopping/Suning.list) | `*.suning.cn`、`*.suningcloud.com`、`*.cnsuning.com` | [www.suning.com](https://www.suning.com/) | 苏宁易购官方资源与备用域补全（zdnscloud 同集群，DoH 核验） |
+| [唯品会 · Vipshop](Surge/Shopping/Vipshop.list) | `*.vipstatic.com`、`*.appsimg.com` | [www.vip.com](https://www.vip.com/) | 唯品会静态资源 CDN 补全（DoH 核验） |
+| [当当网 · Dangdang](Surge/Shopping/Dangdang.list) | `*.ddimg.cn` | [www.dangdang.com](https://www.dangdang.com/) | 当当网静态图片 CDN 补全（DoH 核验） |
+| [什么值得买 · SMZDM](Surge/Shopping/SMZDM.list) | `*.zdmimg.com` | [www.smzdm.com](https://www.smzdm.com/) | 什么值得买图片 CDN 补全（DoH 核验） |
+| [Finance/PayPal](Surge/Finance/PayPal.list) | `*.braintreepayments.com`、`*.braintreegateway.com`、`*.braintree-api.com`、`*.hyperwallet.com`、`*.joinhoney.com`、`*.paypal-gifts.com`、`*.venmo.com`、`*.xoom.com`、`*.zettle.com` | [www.paypal.com](https://www.paypal.com/) | PayPal TLS SAN 实测发现的 Braintree / Venmo / Xoom / Hyperwallet / Honey / Zettle 生态域补全（paypal.com NS，DoH 核验） |
+| [Finance/Stripe](Surge/Finance/Stripe.list) | `*.stripeassets.com`、`*.stripe.dev`、`*.stripe.global`、`*.stripe.partners`、`*.link.com`、`*.stripe.me` | [stripe.com](https://stripe.com/) | Stripe CSP / 页面实测资源域与 Stripe Link 快捷结账域 link.com 补全（DoH 核验） |
+| [Finance/Wise](Surge/Finance/Wise.list) | `*.wiseconnect.io`、`*.wise.jobs` | [wise.com](https://wise.com/) | Wise 官方附属域补全（DoH 核验） |
+| [Finance/Adyen](Surge/Finance/Adyen.list) | `*.adyenpayments.com`、`*.adyen.net` | [www.adyen.com](https://www.adyen.com/) | Adyen 支付网关域 adyenpayments.com 与 adyen.net 补全（DoH 核验） |
+| [Finance/Amex](Surge/Finance/Amex.list) | `*.aexp-static.com`、`*.amex.com`、`*.americanexpress.co.uk`、`*.americanexpress.ca`、`*.americanexpress.com.au`、`*.americanexpress.co.jp` | [www.americanexpress.com](https://www.americanexpress.com/) | 美国运通静态资源 CDN 与全球主要地区站补全（DoH 核验） |
+| [Finance/Visa](Surge/Finance/Visa.list) | `*.visa.co.uk`、`*.visa.ca`、`*.visa.com.au`、`*.visa.co.jp`、`*.visa.com.hk`、`*.visa.com.sg`、`*.visa.com.tw`、`*.visa.de`、`*.visa.fr`、`*.visa.eu` | [www.visa.com](https://www.visa.com/) | Visa 全球各地区官方站点补全（ns*.dnsvisa.com，DoH 核验） |
+| [Finance/Mastercard](Surge/Finance/Mastercard.list) | `*.mastercard.us`、`*.mastercard.co.uk`、`*.mastercard.com.au`、`*.mastercard.ca`、`*.mastercard.de`、`*.mastercard.fr`、`*.mastercard.co.jp`、`*.mastercard.com.hk`、`*.mastercard.com.sg`、`*.mastercard.com.tw`、`*.priceless.com` | [www.mastercard.com](https://www.mastercard.com/) | Mastercard 全球地区站与 Priceless 权益域补全（DoH 核验） |
+| [支付宝 · Alipay](Surge/Finance/Alipay.list) | `*.alipaydev.com`、`*.alipaydns.com`、`*.mybank.cn`、`*.koubei.com`、`*.zmxy.com.cn` | [www.alipay.com](https://www.alipay.com/) | 蚂蚁集团网商银行、芝麻信用、口碑与支付宝开发/DNS 域补全（ns*.alipay.com / taobao.com，DoH 核验） |
+| [招商银行 · ChinaMerchantsBank](Surge/Finance/ChinaMerchantsBank.list) | `*.cmbchina.cn`、`*.cmbwinglungbank.com`、`*.cmbimg.com` | [www.cmbchina.com](https://www.cmbchina.com/) | 招商银行静态资源域、国内短域与招商永隆银行域补全（ns*.cmbchina.com，DoH 核验） |
+| [中国工商银行 · ICBC](Surge/Finance/ICBC.list) | `*.icbcasia.com`、`*.icbc-ltd.com`、`*.icbc.com.hk`、`*.icbc.com.sg` | [www.icbc.com.cn](https://www.icbc.com.cn/) | 中国工商银行官方域与工银亚洲/新加坡域补全（严格排除非工行的 icbc.com，DoH 核验） |
+| [中国银行 · BankOfChina](Surge/Finance/BankOfChina.list) | `*.bank-of-china.com`、`*.bochk.com`、`*.bocmacau.com` | [www.bankofchina.com](https://www.bankofchina.com/) | 中国银行备用域及中银香港/澳门官方域补全（DoH 核验） |
+| [中国建设银行 · CCB](Surge/Finance/CCB.list) | `*.ccb.cn`、`*.ccbintl.com` | [www.ccb.com](https://www.ccb.com/) | 中国建设银行国内短域与建银国际域补全（ns*.ccb.cn，DoH 核验） |
+| [中国农业银行 · ABC](Surge/Finance/ABC.list) | `*.95599.cn` | [www.abchina.com](https://www.abchina.com/) | 中国农业银行 95599 官方域补全（ns*.95599.cn，DoH 核验） |
+| [中信银行 · CITIC](Surge/Finance/CITIC.list) | `*.ecitic.com`、`*.cncbinternational.com` | [www.citicbank.com](https://www.citicbank.com/) | 中信银行官方主域 ecitic.com 与中信银行（国际）域补全（ns*.ecitic.com，DoH 核验） |
+| [中国银联 · UnionPay](Surge/Finance/UnionPay.list) | `*.95516.com`、`*.cup.com.cn`、`*.unionpay.cn`、`*.unionpaysecure.com` | [www.unionpay.com](https://www.unionpay.com/) | 中国银联云闪付/95516/安全支付官方域补全（DoH 核验） |
+| [京东支付 · JDPay](Surge/Finance/JDPay.list) | `*.wangyin.com` | [www.jdpay.com](https://www.jdpay.com/) | 京东支付旗下网银在线官方域补全（ns*.jdcache.com，DoH 核验） |
+| [Atlassian 与 Trello · Atlassian](Surge/Productivity/Atlassian.list) | `*.atl-paas.net`、`*.atlassian-isolated.net`、`*.atlassian.co.jp`、`*.atlassian.com.au`、`*.atlassian.io`、`*.atlassian.site`、`*.jira.com`、`*.statuspage.io`、`*.opsgenie.com`、`*.loom.com`、`*.trellocdn.com` | [www.atlassian.com](https://www.atlassian.com/) | Atlassian TLS SAN / CSP 实测基础设施域及旗下 Jira / Trello CDN / Statuspage / Opsgenie / Loom 补全（DoH 核验） |
+| [1Password](Surge/Productivity/1Password.list) | `*.1passwordservices.com`、`*.1password.community`、`*.1password.dev`、`*.1password.partners`、`*.agilebits.com` | [1password.com](https://1password.com/) | 1Password CSP 实测后端域与母公司 AgileBits 域补全（DoH 核验） |
+| [Bitwarden](Surge/Productivity/Bitwarden.list) | `*.bitwarden.net` | [bitwarden.com](https://bitwarden.com/) | Bitwarden 官方基础设施域 bitwarden.net 补全（DoH 核验） |
+| [Productivity/Dropbox](Surge/Productivity/Dropbox.list) | `*.docsend.com`、`*.dropbox.jp`、`*.hellosign.com`、`*.hellofax.com`、`*.dropbox.tech` | [www.dropbox.com](https://www.dropbox.com/) | Dropbox CSP 实测旗下 DocSend / HelloSign (Dropbox Sign) / HelloFax 官方域补全（DoH 核验） |
+| [Linear](Surge/Productivity/Linear.list) | `*.linear.dev`、`*.linear.run`、`*.linearstatus.com` | [linear.app](https://linear.app/) | Linear CSP 实测发现的开发/状态官方域补全（同 Cloudflare NS，DoH 核验） |
+| [Productivity/ProtonMail](Surge/Productivity/ProtonMail.list) | `*.pr.tn`、`*.getproton.me`、`*.protonweb.com`、`*.protonvpn.com`、`*.protonvpn.net`、`*.protonvpn.ch`、`*.simplelogin.io`、`*.simplelogin.co`、`*.standardnotes.com` | [proton.me](https://proton.me/) | Proton TLS SAN / CSP 实测短链 pr.tn、Proton VPN 及旗下 SimpleLogin / Standard Notes 补全（DoH 核验） |
+| [Productivity/Slack](Surge/Productivity/Slack.list) | `*.slackdemo.com`、`*.slackatwork.com` | [slack.com](https://slack.com/) | Slack 官方演示与认证域补全（slackdns.com，DoH 核验） |
+| [Productivity/Zoom](Surge/Productivity/Zoom.list) | `*.zoomdev.us` | [zoom.us](https://zoom.us/) | Zoom 官网实测引用域 zoomdev.us 补全（DoH 核验） |
+| [Productivity/Canva](Surge/Productivity/Canva.list) | `*.canva.dev`、`*.canva.me` | [www.canva.com](https://www.canva.com/) | Canva 官方开发者与短链域补全（DoH 核验） |
+| [Productivity/Figma](Surge/Productivity/Figma.list) | `*.fig.design` | [www.figma.com](https://www.figma.com/) | Figma 官方短域 fig.design 补全（DoH 核验） |
+| [Productivity/Notion](Surge/Productivity/Notion.list) | `*.notion.new`、`*.cron.com` | [www.notion.so](https://www.notion.so/) | Notion 快捷创建域与旗下 Notion Calendar (Cron) 域补全（DoH 核验） |
+| [飞书 · Feishu](Surge/Productivity/Feishu.list) | `*.byted-static.com`、`*.feishudoc.com` | [www.feishu.cn](https://www.feishu.cn/) | 飞书 CSP 实测静态资源与文档域补全（DoH 核验） |
+| [飞书国际版 · Lark](Surge/Productivity/Lark.list) | `*.larksuitecdn.com`、`*.larkenterprise.com`、`*.larksuite.us`、`*.larkofficecdn.com`、`*.larkofficepkg.com`、`*.larkofficeimg.com` | [www.larksuite.com](https://www.larksuite.com/) | Lark 国际版 CSP 实测静态资源、安装包与美区官方域补全（volc-dns / akam.net，DoH 核验） |
+| [钉钉 · DingTalk](Surge/Productivity/DingTalk.list) | `*.dingtalk.jp`、`*.dingtalk.com.cn`、`*.qwenwork.cn` | [www.dingtalk.com](https://www.dingtalk.com/) | 钉钉官方备用域与官网引用生态域补全（alibabadns / taobao.com，DoH 核验） |
+| [WPS 国内版与金山文档 · WPSCN](Surge/Productivity/WPSCN.list) | `*.wpscdn.cn`、`*.wpscdn.com`、`*.kingsoft.com`、`*.ksord.com`、`*.qwps.cn`、`*.wps.com.cn` | [www.wps.cn](https://www.wps.cn/) | 金山办公 WPS 国内静态 CDN、在线文档与母公司官方域补全（kingsoft/kingclouddns，DoH 核验） |
+| [阿里云盘 · AliyunDrive](Surge/Productivity/AliyunDrive.list) | `*.aliyundrive.net` | [www.alipan.com](https://www.alipan.com/) | 阿里云盘官方基础设施域 aliyundrive.net 补全（alibabadns，DoH 核验） |
