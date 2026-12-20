@@ -63,17 +63,38 @@ class PagesTests(unittest.TestCase):
             published_modules = {p.relative_to(out / "modules").as_posix() for p in (out / "modules").rglob("*.sgmodule")}
             self.assertEqual(len(published_modules), len(all_items))
 
+            published_lists = {p.relative_to(out / "lists").as_posix() for p in (out / "lists").rglob("*.list")}
+            self.assertEqual(len(published_lists), summary["listMirrorCount"])
+            self.assertEqual(summary["listMirrorCount"], len(all_items) + summary["bundleDomainSetCount"])
+            mirror_prefix = modules.PAGES_BASE + modules.PAGES_LISTS_PREFIX
+
             for item in all_items:
                 for key in (
                     "id", "title", "categoryLabel", "scenario", "example",
-                    "rawUrl", "githubUrl", "modulePath", "moduleUrl", "moduleRawUrl", "installUrl",
+                    "mirrorUrl", "rawUrl", "githubUrl", "modulePath", "moduleUrl", "moduleRawUrl", "installUrl",
                 ):
                     self.assertTrue(item.get(key), f"missing {key} in {item.get('id')}")
                 self.assertTrue(item["rules"], f"empty rules in {item['id']}")
+                self.assertTrue(item["mirrorUrl"].startswith(mirror_prefix))
                 self.assertTrue(item["rawUrl"].startswith(check.RAW))
                 self.assertTrue(item["githubUrl"].startswith(build_pages.REPO_BLOB))
                 self.assertTrue(item["moduleUrl"].startswith(modules.PAGES_BASE + modules.PAGES_MODULES_PREFIX))
                 self.assertTrue(item["installUrl"].startswith("surge:///install-module?url="))
+                self.assertIn(mirror_prefix, item["example"])
+                self.assertIn(check.RAW, item["example"])
+
+                # Mirrored .list file matches repository source file byte-for-byte
+                built_list = out / "lists" / item["id"]
+                self.assertTrue(built_list.is_file(), f"missing mirrored list {item['id']}")
+                self.assertEqual(built_list.read_bytes(), (check.ROOT / item["id"]).read_bytes())
+
+                if item.get("domainSetUrl"):
+                    self.assertTrue(item["domainSetMirrorUrl"].startswith(mirror_prefix))
+                    ds_rel = item["domainSetMirrorUrl"][len(mirror_prefix):]
+                    built_ds = out / "lists" / ds_rel
+                    self.assertTrue(built_ds.is_file(), f"missing mirrored domainset {ds_rel}")
+                    self.assertEqual(built_ds.read_bytes(), (check.ROOT / ds_rel).read_bytes())
+
                 subpath = item["modulePath"][len(f"{modules.MODULE_ROOT}/"):]
                 built_mod = out / "modules" / subpath
                 self.assertTrue(built_mod.is_file(), f"missing built module {subpath}")

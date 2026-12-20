@@ -328,17 +328,23 @@ def build_data(root=check.ROOT):
         lines, counts, stale = parse_rule_lines(bundle_outputs[rs_path], stale_hosts)
         policy = make_policy("bundles", spec["group"], spec["name"])
         rs_url = check.RAW + quote(rs_path)
+        rs_mirror = modules.pages_list_url(rs_path)
         ds_url = (check.RAW + quote(ds_path)) if ds_path else None
-        if ds_url:
+        ds_mirror = modules.pages_list_url(ds_path) if ds_path else None
+        if ds_url and ds_mirror:
             example = (
-                f"# 推荐：纯域名聚合包优先使用更省内存的 DOMAIN-SET\n"
+                f"# 推荐：纯域名聚合包优先使用更省内存的 DOMAIN-SET（默认 Pages 镜像）\n"
+                f"DOMAIN-SET,{ds_mirror},{policy}\n"
+                f"# 备选：GitHub Raw 地址\n"
                 f"DOMAIN-SET,{ds_url},{policy}\n"
-                f"# 或使用 RULE-SET\n"
-                f"RULE-SET,{rs_url},{policy}"
+                f"# 如需 RULE-SET 格式（Pages 镜像）\n"
+                f"RULE-SET,{rs_mirror},{policy}"
             )
         else:
             example = (
-                f"# 含第一方官方服务 IP（文件内已附 no-resolve），请使用 RULE-SET\n"
+                f"# 含第一方官方服务 IP（文件内已附 no-resolve），请使用 RULE-SET（默认 Pages 镜像）\n"
+                f"RULE-SET,{rs_mirror},{policy}\n"
+                f"# 备选：GitHub Raw 地址\n"
                 f"RULE-SET,{rs_url},{policy}"
             )
         group_label = "生态全家桶" if spec["group"] == "ecosystem" else "策略组聚合"
@@ -350,7 +356,7 @@ def build_data(root=check.ROOT):
             "title": spec["title"],
             "name": spec["name"],
             "subtitle": rs_path,
-            "scenario": f"{spec['description']}。合并 {len(item['sources'])} 份主库文件，自动去重与吸收冗余规则。",
+            "scenario": f"{spec['description']}。合并 {len(item['sources'])} 份主库文件，自动去重、吸收冗余并折叠相邻 IP 网段。",
             "shortDesc": spec["description"],
             "format": "RULE-SET" if item["has_ip"] else "DOMAIN-SET / RULE-SET",
             "hasIp": item["has_ip"],
@@ -359,8 +365,10 @@ def build_data(root=check.ROOT):
             "breakdown": counts,
             "rules": lines,
             "sourceCount": len(item["sources"]),
+            "domainSetMirrorUrl": ds_mirror,
             "domainSetUrl": ds_url,
             "domainSetGithubUrl": (REPO_BLOB + quote(ds_path)) if ds_path else None,
+            "mirrorUrl": rs_mirror,
             "rawUrl": rs_url,
             "githubUrl": REPO_BLOB + quote(rs_path),
             "example": example,
@@ -379,6 +387,7 @@ def build_data(root=check.ROOT):
         has_ip = bool(counts.get("IP-CIDR") or counts.get("IP-CIDR6"))
         policy = make_policy("surge", cat, stem)
         raw_url = check.RAW + quote(rel)
+        mirror_url = modules.pages_list_url(rel)
         parts = []
         if counts.get("DOMAIN"):
             parts.append(f"{counts['DOMAIN']} 条精确主机")
@@ -405,9 +414,15 @@ def build_data(root=check.ROOT):
             "count": len(lines),
             "breakdown": counts,
             "rules": lines,
+            "mirrorUrl": mirror_url,
             "rawUrl": raw_url,
             "githubUrl": REPO_BLOB + quote(rel),
-            "example": f"RULE-SET,{raw_url},{policy}",
+            "example": (
+                f"# 默认 Pages 镜像\n"
+                f"RULE-SET,{mirror_url},{policy}\n"
+                f"# 备选：GitHub Raw 地址\n"
+                f"RULE-SET,{raw_url},{policy}"
+            ),
             "matchSample": sample_input_for(lines),
         }, "surge", rel, module_outputs))
 
@@ -439,16 +454,21 @@ def build_data(root=check.ROOT):
             raise ValueError(f"地区文件为空 {rel}")
         preview = all_lines[:40]
         raw_url = check.RAW + quote(rel)
+        mirror_url = modules.pages_list_url(rel)
         if cc == "CN":
             example = (
-                f"# 放于域名规则之后：允许本地 DNS 判定国内 IP 直连\n"
-                f"RULE-SET,{raw_url},DIRECT\n"
-                f"# 如不希望触发本地 DNS 解析，可追加 no-resolve\n"
-                f"RULE-SET,{raw_url},DIRECT,no-resolve"
+                f"# 放于主配置 [Rule] 末尾做国内 IP 兜底直连（默认 Pages 镜像，允许本地 DNS 判定国内 IP）\n"
+                f"RULE-SET,{mirror_url},DIRECT\n"
+                f"# 如通过模块导入或不希望触发本地 DNS 解析，须追加 no-resolve\n"
+                f"RULE-SET,{mirror_url},DIRECT,no-resolve\n"
+                f"# 备选：GitHub Raw 地址\n"
+                f"RULE-SET,{raw_url},DIRECT"
             )
         else:
             example = (
-                f"# 境外地区 IP 推荐追加 no-resolve，避免对未解析域名触发本地 DNS 查询\n"
+                f"# 境外地区 IP 推荐放于域名规则之后并追加 no-resolve（默认 Pages 镜像）\n"
+                f"RULE-SET,{mirror_url},PROXY,no-resolve\n"
+                f"# 备选：GitHub Raw 地址\n"
                 f"RULE-SET,{raw_url},PROXY,no-resolve"
             )
         region_items.append(attach_module_fields({
@@ -459,7 +479,10 @@ def build_data(root=check.ROOT):
             "title": f"{cc_label} · {proto}",
             "name": name[:-5],
             "subtitle": rel,
-            "scenario": f"APNIC 快照 {meta_regions['serial']} 登记分配给 {cc_label}（{cc}）的地址段，{kind_desc}。仅表示登记分配地区，不代表物理机房位置。",
+            "scenario": (
+                f"APNIC 快照 {meta_regions['serial']} 登记分配给 {cc_label}（{cc}）的地址段，{kind_desc}。"
+                "仅表示登记分配地区，不代表物理机房位置。对应 .sgmodule 模块默认附带 no-resolve；如需做域名兜底直连/分流，请将 RULE-SET 写到主配置 [Rule] 末尾。"
+            ),
             "format": "RULE-SET",
             "hasIp": True,
             "staleHosts": [],
@@ -467,6 +490,7 @@ def build_data(root=check.ROOT):
             "breakdown": breakdown,
             "rules": preview,
             "truncated": len(all_lines) > len(preview),
+            "mirrorUrl": mirror_url,
             "rawUrl": raw_url,
             "githubUrl": REPO_BLOB + quote(rel),
             "example": example,
@@ -483,6 +507,7 @@ def build_data(root=check.ROOT):
         title = service_labels.get(surge_rel, stem)
         lines, counts, stale = parse_rule_lines(content, stale_hosts)
         raw_url = check.RAW + quote(rel)
+        mirror_url = modules.pages_list_url(rel)
         policy = make_policy("exact", cat, stem)
         exact_items.append(attach_module_fields({
             "id": rel,
@@ -499,9 +524,15 @@ def build_data(root=check.ROOT):
             "count": len(lines),
             "breakdown": counts,
             "rules": lines,
+            "mirrorUrl": mirror_url,
             "rawUrl": raw_url,
             "githubUrl": REPO_BLOB + quote(rel),
-            "example": f"RULE-SET,{raw_url},{policy}",
+            "example": (
+                f"# 默认 Pages 镜像\n"
+                f"RULE-SET,{mirror_url},{policy}\n"
+                f"# 备选：GitHub Raw 地址\n"
+                f"RULE-SET,{raw_url},{policy}"
+            ),
             "matchSample": sample_input_for(lines),
         }, "exact", rel, module_outputs))
 
@@ -515,6 +546,7 @@ def build_data(root=check.ROOT):
         info = specific_meta[rel]
         lines, counts, stale = parse_rule_lines((root / rel).read_text(encoding="utf-8"), stale_hosts)
         raw_url = check.RAW + quote(rel)
+        mirror_url = modules.pages_list_url(rel)
         specific_items.append(attach_module_fields({
             "id": rel,
             "view": "specific",
@@ -530,10 +562,13 @@ def build_data(root=check.ROOT):
             "count": len(lines),
             "breakdown": counts,
             "rules": lines,
+            "mirrorUrl": mirror_url,
             "rawUrl": raw_url,
             "githubUrl": REPO_BLOB + quote(rel),
             "example": (
-                f"# 须排在对应主库或聚合包之前\n"
+                f"# 须排在对应主库或聚合包之前（默认 Pages 镜像）\n"
+                f"RULE-SET,{mirror_url},PROXY\n"
+                f"# 备选：GitHub Raw 地址\n"
                 f"RULE-SET,{raw_url},PROXY"
             ),
             "matchSample": sample_input_for(lines),
@@ -555,6 +590,27 @@ def build_data(root=check.ROOT):
         if not group:
             raise ValueError(f"视图 {label} 生成结果为空")
 
+    # Collect every published .list file to mirror directly from repository sources into _site/lists/
+    list_mirrors = {}
+    for rel, content in bundle_outputs.items():
+        disk_path = root / rel
+        if not disk_path.is_file() or disk_path.read_text(encoding="utf-8") != content:
+            raise ValueError(f"聚合文件缺失或过期 {rel}，请执行 python3 tools/build.py --refresh")
+        list_mirrors[rel] = content.encode("utf-8")
+    for rel in surge_paths:
+        list_mirrors[rel] = (root / rel).read_bytes()
+    for surge_rel, content in sorted(exact_files.items()):
+        rel = exact.target(surge_rel)
+        disk_path = root / rel
+        if not disk_path.is_file() or disk_path.read_text(encoding="utf-8") != content:
+            raise ValueError(f"精确文件缺失或过期 {rel}，请执行 python3 tools/build.py --refresh")
+        list_mirrors[rel] = content.encode("utf-8")
+    for rel in specific_paths:
+        list_mirrors[rel] = (root / rel).read_bytes()
+    for name in meta_regions["files"]:
+        rel = f"Regions/APNIC/{name}"
+        list_mirrors[rel] = (root / rel).read_bytes()
+
     summary = {
         "version": version,
         "updatedDate": updated_date,
@@ -571,6 +627,8 @@ def build_data(root=check.ROOT):
         "regionFileCount": len(region_items),
         "apnicSerial": meta_regions["serial"],
         "moduleCount": len(module_outputs),
+        "listMirrorCount": len(list_mirrors),
+        "listMirrorBase": modules.PAGES_BASE + modules.PAGES_LISTS_PREFIX,
         "recommendedIds": recommended_ids,
         "staleHosts": stale_hosts,
     }
@@ -585,7 +643,7 @@ def build_data(root=check.ROOT):
         "exact": exact_items,
         "specific": specific_items,
     }
-    return primary, extra, module_outputs
+    return primary, extra, module_outputs, list_mirrors
 
 
 def build_site(output, root=check.ROOT):
@@ -594,7 +652,7 @@ def build_site(output, root=check.ROOT):
     if missing_assets:
         raise ValueError(f"site/ 缺少必需资源文件: {missing_assets}")
 
-    primary, extra, module_outputs = build_data(root)
+    primary, extra, module_outputs, list_mirrors = build_data(root)
     out = Path(output)
     if out.exists():
         shutil.rmtree(out)
@@ -621,6 +679,11 @@ def build_site(output, root=check.ROOT):
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(content, encoding="utf-8")
 
+    for rel, raw_bytes in list_mirrors.items():
+        dest = out / "lists" / rel
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(raw_bytes)
+
     return primary["summary"]
 
 
@@ -634,7 +697,7 @@ def main():
     print(
         f"Pages 构建完成 ({summary['version']} · {summary['updatedDate']}) -> {args.output} | "
         f"最新核验 {summary['latestAudit']['name']} | "
-        f"模块 {summary['moduleCount']} | "
+        f"模块 {summary['moduleCount']} / 镜像列表 {summary['listMirrorCount']} | "
         f"聚合包 {summary['bundleRuleSetCount']} / 主库 {summary['surgeFileCount']} / "
         f"精确版 {summary['exactFileCount']} / 细分版 {summary['specificFileCount']} / "
         f"地区 IP {summary['regionFileCount']} | "
