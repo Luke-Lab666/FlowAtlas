@@ -1,6 +1,7 @@
 # FlowAtlas Bundle: AI-Global (DOMAIN-SET)
-# Rules: 201 (DOMAIN: 184, DOMAIN-SUFFIX: 17)
+# Rules: 209 (DOMAIN: 192, DOMAIN-SUFFIX: 17)
 # Sources: 59 files
+academy.claude.com
 account.siliconflow.cn
 ai.google.dev
 aistudio.google.com
@@ -49,11 +50,13 @@ cdn.platform.openai.com
 cerebras.ai
 chat.openai.com
 civitai.com
+claude.com
 cloud.cerebras.ai
 cloud.dify.ai
 cloud.sambanova.ai
 cloud.siliconflow.cn
 cloud.siliconflow.com
+code.claude.com
 cohere.com
 console.anthropic.com
 console.deepgram.com
@@ -133,12 +136,16 @@ sambanova.ai
 server.codeium.com
 siliconflow.cn
 siliconflow.com
+sso.claude.com
 stability.ai
+status.anthropic.com
 status.openai.com
 suno.com
+support.claude.com
 tavily.com
 tcr9i.chat.openai.com
 together.ai
+trust.anthropic.com
 v0.app
 windsurf-stable.codeium.com
 windsurf.com
@@ -146,6 +153,7 @@ www.anthropic.com
 www.assemblyai.com
 www.cerebras.ai
 www.civitai.com
+www.claude.com
 www.cohere.com
 www.coze.com
 www.deepgram.com

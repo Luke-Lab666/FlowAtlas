@@ -1,0 +1,14 @@
+# FlowAtlas Bundle: Knowledge (RULE-SET)
+# Rules: 11 (DOMAIN-SUFFIX: 11)
+# Sources: 8 files
+DOMAIN-SUFFIX,archive.org
+DOMAIN-SUFFIX,arxiv.org
+DOMAIN-SUFFIX,coursera.org
+DOMAIN-SUFFIX,duolingo.com
+DOMAIN-SUFFIX,kastatic.org
+DOMAIN-SUFFIX,khanacademy.org
+DOMAIN-SUFFIX,mediawiki.org
+DOMAIN-SUFFIX,wikidata.org
+DOMAIN-SUFFIX,wikimedia.org
+DOMAIN-SUFFIX,wikipedia.org
+DOMAIN-SUFFIX,wikisource.org

@@ -1,6 +1,6 @@
 # 精确主机目录
 
-共 682 份文件、2741 个主机，仅使用 `DOMAIN`。文件名指向精确版，原文链接指向 main 分支的纯文本文件。服务名称沿用[主库目录](CATALOG.md)。
+共 682 份文件、2749 个主机，仅使用 `DOMAIN`。文件名指向精确版，原文链接指向 main 分支的纯文本文件。服务名称沿用[主库目录](CATALOG.md)。
 
 主机来自[已补证的主库精确规则](SOURCES.md)、[细分目录](SPECIFIC.md)和[补充主机表](tools/exact_hosts.csv)。同一主机只列一次。未列出的子域、租户站点或动态下载节点不会命中。[覆盖范围与核对记录](AUDIT-10.md)
 
@@ -13,13 +13,13 @@
 | AI | 主机数 | 纯文本 |
 | --- | ---: | --- |
 | [Anthropic-API](Exact/AI/Anthropic-API.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Anthropic-API.list) |
-| [Anthropic](Exact/AI/Anthropic.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Anthropic.list) |
+| [Anthropic](Exact/AI/Anthropic.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Anthropic.list) |
 | [AssemblyAI](Exact/AI/AssemblyAI.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/AssemblyAI.list) |
 | [FLUX · BlackForestLabs](Exact/AI/BlackForestLabs.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/BlackForestLabs.list) |
 | [Cerebras](Exact/AI/Cerebras.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Cerebras.list) |
 | [ChatGPT](Exact/AI/ChatGPT.list) | 10 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/ChatGPT.list) |
 | [Civitai](Exact/AI/Civitai.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Civitai.list) |
-| [Claude](Exact/AI/Claude.list) | 6 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Claude.list) |
+| [Claude](Exact/AI/Claude.list) | 12 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Claude.list) |
 | [Cohere](Exact/AI/Cohere.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Cohere.list) |
 | [Coze](Exact/AI/Coze.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Coze.list) |
 | [Cursor](Exact/AI/Cursor.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Cursor.list) |

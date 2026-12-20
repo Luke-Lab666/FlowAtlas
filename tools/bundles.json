@@ -502,6 +502,186 @@
     ]
   },
   {
+    "name": "Cloud-Global",
+    "group": "policy",
+    "title": "海外云平台与托管",
+    "description": "AWS、Cloudflare、Vercel、Supabase、DigitalOcean、Fly.io、Hetzner、Oracle Cloud 等海外云控制台与接口",
+    "includes": [
+      "Surge/Cloud/*"
+    ],
+    "excludes": [
+      "Surge/Cloud/Aliyun.list",
+      "Surge/Cloud/BaiduCloud.list",
+      "Surge/Cloud/Firebase.list",
+      "Surge/Cloud/HuaweiCloud.list",
+      "Surge/Cloud/Qiniu.list",
+      "Surge/Cloud/TencentCloud.list",
+      "Surge/Cloud/Upyun.list",
+      "Surge/Cloud/Volcengine.list"
+    ]
+  },
+  {
+    "name": "Productivity-Global",
+    "group": "policy",
+    "title": "海外效率与协作",
+    "description": "Notion、Figma、Slack、Zoom、Dropbox、Canva 与 Proton Mail",
+    "includes": [
+      "Surge/Productivity/*"
+    ],
+    "excludes": [
+      "Surge/Productivity/AliyunDrive.list",
+      "Surge/Productivity/BaiduPan.list",
+      "Surge/Productivity/DingTalk.list",
+      "Surge/Productivity/Feishu.list",
+      "Surge/Productivity/TencentMeeting.list"
+    ]
+  },
+  {
+    "name": "Knowledge",
+    "group": "policy",
+    "title": "知识库与学术教育",
+    "description": "Wikipedia、Wikimedia、arXiv、Internet Archive、Coursera、Duolingo 与 Khan Academy",
+    "includes": [
+      "Surge/Knowledge/*"
+    ]
+  },
+  {
+    "name": "Finance-Global",
+    "group": "policy",
+    "title": "海外支付与金融",
+    "description": "Stripe、PayPal、Wise、Payoneer、Airwallex、Adyen、Visa、Mastercard、Amex、AlipayHK 等",
+    "includes": [
+      "Surge/Finance/*"
+    ],
+    "excludes": [
+      "Surge/Finance/ABC.list",
+      "Surge/Finance/Alipay.list",
+      "Surge/Finance/BankOfChina.list",
+      "Surge/Finance/BankOfCommunications.list",
+      "Surge/Finance/CCB.list",
+      "Surge/Finance/CITIC.list",
+      "Surge/Finance/CMBC.list",
+      "Surge/Finance/ChinaMerchantsBank.list",
+      "Surge/Finance/ICBC.list",
+      "Surge/Finance/JDPay.list",
+      "Surge/Finance/PSBC.list",
+      "Surge/Finance/SPDB.list",
+      "Surge/Finance/Tenpay.list",
+      "Surge/Finance/UnionPay.list",
+      "Surge/Finance/WeChatPay.list"
+    ]
+  },
+  {
+    "name": "Shopping-Global",
+    "group": "policy",
+    "title": "海外电商购物",
+    "description": "Amazon、eBay、AliExpress、BestBuy、Costco、Etsy、Mercari、Rakuten、Walmart、Shein、Temu 等",
+    "includes": [
+      "Surge/Shopping/*"
+    ],
+    "excludes": [
+      "Surge/Shopping/1688.list",
+      "Surge/Shopping/AppleStore.list",
+      "Surge/Shopping/Dangdang.list",
+      "Surge/Shopping/HuaweiStore.list",
+      "Surge/Shopping/JD.list",
+      "Surge/Shopping/Pinduoduo.list",
+      "Surge/Shopping/SMZDM.list",
+      "Surge/Shopping/Suning.list",
+      "Surge/Shopping/Taobao.list",
+      "Surge/Shopping/Tmall.list",
+      "Surge/Shopping/Vipshop.list",
+      "Surge/Shopping/Xianyu.list"
+    ]
+  },
+  {
+    "name": "SpeedTest",
+    "group": "policy",
+    "title": "网络测速服务",
+    "description": "合并全部测速入口（Ookla、Cloudflare、Fast、MLab、NPerf、SpeedtestCN 等）",
+    "includes": [
+      "Surge/SpeedTest/*"
+    ]
+  },
+  {
+    "name": "Life-Global",
+    "group": "policy",
+    "title": "海外航旅出行与公共服务",
+    "description": "合并非中国大陆的航空、酒店旅行、公共交通、外卖餐饮、国际物流与港澳台及海外政务服务",
+    "includes": [
+      "Surge/Airlines/*",
+      "Surge/Travel/*",
+      "Surge/Transit/*",
+      "Surge/Food/*",
+      "Surge/Logistics/*",
+      "Surge/PublicService/*"
+    ],
+    "excludes": [
+      "Surge/Airlines/AirChina.list",
+      "Surge/Airlines/ChinaEastern.list",
+      "Surge/Airlines/ChinaSouthern.list",
+      "Surge/Airlines/HainanAir.list",
+      "Surge/Airlines/ShenzhenAir.list",
+      "Surge/Airlines/SichuanAir.list",
+      "Surge/Airlines/SpringAir.list",
+      "Surge/Airlines/Umetrip.list",
+      "Surge/Airlines/VariFlight.list",
+      "Surge/Airlines/XiamenAir.list",
+      "Surge/Travel/Fliggy.list",
+      "Surge/Travel/HWorld.list",
+      "Surge/Travel/HomeInn.list",
+      "Surge/Travel/JinJiang.list",
+      "Surge/Travel/Mafengwo.list",
+      "Surge/Travel/Qunar.list",
+      "Surge/Travel/Tongcheng.list",
+      "Surge/Travel/Tujia.list",
+      "Surge/Transit/BJMTR.list",
+      "Surge/Transit/BeijingBus.list",
+      "Surge/Transit/BeijingTransport.list",
+      "Surge/Transit/Caocao.list",
+      "Surge/Transit/EHi.list",
+      "Surge/Transit/MetroHZ.list",
+      "Surge/Transit/ShanghaiTransport.list",
+      "Surge/Transit/Shenzhou.list",
+      "Surge/Food/Dingdong.list",
+      "Surge/Food/Haidilao.list",
+      "Surge/Food/Hema.list",
+      "Surge/Food/HeyTea.list",
+      "Surge/Food/KFCChina.list",
+      "Surge/Food/Luckin.list",
+      "Surge/Food/McDonaldsChina.list",
+      "Surge/Food/PizzaHutChina.list",
+      "Surge/Food/StarbucksChina.list",
+      "Surge/Logistics/ChinaPost.list",
+      "Surge/Logistics/Deppon.list",
+      "Surge/Logistics/EMS.list",
+      "Surge/Logistics/JDL.list",
+      "Surge/Logistics/JNT.list",
+      "Surge/Logistics/Kuaidi100.list",
+      "Surge/Logistics/STO.list",
+      "Surge/Logistics/YTO.list",
+      "Surge/Logistics/Yunda.list",
+      "Surge/Logistics/ZTO.list",
+      "Surge/PublicService/BeijingGov.list",
+      "Surge/PublicService/CMA.list",
+      "Surge/PublicService/GovCN.list",
+      "Surge/PublicService/GovernmentServices.list",
+      "Surge/PublicService/GuangdongGov.list",
+      "Surge/PublicService/HealthcareCN.list",
+      "Surge/PublicService/ImmigrationCN.list",
+      "Surge/PublicService/InvoiceCheck.list",
+      "Surge/PublicService/JiangsuGov.list",
+      "Surge/PublicService/LegalAid.list",
+      "Surge/PublicService/NMC.list",
+      "Surge/PublicService/ShanghaiGov.list",
+      "Surge/PublicService/SocialInsurance.list",
+      "Surge/PublicService/StateGrid.list",
+      "Surge/PublicService/TaxCN.list",
+      "Surge/PublicService/Traffic12123.list",
+      "Surge/PublicService/WeatherChina.list"
+    ]
+  },
+  {
     "name": "Network-DNS",
     "group": "policy",
     "title": "公共 DNS 与时间服务",

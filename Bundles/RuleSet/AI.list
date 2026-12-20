@@ -1,6 +1,7 @@
 # FlowAtlas Bundle: AI (RULE-SET)
-# Rules: 237 (DOMAIN: 216, DOMAIN-SUFFIX: 21)
+# Rules: 245 (DOMAIN: 224, DOMAIN-SUFFIX: 21)
 # Sources: 72 files
+DOMAIN,academy.claude.com
 DOMAIN,account.siliconflow.cn
 DOMAIN,ai.google.dev
 DOMAIN,aistudio.google.com
@@ -58,11 +59,13 @@ DOMAIN,chat.z.ai
 DOMAIN,chat2-api.qianwen.com
 DOMAIN,chatglm.cn
 DOMAIN,civitai.com
+DOMAIN,claude.com
 DOMAIN,cloud.cerebras.ai
 DOMAIN,cloud.dify.ai
 DOMAIN,cloud.sambanova.ai
 DOMAIN,cloud.siliconflow.cn
 DOMAIN,cloud.siliconflow.com
+DOMAIN,code.claude.com
 DOMAIN,cohere.com
 DOMAIN,console.anthropic.com
 DOMAIN,console.deepgram.com
@@ -153,16 +156,20 @@ DOMAIN,sambanova.ai
 DOMAIN,server.codeium.com
 DOMAIN,siliconflow.cn
 DOMAIN,siliconflow.com
+DOMAIN,sso.claude.com
 DOMAIN,stability.ai
 DOMAIN,static.yuanbao.tencent.com
+DOMAIN,status.anthropic.com
 DOMAIN,status.openai.com
 DOMAIN,stepfun.com
 DOMAIN,studio.stepfun.com
 DOMAIN,suno.com
+DOMAIN,support.claude.com
 DOMAIN,tavily.com
 DOMAIN,tcr9i.chat.openai.com
 DOMAIN,together.ai
 DOMAIN,tongyi.aliyun.com
+DOMAIN,trust.anthropic.com
 DOMAIN,v0.app
 DOMAIN,wenxin.baidu.com
 DOMAIN,windsurf-stable.codeium.com
@@ -172,6 +179,7 @@ DOMAIN,www.assemblyai.com
 DOMAIN,www.cerebras.ai
 DOMAIN,www.chatglm.cn
 DOMAIN,www.civitai.com
+DOMAIN,www.claude.com
 DOMAIN,www.cohere.com
 DOMAIN,www.coze.com
 DOMAIN,www.deepgram.com

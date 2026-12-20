@@ -1431,6 +1431,8 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Network/AliDNS](Surge/Network/AliDNS.list) | `223.5.5.5/32`、`223.6.6.6/32`、`2400:3200::1/128`、`2400:3200:baba::1/128` | [www.alidns.com](https://www.alidns.com/) | 阿里公共 DNS 官网 |
 | [Network/Quad9](Surge/Network/Quad9.list) | `9.9.9.9/32`、`149.112.112.112/32`、`2620:fe::9/128`、`2620:fe::fe/128` | [www.quad9.net](https://www.quad9.net/service/service-addresses-and-features) | Quad9 官方服务地址清单 |
 | [AI/Gemini](Surge/AI/Gemini.list) | `ai.google.dev` | [ai.google.dev](https://ai.google.dev/gemini-api/docs) | Gemini API 官方开发者文档入口 |
+| [AI/Claude](Surge/AI/Claude.list) | `claude.com`、`www.claude.com`、`code.claude.com`、`sso.claude.com`、`support.claude.com`、`academy.claude.com` | [code.claude.com](https://code.claude.com/docs/en/network-config) | Claude Code 官方网络要求文档 |
+| [AI/Anthropic](Surge/AI/Anthropic.list) | `status.anthropic.com`、`trust.anthropic.com` | [code.claude.com](https://code.claude.com/docs/en/network-config) | Anthropic 官方网络要求文档 |
 | [Productivity/ProtonMail](Surge/Productivity/ProtonMail.list) | `proton.me`、`account.proton.me` | [proton.me](https://proton.me/mail) | Proton Mail 官网及登录入口 |
 | [Media/DisneyPlayback](Surge/Media/DisneyPlayback.list) | `vod-bgc-na-east-1.media.dssott.com` | [www.disneyplus.com](https://www.disneyplus.com/) | 官网首页响应直接引用的媒体播放主机 |
 | [Cloud/OracleCloud](Surge/Cloud/OracleCloud.list) | `*.oraclecloud.com` | [docs.oracle.com](https://docs.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm) | OCI 官方区域域名文档及登录跳转 |

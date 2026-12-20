@@ -76,6 +76,17 @@ class BundleTests(unittest.TestCase):
         self.assertIn("DOMAIN-SUFFIX,alicdn.com", cn_lines)
         self.assertIn("DOMAIN-SUFFIX,meituan.net", cn_lines)
 
+        # Claude bundle includes Claude Code and SSO domains.
+        claude_lines = outputs[by_name["Claude"]["ruleset"]].splitlines()
+        self.assertIn("DOMAIN,code.claude.com", claude_lines)
+        self.assertIn("DOMAIN,sso.claude.com", claude_lines)
+        self.assertIn("DOMAIN,platform.claude.com", claude_lines)
+
+        # Every atomic Surge rule file must be covered by at least one bundle.
+        all_files = {path for _, path in rules.values()}
+        covered = {path for item in compiled for path in item["sources"]}
+        self.assertEqual(all_files - covered, set())
+
     def test_bundles_catalog_matches_files(self):
         text = (check.ROOT / "BUNDLES.md").read_text(encoding="utf-8")
         urls = re.findall(r"\[原文\]\(" + re.escape(check.RAW) + r"([^)]+)\)", text)

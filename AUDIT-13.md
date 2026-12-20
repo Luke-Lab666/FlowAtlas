@@ -4,7 +4,7 @@
 
 ## 1. 聚合规则包与 Surge 原生 `DOMAIN-SET`
 
-- 新增声明式聚合清单 [tools/bundles.json](tools/bundles.json) 与编译器 [tools/bundles.py](tools/bundles.py)，从已补证主库自动编译生成 25 份 `Bundles/RuleSet/*.list`（14 份生态全家桶 + 11 份策略组聚合）与 22 份纯域名 `Bundles/DomainSet/*.list`，目录见 [BUNDLES.md](BUNDLES.md)。
+- 新增声明式聚合清单 [tools/bundles.json](tools/bundles.json) 与编译器 [tools/bundles.py](tools/bundles.py)，从已补证主库自动编译生成 32 份 `Bundles/RuleSet/*.list`（14 份生态全家桶 + 18 份策略组聚合，实现主库全部 683 份文件 100% 覆盖）与 29 份纯域名 `Bundles/DomainSet/*.list`，目录见 [BUNDLES.md](BUNDLES.md)。
 - 同一聚合包内自动去重、吸收被同包后缀覆盖的冗余主机、按类型稳定排序，并附加 `#` 头部摘要注释（规则数、来源文件数）。
 - 包含服务 IP 规则的聚合包（`Telegram`、`Social-Global`、`Network-DNS`）仅输出 `RULE-SET`，防止误用 `DOMAIN-SET` 导致丢失 IP 规则。
 - 在 `README.md` 增加最小可用的 Surge 配置示例，说明细分置顶顺序、`DOMAIN-SET` / `RULE-SET` 选用与 `no-resolve` 场景差异。
@@ -34,7 +34,7 @@
   - [China/Meituan](Surge/China/Meituan.list) 与 [China/Dianping](Surge/China/Dianping.list)：依据美团/点评官网实测引用补齐 `DOMAIN-SUFFIX,meituan.net` 与 `DOMAIN,www.dpfile.com`。
   - [China/DiDi](Surge/China/DiDi.list)：依据滴滴官网实测引用补齐 `DOMAIN-SUFFIX,didistatic.com`。
   - [Cloud/AWS](Surge/Cloud/AWS.list) 与 [Cloud/OracleCloud](Surge/Cloud/OracleCloud.list)：依据 AWS Console 官方页与 OCI 区域文档，放宽 `DOMAIN-SUFFIX,console.aws.amazon.com` 并补齐 `DOMAIN-SUFFIX,oraclecloud.com`（精确版保留具体主机 `console.aws.amazon.com` 与 `login.oci.oraclecloud.com`）。
-  - [AI/Gemini](Surge/AI/Gemini.list) 补齐 `ai.google.dev`；[Productivity/ProtonMail](Surge/Productivity/ProtonMail.list) 补齐 `proton.me` 与 `account.proton.me`；[Media/DisneyPlayback](Surge/Media/DisneyPlayback.list) 补齐 `vod-bgc-na-east-1.media.dssott.com`。
+  - [AI/Gemini](Surge/AI/Gemini.list) 补齐 `ai.google.dev`；[AI/Claude](Surge/AI/Claude.list) 与 [AI/Anthropic](Surge/AI/Anthropic.list) 依据 Claude Code 官方网络文档补齐 `claude.com`、`www.claude.com`、`code.claude.com`、`sso.claude.com`、`support.claude.com`、`academy.claude.com`、`status.anthropic.com`、`trust.anthropic.com`；[Productivity/ProtonMail](Surge/Productivity/ProtonMail.list) 补齐 `proton.me` 与 `account.proton.me`；[Media/DisneyPlayback](Surge/Media/DisneyPlayback.list) 补齐 `vod-bgc-na-east-1.media.dssott.com`。
 
 ## 4. 地区 IP 合并版与工具链升级
 
@@ -47,11 +47,10 @@
   - [tools/surge_trace.py](tools/surge_trace.py) 新增本地离线 Surge 请求日志回放工具（支持 `/v1/requests/recent` JSON、JSONL、CSV、TXT），用于零第三方依赖的真机抓包闭环。
   - [.github/workflows/check.yml](.github/workflows/check.yml) 隔离离线构建与在线观测步骤，避免单点网络抖动阻断后续报告；[.github/workflows/draft.yml](.github/workflows/draft.yml) 同步更新为 7 份发布附件校验。
 
-## 5. Surge 官方解析器语法验证
+## 5. Surge 官方解析器与在线全量核验
 
-使用 Surge 官方配置校验服务（解析器版本 `6012000`）：
-1. 反向用例 `INVALID-TYPE,example.com,DIRECT` 正常报错拦截；
-2. 全部 25 份 `Bundles/RuleSet/*.list`（含 `#` 注释头、域名规则与 `,no-resolve` 服务 IP）、22 条 `Bundles/DomainSet/*.list` 引用、8 份合并地区 IP 引用（含与不含 `no-resolve`）、Telegram/公共 DNS 等更新后服务文件以及 7,513 行的 `Regions/APNIC/CN.list` 均返回 `valid: true`。
+1. 使用 Surge 官方配置校验服务（解析器版本 `6012000`）：反向用例 `INVALID-TYPE,example.com,DIRECT` 正常报错拦截；全部聚合包 `RULE-SET` / `DOMAIN-SET` 引用、合并地区 IP 引用、Telegram/公共 DNS 等服务文件及 7,513 行的 `Regions/APNIC/CN.list` 均返回 `valid: true`。
+2. 在线全量核验（[FlowAtlas checks #50596393265](https://github.com/Luke-Lab666/FlowAtlas/actions/runs/50596393265)）：1,791 份 `raw` 订阅原文逐字节一致（0 异常）；全库 Google DoH 扫描 2,850 已解析、62 个后缀为活区无根域记录（48 个子域样本 100% 解析成功）、仅 4 个历史留档官方主机无记录、0 `NXDOMAIN`；Telegram 官方 CIDR 与 APNIC `20261220` 均无漂移。
 
 ## 限制与待办
 

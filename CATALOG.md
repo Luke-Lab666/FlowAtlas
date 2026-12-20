@@ -9,13 +9,13 @@
 | AI | 规则 | 待补证 | 文件 |
 | --- | ---: | ---: | --- |
 | [Anthropic-API](Surge/AI/Anthropic-API.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Anthropic-API.list) |
-| [Anthropic](Surge/AI/Anthropic.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Anthropic.list) |
+| [Anthropic](Surge/AI/Anthropic.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Anthropic.list) |
 | [AssemblyAI](Surge/AI/AssemblyAI.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/AssemblyAI.list) |
 | [FLUX · BlackForestLabs](Surge/AI/BlackForestLabs.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/BlackForestLabs.list) |
 | [Cerebras](Surge/AI/Cerebras.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Cerebras.list) |
 | [ChatGPT](Surge/AI/ChatGPT.list) | 8 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/ChatGPT.list) |
 | [Civitai](Surge/AI/Civitai.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Civitai.list) |
-| [Claude](Surge/AI/Claude.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Claude.list) |
+| [Claude](Surge/AI/Claude.list) | 10 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Claude.list) |
 | [Cohere](Surge/AI/Cohere.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Cohere.list) |
 | [Coze](Surge/AI/Coze.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Coze.list) |
 | [Cursor](Surge/AI/Cursor.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Cursor.list) |

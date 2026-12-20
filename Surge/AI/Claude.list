@@ -1,4 +1,10 @@
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN,claude.com
+DOMAIN,www.claude.com
+DOMAIN,code.claude.com
+DOMAIN,sso.claude.com
+DOMAIN,support.claude.com
+DOMAIN,academy.claude.com
 DOMAIN,mcp-proxy.anthropic.com
 DOMAIN,assets-proxy.anthropic.com
