@@ -11,12 +11,23 @@ from urllib.parse import quote
 import bundles
 import check
 import exact
+import modules
 import regions
 
 REPO_BLOB = "https://github.com/Luke-Lab666/FlowAtlas/blob/main/"
 SITE_ASSETS = ("index.html", "styles.css", "app.js", "favicon.svg", "og.png")
 VERSION_RE = re.compile(r"^v\d+\.\d+\.\d+$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+RECOMMENDED_BUNDLES = (
+    "AI-Global",
+    "Streaming-Global",
+    "China-Direct",
+    "Developer",
+    "Social-Global",
+    "OpenAI",
+    "Claude",
+    "Telegram",
+)
 
 REGION_NAMES = {
     "CN": "中国大陆",
@@ -258,6 +269,31 @@ def make_policy(view, category, name):
     return "PROXY"
 
 
+def attach_module_fields(item, view, source_path, module_outputs):
+    mod_rel = modules.module_rel_path(view, source_path)
+    if mod_rel not in module_outputs:
+        raise ValueError(f"缺少对应 Surge 模块 {mod_rel}")
+    mod_url = modules.pages_module_url(mod_rel)
+    item["modulePath"] = mod_rel
+    item["moduleUrl"] = mod_url
+    item["moduleRawUrl"] = modules.raw_module_url(mod_rel)
+    item["installUrl"] = modules.install_module_url(mod_url)
+    return item
+
+
+def verify_repo_modules(root, module_outputs):
+    mod_root = root / modules.MODULE_ROOT
+    if not mod_root.is_dir():
+        raise ValueError("缺少 Modules/ 目录，请执行 python3 tools/build.py --refresh")
+    disk = {p.relative_to(root).as_posix() for p in mod_root.rglob("*.sgmodule")}
+    expected = set(module_outputs.keys())
+    if disk != expected:
+        raise ValueError("Modules/ 与当前规则文件不一致，请执行 python3 tools/build.py --refresh")
+    for rel, content in module_outputs.items():
+        if (root / rel).read_text(encoding="utf-8") != content:
+            raise ValueError(f"模块内容已过期 {rel}，请执行 python3 tools/build.py --refresh")
+
+
 def build_data(root=check.ROOT):
     rules = check.load_rules()
     docs = check.check_sources(rules)
@@ -267,6 +303,10 @@ def build_data(root=check.ROOT):
     compiled_bundles, bundle_outputs = bundles.compile_bundles(rules, docs, root=root)
     exact_hosts = exact.collect(rules, docs, details)
     exact_files = exact.files(exact_hosts)
+    module_outputs = modules.compile_modules(
+        rules, meta_regions, compiled_bundles, exact_files, root=root
+    )
+    verify_repo_modules(root, module_outputs)
 
     surge_paths = sorted(p.relative_to(root).as_posix() for p in (root / "Surge").rglob("*.list"))
     specific_paths = sorted(p.relative_to(root).as_posix() for p in (root / "Specific").rglob("*.list"))
@@ -302,7 +342,7 @@ def build_data(root=check.ROOT):
                 f"RULE-SET,{rs_url},{policy}"
             )
         group_label = "生态全家桶" if spec["group"] == "ecosystem" else "策略组聚合"
-        bundle_items.append({
+        bundle_items.append(attach_module_fields({
             "id": rs_path,
             "view": "bundles",
             "category": spec["group"],
@@ -311,6 +351,7 @@ def build_data(root=check.ROOT):
             "name": spec["name"],
             "subtitle": rs_path,
             "scenario": f"{spec['description']}。合并 {len(item['sources'])} 份主库文件，自动去重与吸收冗余规则。",
+            "shortDesc": spec["description"],
             "format": "RULE-SET" if item["has_ip"] else "DOMAIN-SET / RULE-SET",
             "hasIp": item["has_ip"],
             "staleHosts": stale,
@@ -324,7 +365,7 @@ def build_data(root=check.ROOT):
             "githubUrl": REPO_BLOB + quote(rs_path),
             "example": example,
             "matchSample": sample_input_for(lines),
-        })
+        }, "bundles", rs_path, module_outputs))
 
     # 2. Surge atomic files
     surge_items = []
@@ -349,7 +390,7 @@ def build_data(root=check.ROOT):
         scenario = f"归属「{cat_label}」分类，包含{'、'.join(parts)}。适合单独挑选该服务分流，或直接订阅对应聚合包。"
         if stem == "SteamDownload":
             scenario += " Steam 下载节点动态分配，仅保留主库后缀匹配。"
-        surge_items.append({
+        surge_items.append(attach_module_fields({
             "id": rel,
             "view": "surge",
             "category": cat,
@@ -368,7 +409,7 @@ def build_data(root=check.ROOT):
             "githubUrl": REPO_BLOB + quote(rel),
             "example": f"RULE-SET,{raw_url},{policy}",
             "matchSample": sample_input_for(lines),
-        })
+        }, "surge", rel, module_outputs))
 
     # 3. Regions APNIC
     region_items = []
@@ -410,7 +451,7 @@ def build_data(root=check.ROOT):
                 f"# 境外地区 IP 推荐追加 no-resolve，避免对未解析域名触发本地 DNS 查询\n"
                 f"RULE-SET,{raw_url},PROXY,no-resolve"
             )
-        region_items.append({
+        region_items.append(attach_module_fields({
             "id": rel,
             "view": "regions",
             "category": cc,
@@ -430,7 +471,7 @@ def build_data(root=check.ROOT):
             "githubUrl": REPO_BLOB + quote(rel),
             "example": example,
             "matchSample": sample_input_for(preview),
-        })
+        }, "regions", rel, module_outputs))
 
     # 4. Exact host-only view
     exact_items = []
@@ -443,7 +484,7 @@ def build_data(root=check.ROOT):
         lines, counts, stale = parse_rule_lines(content, stale_hosts)
         raw_url = check.RAW + quote(rel)
         policy = make_policy("exact", cat, stem)
-        exact_items.append({
+        exact_items.append(attach_module_fields({
             "id": rel,
             "view": "exact",
             "category": cat,
@@ -462,7 +503,7 @@ def build_data(root=check.ROOT):
             "githubUrl": REPO_BLOB + quote(rel),
             "example": f"RULE-SET,{raw_url},{policy}",
             "matchSample": sample_input_for(lines),
-        })
+        }, "exact", rel, module_outputs))
 
     # 5. Specific sub-service view
     specific_items = []
@@ -474,7 +515,7 @@ def build_data(root=check.ROOT):
         info = specific_meta[rel]
         lines, counts, stale = parse_rule_lines((root / rel).read_text(encoding="utf-8"), stale_hosts)
         raw_url = check.RAW + quote(rel)
-        specific_items.append({
+        specific_items.append(attach_module_fields({
             "id": rel,
             "view": "specific",
             "category": cat_key,
@@ -496,7 +537,13 @@ def build_data(root=check.ROOT):
                 f"RULE-SET,{raw_url},PROXY"
             ),
             "matchSample": sample_input_for(lines),
-        })
+        }, "specific", rel, module_outputs))
+
+    bundle_by_name = {b["name"]: b["id"] for b in bundle_items}
+    missing_recommended = [name for name in RECOMMENDED_BUNDLES if name not in bundle_by_name]
+    if missing_recommended:
+        raise ValueError(f"推荐聚合包不存在: {missing_recommended}")
+    recommended_ids = [bundle_by_name[name] for name in RECOMMENDED_BUNDLES]
 
     for label, group in (
         ("bundles", bundle_items),
@@ -523,6 +570,8 @@ def build_data(root=check.ROOT):
         "specificRuleCount": len(details),
         "regionFileCount": len(region_items),
         "apnicSerial": meta_regions["serial"],
+        "moduleCount": len(module_outputs),
+        "recommendedIds": recommended_ids,
         "staleHosts": stale_hosts,
     }
 
@@ -536,7 +585,7 @@ def build_data(root=check.ROOT):
         "exact": exact_items,
         "specific": specific_items,
     }
-    return primary, extra
+    return primary, extra, module_outputs
 
 
 def build_site(output, root=check.ROOT):
@@ -545,7 +594,7 @@ def build_site(output, root=check.ROOT):
     if missing_assets:
         raise ValueError(f"site/ 缺少必需资源文件: {missing_assets}")
 
-    primary, extra = build_data(root)
+    primary, extra, module_outputs = build_data(root)
     out = Path(output)
     if out.exists():
         shutil.rmtree(out)
@@ -564,6 +613,14 @@ def build_site(output, root=check.ROOT):
         json.dumps(extra, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
+
+    mod_prefix = f"{modules.MODULE_ROOT}/"
+    for rel, content in module_outputs.items():
+        subpath = rel[len(mod_prefix):]
+        dest = out / "modules" / subpath
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(content, encoding="utf-8")
+
     return primary["summary"]
 
 
@@ -577,6 +634,7 @@ def main():
     print(
         f"Pages 构建完成 ({summary['version']} · {summary['updatedDate']}) -> {args.output} | "
         f"最新核验 {summary['latestAudit']['name']} | "
+        f"模块 {summary['moduleCount']} | "
         f"聚合包 {summary['bundleRuleSetCount']} / 主库 {summary['surgeFileCount']} / "
         f"精确版 {summary['exactFileCount']} / 细分版 {summary['specificFileCount']} / "
         f"地区 IP {summary['regionFileCount']} | "

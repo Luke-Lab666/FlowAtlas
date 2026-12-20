@@ -4,9 +4,11 @@ import re
 import tempfile
 import unittest
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 import build_pages
 import check
+import modules
 
 EMOJI_RE = re.compile(r"[\U0001F300-\U0001FAFF\u2600-\u27BF]")
 RULE_LITERAL_RE = re.compile(r"\b(?:DOMAIN|DOMAIN-SUFFIX|IP-CIDR|IP-CIDR6),[a-z0-9.:/-]+", re.I)
@@ -52,12 +54,35 @@ class PagesTests(unittest.TestCase):
                 + extra["specific"]
             )
             self.assertGreater(len(all_items), 1700)
+            self.assertEqual(summary["moduleCount"], len(all_items))
+            bundle_ids = {b["id"] for b in primary["bundles"]}
+            self.assertEqual(len(summary["recommendedIds"]), len(build_pages.RECOMMENDED_BUNDLES))
+            for rid in summary["recommendedIds"]:
+                self.assertIn(rid, bundle_ids)
+
+            published_modules = {p.relative_to(out / "modules").as_posix() for p in (out / "modules").rglob("*.sgmodule")}
+            self.assertEqual(len(published_modules), len(all_items))
+
             for item in all_items:
-                for key in ("id", "title", "categoryLabel", "scenario", "example", "rawUrl", "githubUrl"):
+                for key in (
+                    "id", "title", "categoryLabel", "scenario", "example",
+                    "rawUrl", "githubUrl", "modulePath", "moduleUrl", "moduleRawUrl", "installUrl",
+                ):
                     self.assertTrue(item.get(key), f"missing {key} in {item.get('id')}")
                 self.assertTrue(item["rules"], f"empty rules in {item['id']}")
                 self.assertTrue(item["rawUrl"].startswith(check.RAW))
                 self.assertTrue(item["githubUrl"].startswith(build_pages.REPO_BLOB))
+                self.assertTrue(item["moduleUrl"].startswith(modules.PAGES_BASE + modules.PAGES_MODULES_PREFIX))
+                self.assertTrue(item["installUrl"].startswith("surge:///install-module?url="))
+                subpath = item["modulePath"][len(f"{modules.MODULE_ROOT}/"):]
+                built_mod = out / "modules" / subpath
+                self.assertTrue(built_mod.is_file(), f"missing built module {subpath}")
+                self.assertEqual(
+                    built_mod.read_text(encoding="utf-8"),
+                    (check.ROOT / item["modulePath"]).read_text(encoding="utf-8"),
+                )
+                qs = parse_qs(urlsplit(item["installUrl"]).query, strict_parsing=True)
+                self.assertEqual(qs["url"], [item["moduleUrl"]])
 
             # Stale DNS annotations dynamically parsed from docs/audits/AUDIT-11.md
             expected_stale = build_pages.load_stale_dns_hosts(check.ROOT)

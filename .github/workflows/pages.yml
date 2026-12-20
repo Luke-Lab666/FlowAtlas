@@ -28,6 +28,7 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Validate and build static site
         run: |
+          python3 -m unittest discover -s tools -p "test_modules.py" -v
           python3 -m unittest discover -s tools -p "test_pages.py" -v
           python3 tools/build_pages.py --output _site
       - name: Upload Pages artifact
