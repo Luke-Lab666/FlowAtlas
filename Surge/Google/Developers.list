@@ -6,3 +6,14 @@ DOMAIN,console.developers.google.com
 DOMAIN,issuetracker.google.com
 DOMAIN,me.developers.google.com
 DOMAIN,colab.research.google.com
+DOMAIN-SUFFIX,googlesource.com
+DOMAIN-SUFFIX,opensource.google
+DOMAIN-SUFFIX,fuchsia.dev
+DOMAIN-SUFFIX,flutter.dev
+DOMAIN-SUFFIX,dart.dev
+DOMAIN-SUFFIX,angular.dev
+DOMAIN-SUFFIX,angular.io
+DOMAIN-SUFFIX,web.dev
+DOMAIN-SUFFIX,material.io
+DOMAIN-SUFFIX,bazel.build
+DOMAIN-SUFFIX,protobuf.dev

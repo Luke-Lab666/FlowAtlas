@@ -19,9 +19,10 @@ class AuditTests(unittest.TestCase):
         rules = check.load_rules()
         for name in ("gitee.io", "icloud.net", "zoomcdn.net", "discordcdn.com",
                      "tenant.gitee.io", "test.icloud.net", "cdn.zoomcdn.net", "other.discordcdn.com",
-                     "gsp-ssl.ls.apple.com", "gspe35-ssl.ls.apple.com", "drive.googleapis.com",
+                     "drive.googleapis.com",
                      "translate.googleusercontent.com", "www.googleapis.com", "other.githubapp.com",
-                     "other.blob.core.windows.net", "other.microsoft.com", "other.apple.com"):
+                     "other.blob.core.windows.net", "other.microsoft.com", "other.apple.com",
+                     "other.bj.cn"):
             self.assertEqual(list(audit.matches(name, rules)), [], name)
 
     def test_storage_and_shared_services(self):

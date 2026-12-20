@@ -1,2 +1,5 @@
 DOMAIN,maps.apple.com
 DOMAIN-SUFFIX,apple-mapkit.com
+DOMAIN-SUFFIX,ls.apple.com
+DOMAIN,gs-loc.apple.com
+DOMAIN,gs-loc-cn.apple.com

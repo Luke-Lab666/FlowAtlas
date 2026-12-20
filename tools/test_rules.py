@@ -169,7 +169,7 @@ class DomainTests(unittest.TestCase):
                      "x.music.amazon.com", "test.dashscope.aliyuncs.com",
                      "cdn.gog-statics.com", "x.time.google.com", "examplehuya.com",
                      "examplechatgpt.com", "chatgpt.com.example", "x.api.openai.com",
-                     "example.1drv.com", "bsky.video", "unrelated.googleapis.com"):
+                     "bsky.video", "unrelated.googleapis.com", "other.bj.cn"):
             self.assertEqual(match(name), [])
 
     def test_public_icon_comparisons(self):

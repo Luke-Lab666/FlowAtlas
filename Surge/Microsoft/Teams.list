@@ -2,3 +2,11 @@ DOMAIN-SUFFIX,teams.live.com
 DOMAIN-SUFFIX,teams.microsoft.com
 DOMAIN-SUFFIX,teams.cloud.microsoft
 DOMAIN,statics.teams.cdn.live.net
+DOMAIN-SUFFIX,skypeassets.com
+DOMAIN-SUFFIX,lync.com
+DOMAIN-SUFFIX,sfbassets.com
+DOMAIN,skype.com
+DOMAIN,www.skype.com
+DOMAIN,login.skype.com
+DOMAIN,go.skype.com
+DOMAIN,web.skype.com

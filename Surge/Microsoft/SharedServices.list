@@ -1,5 +1,3 @@
-DOMAIN,ajax.aspnetcdn.com
-DOMAIN,aka.ms
 DOMAIN,apis.live.net
 DOMAIN,appsource.microsoft.com
 DOMAIN,cdn-dynmedia-1.microsoft.com
@@ -11,3 +9,9 @@ DOMAIN,marketplace.microsoft.com
 DOMAIN,uhf.microsoft.com
 DOMAIN,wcpstatic.microsoft.com
 DOMAIN,www.microsoft.com
+DOMAIN-SUFFIX,aka.ms
+DOMAIN-SUFFIX,aspnetcdn.com
+DOMAIN-SUFFIX,s-microsoft.com
+DOMAIN-SUFFIX,getmicrosoftkey.com
+DOMAIN-SUFFIX,microsoft.com.cn
+DOMAIN-SUFFIX,msidentity.com

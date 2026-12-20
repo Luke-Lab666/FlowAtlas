@@ -5,4 +5,8 @@ DOMAIN,images.bing.com
 DOMAIN,business.bing.com
 DOMAIN,r.bing.com
 DOMAIN,th.bing.com
-DOMAIN,tse1.mm.bing.net
+DOMAIN-SUFFIX,bing.net
+DOMAIN-SUFFIX,bingapis.com
+DOMAIN-SUFFIX,virtualearth.net
+DOMAIN-SUFFIX,appex.bing.com
+DOMAIN-SUFFIX,bing.com.cn

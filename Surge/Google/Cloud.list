@@ -31,3 +31,5 @@ DOMAIN,storagetransfer.googleapis.com
 DOMAIN,vision.googleapis.com
 DOMAIN,docs.cloud.google.com
 DOMAIN,docs.cloud.google.cn
+DOMAIN-SUFFIX,cloud.google
+DOMAIN-SUFFIX,googlecloud.com

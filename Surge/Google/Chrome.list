@@ -5,3 +5,13 @@ DOMAIN,chromeuxreport.googleapis.com
 DOMAIN,chromewebstore.google.com
 DOMAIN,chromewebstore.googleapis.com
 DOMAIN,developer.chrome.google.cn
+DOMAIN-SUFFIX,chrome.com
+DOMAIN-SUFFIX,chromium.org
+DOMAIN-SUFFIX,chromestatus.com
+DOMAIN-SUFFIX,chromecast.com
+DOMAIN-SUFFIX,chromeenterprise.google
+DOMAIN-SUFFIX,chromebook.com
+DOMAIN,chrome.google.com
+DOMAIN,safebrowsing.googleapis.com
+DOMAIN,optimizationguide-pa.googleapis.com
+DOMAIN,clientservices.googleapis.com

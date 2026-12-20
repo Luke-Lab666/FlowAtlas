@@ -11,3 +11,9 @@ DOMAIN-SUFFIX,mzstatic.com
 DOMAIN,testflight.apple.com
 DOMAIN,ppq.apple.com
 DOMAIN-SUFFIX,appattest.apple.com
+DOMAIN-SUFFIX,appstore.com
+DOMAIN,ns.itunes.apple.com
+DOMAIN,sandbox.itunes.apple.com
+DOMAIN,client-api.itunes.apple.com
+DOMAIN,search.itunes.apple.com
+DOMAIN,sp.itunes.apple.com

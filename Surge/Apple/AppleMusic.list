@@ -4,3 +4,12 @@ DOMAIN,audio-ssl.itunes.apple.com
 DOMAIN,podcasts.apple.com
 DOMAIN,podcastsconnect.apple.com
 DOMAIN,amp-api.podcasts.apple.com
+DOMAIN,amp-api.music.apple.com
+DOMAIN,amp-api-edge.music.apple.com
+DOMAIN,aod.itunes.apple.com
+DOMAIN,aod-ssl.itunes.apple.com
+DOMAIN,mvod.itunes.apple.com
+DOMAIN,streamingaudio.itunes.apple.com
+DOMAIN,musicstatus.itunes.apple.com
+DOMAIN,classical.music.apple.com
+DOMAIN,radio.itunes.apple.com

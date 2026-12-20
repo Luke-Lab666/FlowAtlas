@@ -1,5 +1,8 @@
 DOMAIN,adl.windows.com
 DOMAIN,fs.microsoft.com
 DOMAIN,inference.location.live.net
-DOMAIN,ipv6.msftconnecttest.com
-DOMAIN,www.msftconnecttest.com
+DOMAIN-SUFFIX,msftconnecttest.com
+DOMAIN-SUFFIX,msftncsi.com
+DOMAIN-SUFFIX,wns.windows.com
+DOMAIN-SUFFIX,activity.windows.com
+DOMAIN-SUFFIX,gfx.ms

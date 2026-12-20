@@ -2,3 +2,5 @@ DOMAIN,mail.google.com
 DOMAIN,gmail.googleapis.com
 DOMAIN-SUFFIX,gmail.com
 DOMAIN,gmailpostmastertools.googleapis.com
+DOMAIN-SUFFIX,googlemail.com
+DOMAIN,inbox.google.com

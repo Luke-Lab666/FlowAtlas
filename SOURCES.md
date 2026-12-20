@@ -8,7 +8,7 @@
 
 | 规则文件 | 匹配范围 |
 | --- | --- |
-| [Apple/AppleIntelligence](Surge/Apple/AppleIntelligence.list) | `apple-relay.apple.com`、`apple-relay.cloudflare.com`、`apple-relay.fastly-edge.com`、`apple-relay.mask.apple-dns.net`、`cp4.cloudflare.com` |
+| [Apple/AppleIntelligence](Surge/Apple/AppleIntelligence.list) | `apple-relay.apple.com`、`apple-relay.cloudflare.com`、`apple-relay.fastly-edge.com`、`cp4.cloudflare.com` |
 | [Apple/AppleIntelligence](Surge/Apple/AppleIntelligence.list) | `guzzoni.apple.com` |
 | [Apple/AppleIntelligence](Surge/Apple/AppleIntelligence.list) | `*.smoot.apple.com` |
 | [Apple/AppleAccount](Surge/Apple/AppleAccount.list) | `account.apple.com`、`idmsa.apple.com`、`appleid.cdn-apple.com`、`gsa.apple.com` |
@@ -97,16 +97,14 @@
 
 | 规则文件 | 匹配范围 |
 | --- | --- |
-| [Microsoft/Account](Surge/Microsoft/Account.list) | `account.live.com`、`login.live.com`、`login.microsoft.com`、`login.microsoftonline.com`、`login.windows.net`、`login-us.microsoftonline.com`、`login.microsoftonline-p.com`、`logincert.microsoftonline.com`、`loginex.microsoftonline.com`、`device.login.microsoftonline.com`、`ccs.login.microsoftonline.com`、`passwordreset.microsoftonline.com`、`api.passwordreset.microsoftonline.com`、`*.auth.microsoft.com`、`*.msftidentity.com`、`*.msauth.net`、`*.msauthimages.net`、`*.msftauth.net`、`*.msftauthimages.net` |
-| [Microsoft/Office](Surge/Microsoft/Office.list) | `www.microsoft365.com`、`officecdn.microsoft.com`、`*.officeapps.live.com`、`*.online.office.com`、`office.live.com`、`officeclient.microsoft.com`、`office15client.microsoft.com`、`appsforoffice.microsoft.com` |
+| [Microsoft/Account](Surge/Microsoft/Account.list) | `account.live.com`、`login.live.com`、`login.microsoft.com`、`login.windows.net`、`*.auth.microsoft.com`、`*.msftidentity.com`、`*.msauth.net`、`*.msauthimages.net`、`*.msftauth.net`、`*.msftauthimages.net` |
+| [Microsoft/Office](Surge/Microsoft/Office.list) | `officecdn.microsoft.com`、`*.officeapps.live.com`、`*.online.office.com`、`office.live.com`、`officeclient.microsoft.com`、`office15client.microsoft.com`、`appsforoffice.microsoft.com` |
 | [Microsoft/Teams](Surge/Microsoft/Teams.list) | `*.teams.microsoft.com`、`*.teams.cloud.microsoft` |
-| [Microsoft/Outlook](Surge/Microsoft/Outlook.list) | `outlook.office.com`、`outlook.office365.com`、`smtp.office365.com`、`outlook.cloud.microsoft`、`www.outlook.com`、`*.outlookmobile.com` |
-| [Microsoft/OneDrive](Surge/Microsoft/OneDrive.list) | `oneclient.sfx.ms` |
+| [Microsoft/Outlook](Surge/Microsoft/Outlook.list) | `outlook.office.com`、`outlook.office365.com`、`smtp.office365.com`、`outlook.cloud.microsoft`、`*.outlookmobile.com` |
 | [Microsoft/Office](Surge/Microsoft/Office.list) | `*.onenote.com` |
 | [Microsoft/SharePoint](Surge/Microsoft/SharePoint.list) | `*.sharepoint.com`、`*.sharepointonline.com`、`spoprod-a.akamaihd.net` |
 | [Microsoft/Azure](Surge/Microsoft/Azure.list) | `graph.microsoft.com`、`graph.windows.net` |
 | [Microsoft/PowerPlatform](Surge/Microsoft/PowerPlatform.list) | `*.flow.microsoft.com`、`*.powerapps.com`、`*.powerautomate.com` |
-| [Microsoft/Office](Surge/Microsoft/Office.list) | `sway.com`、`www.sway.com`、`eus-www.sway-cdn.com`、`wus-www.sway-cdn.com`、`eus-www.sway-extensions.com`、`wus-www.sway-extensions.com` |
 
 ## 第一阶段补充依据
 
@@ -278,8 +276,6 @@
 | [Google/Play](Surge/Google/Play.list) | `play.googleapis.com` | [support.google.com](https://support.google.com/chrome/a/answer/6334001?hl=en) | Chrome 网络清单列出的连接检测端点，非 Play 独占 |
 | [Google/Scholar](Surge/Google/Scholar.list) | `scholar.google.com` | [scholar.google.com](https://scholar.google.com) | 官方入口 scholar.google.com |
 | [Google/Scholar](Surge/Google/Scholar.list) | `scholar.google.com.hk` | [scholar.google.com.hk](https://scholar.google.com.hk) | 官方入口 scholar.google.com.hk |
-| [Google/Search](Surge/Google/Search.list) | `www.google.co.jp` | [www.google.co.jp](https://www.google.co.jp) | www.google.co.jp → www.google.com |
-| [Google/Search](Surge/Google/Search.list) | `www.google.co.uk` | [www.google.co.uk](https://www.google.co.uk) | www.google.co.uk → www.google.com |
 | [Google/Search](Surge/Google/Search.list) | `www.google.com` | [www.google.com](https://www.google.com) | 搜索入口，亦承载其他产品路径 |
 | [Google/Search](Surge/Google/Search.list) | `www.google.com.hk` | [www.google.com.hk](https://www.google.com.hk) | 官方入口 www.google.com.hk |
 | [Google/Translate](Surge/Google/Translate.list) | `translate.google.com` | [translate.google.com](https://translate.google.com) | 官方入口 translate.google.com |
@@ -375,19 +371,15 @@
 | [Microsoft/Bing](Surge/Microsoft/Bing.list) | `images.bing.com` | [images.bing.com](https://images.bing.com) | images.bing.com → www.bing.com |
 | [Microsoft/Bing](Surge/Microsoft/Bing.list) | `www.bing.com` | [www.bing.com](https://www.bing.com) | 官方入口 www.bing.com |
 | [Microsoft/Copilot](Surge/Microsoft/Copilot.list) | `copilot.cloud.microsoft` | [copilot.cloud.microsoft](https://copilot.cloud.microsoft) | 官方入口 copilot.cloud.microsoft |
-| [Microsoft/Copilot](Surge/Microsoft/Copilot.list) | `copilot.com` | [copilot.microsoft.com](https://copilot.microsoft.com) | 微软 Copilot 入口跳转目标 |
 | [Microsoft/Copilot](Surge/Microsoft/Copilot.list) | `copilot.microsoft.com` | [copilot.microsoft.com](https://copilot.microsoft.com) | copilot.microsoft.com → copilot.com |
 | [Microsoft/Edge](Surge/Microsoft/Edge.list) | `edge.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-security-endpoints) | 资料或网页引用 edge.microsoft.com |
 | [Microsoft/Office](Surge/Microsoft/Office.list) | `config.office.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/microsoft-365-apps/admin-center/overview) | 资料或网页引用 config.office.com |
 | [Microsoft/Office](Surge/Microsoft/Office.list) | `office.com` | [office.com](https://office.com) | office.com → m365.cloud.microsoft |
 | [Microsoft/Office](Surge/Microsoft/Office.list) | `www.office.com` | [www.office.com](https://www.office.com) | www.office.com → m365.cloud.microsoft |
 | [Microsoft/OneDrive](Surge/Microsoft/OneDrive.list) | `*.1drv.ms` | [support.microsoft.com](https://support.microsoft.com/en-us/office/share-onedrive-files-and-folders-9fcc2f7d-de0c-4cec-93b0-a82024800c07) | 微软支持文档明确列为 OneDrive 短链 |
-| [Microsoft/OneDrive](Surge/Microsoft/OneDrive.list) | `*.files.1drv.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/sharepoint/required-urls-and-ports) | 微软文档列出 *.files.1drv.com |
 | [Microsoft/OneDrive](Surge/Microsoft/OneDrive.list) | `*.onedrive.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/sharepoint/required-urls-and-ports) | 资料或网页引用 onedrive.com |
 | [Microsoft/OneDrive](Surge/Microsoft/OneDrive.list) | `onedrive.live.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/sharepoint/required-urls-and-ports) | 资料或网页引用 onedrive.live.com |
-| [Microsoft/Outlook](Surge/Microsoft/Outlook.list) | `outlook.com` | [outlook.com](https://outlook.com) | outlook.com → outlook.live.com |
 | [Microsoft/Outlook](Surge/Microsoft/Outlook.list) | `outlook.live.com` | [outlook.live.com](https://outlook.live.com) | 官方入口 outlook.live.com |
-| [Microsoft/Outlook](Surge/Microsoft/Outlook.list) | `smtp-mail.outlook.com` | [support.microsoft.com](https://support.microsoft.com/en-us/office/pop-imap-and-smtp-settings-for-outlook-com-d088b986-291d-42b8-9564-9c414e2aa040) | 资料或网页引用 smtp-mail.outlook.com |
 | [Microsoft/Teams](Surge/Microsoft/Teams.list) | `*.teams.live.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 资料或网页引用 teams.live.com |
 | [Microsoft/WindowsUpdate](Surge/Microsoft/WindowsUpdate.list) | `*.delivery.mp.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/deployment/update/windows-update-troubleshooting) | 更新分发域，Edge 等软件也可能使用 |
 | [Microsoft/WindowsUpdate](Surge/Microsoft/WindowsUpdate.list) | `*.update.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 资料或网页引用 update.microsoft.com |
@@ -861,7 +853,7 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | --- | --- | --- |
 | [Microsoft/Office](Surge/Microsoft/Office.list) | `admin.microsoft.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) |
 | [Microsoft/Office](Surge/Microsoft/Office.list) | `compliance.microsoft.com`、`defender.microsoft.com`、`protection.office.com`、`purview.microsoft.com`、`security.microsoft.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) |
-| [Microsoft/Account](Surge/Microsoft/Account.list) | `account.activedirectory.windowsazure.com`、`accounts.accesscontrol.windows.net`、`adminwebservice.microsoftonline.com`、`autologon.microsoftazuread-sso.com`、`clientconfig.microsoftonline-p.net`、`companymanager.microsoftonline.com`、`nexus.microsoftonline-p.com`、`enterpriseregistration.windows.net` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) |
+| [Microsoft/Account](Surge/Microsoft/Account.list) | `account.activedirectory.windowsazure.com`、`accounts.accesscontrol.windows.net`、`enterpriseregistration.windows.net` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) |
 | [Microsoft/Office](Surge/Microsoft/Office.list) | `activation.sls.microsoft.com`、`officespeech.platform.bing.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) |
 | [Microsoft/WindowsUpdate](Surge/Microsoft/WindowsUpdate.list) | `crl.microsoft.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) |
 
@@ -900,7 +892,7 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Cloud/Cloudflare](Surge/Cloud/Cloudflare.list) | `cloudflare.com` | [cloudflare.com](https://cloudflare.com/) | HTTPS 301 跳转至 www.cloudflare.com |
 | [Game/GOG](Surge/Game/GOG.list) | `gog.com` | [gog.com](https://gog.com/) | HTTPS 301 跳转至 www.gog.com |
 | [Game/Warframe](Surge/Game/Warframe.list) | `warframe.com` | [warframe.com](https://warframe.com/) | HTTPS 302 跳转至 www.warframe.com |
-| [Google/Search](Surge/Google/Search.list) | `google.co.jp`、`google.co.uk`、`google.com`、`google.com.hk` | [google.co.jp](https://google.co.jp/)、[google.co.uk](https://google.co.uk/)、[google.com](https://google.com/)、[google.com.hk](https://google.com.hk/) | HTTPS 301 跳转至 www.google.co.jp；HTTPS 301 跳转至 www.google.co.uk；HTTPS 301 跳转至 www.google.com；HTTPS 301 跳转至 www.google.com.hk |
+| [Google/Search](Surge/Google/Search.list) | `google.com`、`google.com.hk` | [google.co.jp](https://google.co.jp/)、[google.co.uk](https://google.co.uk/)、[google.com](https://google.com/)、[google.com.hk](https://google.com.hk/) | HTTPS 301 跳转至 www.google.co.jp；HTTPS 301 跳转至 www.google.co.uk；HTTPS 301 跳转至 www.google.com；HTTPS 301 跳转至 www.google.com.hk |
 | [Media/Huya](Surge/Media/Huya.list) | `huya.com` | [huya.com](https://huya.com/) | HTTPS 302 跳转至 www.huya.com |
 | [PublicService/GovAU](Surge/PublicService/GovAU.list) | `australia.gov.au` | [australia.gov.au](https://australia.gov.au/) | HTTPS 302 跳转至 www.australia.gov.au |
 | [PublicService/GovCA](Surge/PublicService/GovCA.list) | `canada.ca` | [canada.ca](https://canada.ca/) | HTTPS 302 跳转至 www.canada.ca |
@@ -919,7 +911,6 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | 规则文件 | 匹配范围 | 查阅链接 | 核对方式 |
 | --- | --- | --- | --- |
 | [AI/Runway](Surge/AI/Runway.list) | `www.runwayml.com` | [www.runway.com](https://www.runway.com/)、[www.runwayml.com](https://www.runwayml.com/) | HTTPS 301 跳转至 runway.com；HTTPS 301 跳转至 runwayml.com |
-| [Microsoft/Copilot](Surge/Microsoft/Copilot.list) | `www.copilot.com` | [www.copilot.com](https://www.copilot.com/) | HTTPS 302 跳转至 copilot.com |
 | [Productivity/ProtonMail](Surge/Productivity/ProtonMail.list) | `www.proton.me` | [www.proton.me](https://www.proton.me/) | HTTPS 301 跳转至 proton.me |
 | [Transit/Bolt](Surge/Transit/Bolt.list) | `www.bolt.eu` | [www.bolt.eu](https://www.bolt.eu/) | HTTPS 301 跳转至 bolt.eu |
 | [Google Antigravity · Antigravity](Surge/AI/Antigravity.list) | `*.antigravity.google`、`antigravity.google.com`、`aicode.googleapis.com`、`cloudcode-pa.googleapis.com`、`daily-cloudcode-pa.googleapis.com`、`businessaicode.googleapis.com`、`businessaicode.us.rep.googleapis.com`、`businessaicode.eu.rep.googleapis.com`、`businessaicode.mtls.googleapis.com`、`antigravity-hub-auto-updater-974169037036.us-central1.run.app`、`antigravity-cli-auto-updater-974169037036.us-central1.run.app` | [antigravity.google/docs/business/networking](https://antigravity.google/docs/business/networking/) | Google Antigravity 官方网络与防火墙放行清单中的专属主机（全部通过 Google DoH 核验） |
@@ -989,14 +980,13 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Apple/AppleCore](Surge/Apple/AppleCore.list) | `cdsassets.apple.com` | [support.apple.com](https://support.apple.com/en-us/102515) | 官网链接或资源引用 |
 | [Apple/AppleCore](Surge/Apple/AppleCore.list) | `help.apple.com` | [support.apple.com](https://support.apple.com/guide/icloud/add-a-domain-you-own-mma75578f02a/icloud) | 官网链接或资源引用 |
 | [Apple/AppleCore](Surge/Apple/AppleCore.list) | `discussions.apple.com` | [www.apple.com](https://www.apple.com/legal/privacy/data/en/apple-maps/) | 官网链接或资源引用 |
-| [Apple/AppleCore](Surge/Apple/AppleCore.list) | `www.apple.com.cn` | [www.apple.com.cn](https://www.apple.com.cn/) | 官方站点 |
 | [Apple/AppleCore](Surge/Apple/AppleCore.list) | `locate.apple.com` | [www.apple.com.cn](https://www.apple.com.cn/) | 官网链接或资源引用 |
 | [Apple/AppleEnterprise](Surge/Apple/AppleEnterprise.list) | `businessconnect.apple.com` | [maps.apple.com](https://maps.apple.com/) | 官网链接或资源引用 |
 | [Apple/SoftwareUpdate](Surge/Apple/SoftwareUpdate.list) | `xp-cdn.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) | 官方网络清单或接口文档 |
 | [Apple/Developer](Surge/Apple/Developer.list) | `feedbackassistant.apple.com`、`mfi.apple.com`、`opensource.apple.com` | [developer.apple.com](https://developer.apple.com/icloud/cloudkit/) | 官网链接或资源引用 |
 | [Apple/AppleEnterprise](Surge/Apple/AppleEnterprise.list) | `icons.axm-usercontent-apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) | 官方网络清单或接口文档 |
 | [Apple/AppleCore](Surge/Apple/AppleCore.list) | `token.safebrowsing.apple` | [support.apple.com](https://support.apple.com/en-us/101555) | 官方网络清单或接口文档 |
-| [Apple/SoftwareUpdate](Surge/Apple/SoftwareUpdate.list) | `appldnld.apple.com.edgesuite.net`、`itunes.com` | [support.apple.com](https://support.apple.com/en-us/101555) | 官方网络清单或接口文档 |
+| [Apple/SoftwareUpdate](Surge/Apple/SoftwareUpdate.list) | `appldnld.apple.com.edgesuite.net` | [support.apple.com](https://support.apple.com/en-us/101555) | 官方网络清单或接口文档 |
 | [Apple/AppleAccount](Surge/Apple/AppleAccount.list) | `card.apple.com` | [www.apple.com](https://www.apple.com/) | 官网链接或资源引用 |
 | [Apple/AppleAccount](Surge/Apple/AppleAccount.list) | `wallet.apple.com` | [www.apple.com](https://www.apple.com/apple-pay/) | 官网链接或资源引用 |
 | [Apple/iCloud](Surge/Apple/iCloud.list) | `*.gc.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) | iCloud 服务 |
@@ -1111,10 +1101,7 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Google/Accounts](Surge/Google/Accounts.list) | `people.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
 | [Google/Accounts](Surge/Google/Accounts.list) | `admin.googleapis.com`、`vault.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
 | [安卓系统 · Android](Surge/Google/Android.list) | `developer.android.google.cn` | [developers.google.cn](https://developers.google.cn/identity/protocols/oauth2/web-server?hl=zh-cn) | 官网链接或资源引用 |
-| [安卓系统 · Android](Surge/Google/Android.list) | `android-safebrowsing.google.com`、`android.apis.google.com`、`android.com`、`android.googleapis.com`、`androidmanagement.googleapis.com`、`connectivitycheck.android.com`、`device-provisioning.googleapis.com`、`ota-cache1.googlezip.net` | [support.google.com](https://support.google.com/work/android/answer/10513641) | 官方网络清单或接口文档 |
-| [安卓系统 · Android](Surge/Google/Android.list) | `ota-cache3.googlezip.net`、`ota.googlezip.net` | [support.google.com](https://support.google.com/work/android/answer/10513641) | 官方网络清单或接口文档 |
-| [安卓系统 · Android](Surge/Google/Android.list) | `www.android.com` | [www.android.com](https://www.android.com/) | 官方站点 |
-| [安卓系统 · Android](Surge/Google/Android.list) | `developer.android.com`、`source.android.com` | [www.android.com](https://www.android.com/) | 官网链接或资源引用 |
+| [安卓系统 · Android](Surge/Google/Android.list) | `android-safebrowsing.google.com`、`android.apis.google.com`、`android.googleapis.com`、`androidmanagement.googleapis.com`、`device-provisioning.googleapis.com` | [support.google.com](https://support.google.com/work/android/answer/10513641) | 官方网络清单或接口文档 |
 | [安卓系统 · Android](Surge/Google/Android.list) | `androiddeveloperidstatus.googleapis.com`、`androiddeviceprovisioning.googleapis.com`、`androidenterprise.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
 | [Google/Docs](Surge/Google/Docs.list) | `script.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
 | [谷歌浏览器 · Chrome](Surge/Google/Chrome.list) | `developer.chrome.google.cn` | [developers.google.cn](https://developers.google.cn/identity/protocols/oauth2/web-server?hl=zh-cn) | 官网链接或资源引用 |
@@ -1147,49 +1134,6 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Google/Drive](Surge/Google/Drive.list) | `one.google.com` | [one.google.com](https://one.google.com/) | 官网链接或资源引用 |
 | [Google/Play](Surge/Google/Play.list) | `androidpublisher.googleapis.com`、`playcustomapp.googleapis.com`、`playdeveloperreporting.googleapis.com`、`playgrouping.googleapis.com`、`playintegrity.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
 | [Google/Search](Surge/Google/Search.list) | `search.google.com`、`status.search.google.com` | [developers.google.com](https://developers.google.com/search/docs/appearance/translated-results) | 官网链接或资源引用 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.ae` | [www.google.ae](https://www.google.ae/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.at` | [www.google.at](https://www.google.at/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.be` | [www.google.be](https://www.google.be/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.ca` | [www.google.ca](https://www.google.ca/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.ch` | [www.google.ch](https://www.google.ch/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.co.id` | [www.google.co.id](https://www.google.co.id/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.co.il` | [www.google.co.il](https://www.google.co.il/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.co.in` | [www.google.co.in](https://www.google.co.in/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.co.kr` | [www.google.co.kr](https://www.google.co.kr/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.co.nz` | [www.google.co.nz](https://www.google.co.nz/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.co.th` | [www.google.co.th](https://www.google.co.th/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.co.ve` | [www.google.co.ve](https://www.google.co.ve/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.co.za` | [www.google.co.za](https://www.google.co.za/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.com.ar` | [www.google.com.ar](https://www.google.com.ar/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.com.au` | [www.google.com.au](https://www.google.com.au/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.com.br` | [www.google.com.br](https://www.google.com.br/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.com.co` | [www.google.com.co](https://www.google.com.co/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.com.eg` | [www.google.com.eg](https://www.google.com.eg/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.com.mx` | [www.google.com.mx](https://www.google.com.mx/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.com.my` | [www.google.com.my](https://www.google.com.my/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.com.ng` | [www.google.com.ng](https://www.google.com.ng/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.com.ph` | [www.google.com.ph](https://www.google.com.ph/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.com.pk` | [www.google.com.pk](https://www.google.com.pk/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.com.sa` | [www.google.com.sa](https://www.google.com.sa/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.com.sg` | [www.google.com.sg](https://www.google.com.sg/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.com.tr` | [www.google.com.tr](https://www.google.com.tr/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.com.tw` | [www.google.com.tw](https://www.google.com.tw/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.com.vn` | [www.google.com.vn](https://www.google.com.vn/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.cz` | [www.google.cz](https://www.google.cz/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.de` | [www.google.de](https://www.google.de/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.dk` | [www.google.dk](https://www.google.dk/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.es` | [www.google.es](https://www.google.es/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.fi` | [www.google.fi](https://www.google.fi/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.fr` | [www.google.fr](https://www.google.fr/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.gr` | [www.google.gr](https://www.google.gr/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.ie` | [www.google.ie](https://www.google.ie/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.it` | [www.google.it](https://www.google.it/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.nl` | [www.google.nl](https://www.google.nl/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.no` | [www.google.no](https://www.google.no/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.pl` | [www.google.pl](https://www.google.pl/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.pt` | [www.google.pt](https://www.google.pt/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.ro` | [www.google.ro](https://www.google.ro/) | 地区入口跳转到 Google 搜索 |
-| [Google/Search](Surge/Google/Search.list) | `www.google.se` | [www.google.se](https://www.google.se/) | 地区入口跳转到 Google 搜索 |
 | [谷歌共享服务 · SharedServices](Surge/Google/SharedServices.list) | `lh3.ggpht.com`、`lh3.googleusercontent.com`、`lh4.ggpht.com`、`lh4.googleusercontent.com`、`lh5.ggpht.com`、`lh5.googleusercontent.com`、`lh6.ggpht.com`、`lh6.googleusercontent.com` | [developers.google.com](https://developers.google.com/maps/domains) | 官方网络清单或接口文档 |
 | [谷歌共享服务 · SharedServices](Surge/Google/SharedServices.list) | `inputtools.google.com` | [knowledge.workspace.google.com](https://knowledge.workspace.google.com/admin/drive/drive-and-sites-firewall-and-proxy-settings?hl=en) | 官方网络清单或接口文档 |
 | [谷歌共享服务 · SharedServices](Surge/Google/SharedServices.list) | `www.gstatic.com` | [knowledge.workspace.google.com](https://knowledge.workspace.google.com/admin/meet/prepare-your-network-for-meet-meetings-and-live-streams?hl=en) | 官方网络清单或接口文档 |
@@ -1232,22 +1176,19 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Microsoft/Azure](Surge/Microsoft/Azure.list) | `adf.azure.com`、`api.azrbac.mspim.azure.com`、`appmanagement.activedirectory.microsoft.com`、`catalogapi.azure.com`、`cosmos.azure.com`、`dev.azure.com`、`elm.iga.azure.com`、`functions.azure.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/azure/azure-portal/azure-portal-safelist-urls) | 官方网络清单或接口文档 |
 | [Microsoft/Azure](Surge/Microsoft/Azure.list) | `main.prod.marketplacedataprovider.azure.com`、`shell.azure.com`、`ux.console.azure.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/azure/azure-portal/azure-portal-safelist-urls) | 官方网络清单或接口文档 |
 | [Microsoft/Azure](Surge/Microsoft/Azure.list) | `azuremarketplace.microsoft.com` | [www.microsoft.com](https://www.microsoft.com/) | 官网链接或资源引用 |
-| [Microsoft/Bing](Surge/Microsoft/Bing.list) | `tse1.mm.bing.net` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | 官方网络清单或接口文档 |
 | [Microsoft/Bing](Surge/Microsoft/Bing.list) | `business.bing.com`、`r.bing.com`、`th.bing.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 官方网络清单或接口文档 |
 | [Microsoft/WindowsUpdate](Surge/Microsoft/WindowsUpdate.list) | `mscrl.microsoft.com`、`oneocsp.microsoft.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | 官方网络清单或接口文档 |
 | [微软安全防护 · Defender](Surge/Microsoft/Defender.list) | `checkappexec.microsoft.com`、`data-edge.smartscreen.microsoft.com`、`definitionupdates.microsoft.com`、`nav-edge.smartscreen.microsoft.com`、`ping-edge.smartscreen.microsoft.com`、`wdcp.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 官方网络清单或接口文档 |
 | [Microsoft/Edge](Surge/Microsoft/Edge.list) | `config.edge.skype.com`、`edgepasskeysenclave.microsoft.com`、`edgeservices.bing.com`、`msedge.api.cdp.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-security-endpoints) | 官方网络清单或接口文档 |
 | [Microsoft/Support](Surge/Microsoft/Support.list) | `docs.microsoft.com`、`msdn.microsoft.com`、`technet.microsoft.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | 官方网络清单或接口文档 |
-| [微软资讯 · MSN](Surge/Microsoft/MSN.list) | `api.msn.com`、`assets.msn.com`、`ntp.msn.com`、`staticview.msn.com`、`windows.msn.com`、`www.msn.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 官方网络清单或接口文档 |
-| [Microsoft/Office](Surge/Microsoft/Office.list) | `o15.officeredir.microsoft.com`、`officepreviewredir.microsoft.com`、`officeredir.microsoft.com`、`r.office.microsoft.com`、`shellprod.msocdn.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | 官方网络清单或接口文档 |
-| [Microsoft/Office](Surge/Microsoft/Office.list) | `clients.config.office.net`、`substrate.office.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-security-endpoints) | 官方网络清单或接口文档 |
-| [Microsoft/Office](Surge/Microsoft/Office.list) | `blobs.officehome.msocdn.com`、`officehomeblobs.blob.core.windows.net` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 官方网络清单或接口文档 |
+| [Microsoft/Office](Surge/Microsoft/Office.list) | `o15.officeredir.microsoft.com`、`officepreviewredir.microsoft.com`、`officeredir.microsoft.com`、`r.office.microsoft.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | 官方网络清单或接口文档 |
+| [Microsoft/Office](Surge/Microsoft/Office.list) | `substrate.office.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/deployedge/microsoft-edge-security-endpoints) | 官方网络清单或接口文档 |
+| [Microsoft/Office](Surge/Microsoft/Office.list) | `officehomeblobs.blob.core.windows.net` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 官方网络清单或接口文档 |
 | [Microsoft/OneDrive](Surge/Microsoft/OneDrive.list) | `storage.live.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | 官方网络清单或接口文档 |
-| [Microsoft/Office](Surge/Microsoft/Office.list) | `cdn.onenote.net` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | 官方网络清单或接口文档 |
 | [Microsoft/PowerPlatform](Surge/Microsoft/PowerPlatform.list) | `api.admin.powerplatform.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/power-platform/admin/online-requirements) | 官网链接或资源引用 |
 | [微软共享服务 · SharedServices](Surge/Microsoft/SharedServices.list) | `uhf.microsoft.com` | [account.microsoft.com](https://account.microsoft.com/) | 官网链接或资源引用 |
 | [微软共享服务 · SharedServices](Surge/Microsoft/SharedServices.list) | `download.visualstudio.microsoft.com` | [code.visualstudio.com](https://code.visualstudio.com/docs/setup/network) | 官方网络清单或接口文档 |
-| [微软共享服务 · SharedServices](Surge/Microsoft/SharedServices.list) | `ajax.aspnetcdn.com`、`aka.ms`、`apis.live.net`、`g.live.com`、`go.microsoft.com`、`www.microsoft.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | 官方网络清单或接口文档 |
+| [微软共享服务 · SharedServices](Surge/Microsoft/SharedServices.list) | `apis.live.net`、`g.live.com`、`go.microsoft.com`、`www.microsoft.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) | 官方网络清单或接口文档 |
 | [微软共享服务 · SharedServices](Surge/Microsoft/SharedServices.list) | `developer.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/gaming/gdk/docs/services/multiplayer/matchmaking/live-matchmaking-overview) | 官网链接或资源引用 |
 | [微软共享服务 · SharedServices](Surge/Microsoft/SharedServices.list) | `wcpstatic.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/deployment/update/windows-update-troubleshooting) | 官网链接或资源引用 |
 | [微软共享服务 · SharedServices](Surge/Microsoft/SharedServices.list) | `marketplace.microsoft.com` | [support.microsoft.com](https://support.microsoft.com/en-us/onedrive) | 官网链接或资源引用 |
@@ -1258,7 +1199,7 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Microsoft/Teams](Surge/Microsoft/Teams.list) | `statics.teams.cdn.live.net` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 官方网络清单或接口文档 |
 | [Microsoft/Office](Surge/Microsoft/Office.list) | `to-do.microsoft.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 官方网络清单或接口文档 |
 | [Microsoft/Azure](Surge/Microsoft/Azure.list) | `visualstudio.microsoft.com` | [support.microsoft.com](https://support.microsoft.com/en-us/onedrive) | 官网链接或资源引用 |
-| [Windows 系统服务 · Windows](Surge/Microsoft/Windows.list) | `adl.windows.com`、`fs.microsoft.com`、`inference.location.live.net`、`ipv6.msftconnecttest.com`、`www.msftconnecttest.com` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 官方网络清单或接口文档 |
+| [Windows 系统服务 · Windows](Surge/Microsoft/Windows.list) | `adl.windows.com`、`fs.microsoft.com`、`inference.location.live.net` | [learn.microsoft.com](https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints) | 官方网络清单或接口文档 |
 
 ### Music 服务核对
 
@@ -1784,7 +1725,6 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [美铁 · Amtrak](Surge/Transit/Amtrak.list) | `*.amtrak.com` | [amtrak.com](https://amtrak.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
 | [安飞士 · Avis](Surge/Transit/Avis.list) | `*.avis.com` | [avis.com](https://avis.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
 | [湾区捷运 · BART](Surge/Transit/BART.list) | `*.bart.gov` | [bart.gov](https://bart.gov/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
-| [京港地铁 · BJMTR](Surge/Transit/BJMTR.list) | `*.bj.cn` | [bj.cn](https://bj.cn/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
 | [北京公交 · BeijingBus](Surge/Transit/BeijingBus.list) | `*.bjbus.com` | [bjbus.com](https://bjbus.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
 | [曹操出行 · Caocao](Surge/Transit/Caocao.list) | `*.caocao.com.cn`、`*.caocaokeji.cn` | [caocao.com.cn](https://caocao.com.cn/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
 | [Transit/Citymapper](Surge/Transit/Citymapper.list) | `*.citymapper.com` | [citymapper.com](https://citymapper.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
@@ -1853,3 +1793,39 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Travel/Traveloka](Surge/Travel/Traveloka.list) | `*.traveloka.com` | [traveloka.com](https://traveloka.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
 | [Trip.com · TripCom](Surge/Travel/TripCom.list) | `*.trip.com`、`*.tripcdn.com` | [trip.com](https://trip.com/) | 单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验） |
 | [途家 · Tujia](Surge/Travel/Tujia.list) | `*.tujia.com` | [tujia.com](https://tujia.com/) | 单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验） |
+
+## 第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft）
+
+基于 Apple 101555、Microsoft 365 官方端点清单、权威 NS 及活区 DoH 独立核验，补齐三大生态遗漏的第一方后缀与官方主机，并修正 `BJMTR` 过宽公共二级后缀。
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [京港地铁 · BJMTR](Surge/Transit/BJMTR.list) | `*.mtr.bj.cn` | [mtr.bj.cn](https://www.mtr.bj.cn/) | 修正过宽公共二级后缀 bj.cn 为京港地铁独占域 mtr.bj.cn（DoH 核验） |
+| [Apple/AppleCore](Surge/Apple/AppleCore.list) | `*.apple.co`、`*.apple.news`、`*.apple.com.cn`、`*.aaplimg.com`、`*.beatsbydre.com`、`*.apple-pay.com`、`iphonesubmissions.apple.com`、`supportmetrics.apple.com`、`metrics.apple.com`、`books.apple.com`、`fitness.apple.com`、`news.apple.com`、`news-edge.apple.com`、`news-client.apple.com`、`news-events.apple.com`、`applepay.cdn-apple.com`、`research.apple.com`、`machinelearning.apple.com`、`privacy.apple.com`、`security.apple.com`、`beta.apple.com`、`apple.com.akadns.net` | [support.apple.com](https://support.apple.com/en-us/101555) | Apple 官方网络清单（101555）及 *.ns.apple.com 权威域补全（DoH 核验） |
+| [Apple/AppStore](Surge/Apple/AppStore.list) | `*.appstore.com`、`ns.itunes.apple.com`、`sandbox.itunes.apple.com`、`client-api.itunes.apple.com`、`search.itunes.apple.com`、`sp.itunes.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) | App Store 官方主机与 appstore.com 独占域补全（DoH 核验） |
+| [Apple/AppleMaps](Surge/Apple/AppleMaps.list) | `*.ls.apple.com`、`gs-loc.apple.com`、`gs-loc-cn.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) | Apple 地图与位置服务官方后缀 ls.apple.com 及定位主机补全（DoH 核验） |
+| [Apple/AppleMusic](Surge/Apple/AppleMusic.list) | `amp-api.music.apple.com`、`amp-api-edge.music.apple.com`、`aod.itunes.apple.com`、`aod-ssl.itunes.apple.com`、`mvod.itunes.apple.com`、`streamingaudio.itunes.apple.com`、`musicstatus.itunes.apple.com`、`classical.music.apple.com`、`radio.itunes.apple.com` | [music.apple.com](https://music.apple.com/) | Apple Music / Classical / 音频流官方接口与媒体主机补全（DoH 核验） |
+| [Apple/AppleTV](Surge/Apple/AppleTV.list) | `hls.itunes.apple.com`、`utscf.apple.com` | [tv.apple.com](https://tv.apple.com/) | Apple TV+ 流媒体与配置接口补全（DoH 核验） |
+| [Apple/iCloud](Surge/Apple/iCloud.list) | `*.me.com`、`*.mac.com`、`*.apple-icloud.cn`、`*.icloud-sandbox.com` | [support.apple.com](https://support.apple.com/en-us/101555) | iCloud 历史邮箱域（me.com/mac.com）及云上贵州/沙箱官方域补全（DoH / NS 核验） |
+| [Apple/SoftwareUpdate](Surge/Apple/SoftwareUpdate.list) | `*.itunes.com`、`swquery.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) | 升级 itunes.com 为完整第一方后缀并补全 swquery.apple.com（DoH 核验） |
+| [Apple iMessage 与 FaceTime · Messaging](Surge/Apple/Messaging.list) | `facetime.apple.com`、`imessage.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) | FaceTime 与 iMessage 官方入口主机补全（DoH 核验） |
+| [Apple/AppleIntelligence](Surge/Apple/AppleIntelligence.list) | `*.apple-dns.net` | [support.apple.com](https://support.apple.com/en-us/101555) | Apple 专用中继与第一方 DNS 后缀 apple-dns.net（a.ns.apple.com，DoH 核验） |
+| [安卓系统 · Android](Surge/Google/Android.list) | `*.android.com`、`*.googlezip.net`、`*.androidify.com`、`wearos.google.com` | [www.android.com](https://www.android.com/) | Android 官方主域与 OTA 压缩域升级完整后缀（ns*.google.com，DoH 核验） |
+| [谷歌浏览器 · Chrome](Surge/Google/Chrome.list) | `*.chrome.com`、`*.chromium.org`、`*.chromestatus.com`、`*.chromecast.com`、`*.chromeenterprise.google`、`*.chromebook.com`、`chrome.google.com`、`safebrowsing.googleapis.com`、`optimizationguide-pa.googleapis.com`、`clientservices.googleapis.com` | [www.google.com/chrome](https://www.google.com/chrome/) | Chrome / Chromium / Chromecast 官方域与核心安全/更新接口补全（DoH / NS 核验） |
+| [Google/Gmail](Surge/Google/Gmail.list) | `*.googlemail.com`、`inbox.google.com` | [mail.google.com](https://mail.google.com/) | Gmail 官方备用域 googlemail.com 与入口补全（DoH / NS 核验） |
+| [Google/Play](Surge/Google/Play.list) | `play.app.goo.gl`、`playatoms-pa.googleapis.com` | [play.google.com](https://play.google.com/) | Google Play 短链与官方接口补全（DoH 核验） |
+| [Google/Cloud](Surge/Google/Cloud.list) | `*.cloud.google`、`*.googlecloud.com` | [cloud.google.com](https://cloud.google.com/) | Google Cloud 官方品牌后缀补全（ns*.google.com，DoH 核验） |
+| [Google/Developers](Surge/Google/Developers.list) | `*.googlesource.com`、`*.opensource.google`、`*.fuchsia.dev`、`*.flutter.dev`、`*.dart.dev`、`*.angular.dev`、`*.angular.io`、`*.web.dev`、`*.material.io`、`*.bazel.build`、`*.protobuf.dev` | [developers.google.com](https://developers.google.com/) | Google 官方开源与开发者生态域补全（DoH / NS 核验） |
+| [Google/Search](Surge/Google/Search.list) | `*.google.ae`、`*.google.at`、`*.google.be`、`*.google.ca`、`*.google.ch`、`*.google.co.id`、`*.google.co.il`、`*.google.co.in`、`*.google.co.jp`、`*.google.co.kr`、`*.google.co.nz`、`*.google.co.th`、`*.google.co.uk`、`*.google.co.ve`、`*.google.co.za`、`*.google.com.ar`、`*.google.com.au`、`*.google.com.br`、`*.google.com.co`、`*.google.com.eg`、`*.google.com.mx`、`*.google.com.my`、`*.google.com.ng`、`*.google.com.ph`、`*.google.com.pk`、`*.google.com.sa`、`*.google.com.sg`、`*.google.com.tr`、`*.google.com.tw`、`*.google.com.vn`、`*.google.cz`、`*.google.de`、`*.google.dk`、`*.google.es`、`*.google.fi`、`*.google.fr`、`*.google.gr`、`*.google.ie`、`*.google.it`、`*.google.nl`、`*.google.no`、`*.google.pl`、`*.google.pt`、`*.google.ro`、`*.google.se`、`*.g.co`、`*.g.page`、`*.googleblog.com`、`*.withgoogle.com`、`*.abc.xyz`、`*.about.google`、`*.safety.google`、`*.wellbeing.google`、`*.blog.google`、`goo.gl`、`trends.google.com`、`news.google.com`、`books.google.com`、`finance.google.com`、`flights.google.com`、`shopping.google.com`、`images.google.com`、`patents.google.com`、`artsandculture.google.com`、`earth.google.com`、`store.google.com` | [www.google.com](https://www.google.com/) | Google 各地区搜索 ccTLD 升级完整后缀，并补全官方短链与核心入口（DoH / NS 核验） |
+| [谷歌共享服务 · SharedServices](Surge/Google/SharedServices.list) | `*.gvt1.com`、`*.gvt2.com`、`*.gvt3.com`、`*.1e100.net`、`*.pki.goog`、`*.recaptcha.net`、`*.ampproject.org`、`*.ampproject.net`、`*.xn--ngstr-lra8j.com`、`*.blogger.com`、`*.blogspot.com`、`*.waze.com`、`*.fitbit.com`、`*.nest.com`、`*.kaggle.com`、`*.waymo.com`、`*.registry.google`、`*.domains.google` | [about.google](https://about.google/products/) | Google 核心分发 CDN（gvt1/2/3、1e100、xn--ngstr-lra8j）、PKI/reCAPTCHA 与旗下官方产品域补全（不含广告追踪域，DoH / NS 核验） |
+| [Microsoft/Account](Surge/Microsoft/Account.list) | `*.microsoftonline.com`、`*.microsoftonline-p.com`、`*.microsoftonline-p.net`、`*.microsoftazuread-sso.com`、`*.aadrm.com`、`*.azurerms.com`、`*.phonefactor.net`、`*.hip.live.com`、`login.windows-ppe.net` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7) | Microsoft 365 官方端点清单与 Entra ID 认证域升级补全（DoH / azure-dns 核验） |
+| [Microsoft/Bing](Surge/Microsoft/Bing.list) | `*.bing.net`、`*.bingapis.com`、`*.virtualearth.net`、`*.appex.bing.com`、`*.bing.com.cn` | [www.bing.com](https://www.bing.com/) | Bing 搜索接口、资源域与 Bing 地图 virtualearth.net 补全（DoH / azure-dns 核验） |
+| [Microsoft/Copilot](Surge/Microsoft/Copilot.list) | `*.copilot.com`、`*.cortana.ai` | [copilot.microsoft.com](https://copilot.microsoft.com/) | Microsoft Copilot 与 Cortana 官方后缀升级补全（DoH / azure-dns 核验） |
+| [微软资讯 · MSN](Surge/Microsoft/MSN.list) | `*.msn.com`、`*.s-msn.com`、`*.msn.cn` | [www.msn.com](https://www.msn.com/) | MSN 主域与静态资源域升级完整后缀（DoH / azure-dns 核验） |
+| [Microsoft/Office](Surge/Microsoft/Office.list) | `*.office.net`、`*.microsoft365.com`、`*.msocdn.com`、`*.o365weve.com`、`*.sway.com`、`*.sway-cdn.com`、`*.sway-extensions.com`、`*.onenote.net`、`*.yammer.com`、`*.yammerusercontent.com`、`*.assets-yammer.com`、`*.svc.ms`、`*.microsoftusercontent.com`、`*.usercontent.microsoft`、`*.static.microsoft`、`*.aria.microsoft.com`、`*.events.data.microsoft.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7) | Microsoft 365 官方端点清单中的 Office/Sway/Yammer/静态资源完整后缀补全（DoH / azure-dns 核验） |
+| [Microsoft/OneDrive](Surge/Microsoft/OneDrive.list) | `*.1drv.com`、`*.sfx.ms`、`*.livefilestore.com` | [onedrive.live.com](https://onedrive.live.com/) | OneDrive 官方存储与下载后缀 1drv.com / sfx.ms / livefilestore.com 升级补全（DoH / azure-dns 核验） |
+| [Microsoft/Outlook](Surge/Microsoft/Outlook.list) | `*.outlook.com`、`*.hotmail.com`、`*.acompli.net`、`*.mx.microsoft` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7) | Outlook / Hotmail / Outlook Mobile（acompli.net）官方域升级补全（DoH / azure-dns 核验） |
+| [Microsoft/Teams](Surge/Microsoft/Teams.list) | `*.skypeassets.com`、`*.lync.com`、`*.sfbassets.com`、`skype.com`、`www.skype.com`、`login.skype.com`、`go.skype.com`、`web.skype.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7) | Microsoft Teams / Skype / Lync 官方通信域补全（DoH / azure-dns 核验） |
+| [Windows 系统服务 · Windows](Surge/Microsoft/Windows.list) | `*.msftconnecttest.com`、`*.msftncsi.com`、`*.wns.windows.com`、`*.activity.windows.com`、`*.gfx.ms` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7) | Windows 联网检测（NCSI）、推送（WNS）与资源域补全（DoH / azure-dns 核验） |
+| [微软共享服务 · SharedServices](Surge/Microsoft/SharedServices.list) | `*.aka.ms`、`*.aspnetcdn.com`、`*.s-microsoft.com`、`*.getmicrosoftkey.com`、`*.microsoft.com.cn`、`*.msidentity.com` | [www.microsoft.com](https://www.microsoft.com/) | Microsoft 官方短链 aka.ms、静态资源与基础域升级补全（DoH / azure-dns 核验） |
+| [Microsoft/Azure](Surge/Microsoft/Azure.list) | `*.azure.net`、`*.azure-apim.net`、`*.azure.cn`、`portal.cloudappsecurity.com`、`*.informationprotection.azure.com` | [azure.microsoft.com](https://azure.microsoft.com/) | Azure 官方服务域与 M365 安全控制台补全（保留多租户边界，DoH / azure-dns 核验） |

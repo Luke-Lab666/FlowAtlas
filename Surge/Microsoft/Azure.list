@@ -16,3 +16,8 @@ DOMAIN,ux.console.azure.com
 DOMAIN,graph.microsoft.com
 DOMAIN,graph.windows.net
 DOMAIN,visualstudio.microsoft.com
+DOMAIN-SUFFIX,azure.net
+DOMAIN-SUFFIX,azure-apim.net
+DOMAIN-SUFFIX,azure.cn
+DOMAIN,portal.cloudappsecurity.com
+DOMAIN-SUFFIX,informationprotection.azure.com

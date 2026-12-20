@@ -104,18 +104,18 @@
 | Apple | 规则 | 待补证 | 文件 |
 | --- | ---: | ---: | --- |
 | [AppleAccount](Surge/Apple/AppleAccount.list) | 12 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleAccount.list) |
-| [AppleCore](Surge/Apple/AppleCore.list) | 31 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleCore.list) |
+| [AppleCore](Surge/Apple/AppleCore.list) | 52 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleCore.list) |
 | [AppleEnterprise](Surge/Apple/AppleEnterprise.list) | 24 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleEnterprise.list) |
 | [AppleIntelligence](Surge/Apple/AppleIntelligence.list) | 7 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleIntelligence.list) |
-| [AppleMaps](Surge/Apple/AppleMaps.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleMaps.list) |
-| [AppleMusic](Surge/Apple/AppleMusic.list) | 6 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleMusic.list) |
-| [AppleTV](Surge/Apple/AppleTV.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleTV.list) |
-| [AppStore](Surge/Apple/AppStore.list) | 13 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppStore.list) |
+| [AppleMaps](Surge/Apple/AppleMaps.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleMaps.list) |
+| [AppleMusic](Surge/Apple/AppleMusic.list) | 15 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleMusic.list) |
+| [AppleTV](Surge/Apple/AppleTV.list) | 7 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleTV.list) |
+| [AppStore](Surge/Apple/AppStore.list) | 19 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppStore.list) |
 | [Developer](Surge/Apple/Developer.list) | 8 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/Developer.list) |
-| [iCloud](Surge/Apple/iCloud.list) | 9 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/iCloud.list) |
-| [Apple iMessage 与 FaceTime · Messaging](Surge/Apple/Messaging.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/Messaging.list) |
+| [iCloud](Surge/Apple/iCloud.list) | 13 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/iCloud.list) |
+| [Apple iMessage 与 FaceTime · Messaging](Surge/Apple/Messaging.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/Messaging.list) |
 | [Push](Surge/Apple/Push.list) | 13 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/Push.list) |
-| [SoftwareUpdate](Surge/Apple/SoftwareUpdate.list) | 32 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/SoftwareUpdate.list) |
+| [SoftwareUpdate](Surge/Apple/SoftwareUpdate.list) | 33 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/SoftwareUpdate.list) |
 | [Apple 天气 · Weather](Surge/Apple/Weather.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/Weather.list) |
 
 ## Google
@@ -123,24 +123,24 @@
 | Google | 规则 | 待补证 | 文件 |
 | --- | ---: | ---: | --- |
 | [Accounts](Surge/Google/Accounts.list) | 9 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Accounts.list) |
-| [安卓系统 · Android](Surge/Google/Android.list) | 17 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Android.list) |
+| [安卓系统 · Android](Surge/Google/Android.list) | 13 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Android.list) |
 | [Calendar](Surge/Google/Calendar.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Calendar.list) |
 | [Chat](Surge/Google/Chat.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Chat.list) |
-| [谷歌浏览器 · Chrome](Surge/Google/Chrome.list) | 7 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Chrome.list) |
-| [Cloud](Surge/Google/Cloud.list) | 33 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Cloud.list) |
-| [Developers](Surge/Google/Developers.list) | 8 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Developers.list) |
+| [谷歌浏览器 · Chrome](Surge/Google/Chrome.list) | 17 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Chrome.list) |
+| [Cloud](Surge/Google/Cloud.list) | 35 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Cloud.list) |
+| [Developers](Surge/Google/Developers.list) | 19 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Developers.list) |
 | [Docs](Surge/Google/Docs.list) | 12 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Docs.list) |
 | [Drive](Surge/Google/Drive.list) | 8 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Drive.list) |
 | [FCM](Surge/Google/FCM.list) | 16 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/FCM.list) |
 | [Fonts](Surge/Google/Fonts.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Fonts.list) |
-| [Gmail](Surge/Google/Gmail.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Gmail.list) |
+| [Gmail](Surge/Google/Gmail.list) | 6 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Gmail.list) |
 | [Maps](Surge/Google/Maps.list) | 53 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Maps.list) |
 | [Meet](Surge/Google/Meet.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Meet.list) |
 | [Photos](Surge/Google/Photos.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Photos.list) |
-| [Play](Surge/Google/Play.list) | 10 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Play.list) |
+| [Play](Surge/Google/Play.list) | 12 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Play.list) |
 | [Scholar](Surge/Google/Scholar.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Scholar.list) |
-| [Search](Surge/Google/Search.list) | 55 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Search.list) |
-| [谷歌共享服务 · SharedServices](Surge/Google/SharedServices.list) | 28 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/SharedServices.list) |
+| [Search](Surge/Google/Search.list) | 74 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Search.list) |
+| [谷歌共享服务 · SharedServices](Surge/Google/SharedServices.list) | 46 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/SharedServices.list) |
 | [Translate](Surge/Google/Translate.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Translate.list) |
 | [Wallet](Surge/Google/Wallet.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Wallet.list) |
 | [谷歌办公套件 · Workspace](Surge/Google/Workspace.list) | 9 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Workspace.list) |
@@ -149,23 +149,23 @@
 
 | Microsoft | 规则 | 待补证 | 文件 |
 | --- | ---: | ---: | --- |
-| [Account](Surge/Microsoft/Account.list) | 31 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/Account.list) |
-| [Azure](Surge/Microsoft/Azure.list) | 18 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/Azure.list) |
-| [Bing](Surge/Microsoft/Bing.list) | 8 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/Bing.list) |
+| [Account](Surge/Microsoft/Account.list) | 26 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/Account.list) |
+| [Azure](Surge/Microsoft/Azure.list) | 23 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/Azure.list) |
+| [Bing](Surge/Microsoft/Bing.list) | 12 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/Bing.list) |
 | [Copilot](Surge/Microsoft/Copilot.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/Copilot.list) |
 | [微软安全防护 · Defender](Surge/Microsoft/Defender.list) | 6 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/Defender.list) |
 | [Edge](Surge/Microsoft/Edge.list) | 8 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/Edge.list) |
-| [微软资讯 · MSN](Surge/Microsoft/MSN.list) | 6 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/MSN.list) |
-| [Office](Surge/Microsoft/Office.list) | 39 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/Office.list) |
-| [OneDrive](Surge/Microsoft/OneDrive.list) | 6 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/OneDrive.list) |
-| [Outlook](Surge/Microsoft/Outlook.list) | 9 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/Outlook.list) |
+| [微软资讯 · MSN](Surge/Microsoft/MSN.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/MSN.list) |
+| [Office](Surge/Microsoft/Office.list) | 45 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/Office.list) |
+| [OneDrive](Surge/Microsoft/OneDrive.list) | 7 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/OneDrive.list) |
+| [Outlook](Surge/Microsoft/Outlook.list) | 10 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/Outlook.list) |
 | [PowerPlatform](Surge/Microsoft/PowerPlatform.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/PowerPlatform.list) |
-| [微软共享服务 · SharedServices](Surge/Microsoft/SharedServices.list) | 13 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/SharedServices.list) |
+| [微软共享服务 · SharedServices](Surge/Microsoft/SharedServices.list) | 17 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/SharedServices.list) |
 | [SharePoint](Surge/Microsoft/SharePoint.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/SharePoint.list) |
 | [微软应用商店 · Store](Surge/Microsoft/Store.list) | 6 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/Store.list) |
 | [Support](Surge/Microsoft/Support.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/Support.list) |
-| [Teams](Surge/Microsoft/Teams.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/Teams.list) |
-| [Windows 系统服务 · Windows](Surge/Microsoft/Windows.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/Windows.list) |
+| [Teams](Surge/Microsoft/Teams.list) | 12 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/Teams.list) |
+| [Windows 系统服务 · Windows](Surge/Microsoft/Windows.list) | 8 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/Windows.list) |
 | [WindowsUpdate](Surge/Microsoft/WindowsUpdate.list) | 7 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Microsoft/WindowsUpdate.list) |
 
 ## Media

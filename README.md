@@ -59,14 +59,14 @@ RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Regions/APNIC/CN.list,<�
 
 ## 主库服务分类
 
-**726 份文件 · 2862 条规则**　[主库原文链接](CATALOG.md) · [来源依据](SOURCES.md) · [第十四阶段全库复查](docs/audits/AUDIT-14.md) · [完整仓库 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
+**726 份文件 · 2994 条规则**　[主库原文链接](CATALOG.md) · [来源依据](SOURCES.md) · [第十四阶段全库复查](docs/audits/AUDIT-14.md) · [完整仓库 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
 
 | 分类 | 文件 | 规则 | 代表服务 |
 | --- | ---: | ---: | --- |
 | [AI](Surge/AI) | 90 | 174 | [ChatGPT](Surge/AI/ChatGPT.list)、[Claude](Surge/AI/Claude.list)、[GitHub Copilot](Surge/AI/GitHubCopilot.list) |
-| [Apple](Surge/Apple) | 14 | 168 | [Apple Intelligence](Surge/Apple/AppleIntelligence.list)、[App Store](Surge/Apple/AppStore.list)、[Push (APNs)](Surge/Apple/Push.list) |
-| [Google](Surge/Google) | 22 | 293 | [Drive](Surge/Google/Drive.list)、[Meet](Surge/Google/Meet.list)、[FCM](Surge/Google/FCM.list) |
-| [Microsoft](Surge/Microsoft) | 18 | 182 | [OneDrive](Surge/Microsoft/OneDrive.list)、[Teams](Surge/Microsoft/Teams.list)、[SharePoint](Surge/Microsoft/SharePoint.list) |
+| [Apple](Surge/Apple) | 14 | 216 | [Apple Intelligence](Surge/Apple/AppleIntelligence.list)、[App Store](Surge/Apple/AppStore.list)、[Push (APNs)](Surge/Apple/Push.list) |
+| [Google](Surge/Google) | 22 | 353 | [Drive](Surge/Google/Drive.list)、[Meet](Surge/Google/Meet.list)、[FCM](Surge/Google/FCM.list) |
+| [Microsoft](Surge/Microsoft) | 18 | 206 | [OneDrive](Surge/Microsoft/OneDrive.list)、[Teams](Surge/Microsoft/Teams.list)、[SharePoint](Surge/Microsoft/SharePoint.list) |
 | [流媒体](Surge/Media) | 69 | 277 | [YouTube](Surge/Media/YouTube.list)、[Netflix](Surge/Media/Netflix.list)、[Disney+](Surge/Media/DisneyPlus.list) |
 | [音乐与音频](Surge/Music) | 20 | 29 | [酷狗](Surge/Music/Kugou.list)、[喜马拉雅](Surge/Music/Ximalaya.list)、[Bandcamp](Surge/Music/Bandcamp.list) |
 | [社交](Surge/Social) | 27 | 182 | [Discord](Surge/Social/Discord.list)、[Telegram](Surge/Social/Telegram.list)、[WeChat](Surge/Social/WeChat.list) |
@@ -99,7 +99,7 @@ RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Regions/APNIC/CN.list,<�
 
 ## 业务细分
 
-细分目录共 56 份文件、347 条规则，从已补证主库中按需拆出独立功能模块（如大文件更新/下载 CDN、实时语音/推送、企业与个人认证、开发者 API、云存储/模型推理端点），独立打包且不计入主库总数。使用时需排在对应主库或聚合包之前，完整清单见 [SPECIFIC.md](SPECIFIC.md)。
+细分目录共 56 份文件、346 条规则，从已补证主库中按需拆出独立功能模块（如大文件更新/下载 CDN、实时语音/推送、企业与个人认证、开发者 API、云存储/模型推理端点），独立打包且不计入主库总数。使用时需排在对应主库或聚合包之前，完整清单见 [SPECIFIC.md](SPECIFIC.md)。
 
 <details>
 <summary>展开 9 类业务细分目录统计</summary>
@@ -108,7 +108,7 @@ RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Regions/APNIC/CN.list,<�
 | --- | ---: | ---: | --- |
 | [Apple](SPECIFIC.md#apple) | 8 | 32 | [App Store 下载](Specific/Apple/AppStoreDownload.list)、[系统更新下载](Specific/Apple/UpdateDownload.list)、[iCloud 专用代理](Specific/Apple/PrivateRelay.list) |
 | [Google](SPECIFIC.md#google) | 6 | 26 | [Drive 下载](Specific/Google/DriveDownload.list)、[FCM 推送](Specific/Google/FCMDelivery.list)、[Android OTA](Specific/Google/AndroidOTA.list) |
-| [Microsoft](SPECIFIC.md#microsoft) | 5 | 20 | [Entra ID 企业登录](Specific/Microsoft/EntraSignIn.list)、[Exchange Online](Specific/Microsoft/ExchangeOnline.list)、[更新分发](Specific/Microsoft/EdgeDelivery.list) |
+| [Microsoft](SPECIFIC.md#microsoft) | 5 | 19 | [Entra ID 企业登录](Specific/Microsoft/EntraSignIn.list)、[Exchange Online](Specific/Microsoft/ExchangeOnline.list)、[更新分发](Specific/Microsoft/EdgeDelivery.list) |
 | [云服务](SPECIFIC.md#云服务) | 6 | 196 | [AWS 对象存储](Specific/Cloud/AWSS3.list)、[AWS Bedrock 模型接口](Specific/Cloud/AWSBedrockRuntime.list)、[阿里云 OSS](Specific/Cloud/AliyunOSS.list) |
 | [Developer](SPECIFIC.md#developer) | 4 | 16 | [GitHub API](Specific/Developer/GitHubAPI.list)、[Release 与大文件下载](Specific/Developer/GitHubDownloads.list)、[Packages 仓库](Specific/Developer/GitHubPackages.list) |
 | [AI](SPECIFIC.md#ai) | 7 | 15 | [OpenAI API](Specific/AI/OpenAIAPI.list)、[Claude API](Specific/AI/ClaudeAPI.list)、[Hugging Face 权重 CDN](Specific/AI/HuggingFaceCDN.list) |
@@ -147,7 +147,7 @@ RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Regions/APNIC/CN.list,<�
 - **匹配规则**：`DOMAIN` 仅匹配精确主机；`DOMAIN-SUFFIX` 匹配根域及全部层级子域。`hf.space`、`bitbucket.io`、`notion.site`、`oraclecloud.com`、`atlassian.net` 等后缀会覆盖客户与租户自建站点，按需搭配 [业务细分](SPECIFIC.md) 或自选单主机规则。
 - **官方服务 IP**：主库中的 [Apple Push (APNs)](Surge/Apple/Push.list)、[Telegram](Surge/Social/Telegram.list) 与五大公共 DNS（[AliDNS](Surge/Network/AliDNS.list)、[Cloudflare](Surge/Network/CloudflareDNS.list)、[Google](Surge/Network/GoogleDNS.list)、[Quad9](Surge/Network/Quad9.list)、[AdGuard DNS](Surge/Network/AdGuardDNS.list)）均含第一方官方 IP 网段且统一自带 `no-resolve`。
 - **生态拆分说明**：多业务共享域独立归档（例如 `disney-plus.net` 归入 [DisneyShared](Surge/Media/DisneyShared.list)，由 [Disney](Bundles/RuleSet/Disney.list) 与 [Hulu](Bundles/RuleSet/Hulu.list) 共同引用；ChatGPT / Auth / API 合并于 [OpenAI](Bundles/RuleSet/OpenAI.list)）。国内/海外双域服务已拆分为独立文件，避免误入 `*-Global` 聚合包。
-- **零第三方溯源**：主库当前 2862 条规则有[来源记录](SOURCES.md)（0 条待补证），历次调整与历史审计归档见 [REVIEW.md](REVIEW.md) 与 [docs/audits/](docs/audits/)。[v1.0.0 起已通过 Surge 官方解析器语法检查](docs/audits/AUDIT-12.md)，本轮复查有 13 个既有精确主机在核对环境中未取得公网地址，详见[全库复查记录](docs/audits/AUDIT-14.md)和[逐服务对照表](docs/audits/AUDIT-14-services.csv)。
+- **零第三方溯源**：主库当前 2994 条规则有[来源记录](SOURCES.md)（0 条待补证），历次调整与历史审计归档见 [REVIEW.md](REVIEW.md) 与 [docs/audits/](docs/audits/)。[v1.0.0 起已通过 Surge 官方解析器语法检查](docs/audits/AUDIT-12.md)，本轮复查有 13 个既有精确主机在核对环境中未取得公网地址，详见[全库复查记录](docs/audits/AUDIT-14.md)和[逐服务对照表](docs/audits/AUDIT-14-services.csv)。
 
 ### 本地工具（仅依赖 Python 标准库）
 
