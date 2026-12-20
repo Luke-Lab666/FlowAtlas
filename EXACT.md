@@ -1,6 +1,6 @@
 # 精确主机目录
 
-共 693 份文件、2772 个主机，仅使用 `DOMAIN`。文件名指向精确版，原文链接指向 main 分支的纯文本文件。服务名称沿用[主库目录](CATALOG.md)。
+共 695 份文件、2788 个主机，仅使用 `DOMAIN`。文件名指向精确版，原文链接指向 main 分支的纯文本文件。服务名称沿用[主库目录](CATALOG.md)。
 
 主机来自[已补证的主库精确规则](SOURCES.md)、[细分目录](SPECIFIC.md)和[补充主机表](tools/exact_hosts.csv)。同一主机只列一次。未列出的子域、租户站点或动态下载节点不会命中。[覆盖范围与核对记录](docs/audits/AUDIT-10.md)
 
@@ -14,6 +14,7 @@
 | --- | ---: | --- |
 | [Anthropic-API](Exact/AI/Anthropic-API.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Anthropic-API.list) |
 | [Anthropic](Exact/AI/Anthropic.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Anthropic.list) |
+| [Google Antigravity · Antigravity](Exact/AI/Antigravity.list) | 12 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Antigravity.list) |
 | [AssemblyAI](Exact/AI/AssemblyAI.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/AssemblyAI.list) |
 | [FLUX · BlackForestLabs](Exact/AI/BlackForestLabs.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/BlackForestLabs.list) |
 | [Cerebras](Exact/AI/Cerebras.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Cerebras.list) |
@@ -57,6 +58,7 @@
 | [MiniMax](Exact/AI/MiniMax.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/MiniMax.list) |
 | [MiniMax 国内 · MiniMaxCN](Exact/AI/MiniMaxCN.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/MiniMaxCN.list) |
 | [Mistral](Exact/AI/Mistral.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Mistral.list) |
+| [Meta Muse · Muse](Exact/AI/Muse.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Muse.list) |
 | [NotebookLM](Exact/AI/NotebookLM.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/NotebookLM.list) |
 | [Ollama](Exact/AI/Ollama.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Ollama.list) |
 | [OpenAI-API](Exact/AI/OpenAI-API.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/OpenAI-API.list) |

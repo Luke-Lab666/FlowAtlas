@@ -1,11 +1,15 @@
 # FlowAtlas Bundle: AI-Global (DOMAIN-SET)
-# Rules: 199 (DOMAIN: 182, DOMAIN-SUFFIX: 17)
-# Sources: 59 files
+# Rules: 211 (DOMAIN: 192, DOMAIN-SUFFIX: 19)
+# Sources: 61 files
 academy.claude.com
 ai.google.dev
+aicode.googleapis.com
 aistudio.google.com
 android.chat.openai.com
 anthropic.com
+antigravity-cli-auto-updater-974169037036.us-central1.run.app
+antigravity-hub-auto-updater-974169037036.us-central1.run.app
+antigravity.google.com
 api-us.minimax.io
 api.anthropic.com
 api.assemblyai.com
@@ -41,6 +45,10 @@ assets-proxy.anthropic.com
 assets.lovable.dev
 auth0.openai.com
 bfl.ai
+businessaicode.eu.rep.googleapis.com
+businessaicode.googleapis.com
+businessaicode.mtls.googleapis.com
+businessaicode.us.rep.googleapis.com
 cdn-static.genspark.ai
 cdn.openai.com
 cdn.pika.art
@@ -53,6 +61,7 @@ cloud.cerebras.ai
 cloud.dify.ai
 cloud.sambanova.ai
 cloud.siliconflow.com
+cloudcode-pa.googleapis.com
 code.claude.com
 cohere.com
 console.anthropic.com
@@ -62,6 +71,7 @@ console.x.ai
 copilot-proxy.githubusercontent.com
 coze.com
 creation-api.pika.art
+daily-cloudcode-pa.googleapis.com
 dashboard.bfl.ai
 dashboard.cohere.com
 dashboard.exa.ai
@@ -183,6 +193,7 @@ www.tavily.com
 www.together.ai
 www.v0.app
 www.windsurf.com
+.antigravity.google
 .auth.openai.com
 .chatgpt.com
 .claude.ai
@@ -196,6 +207,7 @@ www.windsurf.com
 .huggingface.co
 .midjourney.com
 .mistral.ai
+.muse.ai
 .oaistatic.com
 .oaiusercontent.com
 .perplexity.ai

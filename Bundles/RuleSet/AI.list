@@ -1,12 +1,16 @@
 # FlowAtlas Bundle: AI (RULE-SET)
-# Rules: 245 (DOMAIN: 224, DOMAIN-SUFFIX: 21)
-# Sources: 75 files
+# Rules: 257 (DOMAIN: 234, DOMAIN-SUFFIX: 23)
+# Sources: 77 files
 DOMAIN,academy.claude.com
 DOMAIN,account.siliconflow.cn
 DOMAIN,ai.google.dev
+DOMAIN,aicode.googleapis.com
 DOMAIN,aistudio.google.com
 DOMAIN,android.chat.openai.com
 DOMAIN,anthropic.com
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity.google.com
 DOMAIN,api-us.minimax.io
 DOMAIN,api.anthropic.com
 DOMAIN,api.assemblyai.com
@@ -49,6 +53,10 @@ DOMAIN,assets-proxy.anthropic.com
 DOMAIN,assets.lovable.dev
 DOMAIN,auth0.openai.com
 DOMAIN,bfl.ai
+DOMAIN,businessaicode.eu.rep.googleapis.com
+DOMAIN,businessaicode.googleapis.com
+DOMAIN,businessaicode.mtls.googleapis.com
+DOMAIN,businessaicode.us.rep.googleapis.com
 DOMAIN,cdn-static.genspark.ai
 DOMAIN,cdn.openai.com
 DOMAIN,cdn.pika.art
@@ -65,6 +73,7 @@ DOMAIN,cloud.dify.ai
 DOMAIN,cloud.sambanova.ai
 DOMAIN,cloud.siliconflow.cn
 DOMAIN,cloud.siliconflow.com
+DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,code.claude.com
 DOMAIN,cohere.com
 DOMAIN,console.anthropic.com
@@ -74,6 +83,7 @@ DOMAIN,console.x.ai
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,coze.com
 DOMAIN,creation-api.pika.art
+DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,dashboard.bfl.ai
 DOMAIN,dashboard.cohere.com
 DOMAIN,dashboard.exa.ai
@@ -225,6 +235,7 @@ DOMAIN,xinghuo.xfyun.cn
 DOMAIN,yiyan.baidu.com
 DOMAIN,yuanbao.tencent.com
 DOMAIN,z.ai
+DOMAIN-SUFFIX,antigravity.google
 DOMAIN-SUFFIX,auth.openai.com
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,claude.ai
@@ -241,6 +252,7 @@ DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,kimi.com
 DOMAIN-SUFFIX,midjourney.com
 DOMAIN-SUFFIX,mistral.ai
+DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,perplexity.ai

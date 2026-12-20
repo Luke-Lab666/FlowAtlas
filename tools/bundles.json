@@ -26,13 +26,14 @@
     "name": "Gemini",
     "group": "ecosystem",
     "title": "Google Gemini 与 AI 生态",
-    "description": "合并 Gemini、AI Studio、Gemini Enterprise、DeepMind、NotebookLM 与 Google Labs",
+    "description": "合并 Gemini、AI Studio、Gemini Enterprise、DeepMind、NotebookLM、Google Labs 与 Antigravity",
     "includes": [
       "Surge/AI/Gemini.list",
       "Surge/AI/GeminiEnterprise.list",
       "Surge/AI/DeepMind.list",
       "Surge/AI/NotebookLM.list",
-      "Surge/AI/GoogleLabs.list"
+      "Surge/AI/GoogleLabs.list",
+      "Surge/AI/Antigravity.list"
     ]
   },
   {

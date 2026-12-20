@@ -10,6 +10,7 @@
 | --- | ---: | ---: | --- |
 | [Anthropic-API](Surge/AI/Anthropic-API.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Anthropic-API.list) |
 | [Anthropic](Surge/AI/Anthropic.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Anthropic.list) |
+| [Google Antigravity · Antigravity](Surge/AI/Antigravity.list) | 11 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Antigravity.list) |
 | [AssemblyAI](Surge/AI/AssemblyAI.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/AssemblyAI.list) |
 | [FLUX · BlackForestLabs](Surge/AI/BlackForestLabs.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/BlackForestLabs.list) |
 | [Cerebras](Surge/AI/Cerebras.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Cerebras.list) |
@@ -53,6 +54,7 @@
 | [MiniMax](Surge/AI/MiniMax.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/MiniMax.list) |
 | [MiniMax 国内 · MiniMaxCN](Surge/AI/MiniMaxCN.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/MiniMaxCN.list) |
 | [Mistral](Surge/AI/Mistral.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Mistral.list) |
+| [Meta Muse · Muse](Surge/AI/Muse.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Muse.list) |
 | [NotebookLM](Surge/AI/NotebookLM.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/NotebookLM.list) |
 | [Ollama](Surge/AI/Ollama.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Ollama.list) |
 | [OpenAI-API](Surge/AI/OpenAI-API.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/OpenAI-API.list) |

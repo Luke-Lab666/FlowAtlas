@@ -1,12 +1,16 @@
 # FlowAtlas Bundle: AI (DOMAIN-SET)
-# Rules: 245 (DOMAIN: 224, DOMAIN-SUFFIX: 21)
-# Sources: 75 files
+# Rules: 257 (DOMAIN: 234, DOMAIN-SUFFIX: 23)
+# Sources: 77 files
 academy.claude.com
 account.siliconflow.cn
 ai.google.dev
+aicode.googleapis.com
 aistudio.google.com
 android.chat.openai.com
 anthropic.com
+antigravity-cli-auto-updater-974169037036.us-central1.run.app
+antigravity-hub-auto-updater-974169037036.us-central1.run.app
+antigravity.google.com
 api-us.minimax.io
 api.anthropic.com
 api.assemblyai.com
@@ -49,6 +53,10 @@ assets-proxy.anthropic.com
 assets.lovable.dev
 auth0.openai.com
 bfl.ai
+businessaicode.eu.rep.googleapis.com
+businessaicode.googleapis.com
+businessaicode.mtls.googleapis.com
+businessaicode.us.rep.googleapis.com
 cdn-static.genspark.ai
 cdn.openai.com
 cdn.pika.art
@@ -65,6 +73,7 @@ cloud.dify.ai
 cloud.sambanova.ai
 cloud.siliconflow.cn
 cloud.siliconflow.com
+cloudcode-pa.googleapis.com
 code.claude.com
 cohere.com
 console.anthropic.com
@@ -74,6 +83,7 @@ console.x.ai
 copilot-proxy.githubusercontent.com
 coze.com
 creation-api.pika.art
+daily-cloudcode-pa.googleapis.com
 dashboard.bfl.ai
 dashboard.cohere.com
 dashboard.exa.ai
@@ -225,6 +235,7 @@ xinghuo.xfyun.cn
 yiyan.baidu.com
 yuanbao.tencent.com
 z.ai
+.antigravity.google
 .auth.openai.com
 .chatgpt.com
 .claude.ai
@@ -241,6 +252,7 @@ z.ai
 .kimi.com
 .midjourney.com
 .mistral.ai
+.muse.ai
 .oaistatic.com
 .oaiusercontent.com
 .perplexity.ai
