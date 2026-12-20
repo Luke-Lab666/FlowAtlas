@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Social-Global (RULE-SET)
-# Rules: 92 (DOMAIN: 36, DOMAIN-SUFFIX: 45, IP-CIDR: 7, IP-CIDR6: 4)
+# Rules: 99 (DOMAIN: 36, DOMAIN-SUFFIX: 52, IP-CIDR: 7, IP-CIDR6: 4)
 # Sources: 23 files
 DOMAIN,accounts.kakao.com
 DOMAIN,accounts.snapchat.com
@@ -40,7 +40,9 @@ DOMAIN,www.whereby.com
 DOMAIN-SUFFIX,bsky.app
 DOMAIN-SUFFIX,bsky.network
 DOMAIN-SUFFIX,bsky.social
+DOMAIN-SUFFIX,cdn-telegram.org
 DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,comments.app
 DOMAIN-SUFFIX,discord.com
 DOMAIN-SUFFIX,discord.gg
 DOMAIN-SUFFIX,discord.media
@@ -51,6 +53,7 @@ DOMAIN-SUFFIX,facebook.net
 DOMAIN-SUFFIX,fb.com
 DOMAIN-SUFFIX,fb.me
 DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,instagr.am
 DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,licdn.com
@@ -71,13 +74,17 @@ DOMAIN-SUFFIX,signal.me
 DOMAIN-SUFFIX,signal.org
 DOMAIN-SUFFIX,t.co
 DOMAIN-SUFFIX,t.me
+DOMAIN-SUFFIX,tdesktop.com
 DOMAIN-SUFFIX,telegra.ph
 DOMAIN-SUFFIX,telegram.me
 DOMAIN-SUFFIX,telegram.org
+DOMAIN-SUFFIX,telesco.pe
+DOMAIN-SUFFIX,tg.dev
 DOMAIN-SUFFIX,threads.com
 DOMAIN-SUFFIX,threads.net
 DOMAIN-SUFFIX,twimg.com
 DOMAIN-SUFFIX,twitter.com
+DOMAIN-SUFFIX,tx.me
 DOMAIN-SUFFIX,wa.me
 DOMAIN-SUFFIX,whatsapp.com
 DOMAIN-SUFFIX,whatsapp.net

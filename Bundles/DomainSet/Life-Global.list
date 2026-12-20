@@ -1,6 +1,6 @@
 # FlowAtlas Bundle: Life-Global (DOMAIN-SET)
-# Rules: 427 (DOMAIN: 427)
-# Sources: 136 files
+# Rules: 413 (DOMAIN: 413)
+# Sources: 135 files
 111.nhs.uk
 17track.net
 a0.muscache.com
@@ -9,7 +9,6 @@ accounts.bahn.de
 accounts.emirates.com
 agoda.com
 airasia.com
-airbnb.cn
 airbnb.com
 aircanada.com
 airnewzealand.com
@@ -76,7 +75,6 @@ cloudassets.starbucks.com
 cms.hilton.com
 cmypage.kuronekoyamato.co.jp
 concportal.simplygo.com.sg
-dappweb.huolala.cn
 data.etabus.gov.hk
 data.gov.mo
 data.weather.gov.hk
@@ -134,21 +132,17 @@ help.lyft.com
 help.uber.com
 hertz.com
 hilton.com
-hilton.com.cn
 hk.sf-express.com
 hk.trip.com
 homes-and-villas.marriott.com
 hostelworld.com
-hotels.cn
 hotels.com
 htm.sf-express.com
-huolala.cn
 hyatt.com
 iamsmart.gov.hk
 id.bahn.de
 identity.doordash.com
 identity.easyjet.com
-image.hilton.com.cn
 image.kkday.com
 images.avis.com
 images.flightradar24.com
@@ -156,7 +150,6 @@ images.zipair.net
 img.cnt.traveloka.com
 img.sixt.com
 img.travel.rakuten.co.jp
-imgp.hilton.com.cn
 informeddelivery.usps.com
 int.bahn.de
 irs.thsrc.com.tw
@@ -254,7 +247,6 @@ sso-osu.canadapost-postescanada.ca
 starbucks.com
 static.17track.net
 static.airasia.com
-static.huolala.cn
 stationpicker.nationalrail.co.uk
 subway.com
 support.airasia.com
@@ -278,7 +270,6 @@ travel.rakuten.co.jp
 travel.rakuten.com
 traveloka.com
 trip.com
-uappweb.huolala.cn
 uber.com
 ubereats.com
 united.com
@@ -293,7 +284,6 @@ www.17track.net
 www.aa.com
 www.agoda.com
 www.airasia.com
-www.airbnb.cn
 www.airbnb.com
 www.aircanada.com
 www.airnewzealand.com
@@ -327,7 +317,6 @@ www.enterprise.com
 www.epost.go.kr
 www.evaair.com
 www.expedia.com
-www.familymart.com.cn
 www.fedex.com
 www.flightaware.com
 www.flightradar24.com
@@ -350,13 +339,10 @@ www.healthhub.sg
 www.hertz.com
 www.highspeed.mtr.com.hk
 www.hilton.com
-www.hilton.com.cn
 www.hko.gov.hk
 www.hongkongairlines.com
 www.hostelworld.com
-www.hotels.cn
 www.hotels.com
-www.huolala.cn
 www.hyatt.com
 www.iamsmart.gov.hk
 www.italotreno.com

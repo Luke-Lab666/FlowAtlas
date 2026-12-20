@@ -96,8 +96,8 @@ class BundleTests(unittest.TestCase):
         by_name = {item["spec"]["name"]: item for item in compiled}
         tg_out_ips = [v for k, v in by_name["Telegram"]["ordered"] if k in check.IP_KINDS]
         self.assertEqual(len(tg_out_ips), 11)
-        self.assertEqual(len(by_name["Telegram"]["ordered"]), 15)
-        self.assertEqual(len(by_name["Social-Global"]["ordered"]), 92)
+        self.assertEqual(len(by_name["Telegram"]["ordered"]), 22)
+        self.assertEqual(len(by_name["Social-Global"]["ordered"]), 99)
 
     def test_domainset_rendering_and_ip_exclusion(self):
         rules = check.load_rules()

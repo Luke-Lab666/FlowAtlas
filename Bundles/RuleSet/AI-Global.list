@@ -1,8 +1,7 @@
 # FlowAtlas Bundle: AI-Global (RULE-SET)
-# Rules: 209 (DOMAIN: 192, DOMAIN-SUFFIX: 17)
+# Rules: 199 (DOMAIN: 182, DOMAIN-SUFFIX: 17)
 # Sources: 59 files
 DOMAIN,academy.claude.com
-DOMAIN,account.siliconflow.cn
 DOMAIN,ai.google.dev
 DOMAIN,aistudio.google.com
 DOMAIN,android.chat.openai.com
@@ -30,7 +29,6 @@ DOMAIN,api.minimax.io
 DOMAIN,api.openai.com
 DOMAIN,api.replicate.com
 DOMAIN,api.sg.residency.elevenlabs.io
-DOMAIN,api.siliconflow.cn
 DOMAIN,api.siliconflow.com
 DOMAIN,api.tavily.com
 DOMAIN,api.together.ai
@@ -54,7 +52,6 @@ DOMAIN,claude.com
 DOMAIN,cloud.cerebras.ai
 DOMAIN,cloud.dify.ai
 DOMAIN,cloud.sambanova.ai
-DOMAIN,cloud.siliconflow.cn
 DOMAIN,cloud.siliconflow.com
 DOMAIN,code.claude.com
 DOMAIN,cohere.com
@@ -94,7 +91,6 @@ DOMAIN,ideogram.ai
 DOMAIN,image.civitai.com
 DOMAIN,ios.chat.openai.com
 DOMAIN,klingai.com
-DOMAIN,klingai.kuaishou.com
 DOMAIN,labs.google
 DOMAIN,lmstudio.ai
 DOMAIN,lovable.dev
@@ -104,9 +100,7 @@ DOMAIN,mcp-proxy.anthropic.com
 DOMAIN,mcp.exa.ai
 DOMAIN,mcp.openrouter.ai
 DOMAIN,mcp.tavily.com
-DOMAIN,minimax.cn
 DOMAIN,minimax.io
-DOMAIN,minimaxi.com
 DOMAIN,notebook.google.com
 DOMAIN,notebooklm.google.com
 DOMAIN,ollama.com
@@ -134,7 +128,6 @@ DOMAIN,runway.com
 DOMAIN,runwayml.com
 DOMAIN,sambanova.ai
 DOMAIN,server.codeium.com
-DOMAIN,siliconflow.cn
 DOMAIN,siliconflow.com
 DOMAIN,sso.claude.com
 DOMAIN,stability.ai
@@ -173,9 +166,7 @@ DOMAIN,www.lmstudio.ai
 DOMAIN,www.lovable.dev
 DOMAIN,www.lumalabs.ai
 DOMAIN,www.manus.im
-DOMAIN,www.minimax.cn
 DOMAIN,www.minimax.io
-DOMAIN,www.minimaxi.com
 DOMAIN,www.ollama.com
 DOMAIN,www.openai.com
 DOMAIN,www.openrouter.ai
@@ -185,7 +176,6 @@ DOMAIN,www.replicate.com
 DOMAIN,www.runway.com
 DOMAIN,www.runwayml.com
 DOMAIN,www.sambanova.ai
-DOMAIN,www.siliconflow.cn
 DOMAIN,www.siliconflow.com
 DOMAIN,www.stability.ai
 DOMAIN,www.suno.com

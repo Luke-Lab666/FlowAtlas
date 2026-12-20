@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Game-Global (RULE-SET)
-# Rules: 127 (DOMAIN: 99, DOMAIN-SUFFIX: 28)
+# Rules: 117 (DOMAIN: 89, DOMAIN-SUFFIX: 28)
 # Sources: 43 files
 DOMAIN,account.arena.net
 DOMAIN,accounts.taptap.io
@@ -39,8 +39,6 @@ DOMAIN,login.gog.com
 DOMAIN,login.steampowered.com
 DOMAIN,luna.amazon.com
 DOMAIN,m.taptap.io
-DOMAIN,mihoyo.com
-DOMAIN,miyoushe.com
 DOMAIN,na.finalfantasyxiv.com
 DOMAIN,osu.ppy.sh
 DOMAIN,partner.steam-api.com
@@ -48,13 +46,11 @@ DOMAIN,partner.steamgames.com
 DOMAIN,partner.steampowered.com
 DOMAIN,play.geforcenow.com
 DOMAIN,pubg.com
-DOMAIN,pubg.qq.com
 DOMAIN,pubgmobile.com
 DOMAIN,rockstargames.com
 DOMAIN,shared.fastly.steamstatic.com
 DOMAIN,socialclub.rockstargames.com
 DOMAIN,square-enix-games.com
-DOMAIN,sr.mihoyo.com
 DOMAIN,static.itch.io
 DOMAIN,steamcdn-a.akamaihd.net
 DOMAIN,store.fastly.steamstatic.com
@@ -62,14 +58,12 @@ DOMAIN,store.steampowered.com
 DOMAIN,store.steamstatic.com
 DOMAIN,store.warframe.com
 DOMAIN,storefront.worldofwarships.com
-DOMAIN,taptap.cn
 DOMAIN,taptap.io
 DOMAIN,video.fastly.steamstatic.com
 DOMAIN,warframe.com
 DOMAIN,watch.fortnite.com
 DOMAIN,webinstallers.gog-statics.com
 DOMAIN,webstatic.hoyoverse.com
-DOMAIN,webstatic.mihoyo.com
 DOMAIN,worldofwarships.asia
 DOMAIN,worldofwarships.com
 DOMAIN,worldofwarships.eu
@@ -85,20 +79,16 @@ DOMAIN,www.hoyolab.com
 DOMAIN,www.hoyoverse.com
 DOMAIN,www.humblebundle.com
 DOMAIN,www.itch.io
-DOMAIN,www.mihoyo.com
-DOMAIN,www.miyoushe.com
 DOMAIN,www.pubg.com
 DOMAIN,www.pubgmobile.com
 DOMAIN,www.rocketleague.com
 DOMAIN,www.rockstargames.com
 DOMAIN,www.square-enix-games.com
-DOMAIN,www.taptap.cn
 DOMAIN,www.taptap.io
 DOMAIN,www.warframe.com
 DOMAIN,www.worldofwarships.asia
 DOMAIN,www.worldofwarships.com
 DOMAIN,www.worldofwarships.eu
-DOMAIN,ys.mihoyo.com
 DOMAIN,zenless.hoyoverse.com
 DOMAIN-SUFFIX,battle.net
 DOMAIN-SUFFIX,blizzard.com

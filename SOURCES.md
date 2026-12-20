@@ -8,11 +8,11 @@
 
 | 规则文件 | 匹配范围 |
 | --- | --- |
-| [Apple/AppleIntelligence](Surge/Apple/AppleIntelligence.list) | `apple-relay.apple.com`、`apple-relay.cloudflare.com`、`apple-relay.fastly-edge.com`、`cp4.cloudflare.com` |
+| [Apple/AppleIntelligence](Surge/Apple/AppleIntelligence.list) | `apple-relay.apple.com`、`apple-relay.cloudflare.com`、`apple-relay.fastly-edge.com`、`apple-relay.mask.apple-dns.net`、`cp4.cloudflare.com` |
 | [Apple/Siri](Surge/Apple/Siri.list) | `guzzoni.apple.com` |
 | [Apple/Search](Surge/Apple/Search.list) | `*.smoot.apple.com` |
 | [Apple/AppleAccount](Surge/Apple/AppleAccount.list) | `account.apple.com`、`idmsa.apple.com`、`appleid.cdn-apple.com`、`gsa.apple.com` |
-| [Apple/AppStore](Surge/Apple/AppStore.list) | `*.apps.apple.com` |
+| [Apple/AppStore](Surge/Apple/AppStore.list) | `*.apps.apple.com`、`bag.itunes.apple.com`、`buy.itunes.apple.com`、`init.itunes.apple.com`、`iosapps.itunes.apple.com`、`osxapps.itunes.apple.com`、`se.itunes.apple.com`、`su.itunes.apple.com` |
 | [Apple/StoreAssets](Surge/Apple/StoreAssets.list) | `*.mzstatic.com` |
 | [Apple/AppleMaps](Surge/Apple/AppleMaps.list) | `*.apple-mapkit.com` |
 | [Apple/Push](Surge/Apple/Push.list) | `*.push.apple.com` |
@@ -369,6 +369,7 @@
 | [Media/YouTube](Surge/Media/YouTube.list) | `youtube.googleapis.com` | [developers.google.com](https://developers.google.com/youtube/v3/docs/videos/list) | 资料或网页引用 youtube.googleapis.com |
 | [Media/YouTube](Surge/Media/YouTube.list) | `youtubei.googleapis.com` | [support.google.com](https://support.google.com/a/answer/6214622?hl=en) | 资料或网页引用 youtubei.googleapis.com |
 | [Media/YouTube](Surge/Media/YouTube.list) | `*.ytimg.com` | [support.google.com](https://support.google.com/youtube/answer/171780?hl=en) | 资料或网页引用 i.ytimg.com |
+| [Media/YouTube](Surge/Media/YouTube.list) | `yt3.googleusercontent.com` | [youtube.com/@Google](https://www.youtube.com/@Google) | YouTube 官方频道页加载的频道头像与横幅资源域（DoH 已核验） |
 | [Media/Youku](Surge/Media/Youku.list) | `*.ykimg.com` | [www.youku.com](https://www.youku.com) | 资料或网页引用 m.ykimg.com |
 | [Media/Youku](Surge/Media/Youku.list) | `*.youku.com` | [www.youku.com](https://www.youku.com) | 官方入口 www.youku.com |
 
@@ -477,6 +478,12 @@
 | [Social/Telegram](Surge/Social/Telegram.list) | `*.telegra.ph` | [telegra.ph](https://telegra.ph) | 官方入口 telegra.ph |
 | [Social/Telegram](Surge/Social/Telegram.list) | `*.telegram.me` | [telegram.me](https://telegram.me) | telegram.me → telegram.org |
 | [Social/Telegram](Surge/Social/Telegram.list) | `*.telegram.org` | [telegram.org](https://telegram.org) | 官方入口 telegram.org |
+| [Social/Telegram](Surge/Social/Telegram.list) | `*.cdn-telegram.org`、`*.telesco.pe` | [telesco.pe](https://telesco.pe/) | Telegram 官方媒体与 Telescope 节点（cdn1.cdn-telegram.org CNAME 至 cdn1.telesco.pe，解析至官方 DC 网段 149.154.160.0/20） |
+| [Social/Telegram](Surge/Social/Telegram.list) | `*.tx.me` | [tx.me](https://tx.me/) | Telegram Messenger 官方备用短链入口 |
+| [Social/Telegram](Surge/Social/Telegram.list) | `*.tg.dev` | [tg.dev](https://tg.dev/) | HTTPS 302 跳转至 core.telegram.org（解析至官方 DC 网段） |
+| [Social/Telegram](Surge/Social/Telegram.list) | `*.tdesktop.com` | [tdesktop.com](https://tdesktop.com/) | Telegram Desktop 官方域（HTTPS 302 跳转至 desktop.telegram.org，updates.tdesktop.com 解析至官方 DC 网段） |
+| [Social/Telegram](Surge/Social/Telegram.list) | `*.comments.app` | [comments.app](https://comments.app/) | Telegram 官方 DiscussBot 评论平台（解析至官方 DC 网段） |
+| [Social/Telegram](Surge/Social/Telegram.list) | `*.fragment.com` | [fragment.com](https://fragment.com/) | Telegram 官方 Fragment 用户名与匿名号平台 |
 | [Social/Threads](Surge/Social/Threads.list) | `*.threads.com` | [www.threads.com](https://www.threads.com) | 官方入口 www.threads.com |
 | [Social/Threads](Surge/Social/Threads.list) | `*.threads.net` | [www.threads.net](https://www.threads.net) | www.threads.net → www.threads.com |
 | [Social/WeChat](Surge/Social/WeChat.list) | `*.wechat.com` | [apps.apple.com](https://apps.apple.com/us/app/wechat/id414478124) | 应用商店内开发者提供的链接 |
@@ -622,7 +629,7 @@
 | [Finance/UnionPay](Surge/Finance/UnionPay.list) | `www.unionpayintl.com`、`m.unionpayintl.com` | [www.unionpayintl.com](https://www.unionpayintl.com) | 官网或文档列出的主机 |
 | [Finance/Visa](Surge/Finance/Visa.list) | `usa.visa.com` | [usa.visa.com](https://usa.visa.com) | 入口跳转至 www.visa.com |
 | [Finance/Visa](Surge/Finance/Visa.list) | `www.visa.com` | [www.visa.com](https://www.visa.com) | 官网入口 |
-| [Finance/Visa](Surge/Finance/Visa.list) | `www.visa.com.cn`、`www.visa.cn` | [www.visa.com.cn](https://www.visa.com.cn) | 官网或文档列出的主机 |
+| [Visa 中国 · VisaCN](Surge/Finance/VisaCN.list) | `www.visa.com.cn`、`www.visa.cn` | [www.visa.com.cn](https://www.visa.com.cn) | 官网或文档列出的主机 |
 | [Finance/WeChatPay](Surge/Finance/WeChatPay.list) | `pay.wechatpay.cn`、`gtimg.wechatpay.cn` | [pay.wechatpay.cn](https://pay.wechatpay.cn/) | 官网或文档列出的主机 |
 | [Finance/Wise](Surge/Finance/Wise.list) | `api.wise.com`、`api.wise-sandbox.com` | [docs.wise.com](https://docs.wise.com/api-reference) | 官网或文档列出的主机 |
 | [Finance/Wise](Surge/Finance/Wise.list) | `wise.com` | [wise.com](https://wise.com) | 官网入口 |
@@ -781,7 +788,7 @@
 | [AI/Kimi-API](Surge/AI/Kimi-API.list) | `platform.moonshot.ai` | [platform.moonshot.ai](https://platform.moonshot.ai) |
 | [AI/Kimi-API](Surge/AI/Kimi-API.list) | `platform.moonshot.cn` | [platform.moonshot.cn](https://platform.moonshot.cn) |
 | [AI/MiniMax-API](Surge/AI/MiniMax-API.list) | `api.minimax.io`、`api-us.minimax.io`、`platform.minimax.io` | [platform.minimax.io](https://platform.minimax.io/docs/api-reference/text-openai-api) |
-| [AI/MiniMax](Surge/AI/MiniMax.list) | `www.minimaxi.com`、`www.minimax.cn` | [www.minimaxi.com](https://www.minimaxi.com) |
+| [MiniMax 国内 · MiniMaxCN](Surge/AI/MiniMaxCN.list) | `www.minimaxi.com`、`www.minimax.cn` | [www.minimaxi.com](https://www.minimaxi.com) |
 | [AI/MiniMax](Surge/AI/MiniMax.list) | `www.minimax.io` | [www.minimax.io](https://www.minimax.io) |
 | [AI/NotebookLM](Surge/AI/NotebookLM.list) | `notebooklm.google.com`、`notebook.google.com` | [notebooklm.google.com](https://notebooklm.google.com) |
 | [AI/OpenRouter](Surge/AI/OpenRouter.list) | `openrouter.ai`、`mcp.openrouter.ai` | [openrouter.ai](https://openrouter.ai/docs/quickstart) |
@@ -811,7 +818,7 @@
 | [Game/Faceit](Surge/Game/Faceit.list) | `www.faceit.com`、`cdn-frontend.faceit-cdn.net` | [www.faceit.com](https://www.faceit.com) |
 | [Game/FinalFantasyXIV](Surge/Game/FinalFantasyXIV.list) | `www.finalfantasyxiv.com`、`na.finalfantasyxiv.com` | [www.finalfantasyxiv.com](https://www.finalfantasyxiv.com) |
 | [Game/GeForceNow](Surge/Game/GeForceNow.list) | `play.geforcenow.com` | [play.geforcenow.com](https://play.geforcenow.com) |
-| [Game/Genshin](Surge/Game/Genshin.list) | `ys.mihoyo.com` | [ys.mihoyo.com](https://ys.mihoyo.com) |
+| [米哈游国服 · MiHoYo](Surge/Game/MiHoYo.list) | `ys.mihoyo.com` | [ys.mihoyo.com](https://ys.mihoyo.com) |
 | [Game/Genshin](Surge/Game/Genshin.list) | `genshin.hoyoverse.com` | [genshin.hoyoverse.com](https://genshin.hoyoverse.com) |
 | [Game/GOG](Surge/Game/GOG.list) | `www.gog.com`、`login.gog.com`、`api.gog.com`、`images.gog.com` | [www.gog.com](https://www.gog.com) |
 | [Game/GOGDownload](Surge/Game/GOGDownload.list) | `webinstallers.gog-statics.com` | [www.gog.com](https://www.gog.com) |
@@ -820,9 +827,9 @@
 | [Game/GuildWars2](Surge/Game/GuildWars2.list) | `account.arena.net` | [account.arena.net](https://account.arena.net/welcome) |
 | [Game/HonorOfKings](Surge/Game/HonorOfKings.list) | `pvp.qq.com` | [pvp.qq.com](https://pvp.qq.com) |
 | [Game/HoYoverse](Surge/Game/HoYoverse.list) | `www.hoyoverse.com` | [www.hoyoverse.com](https://www.hoyoverse.com) |
-| [Game/HoYoverse](Surge/Game/HoYoverse.list) | `www.mihoyo.com`、`webstatic.mihoyo.com` | [www.mihoyo.com](https://www.mihoyo.com) |
+| [米哈游国服 · MiHoYo](Surge/Game/MiHoYo.list) | `www.mihoyo.com`、`webstatic.mihoyo.com` | [www.mihoyo.com](https://www.mihoyo.com) |
 | [Game/HoYoverse](Surge/Game/HoYoverse.list) | `www.hoyolab.com` | [www.hoyolab.com](https://www.hoyolab.com) |
-| [Game/HoYoverse](Surge/Game/HoYoverse.list) | `www.miyoushe.com` | [www.miyoushe.com](https://www.miyoushe.com) |
+| [米哈游国服 · MiHoYo](Surge/Game/MiHoYo.list) | `www.miyoushe.com` | [www.miyoushe.com](https://www.miyoushe.com) |
 | [Game/HoYoverse](Surge/Game/HoYoverse.list) | `hoyoplay.hoyoverse.com` | [hoyoplay.hoyoverse.com](https://hoyoplay.hoyoverse.com/) |
 | [Game/HoYoverse](Surge/Game/HoYoverse.list) | `webstatic.hoyoverse.com`、`fastcdn.hoyoverse.com` | [genshin.hoyoverse.com](https://genshin.hoyoverse.com) |
 | [Game/HumbleBundle](Surge/Game/HumbleBundle.list) | `www.humblebundle.com`、`cdn.humblebundle.com` | [www.humblebundle.com](https://www.humblebundle.com) |
@@ -831,11 +838,11 @@
 | [Game/Luna](Surge/Game/Luna.list) | `gaming.amazon.com` | [gaming.amazon.com](https://gaming.amazon.com) |
 | [Game/Luna](Surge/Game/Luna.list) | `luna.amazon.com` | [luna.amazon.com](https://luna.amazon.com) |
 | [Game/PUBG](Surge/Game/PUBG.list) | `www.pubg.com` | [www.pubg.com](https://www.pubg.com) |
-| [Game/PUBG](Surge/Game/PUBG.list) | `pubg.qq.com` | [pubg.qq.com](https://pubg.qq.com) |
+| [绝地求生国服 · PUBGCN](Surge/Game/PUBGCN.list) | `pubg.qq.com` | [pubg.qq.com](https://pubg.qq.com) |
 | [Game/Rockstar](Surge/Game/Rockstar.list) | `www.rockstargames.com` | [www.rockstargames.com](https://www.rockstargames.com) |
 | [Game/Rockstar](Surge/Game/Rockstar.list) | `socialclub.rockstargames.com` | [socialclub.rockstargames.com](https://socialclub.rockstargames.com) |
 | [Game/SquareEnix](Surge/Game/SquareEnix.list) | `www.square-enix-games.com` | [www.square-enix-games.com](https://www.square-enix-games.com) |
-| [Game/StarRail](Surge/Game/StarRail.list) | `sr.mihoyo.com` | [sr.mihoyo.com](https://sr.mihoyo.com) |
+| [米哈游国服 · MiHoYo](Surge/Game/MiHoYo.list) | `sr.mihoyo.com` | [sr.mihoyo.com](https://sr.mihoyo.com) |
 | [Game/StarRail](Surge/Game/StarRail.list) | `hsr.hoyoverse.com` | [hsr.hoyoverse.com](https://hsr.hoyoverse.com) |
 | [Game/TencentGames](Surge/Game/TencentGames.list) | `game.qq.com` | [game.qq.com](https://game.qq.com) |
 | [Game/ValorantCN](Surge/Game/ValorantCN.list) | `val.qq.com` | [val.qq.com](https://val.qq.com) |
@@ -996,8 +1003,8 @@
 | [JR 西日本 · JRWest](Surge/Transit/JRWest.list) | `www.westjr.co.jp`、`trafficinfo.westjr.co.jp`、`delay.trafficinfo.westjr.co.jp` | [www.westjr.co.jp](https://www.westjr.co.jp/) | 入口、引用 |
 | [香港九巴 · KMB](Surge/Transit/KMB.list) | `www.kmb.hk` | [www.kmb.hk](https://www.kmb.hk/) | 入口 |
 | [香港九巴 · KMB](Surge/Transit/KMB.list) | `data.etabus.gov.hk` | [data.etabus.gov.hk](https://data.etabus.gov.hk/v1/transport/kmb/route/) | 香港政府公开的九巴路线数据 |
-| [货拉拉与 Lalamove · Lalamove](Surge/Transit/Lalamove.list) | `www.huolala.cn`、`uappweb.huolala.cn`、`dappweb.huolala.cn`、`static.huolala.cn` | [www.huolala.cn](https://www.huolala.cn/) | 入口、引用 |
-| [货拉拉与 Lalamove · Lalamove](Surge/Transit/Lalamove.list) | `www.lalamove.com` | [www.lalamove.com](https://www.lalamove.com/) | 入口 |
+| [货拉拉 · Huolala](Surge/Transit/Huolala.list) | `www.huolala.cn`、`uappweb.huolala.cn`、`dappweb.huolala.cn`、`static.huolala.cn` | [www.huolala.cn](https://www.huolala.cn/) | 入口、引用 |
+| [Lalamove](Surge/Transit/Lalamove.list) | `www.lalamove.com` | [www.lalamove.com](https://www.lalamove.com/) | 入口 |
 | [Lyft](Surge/Transit/Lyft.list) | `www.lyft.com`、`cdn.lyft.com`、`help.lyft.com` | [www.lyft.com](https://www.lyft.com/) | 入口、引用 |
 | [Lyft](Surge/Transit/Lyft.list) | `ride.lyft.com` | [ride.lyft.com](https://ride.lyft.com/) | 入口 |
 | [澳门交通事务局 · MacauTransport](Surge/Transit/MacauTransport.list) | `www.dsat.gov.mo`、`appvics.dsat.gov.mo` | [www.dsat.gov.mo](https://www.dsat.gov.mo/) | 入口、引用 |
@@ -1075,15 +1082,16 @@
 | [雅高 · Accor](Surge/Travel/Accor.list) | `all.accor.com` | [all.accor.com](https://all.accor.com/) | 入口 |
 | [Agoda](Surge/Travel/Agoda.list) | `www.agoda.com`、`my.agoda.com`、`pix6.agoda.net` | [www.agoda.com](https://www.agoda.com/) | 入口、引用 |
 | [爱彼迎 · Airbnb](Surge/Travel/Airbnb.list) | `www.airbnb.com`、`a0.muscache.com` | [www.airbnb.com](https://www.airbnb.com/) | 入口、引用 |
-| [爱彼迎 · Airbnb](Surge/Travel/Airbnb.list) | `www.airbnb.cn` | [www.airbnb.cn](https://www.airbnb.cn/) | 入口 |
+| [爱彼迎中国 · AirbnbCN](Surge/Travel/AirbnbCN.list) | `www.airbnb.cn` | [www.airbnb.cn](https://www.airbnb.cn/) | 入口 |
 | [Booking.com · Booking](Surge/Travel/Booking.list) | `www.booking.com`、`account.booking.com`、`secure.booking.com` | [www.booking.com](https://www.booking.com/) | 入口、引用 |
 | [Expedia](Surge/Travel/Expedia.list) | `www.expedia.com` | [www.expedia.com](https://www.expedia.com/) | 入口 |
 | [飞猪 · Fliggy](Surge/Travel/Fliggy.list) | `www.fliggy.com`、`m.fliggy.com`、`hotel.fliggy.com`、`jipiao.fliggy.com`、`ijipiao.fliggy.com` | [www.fliggy.com](https://www.fliggy.com/) | 官网与订单页面配置 |
 | [希尔顿 · Hilton](Surge/Travel/Hilton.list) | `www.hilton.com`、`cms.hilton.com` | [www.hilton.com](https://www.hilton.com/) | 入口、引用 |
-| [希尔顿 · Hilton](Surge/Travel/Hilton.list) | `www.hilton.com.cn`、`image.hilton.com.cn`、`imgp.hilton.com.cn` | [www.hilton.com.cn](https://www.hilton.com.cn/) | 入口、引用 |
+| [希尔顿中国 · HiltonCN](Surge/Travel/HiltonCN.list) | `www.hilton.com.cn`、`image.hilton.com.cn`、`imgp.hilton.com.cn` | [www.hilton.com.cn](https://www.hilton.com.cn/) | 入口、引用 |
 | [首旅如家 · HomeInn](Surge/Travel/HomeInn.list) | `www.bthhotels.com`、`login2.bthhotels.com`、`webimgs.bthhotels.com` | [www.bthhotels.com](https://www.bthhotels.com/) | 入口、引用 |
 | [Hostelworld](Surge/Travel/Hostelworld.list) | `www.hostelworld.com`、`api.hostelworld.com` | [www.hostelworld.com](https://www.hostelworld.com/) | 入口、引用 |
-| [Hotels.com · Hotels](Surge/Travel/Hotels.list) | `www.hotels.com`、`zh.hotels.com`、`www.hotels.cn` | [www.hotels.com](https://www.hotels.com/) | 入口、引用 |
+| [Hotels.com · Hotels](Surge/Travel/Hotels.list) | `www.hotels.com`、`zh.hotels.com` | [www.hotels.com](https://www.hotels.com/) | 入口、引用 |
+| [Hotels.com 中国 · HotelsCN](Surge/Travel/HotelsCN.list) | `www.hotels.cn` | [www.hotels.cn](https://www.hotels.cn/) | 入口 |
 | [华住 · HWorld](Surge/Travel/HWorld.list) | `www.hworld.com`、`m.hworld.com`、`signin.hworld.com`、`hweb-personalcenter.hworld.com` | [www.hworld.com](https://www.hworld.com/) | 入口、引用 |
 | [华住 · HWorld](Surge/Travel/HWorld.list) | `www.huazhu.com` | [www.huazhu.com](https://www.huazhu.com/) | 入口 |
 | [凯悦 · Hyatt](Surge/Travel/Hyatt.list) | `www.hyatt.com`、`world.hyatt.com`、`assets.hyatt.com` | [www.hyatt.com](https://www.hyatt.com/) | 入口、引用 |
@@ -1237,7 +1245,7 @@
 | [火箭联盟 · RocketLeague](Surge/Game/RocketLeague.list) | `www.rocketleague.com` | [www.rocketleague.com](https://www.rocketleague.com/) |
 | [蒸汽平台 · SteamChina](Surge/Game/SteamChina.list) | `store.steamchina.com`、`login.steamchina.com`、`api.steamchina.com`、`checkout.steamchina.com`、`my.steamchina.com` | [store.steamchina.com](https://store.steamchina.com/) |
 | [Steamworks](Surge/Game/Steamworks.list) | `partner.steam-api.com`、`partner.steamgames.com`、`partner.steampowered.com` | [partner.steamgames.com](https://partner.steamgames.com/doc/webapi_overview) |
-| [TapTap](Surge/Game/TapTap.list) | `www.taptap.cn` | [www.taptap.cn](https://www.taptap.cn/) |
+| [TapTap 国内 · TapTapCN](Surge/Game/TapTapCN.list) | `www.taptap.cn` | [www.taptap.cn](https://www.taptap.cn/) |
 | [TapTap](Surge/Game/TapTap.list) | `www.taptap.io`、`m.taptap.io`、`accounts.taptap.io` | [www.taptap.io](https://www.taptap.io/) |
 | [战舰世界 · WorldOfWarships](Surge/Game/WorldOfWarships.list) | `worldofwarships.com`、`worldofwarships.asia`、`worldofwarships.eu`、`storefront.worldofwarships.com` | [worldofwarships.com](https://worldofwarships.com/en/content/game/) |
 | [魔兽世界国服 · WoWCN](Surge/Game/WoWCN.list) | `wow.blizzard.cn`、`wow.res.netease.com` | [wow.blizzard.cn](https://wow.blizzard.cn/) |
@@ -1294,7 +1302,8 @@
 | [Genspark](Surge/AI/Genspark.list) | `www.genspark.ai`、`cdn-static.genspark.ai` | [www.genspark.ai](https://www.genspark.ai/) |
 | [腾讯混元 · Hunyuan](Surge/AI/Hunyuan.list) | `hunyuan.tencent.com`、`api.hunyuan.tencent.com` | [hunyuan.tencent.com](https://hunyuan.tencent.com/) |
 | [Ideogram](Surge/AI/Ideogram.list) | `ideogram.ai`、`developer.ideogram.ai`、`api.ideogram.ai` | [developer.ideogram.ai](https://developer.ideogram.ai/api-reference/api-reference/generate-v3) |
-| [可灵 · Kling](Surge/AI/Kling.list) | `klingai.kuaishou.com`、`klingai.com` | [klingai.kuaishou.com](https://klingai.kuaishou.com/) |
+| [可灵国内 · KlingCN](Surge/AI/KlingCN.list) | `klingai.kuaishou.com` | [klingai.kuaishou.com](https://klingai.kuaishou.com/) |
+| [可灵 · Kling](Surge/AI/Kling.list) | `klingai.com` | [klingai.com](https://klingai.com/) |
 | [LMStudio](Surge/AI/LMStudio.list) | `lmstudio.ai`、`files.lmstudio.ai` | [lmstudio.ai](https://lmstudio.ai/download) |
 | [Lovable](Surge/AI/Lovable.list) | `lovable.dev`、`assets.lovable.dev` | [lovable.dev](https://lovable.dev/) |
 | [Luma](Surge/AI/Luma.list) | `lumalabs.ai`、`platform.lumalabs.ai`、`api.lumalabs.ai` | [docs.lumalabs.ai](https://docs.lumalabs.ai/docs/video-generation) |
@@ -1304,8 +1313,8 @@
 | [Pika](Surge/AI/Pika.list) | `pika.art`、`cdn.pika.art`、`creation-api.pika.art` | [pika.art](https://pika.art/) |
 | [Runway开发接口 · RunwayAPI](Surge/AI/RunwayAPI.list) | `api.dev.runwayml.com` | [docs.dev.runwayml.com](https://docs.dev.runwayml.com/api/) |
 | [SambaNova](Surge/AI/SambaNova.list) | `sambanova.ai`、`cloud.sambanova.ai` | [docs.sambanova.ai](https://docs.sambanova.ai/cloud/docs/get-started/quickstart) |
-| [硅基流动 · SiliconFlow](Surge/AI/SiliconFlow.list) | `www.siliconflow.cn`、`cloud.siliconflow.cn`、`account.siliconflow.cn` | [siliconflow.cn](https://siliconflow.cn/) |
-| [硅基流动 · SiliconFlow](Surge/AI/SiliconFlow.list) | `api.siliconflow.cn` | [docs.siliconflow.cn](https://docs.siliconflow.cn/cn/userguide/quickstart) |
+| [硅基流动国内 · SiliconFlowCN](Surge/AI/SiliconFlowCN.list) | `www.siliconflow.cn`、`cloud.siliconflow.cn`、`account.siliconflow.cn` | [siliconflow.cn](https://siliconflow.cn/) |
+| [硅基流动国内 · SiliconFlowCN](Surge/AI/SiliconFlowCN.list) | `api.siliconflow.cn` | [docs.siliconflow.cn](https://docs.siliconflow.cn/cn/userguide/quickstart) |
 | [硅基流动 · SiliconFlow](Surge/AI/SiliconFlow.list) | `www.siliconflow.com`、`cloud.siliconflow.com`、`api.siliconflow.com` | [docs.siliconflow.com](https://docs.siliconflow.com/en/userguide/quickstart) |
 | [讯飞星火 · Spark](Surge/AI/Spark.list) | `xinghuo.xfyun.cn` | [www.xfyun.cn](https://www.xfyun.cn/doc/spark/HTTP调用文档.html) |
 | [阶跃星辰 · StepFun](Surge/AI/StepFun.list) | `www.stepfun.com`、`platform.stepfun.com`、`api.stepfun.com`、`studio.stepfun.com` | [platform.stepfun.com](https://platform.stepfun.com/) |
@@ -1450,9 +1459,11 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [AI/Cerebras](Surge/AI/Cerebras.list) | `cerebras.ai` | [cerebras.ai](https://cerebras.ai/) | HTTPS 308 跳转至 www.cerebras.ai |
 | [AI/Coze](Surge/AI/Coze.list) | `coze.com` | [coze.com](https://coze.com/) | HTTPS 301 跳转至 www.coze.com |
 | [AI/Genspark](Surge/AI/Genspark.list) | `genspark.ai` | [genspark.ai](https://genspark.ai/) | HTTPS 301 跳转至 www.genspark.ai |
-| [AI/MiniMax](Surge/AI/MiniMax.list) | `minimax.cn`、`minimax.io`、`minimaxi.com` | [minimax.cn](https://minimax.cn/)、[minimax.io](https://minimax.io/)、[minimaxi.com](https://minimaxi.com/) | HTTPS 200 直达官网；HTTPS 302 跳转至 www.minimax.io；HTTPS 302 跳转至同服务入口 |
+| [AI/MiniMax](Surge/AI/MiniMax.list) | `minimax.io` | [minimax.io](https://minimax.io/) | HTTPS 302 跳转至 www.minimax.io |
+| [AI/MiniMaxCN](Surge/AI/MiniMaxCN.list) | `minimax.cn`、`minimaxi.com` | [minimax.cn](https://minimax.cn/)、[minimaxi.com](https://minimaxi.com/) | HTTPS 200 直达官网；HTTPS 302 跳转至同服务入口 |
 | [AI/Qianwen](Surge/AI/Qianwen.list) | `qianwen.com` | [qianwen.com](https://qianwen.com/) | HTTPS 301 跳转至 www.qianwen.com |
-| [AI/SiliconFlow](Surge/AI/SiliconFlow.list) | `siliconflow.cn`、`siliconflow.com` | [siliconflow.cn](https://siliconflow.cn/)、[siliconflow.com](https://siliconflow.com/) | HTTPS 301 跳转至 www.siliconflow.cn；HTTPS 308 跳转至 www.siliconflow.com |
+| [AI/SiliconFlow](Surge/AI/SiliconFlow.list) | `siliconflow.com` | [siliconflow.com](https://siliconflow.com/) | HTTPS 308 跳转至 www.siliconflow.com |
+| [AI/SiliconFlowCN](Surge/AI/SiliconFlowCN.list) | `siliconflow.cn` | [siliconflow.cn](https://siliconflow.cn/) | HTTPS 301 跳转至 www.siliconflow.cn |
 | [AI/StepFun](Surge/AI/StepFun.list) | `stepfun.com` | [stepfun.com](https://stepfun.com/) | HTTPS 308 跳转至 www.stepfun.com |
 | [AI/Together](Surge/AI/Together.list) | `together.ai` | [together.ai](https://together.ai/) | HTTPS 301 跳转至 www.together.ai |
 | [Airlines/ANA](Surge/Airlines/ANA.list) | `ana.co.jp` | [ana.co.jp](https://ana.co.jp/) | HTTPS 301 跳转至 www.ana.co.jp |
@@ -1519,7 +1530,8 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Finance/PayPal](Surge/Finance/PayPal.list) | `paypal.com` | [paypal.com](https://paypal.com/) | HTTPS 301 跳转至 www.paypal.com |
 | [Finance/Payoneer](Surge/Finance/Payoneer.list) | `payoneer.com` | [payoneer.com](https://payoneer.com/) | HTTPS 301 跳转至 www.payoneer.com |
 | [Finance/UnionPay](Surge/Finance/UnionPay.list) | `unionpayintl.com` | [unionpayintl.com](https://unionpayintl.com/) | HTTPS 302 跳转至 www.unionpayintl.com |
-| [Finance/Visa](Surge/Finance/Visa.list) | `visa.com`、`visa.com.cn` | [visa.com](https://visa.com/)、[visa.com.cn](https://visa.com.cn/) | HTTPS 301 跳转至 www.visa.com；HTTPS 301 跳转至同服务入口 |
+| [Finance/Visa](Surge/Finance/Visa.list) | `visa.com` | [visa.com](https://visa.com/) | HTTPS 301 跳转至 www.visa.com |
+| [Finance/VisaCN](Surge/Finance/VisaCN.list) | `visa.com.cn` | [visa.com.cn](https://visa.com.cn/) | HTTPS 301 跳转至同服务入口 |
 | [Food/Dingdong](Surge/Food/Dingdong.list) | `100.me` | [100.me](https://100.me/) | HTTPS 200 直达官网 |
 | [Food/Dominos](Surge/Food/Dominos.list) | `dominos.com` | [dominos.com](https://dominos.com/) | HTTPS 301 跳转至 www.dominos.com |
 | [Food/Foodpanda](Surge/Food/Foodpanda.list) | `foodpanda.com`、`foodpanda.com.tw`、`foodpanda.hk`、`foodpanda.my`、`foodpanda.sg` | [foodpanda.com](https://foodpanda.com/)、[foodpanda.com.tw](https://foodpanda.com.tw/)、[foodpanda.hk](https://foodpanda.hk/)、[foodpanda.my](https://foodpanda.my/)、[foodpanda.sg](https://foodpanda.sg/) | HTTPS 301 跳转至 www.foodpanda.com；HTTPS 301 跳转至 www.foodpanda.com.tw；HTTPS 301 跳转至 www.foodpanda.hk；HTTPS 301 跳转至 www.foodpanda.my；HTTPS 301 跳转至 www.foodpanda.sg |
@@ -1542,13 +1554,15 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Game/Fortnite](Surge/Game/Fortnite.list) | `fortnite.com` | [fortnite.com](https://fortnite.com/) | HTTPS 301 跳转至同服务入口 |
 | [Game/GOG](Surge/Game/GOG.list) | `gog.com` | [gog.com](https://gog.com/) | HTTPS 301 跳转至 www.gog.com |
 | [Game/GuildWars2](Surge/Game/GuildWars2.list) | `guildwars2.com` | [guildwars2.com](https://guildwars2.com/) | HTTPS 302 跳转至 www.guildwars2.com |
-| [Game/HoYoverse](Surge/Game/HoYoverse.list) | `hoyolab.com`、`hoyoverse.com`、`mihoyo.com`、`miyoushe.com` | [hoyolab.com](https://hoyolab.com/)、[hoyoverse.com](https://hoyoverse.com/)、[mihoyo.com](https://mihoyo.com/)、[miyoushe.com](https://miyoushe.com/) | HTTPS 301 跳转至 www.hoyoverse.com；HTTPS 301 跳转至 www.mihoyo.com；HTTPS 302 跳转至同服务入口；HTTPS 307 跳转至 www.miyoushe.com |
+| [Game/HoYoverse](Surge/Game/HoYoverse.list) | `hoyolab.com`、`hoyoverse.com` | [hoyolab.com](https://hoyolab.com/)、[hoyoverse.com](https://hoyoverse.com/) | HTTPS 301 跳转至 www.hoyoverse.com；HTTPS 302 跳转至同服务入口 |
+| [Game/MiHoYo](Surge/Game/MiHoYo.list) | `mihoyo.com`、`miyoushe.com` | [mihoyo.com](https://mihoyo.com/)、[miyoushe.com](https://miyoushe.com/) | HTTPS 301 跳转至 www.mihoyo.com；HTTPS 307 跳转至 www.miyoushe.com |
 | [Game/HumbleBundle](Surge/Game/HumbleBundle.list) | `humblebundle.com` | [humblebundle.com](https://humblebundle.com/) | HTTPS 301 跳转至 www.humblebundle.com |
 | [Game/PUBG](Surge/Game/PUBG.list) | `pubg.com` | [pubg.com](https://pubg.com/) | HTTPS 302 跳转至同服务入口 |
 | [Game/PUBGMobile](Surge/Game/PUBGMobile.list) | `pubgmobile.com` | [pubgmobile.com](https://pubgmobile.com/) | HTTPS 301 跳转至 www.pubgmobile.com |
 | [Game/Rockstar](Surge/Game/Rockstar.list) | `rockstargames.com` | [rockstargames.com](https://rockstargames.com/) | HTTPS 301 跳转至 www.rockstargames.com |
 | [Game/SquareEnix](Surge/Game/SquareEnix.list) | `square-enix-games.com` | [square-enix-games.com](https://square-enix-games.com/) | HTTPS 301 跳转至 www.square-enix-games.com |
-| [Game/TapTap](Surge/Game/TapTap.list) | `taptap.cn`、`taptap.io` | [taptap.cn](https://taptap.cn/)、[taptap.io](https://taptap.io/) | HTTPS 301 跳转至 www.taptap.cn；HTTPS 301 跳转至同服务入口 |
+| [Game/TapTap](Surge/Game/TapTap.list) | `taptap.io` | [taptap.io](https://taptap.io/) | HTTPS 301 跳转至同服务入口 |
+| [Game/TapTapCN](Surge/Game/TapTapCN.list) | `taptap.cn` | [taptap.cn](https://taptap.cn/) | HTTPS 301 跳转至 www.taptap.cn |
 | [Game/Warframe](Surge/Game/Warframe.list) | `warframe.com` | [warframe.com](https://warframe.com/) | HTTPS 302 跳转至 www.warframe.com |
 | [Game/WeGame](Surge/Game/WeGame.list) | `wegame.com.cn` | [wegame.com.cn](https://wegame.com.cn/) | HTTPS 301 跳转至 www.wegame.com.cn |
 | [Google/Search](Surge/Google/Search.list) | `google.co.jp`、`google.co.uk`、`google.com`、`google.com.hk` | [google.co.jp](https://google.co.jp/)、[google.co.uk](https://google.co.uk/)、[google.com](https://google.com/)、[google.com.hk](https://google.com.hk/) | HTTPS 301 跳转至 www.google.co.jp；HTTPS 301 跳转至 www.google.co.uk；HTTPS 301 跳转至 www.google.com；HTTPS 301 跳转至 www.google.com.hk |
@@ -1665,7 +1679,8 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Transit/Hertz](Surge/Transit/Hertz.list) | `hertz.com` | [hertz.com](https://hertz.com/) | HTTPS 301 跳转至 www.hertz.com |
 | [Transit/Italo](Surge/Transit/Italo.list) | `italotreno.com` | [italotreno.com](https://italotreno.com/) | HTTPS 301 跳转至 www.italotreno.com |
 | [Transit/KMB](Surge/Transit/KMB.list) | `kmb.hk` | [kmb.hk](https://kmb.hk/) | HTTPS 200 直达官网 |
-| [Transit/Lalamove](Surge/Transit/Lalamove.list) | `huolala.cn`、`lalamove.com` | [huolala.cn](https://huolala.cn/)、[lalamove.com](https://lalamove.com/) | HTTPS 200 直达官网；HTTPS 301 跳转至 www.huolala.cn |
+| [Transit/Huolala](Surge/Transit/Huolala.list) | `huolala.cn` | [huolala.cn](https://huolala.cn/) | HTTPS 301 跳转至 www.huolala.cn |
+| [Transit/Lalamove](Surge/Transit/Lalamove.list) | `lalamove.com` | [lalamove.com](https://lalamove.com/) | HTTPS 200 直达官网 |
 | [Transit/Lyft](Surge/Transit/Lyft.list) | `lyft.com` | [lyft.com](https://lyft.com/) | HTTPS 301 跳转至 www.lyft.com |
 | [Transit/MTR](Surge/Transit/MTR.list) | `mtr.com.hk` | [mtr.com.hk](https://mtr.com.hk/) | HTTPS 301 跳转至 www.mtr.com.hk |
 | [Transit/NS](Surge/Transit/NS.list) | `ns.nl` | [ns.nl](https://ns.nl/) | HTTPS 301 跳转至 www.ns.nl |
@@ -1681,15 +1696,18 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Transit/Uber](Surge/Transit/Uber.list) | `uber.com` | [uber.com](https://uber.com/) | HTTPS 301 跳转至 www.uber.com |
 | [Transit/Zipcar](Surge/Transit/Zipcar.list) | `zipcar.com` | [zipcar.com](https://zipcar.com/) | HTTPS 301 跳转至 www.zipcar.com |
 | [Travel/Agoda](Surge/Travel/Agoda.list) | `agoda.com` | [agoda.com](https://agoda.com/) | HTTPS 301 跳转至 www.agoda.com |
-| [Travel/Airbnb](Surge/Travel/Airbnb.list) | `airbnb.cn`、`airbnb.com` | [airbnb.cn](https://airbnb.cn/)、[airbnb.com](https://airbnb.com/) | HTTPS 301 跳转至 www.airbnb.cn；HTTPS 301 跳转至 www.airbnb.com |
+| [Travel/Airbnb](Surge/Travel/Airbnb.list) | `airbnb.com` | [airbnb.com](https://airbnb.com/) | HTTPS 301 跳转至 www.airbnb.com |
+| [Travel/AirbnbCN](Surge/Travel/AirbnbCN.list) | `airbnb.cn` | [airbnb.cn](https://airbnb.cn/) | HTTPS 301 跳转至 www.airbnb.cn |
 | [Travel/Booking](Surge/Travel/Booking.list) | `booking.com` | [booking.com](https://booking.com/) | HTTPS 301 跳转至 www.booking.com |
 | [Travel/Expedia](Surge/Travel/Expedia.list) | `expedia.com` | [expedia.com](https://expedia.com/) | HTTPS 301 跳转至 www.expedia.com |
 | [Travel/Fliggy](Surge/Travel/Fliggy.list) | `fliggy.com` | [fliggy.com](https://fliggy.com/) | HTTPS 301 跳转至 www.fliggy.com |
 | [Travel/HWorld](Surge/Travel/HWorld.list) | `huazhu.com`、`hworld.com` | [huazhu.com](https://huazhu.com/)、[hworld.com](https://hworld.com/) | HTTPS 301 跳转至 www.huazhu.com；HTTPS 301 跳转至 www.hworld.com |
-| [Travel/Hilton](Surge/Travel/Hilton.list) | `hilton.com`、`hilton.com.cn` | [hilton.com](https://hilton.com/)、[hilton.com.cn](https://hilton.com.cn/) | HTTPS 301 跳转至 www.hilton.com；HTTPS 301 跳转至 www.hilton.com.cn |
+| [Travel/Hilton](Surge/Travel/Hilton.list) | `hilton.com` | [hilton.com](https://hilton.com/) | HTTPS 301 跳转至 www.hilton.com |
+| [Travel/HiltonCN](Surge/Travel/HiltonCN.list) | `hilton.com.cn` | [hilton.com.cn](https://hilton.com.cn/) | HTTPS 301 跳转至 www.hilton.com.cn |
 | [Travel/HomeInn](Surge/Travel/HomeInn.list) | `bthhotels.com` | [bthhotels.com](https://bthhotels.com/) | HTTPS 301 跳转至 www.bthhotels.com |
 | [Travel/Hostelworld](Surge/Travel/Hostelworld.list) | `hostelworld.com` | [hostelworld.com](https://hostelworld.com/) | HTTPS 301 跳转至 www.hostelworld.com |
-| [Travel/Hotels](Surge/Travel/Hotels.list) | `hotels.cn`、`hotels.com` | [hotels.cn](https://hotels.cn/)、[hotels.com](https://hotels.com/) | HTTPS 301 跳转至 www.hotels.cn；HTTPS 301 跳转至 www.hotels.com |
+| [Travel/Hotels](Surge/Travel/Hotels.list) | `hotels.com` | [hotels.com](https://hotels.com/) | HTTPS 301 跳转至 www.hotels.com |
+| [Travel/HotelsCN](Surge/Travel/HotelsCN.list) | `hotels.cn` | [hotels.cn](https://hotels.cn/) | HTTPS 301 跳转至 www.hotels.cn |
 | [Travel/Hyatt](Surge/Travel/Hyatt.list) | `hyatt.com` | [hyatt.com](https://hyatt.com/) | HTTPS 301 跳转至 www.hyatt.com |
 | [Travel/KKday](Surge/Travel/KKday.list) | `kkday.com` | [kkday.com](https://kkday.com/) | HTTPS 301 跳转至同服务入口 |
 | [Travel/Klook](Surge/Travel/Klook.list) | `klook.com` | [klook.com](https://klook.com/) | HTTPS 301 跳转至同服务入口 |

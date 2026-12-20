@@ -1,6 +1,6 @@
 # 精确主机目录
 
-共 682 份文件、2755 个主机，仅使用 `DOMAIN`。文件名指向精确版，原文链接指向 main 分支的纯文本文件。服务名称沿用[主库目录](CATALOG.md)。
+共 693 份文件、2772 个主机，仅使用 `DOMAIN`。文件名指向精确版，原文链接指向 main 分支的纯文本文件。服务名称沿用[主库目录](CATALOG.md)。
 
 主机来自[已补证的主库精确规则](SOURCES.md)、[细分目录](SPECIFIC.md)和[补充主机表](tools/exact_hosts.csv)。同一主机只列一次。未列出的子域、租户站点或动态下载节点不会命中。[覆盖范围与核对记录](docs/audits/AUDIT-10.md)
 
@@ -46,14 +46,16 @@
 | [Ideogram](Exact/AI/Ideogram.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Ideogram.list) |
 | [Kimi-API](Exact/AI/Kimi-API.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Kimi-API.list) |
 | [Kimi](Exact/AI/Kimi.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Kimi.list) |
-| [可灵 · Kling](Exact/AI/Kling.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Kling.list) |
+| [可灵 · Kling](Exact/AI/Kling.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Kling.list) |
+| [可灵国内 · KlingCN](Exact/AI/KlingCN.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/KlingCN.list) |
 | [LMStudio](Exact/AI/LMStudio.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/LMStudio.list) |
 | [Lovable](Exact/AI/Lovable.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Lovable.list) |
 | [Luma](Exact/AI/Luma.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Luma.list) |
 | [Manus](Exact/AI/Manus.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Manus.list) |
 | [Midjourney](Exact/AI/Midjourney.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Midjourney.list) |
 | [MiniMax-API](Exact/AI/MiniMax-API.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/MiniMax-API.list) |
-| [MiniMax](Exact/AI/MiniMax.list) | 6 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/MiniMax.list) |
+| [MiniMax](Exact/AI/MiniMax.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/MiniMax.list) |
+| [MiniMax 国内 · MiniMaxCN](Exact/AI/MiniMaxCN.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/MiniMaxCN.list) |
 | [Mistral](Exact/AI/Mistral.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Mistral.list) |
 | [NotebookLM](Exact/AI/NotebookLM.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/NotebookLM.list) |
 | [Ollama](Exact/AI/Ollama.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Ollama.list) |
@@ -72,7 +74,8 @@
 | [Runway](Exact/AI/Runway.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Runway.list) |
 | [Runway开发接口 · RunwayAPI](Exact/AI/RunwayAPI.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/RunwayAPI.list) |
 | [SambaNova](Exact/AI/SambaNova.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/SambaNova.list) |
-| [硅基流动 · SiliconFlow](Exact/AI/SiliconFlow.list) | 9 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/SiliconFlow.list) |
+| [硅基流动 · SiliconFlow](Exact/AI/SiliconFlow.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/SiliconFlow.list) |
+| [硅基流动国内 · SiliconFlowCN](Exact/AI/SiliconFlowCN.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/SiliconFlowCN.list) |
 | [讯飞星火 · Spark](Exact/AI/Spark.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Spark.list) |
 | [Stability](Exact/AI/Stability.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Stability.list) |
 | [阶跃星辰 · StepFun](Exact/AI/StepFun.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/StepFun.list) |
@@ -90,14 +93,14 @@
 | Apple | 主机数 | 纯文本 |
 | --- | ---: | --- |
 | [AppleAccount](Exact/Apple/AppleAccount.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/AppleAccount.list) |
-| [AppleIntelligence](Exact/Apple/AppleIntelligence.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/AppleIntelligence.list) |
+| [AppleIntelligence](Exact/Apple/AppleIntelligence.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/AppleIntelligence.list) |
 | [AppleMaps](Exact/Apple/AppleMaps.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/AppleMaps.list) |
 | [AppleMusic](Exact/Apple/AppleMusic.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/AppleMusic.list) |
 | [ApplePodcasts](Exact/Apple/ApplePodcasts.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/ApplePodcasts.list) |
 | [AppleSupport](Exact/Apple/AppleSupport.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/AppleSupport.list) |
 | [AppleTV](Exact/Apple/AppleTV.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/AppleTV.list) |
 | [AppleWeb](Exact/Apple/AppleWeb.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/AppleWeb.list) |
-| [AppStore](Exact/Apple/AppStore.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/AppStore.list) |
+| [AppStore](Exact/Apple/AppStore.list) | 9 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/AppStore.list) |
 | [AppValidation](Exact/Apple/AppValidation.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/AppValidation.list) |
 | [AssociatedDomains](Exact/Apple/AssociatedDomains.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/AssociatedDomains.list) |
 | [Beta](Exact/Apple/Beta.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/Beta.list) |
@@ -251,7 +254,7 @@
 | [Wowow](Exact/Media/Wowow.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/Wowow.list) |
 | [Yangshipin](Exact/Media/Yangshipin.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/Yangshipin.list) |
 | [Youku](Exact/Media/Youku.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/Youku.list) |
-| [YouTube](Exact/Media/YouTube.list) | 14 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/YouTube.list) |
+| [YouTube](Exact/Media/YouTube.list) | 15 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/YouTube.list) |
 | [儿童版 · YouTubeKids](Exact/Media/YouTubeKids.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/YouTubeKids.list) |
 
 ## Music
@@ -299,7 +302,7 @@
 | [Reddit](Exact/Social/Reddit.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Reddit.list) |
 | [Signal](Exact/Social/Signal.list) | 7 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Signal.list) |
 | [Snapchat](Exact/Social/Snapchat.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Snapchat.list) |
-| [Telegram](Exact/Social/Telegram.list) | 10 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Telegram.list) |
+| [Telegram](Exact/Social/Telegram.list) | 18 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Telegram.list) |
 | [Threads](Exact/Social/Threads.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Threads.list) |
 | [Viber](Exact/Social/Viber.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Viber.list) |
 | [Webex](Exact/Social/Webex.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Webex.list) |
@@ -352,36 +355,39 @@
 | [FinalFantasyXIV](Exact/Game/FinalFantasyXIV.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/FinalFantasyXIV.list) |
 | [堡垒之夜 · Fortnite](Exact/Game/Fortnite.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/Fortnite.list) |
 | [GeForceNow](Exact/Game/GeForceNow.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/GeForceNow.list) |
-| [Genshin](Exact/Game/Genshin.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/Genshin.list) |
+| [Genshin](Exact/Game/Genshin.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/Genshin.list) |
 | [GOG](Exact/Game/GOG.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/GOG.list) |
 | [GOGDownload](Exact/Game/GOGDownload.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/GOGDownload.list) |
 | [GOGGalaxy](Exact/Game/GOGGalaxy.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/GOGGalaxy.list) |
 | [GuildWars2](Exact/Game/GuildWars2.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/GuildWars2.list) |
 | [HonorOfKings](Exact/Game/HonorOfKings.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/HonorOfKings.list) |
-| [HoYoverse](Exact/Game/HoYoverse.list) | 12 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/HoYoverse.list) |
+| [HoYoverse](Exact/Game/HoYoverse.list) | 7 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/HoYoverse.list) |
 | [HumbleBundle](Exact/Game/HumbleBundle.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/HumbleBundle.list) |
 | [Itch](Exact/Game/Itch.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/Itch.list) |
 | [LoLCN](Exact/Game/LoLCN.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/LoLCN.list) |
 | [Luna](Exact/Game/Luna.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/Luna.list) |
+| [米哈游国服 · MiHoYo](Exact/Game/MiHoYo.list) | 7 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/MiHoYo.list) |
 | [Minecraft](Exact/Game/Minecraft.list) | 6 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/Minecraft.list) |
 | [我的世界中国版 · MinecraftCN](Exact/Game/MinecraftCN.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/MinecraftCN.list) |
 | [Nintendo](Exact/Game/Nintendo.list) | 6 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/Nintendo.list) |
 | [osu! · Osu](Exact/Game/Osu.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/Osu.list) |
 | [PlayStation](Exact/Game/PlayStation.list) | 9 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/PlayStation.list) |
-| [PUBG](Exact/Game/PUBG.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/PUBG.list) |
+| [PUBG](Exact/Game/PUBG.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/PUBG.list) |
+| [绝地求生国服 · PUBGCN](Exact/Game/PUBGCN.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/PUBGCN.list) |
 | [绝地求生手游 · PUBGMobile](Exact/Game/PUBGMobile.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/PUBGMobile.list) |
 | [RiotGames](Exact/Game/RiotGames.list) | 11 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/RiotGames.list) |
 | [Roblox](Exact/Game/Roblox.list) | 9 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/Roblox.list) |
 | [火箭联盟 · RocketLeague](Exact/Game/RocketLeague.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/RocketLeague.list) |
 | [Rockstar](Exact/Game/Rockstar.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/Rockstar.list) |
 | [SquareEnix](Exact/Game/SquareEnix.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/SquareEnix.list) |
-| [StarRail](Exact/Game/StarRail.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/StarRail.list) |
+| [StarRail](Exact/Game/StarRail.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/StarRail.list) |
 | [蒸汽平台 · SteamChina](Exact/Game/SteamChina.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/SteamChina.list) |
 | [SteamCommunity](Exact/Game/SteamCommunity.list) | 6 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/SteamCommunity.list) |
 | [SteamShared](Exact/Game/SteamShared.list) | 7 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/SteamShared.list) |
 | [SteamStore](Exact/Game/SteamStore.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/SteamStore.list) |
 | [Steamworks](Exact/Game/Steamworks.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/Steamworks.list) |
-| [TapTap](Exact/Game/TapTap.list) | 6 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/TapTap.list) |
+| [TapTap](Exact/Game/TapTap.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/TapTap.list) |
+| [TapTap 国内 · TapTapCN](Exact/Game/TapTapCN.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/TapTapCN.list) |
 | [TencentGames](Exact/Game/TencentGames.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/TencentGames.list) |
 | [Ubisoft](Exact/Game/Ubisoft.list) | 7 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/Ubisoft.list) |
 | [ValorantCN](Exact/Game/ValorantCN.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/ValorantCN.list) |
@@ -484,7 +490,8 @@
 | [Stripe](Exact/Finance/Stripe.list) | 13 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Finance/Stripe.list) |
 | [Tenpay](Exact/Finance/Tenpay.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Finance/Tenpay.list) |
 | [UnionPay](Exact/Finance/UnionPay.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Finance/UnionPay.list) |
-| [Visa](Exact/Finance/Visa.list) | 6 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Finance/Visa.list) |
+| [Visa](Exact/Finance/Visa.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Finance/Visa.list) |
+| [Visa 中国 · VisaCN](Exact/Finance/VisaCN.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Finance/VisaCN.list) |
 | [WeChatPay](Exact/Finance/WeChatPay.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Finance/WeChatPay.list) |
 | [Wise](Exact/Finance/Wise.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Finance/Wise.list) |
 
@@ -598,13 +605,14 @@
 | [日本GO出租车 · GoTaxi](Exact/Transit/GoTaxi.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/GoTaxi.list) |
 | [Grab](Exact/Transit/Grab.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/Grab.list) |
 | [赫兹 · Hertz](Exact/Transit/Hertz.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/Hertz.list) |
+| [货拉拉 · Huolala](Exact/Transit/Huolala.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/Huolala.list) |
 | [意大利Italo · Italo](Exact/Transit/Italo.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/Italo.list) |
 | [日本铁路通票 · JapanRailPass](Exact/Transit/JapanRailPass.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/JapanRailPass.list) |
 | [JR 东海 · JRCentral](Exact/Transit/JRCentral.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/JRCentral.list) |
 | [JR 东日本 · JREast](Exact/Transit/JREast.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/JREast.list) |
 | [JR 西日本 · JRWest](Exact/Transit/JRWest.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/JRWest.list) |
 | [香港九巴 · KMB](Exact/Transit/KMB.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/KMB.list) |
-| [货拉拉与 Lalamove · Lalamove](Exact/Transit/Lalamove.list) | 7 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/Lalamove.list) |
+| [Lalamove](Exact/Transit/Lalamove.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/Lalamove.list) |
 | [Lyft](Exact/Transit/Lyft.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/Lyft.list) |
 | [澳门交通事务局 · MacauTransport](Exact/Transit/MacauTransport.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/MacauTransport.list) |
 | [杭州地铁 · MetroHZ](Exact/Transit/MetroHZ.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/MetroHZ.list) |
@@ -677,14 +685,17 @@
 | --- | ---: | --- |
 | [雅高 · Accor](Exact/Travel/Accor.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Travel/Accor.list) |
 | [Agoda](Exact/Travel/Agoda.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Travel/Agoda.list) |
-| [爱彼迎 · Airbnb](Exact/Travel/Airbnb.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Travel/Airbnb.list) |
+| [爱彼迎 · Airbnb](Exact/Travel/Airbnb.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Travel/Airbnb.list) |
+| [爱彼迎中国 · AirbnbCN](Exact/Travel/AirbnbCN.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Travel/AirbnbCN.list) |
 | [Booking.com · Booking](Exact/Travel/Booking.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Travel/Booking.list) |
 | [Expedia](Exact/Travel/Expedia.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Travel/Expedia.list) |
 | [飞猪 · Fliggy](Exact/Travel/Fliggy.list) | 6 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Travel/Fliggy.list) |
-| [希尔顿 · Hilton](Exact/Travel/Hilton.list) | 7 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Travel/Hilton.list) |
+| [希尔顿 · Hilton](Exact/Travel/Hilton.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Travel/Hilton.list) |
+| [希尔顿中国 · HiltonCN](Exact/Travel/HiltonCN.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Travel/HiltonCN.list) |
 | [首旅如家 · HomeInn](Exact/Travel/HomeInn.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Travel/HomeInn.list) |
 | [Hostelworld](Exact/Travel/Hostelworld.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Travel/Hostelworld.list) |
-| [Hotels.com · Hotels](Exact/Travel/Hotels.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Travel/Hotels.list) |
+| [Hotels.com · Hotels](Exact/Travel/Hotels.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Travel/Hotels.list) |
+| [Hotels.com 中国 · HotelsCN](Exact/Travel/HotelsCN.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Travel/HotelsCN.list) |
 | [华住 · HWorld](Exact/Travel/HWorld.list) | 7 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Travel/HWorld.list) |
 | [凯悦 · Hyatt](Exact/Travel/Hyatt.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Travel/Hyatt.list) |
 | [锦江 · JinJiang](Exact/Travel/JinJiang.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Travel/JinJiang.list) |

@@ -1,33 +1,43 @@
 # FlowAtlas Bundle: AI-CN (DOMAIN-SET)
-# Rules: 36 (DOMAIN: 32, DOMAIN-SUFFIX: 4)
-# Sources: 13 files
+# Rules: 46 (DOMAIN: 42, DOMAIN-SUFFIX: 4)
+# Sources: 16 files
+account.siliconflow.cn
 api.hunyuan.tencent.com
 api.moonshot.ai
 api.moonshot.cn
 api.qianwen.com
+api.siliconflow.cn
 api.stepfun.com
 api.z.ai
 chat.z.ai
 chat2-api.qianwen.com
 chatglm.cn
+cloud.siliconflow.cn
 dashscope-intl.aliyuncs.com
 dashscope.aliyuncs.com
 docs.z.ai
 hunyuan.tencent.com
 kimi.moonshot.cn
+klingai.kuaishou.com
+minimax.cn
+minimaxi.com
 open.bigmodel.cn
 platform.kimi.ai
 platform.moonshot.ai
 platform.moonshot.cn
 platform.stepfun.com
 qianwen.com
+siliconflow.cn
 static.yuanbao.tencent.com
 stepfun.com
 studio.stepfun.com
 tongyi.aliyun.com
 wenxin.baidu.com
 www.chatglm.cn
+www.minimax.cn
+www.minimaxi.com
 www.qianwen.com
+www.siliconflow.cn
 www.stepfun.com
 xinghuo.xfyun.cn
 yiyan.baidu.com

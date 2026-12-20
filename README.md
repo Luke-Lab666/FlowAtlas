@@ -47,30 +47,30 @@ Pages 镜像和 GitHub Raw 原文随 main 更新。固定版本可将 Raw 链接
 
 ## 域名规则
 
-**683 份文件 · 2483 条规则**　[主库原文链接](CATALOG.md) · [第十三阶段核验](docs/audits/AUDIT-13.md) · [域名依据](SOURCES.md) · [完整仓库 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
+**694 份文件 · 2499 条规则**　[主库原文链接](CATALOG.md) · [第十三阶段核验](docs/audits/AUDIT-13.md) · [域名依据](SOURCES.md) · [完整仓库 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
 
 | 分类 | 文件 | 规则 | 示例 |
 | --- | ---: | ---: | --- |
-| [AI](Surge/AI) | 72 | 245 | [ChatGPT](Surge/AI/ChatGPT.list)、[Claude](Surge/AI/Claude.list)、[GitHub Copilot](Surge/AI/GitHubCopilot.list) |
-| [Apple](Surge/Apple) | 35 | 131 | [Apple Intelligence](Surge/Apple/AppleIntelligence.list)、[Siri](Surge/Apple/Siri.list)、[系统更新](Surge/Apple/SoftwareUpdate.list) |
+| [AI](Surge/AI) | 75 | 245 | [ChatGPT](Surge/AI/ChatGPT.list)、[Claude](Surge/AI/Claude.list)、[GitHub Copilot](Surge/AI/GitHubCopilot.list) |
+| [Apple](Surge/Apple) | 35 | 139 | [Apple Intelligence](Surge/Apple/AppleIntelligence.list)、[Siri](Surge/Apple/Siri.list)、[系统更新](Surge/Apple/SoftwareUpdate.list) |
 | [Google](Surge/Google) | 24 | 81 | [Drive](Surge/Google/Drive.list)、[Meet](Surge/Google/Meet.list)、[FCM](Surge/Google/FCM.list) |
 | [Microsoft](Surge/Microsoft) | 22 | 100 | [OneDrive](Surge/Microsoft/OneDrive.list)、[Teams](Surge/Microsoft/Teams.list)、[SharePoint](Surge/Microsoft/SharePoint.list) |
-| [流媒体](Surge/Media) | 68 | 215 | [YouTube](Surge/Media/YouTube.list)、[Netflix](Surge/Media/Netflix.list) |
+| [流媒体](Surge/Media) | 68 | 216 | [YouTube](Surge/Media/YouTube.list)、[Netflix](Surge/Media/Netflix.list) |
 | [音乐与音频](Surge/Music) | 20 | 76 | [酷狗](Surge/Music/Kugou.list)、[喜马拉雅](Surge/Music/Ximalaya.list)、[Bandcamp](Surge/Music/Bandcamp.list) |
-| [社交](Surge/Social) | 27 | 106 | [Discord](Surge/Social/Discord.list)、[Telegram](Surge/Social/Telegram.list) |
+| [社交](Surge/Social) | 27 | 113 | [Discord](Surge/Social/Discord.list)、[Telegram](Surge/Social/Telegram.list) |
 | [开发](Surge/Developer) | 23 | 206 | [GitHub](Surge/Developer/GitHub.list)、[Docker](Surge/Developer/Docker.list) |
-| [游戏](Surge/Game) | 51 | 142 | [Steam 商店](Surge/Game/SteamStore.list)、[Steam 社区](Surge/Game/SteamCommunity.list) |
+| [游戏](Surge/Game) | 54 | 142 | [Steam 商店](Surge/Game/SteamStore.list)、[Steam 社区](Surge/Game/SteamCommunity.list) |
 | [办公](Surge/Productivity) | 12 | 34 | [Notion](Surge/Productivity/Notion.list)、[Slack](Surge/Productivity/Slack.list) |
 | [知识与教育](Surge/Knowledge) | 8 | 11 | [Wikipedia](Surge/Knowledge/Wikipedia.list)、[arXiv](Surge/Knowledge/Arxiv.list) |
 | [国内服务](Surge/China) | 28 | 98 | [Baidu](Surge/China/Baidu.list)、[ChinaRail](Surge/China/ChinaRail.list)、[AMap](Surge/China/AMap.list) |
-| [金融与支付](Surge/Finance) | 26 | 106 | [Alipay](Surge/Finance/Alipay.list)、[WeChatPay](Surge/Finance/WeChatPay.list)、[Stripe](Surge/Finance/Stripe.list) |
+| [金融与支付](Surge/Finance) | 27 | 106 | [Alipay](Surge/Finance/Alipay.list)、[WeChatPay](Surge/Finance/WeChatPay.list)、[Stripe](Surge/Finance/Stripe.list) |
 | [购物](Surge/Shopping) | 24 | 126 | [Taobao](Surge/Shopping/Taobao.list)、[JD](Surge/Shopping/JD.list)、[Amazon](Surge/Shopping/Amazon.list) |
 | [云计算](Surge/Cloud) | 22 | 100 | [Aliyun](Surge/Cloud/Aliyun.list)、[AWS](Surge/Cloud/AWS.list)、[Cloudflare](Surge/Cloud/Cloudflare.list) |
 | [网络测速](Surge/SpeedTest) | 12 | 36 | [Ookla](Surge/SpeedTest/Ookla.list)、[Cloudflare](Surge/SpeedTest/Cloudflare.list)、[Fast](Surge/SpeedTest/Fast.list) |
 | [DNS 与时间服务](Surge/Network) | 11 | 51 | [AliDNS](Surge/Network/AliDNS.list)、[Google Time](Surge/Network/GoogleTime.list)、[NTP Pool](Surge/Network/NTPPool.list) |
-| [公共交通与用车](Surge/Transit) | 49 | 150 | [港铁](Surge/Transit/MTR.list)、[JR 东日本](Surge/Transit/JREast.list)、[优步](Surge/Transit/Uber.list) |
+| [公共交通与用车](Surge/Transit) | 50 | 150 | [港铁](Surge/Transit/MTR.list)、[JR 东日本](Surge/Transit/JREast.list)、[优步](Surge/Transit/Uber.list) |
 | [航空与航班](Surge/Airlines) | 35 | 113 | [中国国航](Surge/Airlines/AirChina.list)、[东方航空](Surge/Airlines/ChinaEastern.list)、[国泰航空](Surge/Airlines/Cathay.list) |
-| [旅行与住宿](Surge/Travel) | 24 | 109 | [去哪儿](Surge/Travel/Qunar.list)、[飞猪](Surge/Travel/Fliggy.list)、[Booking.com](Surge/Travel/Booking.list) |
+| [旅行与住宿](Surge/Travel) | 27 | 109 | [去哪儿](Surge/Travel/Qunar.list)、[飞猪](Surge/Travel/Fliggy.list)、[Booking.com](Surge/Travel/Booking.list) |
 | [餐饮与外卖](Surge/Food) | 25 | 69 | [盒马](Surge/Food/Hema.list)、[Uber Eats](Surge/Food/UberEats.list)、[DoorDash](Surge/Food/DoorDash.list) |
 | [快递与物流](Surge/Logistics) | 29 | 85 | [中通快递](Surge/Logistics/ZTO.list)、[京东物流](Surge/Logistics/JDL.list)、[DHL](Surge/Logistics/DHL.list) |
 | [政务与公共服务](Surge/PublicService) | 36 | 93 | [国家政务服务平台](Surge/PublicService/GovernmentServices.list)、[国家税务总局](Surge/PublicService/TaxCN.list)、[香港天文台](Surge/PublicService/HKO.list) |
@@ -81,7 +81,7 @@ Pages 镜像和 GitHub Raw 原文随 main 更新。固定版本可将 Raw 链接
 
 ## 精确主机规则
 
-[精确版目录与原文链接](EXACT.md)按服务列出已核对的具体主机。精确版共 682 份文件、2755 个主机，只含 `DOMAIN`，与主库分开统计。每份文件合并该服务的已补证精确规则、细分主机和[补充主机](tools/exact_hosts.csv)，并按字典序稳定排序。
+[精确版目录与原文链接](EXACT.md)按服务列出已核对的具体主机。精确版共 693 份文件、2772 个主机，只含 `DOMAIN`，与主库分开统计。每份文件合并该服务的已补证精确规则、细分主机和[补充主机](tools/exact_hosts.csv)，并按字典序稳定排序。
 
 例如 [Notion 精确版](Exact/Productivity/Notion.list)包含 www.notion.so 和 api.notion.com，未列出的 notion.site 站点不会命中。[Steam 下载](Surge/Game/SteamDownload.list)使用动态节点，仅保留主库后缀版。[第十阶段复核](docs/audits/AUDIT-10.md)
 
@@ -141,7 +141,7 @@ Surge 按顺序匹配。若原文件排在对应细分文件之前，原文件�
 
 ## 来源与验证
 
-首版依据模型已有知识整理，后续按服务商官方资料逐条核对。未导入或转换第三方分流规则库。主库当前 2483 条规则有[来源记录](SOURCES.md)，包括官方文档、官方 CIDR 清单、服务入口、HTTPS 跳转实测、页面引用、资源对照及公开 DNS 别名。[待补证记录](REVIEW.md#待补证)保留历次复核结论。来源能说明主机与服务有关，不能证明后缀下所有子域都属于同一业务。[v1.0.0 已通过 Surge 官方解析器语法检查](docs/audits/AUDIT-12.md)，第十三阶段实测与聚合扩展见[核验记录](docs/audits/AUDIT-13.md)，尚未在 Surge 真机逐项验证。
+首版依据模型已有知识整理，后续按服务商官方资料逐条核对。未导入或转换第三方分流规则库。主库当前 2499 条规则有[来源记录](SOURCES.md)，包括官方文档、官方 CIDR 清单、服务入口、HTTPS 跳转实测、页面引用、资源对照及公开 DNS 别名。[待补证记录](REVIEW.md#待补证)保留历次复核结论。来源能说明主机与服务有关，不能证明后缀下所有子域都属于同一业务。[v1.0.0 已通过 Surge 官方解析器语法检查](docs/audits/AUDIT-12.md)，第十三阶段实测与聚合扩展见[核验记录](docs/audits/AUDIT-13.md)，尚未在 Surge 真机逐项验证。
 
 [第十一阶段](docs/audits/AUDIT-11.md)移出了 8 条缺少业务依据的规则。4 个有官方依据的主机仍未取得地址，保留在主库和精确版。旧版本改动见[变更记录](CHANGELOG.md)。
 

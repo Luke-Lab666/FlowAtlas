@@ -1,6 +1,6 @@
 # FlowAtlas Bundle: Game-CN (RULE-SET)
-# Rules: 15 (DOMAIN: 15)
-# Sources: 8 files
+# Rules: 25 (DOMAIN: 25)
+# Sources: 11 files
 DOMAIN,api.steamchina.com
 DOMAIN,checkout.steamchina.com
 DOMAIN,game.qq.com
@@ -8,11 +8,21 @@ DOMAIN,login.steamchina.com
 DOMAIN,lol.qq.com
 DOMAIN,mc.163.com
 DOMAIN,mc.res.netease.com
+DOMAIN,mihoyo.com
+DOMAIN,miyoushe.com
 DOMAIN,my.steamchina.com
+DOMAIN,pubg.qq.com
 DOMAIN,pvp.qq.com
+DOMAIN,sr.mihoyo.com
 DOMAIN,store.steamchina.com
+DOMAIN,taptap.cn
 DOMAIN,val.qq.com
+DOMAIN,webstatic.mihoyo.com
 DOMAIN,wegame.com.cn
 DOMAIN,wow.blizzard.cn
 DOMAIN,wow.res.netease.com
+DOMAIN,www.mihoyo.com
+DOMAIN,www.miyoushe.com
+DOMAIN,www.taptap.cn
 DOMAIN,www.wegame.com.cn
+DOMAIN,ys.mihoyo.com

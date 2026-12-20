@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Apple (RULE-SET)
-# Rules: 135 (DOMAIN: 107, DOMAIN-SUFFIX: 20, IP-CIDR: 5, IP-CIDR6: 3)
+# Rules: 143 (DOMAIN: 115, DOMAIN-SUFFIX: 20, IP-CIDR: 5, IP-CIDR6: 3)
 # Sources: 36 files
 DOMAIN,account.apple.com
 DOMAIN,albert.apple.com
@@ -15,6 +15,7 @@ DOMAIN,apple-native-relay.apple.com
 DOMAIN,apple-relay.apple.com
 DOMAIN,apple-relay.cloudflare.com
 DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,apple-relay.mask.apple-dns.net
 DOMAIN,apple.com
 DOMAIN,appleid.apple.com
 DOMAIN,appleid.cdn-apple.com
@@ -26,7 +27,9 @@ DOMAIN,axm-adm-mdm.apple.com
 DOMAIN,axm-adm-scep.apple.com
 DOMAIN,axm-app.apple.com
 DOMAIN,axm-servicediscovery.apple.com
+DOMAIN,bag.itunes.apple.com
 DOMAIN,bpapi.apple.com
+DOMAIN,buy.itunes.apple.com
 DOMAIN,captive.apple.com
 DOMAIN,certs.apple.com
 DOMAIN,checkcoverage.apple.com
@@ -58,6 +61,8 @@ DOMAIN,idv-prod1.apple.com
 DOMAIN,idv.cdn-apple.com
 DOMAIN,ig.apple.com
 DOMAIN,init-p01md.apple.com
+DOMAIN,init.itunes.apple.com
+DOMAIN,iosapps.itunes.apple.com
 DOMAIN,iprofiles.apple.com
 DOMAIN,itunes.apple.com
 DOMAIN,lcdn-locator.apple.com
@@ -70,6 +75,7 @@ DOMAIN,ocsp.apple.com
 DOMAIN,ocsp2.apple.com
 DOMAIN,oscdn.apple.com
 DOMAIN,osrecovery.apple.com
+DOMAIN,osxapps.itunes.apple.com
 DOMAIN,pg-bootstrap.itunes.apple.com
 DOMAIN,play.itunes.apple.com
 DOMAIN,playground-assets-cdn.apple.com
@@ -78,6 +84,7 @@ DOMAIN,podcasts.apple.com
 DOMAIN,podcastsconnect.apple.com
 DOMAIN,pos-device.apple.com
 DOMAIN,ppq.apple.com
+DOMAIN,se.itunes.apple.com
 DOMAIN,secure.store.apple.com
 DOMAIN,serverstatus.apple.com
 DOMAIN,skl.apple.com
@@ -87,6 +94,7 @@ DOMAIN,static.ips.apple.com
 DOMAIN,store.apple.com
 DOMAIN,store.storeimages.cdn-apple.com
 DOMAIN,store.storevideos.cdn-apple.com
+DOMAIN,su.itunes.apple.com
 DOMAIN,suconfig.apple.com
 DOMAIN,swcdn.apple.com
 DOMAIN,swdist.apple.com

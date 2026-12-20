@@ -1,6 +1,6 @@
 # FlowAtlas Bundle: China-Direct (DOMAIN-SET)
-# Rules: 604 (DOMAIN: 557, DOMAIN-SUFFIX: 47)
-# Sources: 175 files
+# Rules: 641 (DOMAIN: 594, DOMAIN-SUFFIX: 47)
+# Sources: 187 files
 100.me
 10086.cn
 12306.cn
@@ -14,7 +14,9 @@
 account.alibabacloud.com
 account.aliyun.com
 account.ch.com
+account.siliconflow.cn
 acfun.cn
+airbnb.cn
 ajax.springairlines.com
 al.flv.huya.com
 al.hls.huya.com
@@ -34,6 +36,7 @@ api.moonshot.ai
 api.moonshot.cn
 api.qianwen.com
 api.qiniuapi.com
+api.siliconflow.cn
 api.steamchina.com
 api.stepfun.com
 api.tujia.com
@@ -82,6 +85,7 @@ chatglm.cn
 checkout.steamchina.com
 cloud.baidu.com
 cloud.huawei.com
+cloud.siliconflow.cn
 cloud.tencent.com
 club.jd.com
 cmbchina.com
@@ -99,6 +103,7 @@ ctrip.com
 cx.jtw.sh.gov.cn
 d.pcs.baidu.com
 dangdang.com
+dappweb.huolala.cn
 dashscope-intl.aliyuncs.com
 dashscope.aliyuncs.com
 data.cma.cn
@@ -160,15 +165,18 @@ haidilao.com
 hainanairlines.com
 help.aliyun.com
 heytea.com
+hilton.com.cn
 hk.jtexpress.com
 home.console.alibabacloud.com
 hotel.fliggy.com
+hotels.cn
 hotels.ctrip.com
 hs.flv.huya.com
 hs.hls.huya.com
 huaweicloud.com
 huazhu.com
 hunyuan.tencent.com
+huolala.cn
 huya.com
 hweb-personalcenter.hworld.com
 hworld.com
@@ -181,11 +189,13 @@ icbc.com.cn
 ijipiao.fliggy.com
 im.qq.com
 image.baidu.com
+image.hilton.com.cn
 imagev2.xmcdn.com
 img2.doubanio.com
 img3.doubanio.com
 img9.doubanio.com
 imgessl.kugou.com
+imgp.hilton.com.cn
 int-h5.xiamenair.com
 inv-veri.chinatax.gov.cn
 item.jd.com
@@ -200,6 +210,7 @@ jtexpress.com
 jtw.beijing.gov.cn
 jtw.sh.gov.cn
 kimi.moonshot.cn
+klingai.kuaishou.com
 kuaidi100.com
 kuaishou.com
 kugou.com
@@ -268,6 +279,10 @@ mdn.alipayobjects.com
 mec.yto.net.cn
 meeting.tencent.com
 meituan.com
+mihoyo.com
+minimax.cn
+minimaxi.com
+miyoushe.com
 mobile.12306.cn
 mobile.caocaokeji.cn
 mobile.yangkeduo.com
@@ -324,6 +339,7 @@ portal.qiniu.com
 portal.volccdn.com
 product.suning.com
 profile.starbucks.com.cn
+pubg.qq.com
 pvp.qq.com
 qcloud.com
 qianwen.com
@@ -350,17 +366,20 @@ shop.10086.cn
 shopping.dangdang.com
 si.12333.gov.cn
 signin.hworld.com
+siliconflow.cn
 smzdm.com
 source.qunarzz.com
 sousuo.www.gov.cn
 speedtest.cn
 sports.sina.com.cn
+sr.mihoyo.com
 sso.ceair.com
 sso.kuaidi100.com
 sso.qiniu.com
 starbucks.com.cn
 static.ceair.com
 static.gdzwfw.gov.cn
+static.huolala.cn
 static.xiaoyuzhoufm.com
 static.yuanbao.tencent.com
 staticssl.kugou.com
@@ -373,6 +392,7 @@ suning.com
 support.huaweicloud.com
 taobao.com
 taobaoshangou.ele.me
+taptap.cn
 tieba.baidu.com
 tmall.com
 tongyi.aliyun.com
@@ -388,6 +408,7 @@ tv.cctv.com
 tx.flv.huya.com
 tx.hls.huya.com
 typhoon.weather.com.cn
+uappweb.huolala.cn
 unionpayintl.com
 upyun.com
 uri.amap.com
@@ -397,6 +418,7 @@ val.qq.com
 variflight.com
 vip.com
 vip.sichuanair.com
+visa.com.cn
 vmall.com
 volcengine.com
 voovmeeting.com
@@ -407,6 +429,7 @@ web.yundaex.com
 webapi.amap.com
 webgw-internet.alipay.com
 webimgs.bthhotels.com
+webstatic.mihoyo.com
 wegame.com.cn
 wenku.baidu.com
 wenxin.baidu.com
@@ -424,6 +447,7 @@ www.1hai.cn
 www.95598.cn
 www.abchina.com
 www.acfun.cn
+www.airbnb.cn
 www.airchina.com.cn
 www.alibabacloud.com
 www.alipay.com
@@ -460,6 +484,7 @@ www.douyu.com
 www.dpfile.com
 www.ele.me
 www.ems.com.cn
+www.familymart.com.cn
 www.fliggy.com
 www.freshippo.com
 www.gdzwfw.gov.cn
@@ -469,9 +494,12 @@ www.gov.cn
 www.haidilao.com
 www.hainanairlines.com
 www.heytea.com
+www.hilton.com.cn
 www.hnair.com
+www.hotels.cn
 www.huaweicloud.com
 www.huazhu.com
+www.huolala.cn
 www.huya.com
 www.hworld.com
 www.hzmetro.com
@@ -492,6 +520,10 @@ www.lkcoffee.com
 www.ly.com
 www.mcdonalds.com.cn
 www.meituan.com
+www.mihoyo.com
+www.minimax.cn
+www.minimaxi.com
+www.miyoushe.com
 www.mtr.bj.cn
 www.nhsa.gov.cn
 www.nia.gov.cn
@@ -507,6 +539,7 @@ www.sf-express.com
 www.shanghai.gov.cn
 www.shenzhenair.com
 www.sichuanair.com
+www.siliconflow.cn
 www.smzdm.com
 www.spdb.com.cn
 www.speedtest.cn
@@ -515,6 +548,7 @@ www.stepfun.com
 www.sto.cn
 www.suning.com
 www.taobao.com
+www.taptap.cn
 www.tenpay.com
 www.tmall.com
 www.tmall.hk
@@ -528,6 +562,8 @@ www.unionpayintl.com
 www.upyun.com
 www.variflight.com
 www.vip.com
+www.visa.cn
+www.visa.com.cn
 www.vmall.com
 www.volcengine.com
 www.voovmeeting.com
@@ -548,6 +584,7 @@ xinghuo.xfyun.cn
 xunlei.com
 yangshipin.cn
 yiyan.baidu.com
+ys.mihoyo.com
 yuanbao.tencent.com
 yun.baidu.com
 yundaex.com

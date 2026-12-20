@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Game-Global (DOMAIN-SET)
-# Rules: 127 (DOMAIN: 99, DOMAIN-SUFFIX: 28)
+# Rules: 117 (DOMAIN: 89, DOMAIN-SUFFIX: 28)
 # Sources: 43 files
 account.arena.net
 accounts.taptap.io
@@ -39,8 +39,6 @@ login.gog.com
 login.steampowered.com
 luna.amazon.com
 m.taptap.io
-mihoyo.com
-miyoushe.com
 na.finalfantasyxiv.com
 osu.ppy.sh
 partner.steam-api.com
@@ -48,13 +46,11 @@ partner.steamgames.com
 partner.steampowered.com
 play.geforcenow.com
 pubg.com
-pubg.qq.com
 pubgmobile.com
 rockstargames.com
 shared.fastly.steamstatic.com
 socialclub.rockstargames.com
 square-enix-games.com
-sr.mihoyo.com
 static.itch.io
 steamcdn-a.akamaihd.net
 store.fastly.steamstatic.com
@@ -62,14 +58,12 @@ store.steampowered.com
 store.steamstatic.com
 store.warframe.com
 storefront.worldofwarships.com
-taptap.cn
 taptap.io
 video.fastly.steamstatic.com
 warframe.com
 watch.fortnite.com
 webinstallers.gog-statics.com
 webstatic.hoyoverse.com
-webstatic.mihoyo.com
 worldofwarships.asia
 worldofwarships.com
 worldofwarships.eu
@@ -85,20 +79,16 @@ www.hoyolab.com
 www.hoyoverse.com
 www.humblebundle.com
 www.itch.io
-www.mihoyo.com
-www.miyoushe.com
 www.pubg.com
 www.pubgmobile.com
 www.rocketleague.com
 www.rockstargames.com
 www.square-enix-games.com
-www.taptap.cn
 www.taptap.io
 www.warframe.com
 www.worldofwarships.asia
 www.worldofwarships.com
 www.worldofwarships.eu
-ys.mihoyo.com
 zenless.hoyoverse.com
 .battle.net
 .blizzard.com

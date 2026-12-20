@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Finance-Global (DOMAIN-SET)
-# Rules: 51 (DOMAIN: 51)
+# Rules: 48 (DOMAIN: 48)
 # Sources: 11 files
 adyen.com
 airwallex.com
@@ -36,7 +36,6 @@ status.airwallex.com
 stripe.com
 usa.visa.com
 visa.com
-visa.com.cn
 wise.com
 www.adyen.com
 www.airwallex.com
@@ -48,7 +47,5 @@ www.payoneer.com
 www.paypal.com
 www.paypal.me
 www.stripe.com
-www.visa.cn
 www.visa.com
-www.visa.com.cn
 www.wise.com

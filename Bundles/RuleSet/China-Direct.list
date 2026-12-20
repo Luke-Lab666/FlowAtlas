@@ -1,6 +1,6 @@
 # FlowAtlas Bundle: China-Direct (RULE-SET)
-# Rules: 604 (DOMAIN: 557, DOMAIN-SUFFIX: 47)
-# Sources: 175 files
+# Rules: 641 (DOMAIN: 594, DOMAIN-SUFFIX: 47)
+# Sources: 187 files
 DOMAIN,100.me
 DOMAIN,10086.cn
 DOMAIN,12306.cn
@@ -14,7 +14,9 @@ DOMAIN,95598.cn
 DOMAIN,account.alibabacloud.com
 DOMAIN,account.aliyun.com
 DOMAIN,account.ch.com
+DOMAIN,account.siliconflow.cn
 DOMAIN,acfun.cn
+DOMAIN,airbnb.cn
 DOMAIN,ajax.springairlines.com
 DOMAIN,al.flv.huya.com
 DOMAIN,al.hls.huya.com
@@ -34,6 +36,7 @@ DOMAIN,api.moonshot.ai
 DOMAIN,api.moonshot.cn
 DOMAIN,api.qianwen.com
 DOMAIN,api.qiniuapi.com
+DOMAIN,api.siliconflow.cn
 DOMAIN,api.steamchina.com
 DOMAIN,api.stepfun.com
 DOMAIN,api.tujia.com
@@ -82,6 +85,7 @@ DOMAIN,chatglm.cn
 DOMAIN,checkout.steamchina.com
 DOMAIN,cloud.baidu.com
 DOMAIN,cloud.huawei.com
+DOMAIN,cloud.siliconflow.cn
 DOMAIN,cloud.tencent.com
 DOMAIN,club.jd.com
 DOMAIN,cmbchina.com
@@ -99,6 +103,7 @@ DOMAIN,ctrip.com
 DOMAIN,cx.jtw.sh.gov.cn
 DOMAIN,d.pcs.baidu.com
 DOMAIN,dangdang.com
+DOMAIN,dappweb.huolala.cn
 DOMAIN,dashscope-intl.aliyuncs.com
 DOMAIN,dashscope.aliyuncs.com
 DOMAIN,data.cma.cn
@@ -160,15 +165,18 @@ DOMAIN,haidilao.com
 DOMAIN,hainanairlines.com
 DOMAIN,help.aliyun.com
 DOMAIN,heytea.com
+DOMAIN,hilton.com.cn
 DOMAIN,hk.jtexpress.com
 DOMAIN,home.console.alibabacloud.com
 DOMAIN,hotel.fliggy.com
+DOMAIN,hotels.cn
 DOMAIN,hotels.ctrip.com
 DOMAIN,hs.flv.huya.com
 DOMAIN,hs.hls.huya.com
 DOMAIN,huaweicloud.com
 DOMAIN,huazhu.com
 DOMAIN,hunyuan.tencent.com
+DOMAIN,huolala.cn
 DOMAIN,huya.com
 DOMAIN,hweb-personalcenter.hworld.com
 DOMAIN,hworld.com
@@ -181,11 +189,13 @@ DOMAIN,icbc.com.cn
 DOMAIN,ijipiao.fliggy.com
 DOMAIN,im.qq.com
 DOMAIN,image.baidu.com
+DOMAIN,image.hilton.com.cn
 DOMAIN,imagev2.xmcdn.com
 DOMAIN,img2.doubanio.com
 DOMAIN,img3.doubanio.com
 DOMAIN,img9.doubanio.com
 DOMAIN,imgessl.kugou.com
+DOMAIN,imgp.hilton.com.cn
 DOMAIN,int-h5.xiamenair.com
 DOMAIN,inv-veri.chinatax.gov.cn
 DOMAIN,item.jd.com
@@ -200,6 +210,7 @@ DOMAIN,jtexpress.com
 DOMAIN,jtw.beijing.gov.cn
 DOMAIN,jtw.sh.gov.cn
 DOMAIN,kimi.moonshot.cn
+DOMAIN,klingai.kuaishou.com
 DOMAIN,kuaidi100.com
 DOMAIN,kuaishou.com
 DOMAIN,kugou.com
@@ -268,6 +279,10 @@ DOMAIN,mdn.alipayobjects.com
 DOMAIN,mec.yto.net.cn
 DOMAIN,meeting.tencent.com
 DOMAIN,meituan.com
+DOMAIN,mihoyo.com
+DOMAIN,minimax.cn
+DOMAIN,minimaxi.com
+DOMAIN,miyoushe.com
 DOMAIN,mobile.12306.cn
 DOMAIN,mobile.caocaokeji.cn
 DOMAIN,mobile.yangkeduo.com
@@ -324,6 +339,7 @@ DOMAIN,portal.qiniu.com
 DOMAIN,portal.volccdn.com
 DOMAIN,product.suning.com
 DOMAIN,profile.starbucks.com.cn
+DOMAIN,pubg.qq.com
 DOMAIN,pvp.qq.com
 DOMAIN,qcloud.com
 DOMAIN,qianwen.com
@@ -350,17 +366,20 @@ DOMAIN,shop.10086.cn
 DOMAIN,shopping.dangdang.com
 DOMAIN,si.12333.gov.cn
 DOMAIN,signin.hworld.com
+DOMAIN,siliconflow.cn
 DOMAIN,smzdm.com
 DOMAIN,source.qunarzz.com
 DOMAIN,sousuo.www.gov.cn
 DOMAIN,speedtest.cn
 DOMAIN,sports.sina.com.cn
+DOMAIN,sr.mihoyo.com
 DOMAIN,sso.ceair.com
 DOMAIN,sso.kuaidi100.com
 DOMAIN,sso.qiniu.com
 DOMAIN,starbucks.com.cn
 DOMAIN,static.ceair.com
 DOMAIN,static.gdzwfw.gov.cn
+DOMAIN,static.huolala.cn
 DOMAIN,static.xiaoyuzhoufm.com
 DOMAIN,static.yuanbao.tencent.com
 DOMAIN,staticssl.kugou.com
@@ -373,6 +392,7 @@ DOMAIN,suning.com
 DOMAIN,support.huaweicloud.com
 DOMAIN,taobao.com
 DOMAIN,taobaoshangou.ele.me
+DOMAIN,taptap.cn
 DOMAIN,tieba.baidu.com
 DOMAIN,tmall.com
 DOMAIN,tongyi.aliyun.com
@@ -388,6 +408,7 @@ DOMAIN,tv.cctv.com
 DOMAIN,tx.flv.huya.com
 DOMAIN,tx.hls.huya.com
 DOMAIN,typhoon.weather.com.cn
+DOMAIN,uappweb.huolala.cn
 DOMAIN,unionpayintl.com
 DOMAIN,upyun.com
 DOMAIN,uri.amap.com
@@ -397,6 +418,7 @@ DOMAIN,val.qq.com
 DOMAIN,variflight.com
 DOMAIN,vip.com
 DOMAIN,vip.sichuanair.com
+DOMAIN,visa.com.cn
 DOMAIN,vmall.com
 DOMAIN,volcengine.com
 DOMAIN,voovmeeting.com
@@ -407,6 +429,7 @@ DOMAIN,web.yundaex.com
 DOMAIN,webapi.amap.com
 DOMAIN,webgw-internet.alipay.com
 DOMAIN,webimgs.bthhotels.com
+DOMAIN,webstatic.mihoyo.com
 DOMAIN,wegame.com.cn
 DOMAIN,wenku.baidu.com
 DOMAIN,wenxin.baidu.com
@@ -424,6 +447,7 @@ DOMAIN,www.1hai.cn
 DOMAIN,www.95598.cn
 DOMAIN,www.abchina.com
 DOMAIN,www.acfun.cn
+DOMAIN,www.airbnb.cn
 DOMAIN,www.airchina.com.cn
 DOMAIN,www.alibabacloud.com
 DOMAIN,www.alipay.com
@@ -460,6 +484,7 @@ DOMAIN,www.douyu.com
 DOMAIN,www.dpfile.com
 DOMAIN,www.ele.me
 DOMAIN,www.ems.com.cn
+DOMAIN,www.familymart.com.cn
 DOMAIN,www.fliggy.com
 DOMAIN,www.freshippo.com
 DOMAIN,www.gdzwfw.gov.cn
@@ -469,9 +494,12 @@ DOMAIN,www.gov.cn
 DOMAIN,www.haidilao.com
 DOMAIN,www.hainanairlines.com
 DOMAIN,www.heytea.com
+DOMAIN,www.hilton.com.cn
 DOMAIN,www.hnair.com
+DOMAIN,www.hotels.cn
 DOMAIN,www.huaweicloud.com
 DOMAIN,www.huazhu.com
+DOMAIN,www.huolala.cn
 DOMAIN,www.huya.com
 DOMAIN,www.hworld.com
 DOMAIN,www.hzmetro.com
@@ -492,6 +520,10 @@ DOMAIN,www.lkcoffee.com
 DOMAIN,www.ly.com
 DOMAIN,www.mcdonalds.com.cn
 DOMAIN,www.meituan.com
+DOMAIN,www.mihoyo.com
+DOMAIN,www.minimax.cn
+DOMAIN,www.minimaxi.com
+DOMAIN,www.miyoushe.com
 DOMAIN,www.mtr.bj.cn
 DOMAIN,www.nhsa.gov.cn
 DOMAIN,www.nia.gov.cn
@@ -507,6 +539,7 @@ DOMAIN,www.sf-express.com
 DOMAIN,www.shanghai.gov.cn
 DOMAIN,www.shenzhenair.com
 DOMAIN,www.sichuanair.com
+DOMAIN,www.siliconflow.cn
 DOMAIN,www.smzdm.com
 DOMAIN,www.spdb.com.cn
 DOMAIN,www.speedtest.cn
@@ -515,6 +548,7 @@ DOMAIN,www.stepfun.com
 DOMAIN,www.sto.cn
 DOMAIN,www.suning.com
 DOMAIN,www.taobao.com
+DOMAIN,www.taptap.cn
 DOMAIN,www.tenpay.com
 DOMAIN,www.tmall.com
 DOMAIN,www.tmall.hk
@@ -528,6 +562,8 @@ DOMAIN,www.unionpayintl.com
 DOMAIN,www.upyun.com
 DOMAIN,www.variflight.com
 DOMAIN,www.vip.com
+DOMAIN,www.visa.cn
+DOMAIN,www.visa.com.cn
 DOMAIN,www.vmall.com
 DOMAIN,www.volcengine.com
 DOMAIN,www.voovmeeting.com
@@ -548,6 +584,7 @@ DOMAIN,xinghuo.xfyun.cn
 DOMAIN,xunlei.com
 DOMAIN,yangshipin.cn
 DOMAIN,yiyan.baidu.com
+DOMAIN,ys.mihoyo.com
 DOMAIN,yuanbao.tencent.com
 DOMAIN,yun.baidu.com
 DOMAIN,yundaex.com

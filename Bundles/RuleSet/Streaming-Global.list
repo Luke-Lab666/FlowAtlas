@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Streaming-Global (RULE-SET)
-# Rules: 220 (DOMAIN: 183, DOMAIN-SUFFIX: 37)
+# Rules: 221 (DOMAIN: 184, DOMAIN-SUFFIX: 37)
 # Sources: 68 files
 DOMAIN,account.iheart.com
 DOMAIN,account.unext.jp
@@ -184,6 +184,7 @@ DOMAIN,youtube.googleapis.com
 DOMAIN,youtubei.googleapis.com
 DOMAIN,youtubekids.com
 DOMAIN,yt3.ggpht.com
+DOMAIN,yt3.googleusercontent.com
 DOMAIN-SUFFIX,abema.tv
 DOMAIN-SUFFIX,crunchyroll.com
 DOMAIN-SUFFIX,deezer.com

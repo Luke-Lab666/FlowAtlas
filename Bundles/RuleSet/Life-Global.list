@@ -1,6 +1,6 @@
 # FlowAtlas Bundle: Life-Global (RULE-SET)
-# Rules: 427 (DOMAIN: 427)
-# Sources: 136 files
+# Rules: 413 (DOMAIN: 413)
+# Sources: 135 files
 DOMAIN,111.nhs.uk
 DOMAIN,17track.net
 DOMAIN,a0.muscache.com
@@ -9,7 +9,6 @@ DOMAIN,accounts.bahn.de
 DOMAIN,accounts.emirates.com
 DOMAIN,agoda.com
 DOMAIN,airasia.com
-DOMAIN,airbnb.cn
 DOMAIN,airbnb.com
 DOMAIN,aircanada.com
 DOMAIN,airnewzealand.com
@@ -76,7 +75,6 @@ DOMAIN,cloudassets.starbucks.com
 DOMAIN,cms.hilton.com
 DOMAIN,cmypage.kuronekoyamato.co.jp
 DOMAIN,concportal.simplygo.com.sg
-DOMAIN,dappweb.huolala.cn
 DOMAIN,data.etabus.gov.hk
 DOMAIN,data.gov.mo
 DOMAIN,data.weather.gov.hk
@@ -134,21 +132,17 @@ DOMAIN,help.lyft.com
 DOMAIN,help.uber.com
 DOMAIN,hertz.com
 DOMAIN,hilton.com
-DOMAIN,hilton.com.cn
 DOMAIN,hk.sf-express.com
 DOMAIN,hk.trip.com
 DOMAIN,homes-and-villas.marriott.com
 DOMAIN,hostelworld.com
-DOMAIN,hotels.cn
 DOMAIN,hotels.com
 DOMAIN,htm.sf-express.com
-DOMAIN,huolala.cn
 DOMAIN,hyatt.com
 DOMAIN,iamsmart.gov.hk
 DOMAIN,id.bahn.de
 DOMAIN,identity.doordash.com
 DOMAIN,identity.easyjet.com
-DOMAIN,image.hilton.com.cn
 DOMAIN,image.kkday.com
 DOMAIN,images.avis.com
 DOMAIN,images.flightradar24.com
@@ -156,7 +150,6 @@ DOMAIN,images.zipair.net
 DOMAIN,img.cnt.traveloka.com
 DOMAIN,img.sixt.com
 DOMAIN,img.travel.rakuten.co.jp
-DOMAIN,imgp.hilton.com.cn
 DOMAIN,informeddelivery.usps.com
 DOMAIN,int.bahn.de
 DOMAIN,irs.thsrc.com.tw
@@ -254,7 +247,6 @@ DOMAIN,sso-osu.canadapost-postescanada.ca
 DOMAIN,starbucks.com
 DOMAIN,static.17track.net
 DOMAIN,static.airasia.com
-DOMAIN,static.huolala.cn
 DOMAIN,stationpicker.nationalrail.co.uk
 DOMAIN,subway.com
 DOMAIN,support.airasia.com
@@ -278,7 +270,6 @@ DOMAIN,travel.rakuten.co.jp
 DOMAIN,travel.rakuten.com
 DOMAIN,traveloka.com
 DOMAIN,trip.com
-DOMAIN,uappweb.huolala.cn
 DOMAIN,uber.com
 DOMAIN,ubereats.com
 DOMAIN,united.com
@@ -293,7 +284,6 @@ DOMAIN,www.17track.net
 DOMAIN,www.aa.com
 DOMAIN,www.agoda.com
 DOMAIN,www.airasia.com
-DOMAIN,www.airbnb.cn
 DOMAIN,www.airbnb.com
 DOMAIN,www.aircanada.com
 DOMAIN,www.airnewzealand.com
@@ -327,7 +317,6 @@ DOMAIN,www.enterprise.com
 DOMAIN,www.epost.go.kr
 DOMAIN,www.evaair.com
 DOMAIN,www.expedia.com
-DOMAIN,www.familymart.com.cn
 DOMAIN,www.fedex.com
 DOMAIN,www.flightaware.com
 DOMAIN,www.flightradar24.com
@@ -350,13 +339,10 @@ DOMAIN,www.healthhub.sg
 DOMAIN,www.hertz.com
 DOMAIN,www.highspeed.mtr.com.hk
 DOMAIN,www.hilton.com
-DOMAIN,www.hilton.com.cn
 DOMAIN,www.hko.gov.hk
 DOMAIN,www.hongkongairlines.com
 DOMAIN,www.hostelworld.com
-DOMAIN,www.hotels.cn
 DOMAIN,www.hotels.com
-DOMAIN,www.huolala.cn
 DOMAIN,www.hyatt.com
 DOMAIN,www.iamsmart.gov.hk
 DOMAIN,www.italotreno.com

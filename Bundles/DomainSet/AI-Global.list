@@ -1,8 +1,7 @@
 # FlowAtlas Bundle: AI-Global (DOMAIN-SET)
-# Rules: 209 (DOMAIN: 192, DOMAIN-SUFFIX: 17)
+# Rules: 199 (DOMAIN: 182, DOMAIN-SUFFIX: 17)
 # Sources: 59 files
 academy.claude.com
-account.siliconflow.cn
 ai.google.dev
 aistudio.google.com
 android.chat.openai.com
@@ -30,7 +29,6 @@ api.minimax.io
 api.openai.com
 api.replicate.com
 api.sg.residency.elevenlabs.io
-api.siliconflow.cn
 api.siliconflow.com
 api.tavily.com
 api.together.ai
@@ -54,7 +52,6 @@ claude.com
 cloud.cerebras.ai
 cloud.dify.ai
 cloud.sambanova.ai
-cloud.siliconflow.cn
 cloud.siliconflow.com
 code.claude.com
 cohere.com
@@ -94,7 +91,6 @@ ideogram.ai
 image.civitai.com
 ios.chat.openai.com
 klingai.com
-klingai.kuaishou.com
 labs.google
 lmstudio.ai
 lovable.dev
@@ -104,9 +100,7 @@ mcp-proxy.anthropic.com
 mcp.exa.ai
 mcp.openrouter.ai
 mcp.tavily.com
-minimax.cn
 minimax.io
-minimaxi.com
 notebook.google.com
 notebooklm.google.com
 ollama.com
@@ -134,7 +128,6 @@ runway.com
 runwayml.com
 sambanova.ai
 server.codeium.com
-siliconflow.cn
 siliconflow.com
 sso.claude.com
 stability.ai
@@ -173,9 +166,7 @@ www.lmstudio.ai
 www.lovable.dev
 www.lumalabs.ai
 www.manus.im
-www.minimax.cn
 www.minimax.io
-www.minimaxi.com
 www.ollama.com
 www.openai.com
 www.openrouter.ai
@@ -185,7 +176,6 @@ www.replicate.com
 www.runway.com
 www.runwayml.com
 www.sambanova.ai
-www.siliconflow.cn
 www.siliconflow.com
 www.stability.ai
 www.suno.com
