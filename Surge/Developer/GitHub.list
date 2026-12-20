@@ -17,3 +17,8 @@ DOMAIN,npmregistryv2prod.blob.core.windows.net
 DOMAIN,nugetregistryv2prod.blob.core.windows.net
 DOMAIN,rubygemsregistryv2prod.blob.core.windows.net
 DOMAIN,github-cloud.githubusercontent.com
+DOMAIN,private-user-images.githubusercontent.com
+DOMAIN,media.githubusercontent.com
+DOMAIN,desktop.githubusercontent.com
+DOMAIN-SUFFIX,githubstatus.com
+DOMAIN-SUFFIX,github.blog

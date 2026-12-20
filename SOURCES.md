@@ -778,8 +778,7 @@
 | [AI/Fireworks](Surge/AI/Fireworks.list) | `app.fireworks.ai` | [app.fireworks.ai](https://app.fireworks.ai/) |
 | [AI/Fireworks](Surge/AI/Fireworks.list) | `api.fireworks.ai` | [docs.fireworks.ai](https://docs.fireworks.ai/getting-started/quickstart) |
 | [AI/GoogleLabs](Surge/AI/GoogleLabs.list) | `labs.google` | [labs.google](https://labs.google) |
-| [AI/Grok-Platform](Surge/AI/Grok-Platform.list) | `console.x.ai` | [console.x.ai](https://console.x.ai) |
-| [AI/Grok-Platform](Surge/AI/Grok-Platform.list) | `docs.x.ai` | [docs.x.ai](https://docs.x.ai) |
+| [AI/Grok-Platform](Surge/AI/Grok-Platform.list) | `*.x.ai` | [docs.x.ai](https://docs.x.ai/) | xAI 官方主站、控制台、文档与开放 API（x.ai、www.x.ai、api.x.ai、console.x.ai、docs.x.ai、accounts.x.ai 均通过 DoH 核验） |
 | [AI/Groq](Surge/AI/Groq.list) | `groq.com` | [groq.com](https://groq.com) |
 | [AI/Groq](Surge/AI/Groq.list) | `console.groq.com` | [console.groq.com](https://console.groq.com) |
 | [AI/Groq](Surge/AI/Groq.list) | `api.groq.com` | [console.groq.com](https://console.groq.com/docs/quickstart) |
@@ -1275,8 +1274,8 @@
 | [Element](Surge/Social/Element.list) | `element.io`、`app.element.io` | [element.io](https://element.io/download) |
 | [Jitsi会议 · JitsiMeet](Surge/Social/JitsiMeet.list) | `meet.jit.si`、`api.jitsi.net` | [meet.jit.si](https://meet.jit.si/) |
 | [Kakao](Surge/Social/Kakao.list) | `kakao.com`、`accounts.kakao.com`、`kapi.kakao.com`、`kauth.kakao.com` | [developers.kakao.com](https://developers.kakao.com/docs/latest/en/kakaologin/rest-api) |
-| [LINE](Surge/Social/LINE.list) | `line.me`、`www.line.me` | [www.line.me](https://www.line.me/en/) |
-| [LINE](Surge/Social/LINE.list) | `static.line-scdn.net` | [developers.line.biz](https://developers.line.biz/en/reference/messaging-api/) |
+| [LINE](Surge/Social/LINE.list) | `line.me`、`www.line.me`、`access.line.me`、`liff.line.me`、`store.line.me` | [www.line.me](https://www.line.me/en/) |
+| [LINE](Surge/Social/LINE.list) | `*.line-scdn.net`、`*.line-apps.com` | [developers.line.biz](https://developers.line.biz/en/reference/messaging-api/) |
 | [Mastodon.social · MastodonSocial](Surge/Social/MastodonSocial.list) | `mastodon.social`、`files.mastodon.social`、`streaming.mastodon.social` | [mastodon.social](https://mastodon.social/) |
 | [Matrix](Surge/Social/Matrix.list) | `matrix.org`、`matrix.to` | [matrix.org](https://matrix.org/) |
 | [Snapchat](Surge/Social/Snapchat.list) | `www.snapchat.com`、`accounts.snapchat.com`、`static.snapchat.com` | [www.snapchat.com](https://www.snapchat.com/) |
@@ -1320,7 +1319,7 @@
 | [阶跃星辰 · StepFun](Surge/AI/StepFun.list) | `www.stepfun.com`、`platform.stepfun.com`、`api.stepfun.com`、`studio.stepfun.com` | [platform.stepfun.com](https://platform.stepfun.com/) |
 | [Tavily](Surge/AI/Tavily.list) | `tavily.com`、`app.tavily.com`、`api.tavily.com`、`mcp.tavily.com` | [docs.tavily.com](https://docs.tavily.com/documentation/quickstart) |
 | [V0](Surge/AI/V0.list) | `v0.app` | [v0.app](https://v0.app/) |
-| [Windsurf](Surge/AI/Windsurf.list) | `windsurf.com`、`server.codeium.com`、`windsurf-stable.codeium.com` | [docs.windsurf.com](https://docs.windsurf.com/troubleshooting/windsurf-common-issues) |
+| [Windsurf](Surge/AI/Windsurf.list) | `*.windsurf.com`、`*.codeium.com` | [docs.windsurf.com](https://docs.windsurf.com/troubleshooting/windsurf-common-issues) |
 | [腾讯元宝 · Yuanbao](Surge/AI/Yuanbao.list) | `yuanbao.tencent.com`、`static.yuanbao.tencent.com` | [yuanbao.tencent.com](https://yuanbao.tencent.com/) |
 
 ## 第九阶段复核
@@ -1750,7 +1749,6 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [AI/Stability](Surge/AI/Stability.list) | `www.stability.ai` | [www.stability.ai](https://www.stability.ai/) | HTTPS 301 跳转至 stability.ai |
 | [AI/Tavily](Surge/AI/Tavily.list) | `www.tavily.com` | [www.tavily.com](https://www.tavily.com/) | HTTPS 200 直达官网 |
 | [AI/V0](Surge/AI/V0.list) | `www.v0.app` | [www.v0.app](https://www.v0.app/) | HTTPS 307 跳转至 v0.app |
-| [AI/Windsurf](Surge/AI/Windsurf.list) | `www.windsurf.com` | [www.windsurf.com](https://www.windsurf.com/) | HTTPS 301 跳转至 windsurf.com |
 | [AI/Zhipu](Surge/AI/Zhipu.list) | `www.chatglm.cn` | [www.chatglm.cn](https://www.chatglm.cn/) | HTTPS 200 直达官网 |
 | [Cloud/FlyIO](Surge/Cloud/FlyIO.list) | `www.fly.io` | [www.fly.io](https://www.fly.io/) | HTTPS 301 跳转至 fly.io |
 | [Cloud/Railway](Surge/Cloud/Railway.list) | `www.railway.com` | [www.railway.com](https://www.railway.com/) | HTTPS 301 跳转至 railway.com |
@@ -1785,3 +1783,10 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Transit/Citymapper](Surge/Transit/Citymapper.list) | `www.citymapper.com` | [www.citymapper.com](https://www.citymapper.com/) | HTTPS 301 跳转至 citymapper.com |
 | [Google Antigravity · Antigravity](Surge/AI/Antigravity.list) | `*.antigravity.google`、`antigravity.google.com`、`aicode.googleapis.com`、`cloudcode-pa.googleapis.com`、`daily-cloudcode-pa.googleapis.com`、`businessaicode.googleapis.com`、`businessaicode.us.rep.googleapis.com`、`businessaicode.eu.rep.googleapis.com`、`businessaicode.mtls.googleapis.com`、`antigravity-hub-auto-updater-974169037036.us-central1.run.app`、`antigravity-cli-auto-updater-974169037036.us-central1.run.app` | [antigravity.google/docs/business/networking](https://antigravity.google/docs/business/networking/) | Google Antigravity 官方网络与防火墙放行清单中的专属主机（全部通过 Google DoH 核验） |
 | [Meta Muse · Muse](Surge/AI/Muse.list) | `*.muse.ai` | [muse.ai](https://muse.ai/) | Meta 个人 AI 助手 Muse 官方域（muse.ai、www.muse.ai、api.muse.ai、auth.muse.ai 均解析至 Meta 基础设施，DoH 已核验） |
+| [Developer/GitHub](Surge/Developer/GitHub.list) | `private-user-images.githubusercontent.com`、`media.githubusercontent.com`、`desktop.githubusercontent.com`、`*.githubstatus.com`、`*.github.blog` | [docs.github.com](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-githubs-ip-addresses) | GitHub 官方附件图片、Git LFS、桌面客户端、状态页与官方博客（DoH 已核验） |
+| [Google/Play](Surge/Google/Play.list) | `android.clients.google.com`、`play-fe.googleapis.com` | [support.google.com](https://support.google.com/work/android/answer/10513641) | Google Play 应用下载与前端接口主机（DoH 已核验） |
+| [AI/Gemini](Surge/AI/Gemini.list) | `alkalimakersuite-pa.clients6.google.com`、`jules.google.com` | [aistudio.google.com](https://aistudio.google.com/) | Google AI Studio 后端接口与 Jules 编码助手官方主机（DoH 已核验） |
+| [Google/Cloud](Surge/Google/Cloud.list) | `aiplatform.googleapis.com`、`*.pkg.dev`、`*.gcr.io` | [cloud.google.com](https://cloud.google.com/artifact-registry/docs/overview) | Google Cloud Vertex AI 与 Artifact Registry / Container Registry 官方域（DoH 已核验） |
+| [AI/OpenAI](Surge/AI/OpenAI.list) | `*.sora.com` | [sora.com](https://sora.com/) | OpenAI Sora 官方独立域（DoH 已核验） |
+| [Apple iMessage 与 FaceTime · Messaging](Surge/Apple/Messaging.list) | `*.ess.apple.com`、`init-kt.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555) | Apple iMessage 与 FaceTime 激活、注册与 Contact Key Verification 官方主机（init.ess.apple.com、identity.ess.apple.com、init-kt.apple.com 均通过 DoH 核验） |
+| [Apple 天气 · Weather](Surge/Apple/Weather.list) | `weather-data.apple.com`、`weather-edge.apple.com`、`weatherkit.apple.com` | [developer.apple.com](https://developer.apple.com/weatherkit/) | Apple 天气数据、边缘节点与 WeatherKit 官方服务主机（DoH 已核验） |

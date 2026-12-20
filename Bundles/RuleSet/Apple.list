@@ -1,6 +1,6 @@
 # FlowAtlas Bundle: Apple (RULE-SET)
-# Rules: 143 (DOMAIN: 115, DOMAIN-SUFFIX: 20, IP-CIDR: 5, IP-CIDR6: 3)
-# Sources: 36 files
+# Rules: 148 (DOMAIN: 119, DOMAIN-SUFFIX: 21, IP-CIDR: 5, IP-CIDR6: 3)
+# Sources: 38 files
 DOMAIN,account.apple.com
 DOMAIN,albert.apple.com
 DOMAIN,api-business.apple.com
@@ -60,6 +60,7 @@ DOMAIN,idmsa.apple.com
 DOMAIN,idv-prod1.apple.com
 DOMAIN,idv.cdn-apple.com
 DOMAIN,ig.apple.com
+DOMAIN,init-kt.apple.com
 DOMAIN,init-p01md.apple.com
 DOMAIN,init.itunes.apple.com
 DOMAIN,iosapps.itunes.apple.com
@@ -113,6 +114,9 @@ DOMAIN,upload.appleschoolcontent.com
 DOMAIN,uts-api.itunes.apple.com
 DOMAIN,valid.apple.com
 DOMAIN,vpp.itunes.apple.com
+DOMAIN,weather-data.apple.com
+DOMAIN,weather-edge.apple.com
+DOMAIN,weatherkit.apple.com
 DOMAIN,wkms-public.apple.com
 DOMAIN,www.apple.com
 DOMAIN,xp.apple.com
@@ -125,6 +129,7 @@ DOMAIN-SUFFIX,apzones.com
 DOMAIN-SUFFIX,business.apple.com
 DOMAIN-SUFFIX,courier-push-apple.com.akadns.net
 DOMAIN-SUFFIX,developer.apple.com
+DOMAIN-SUFFIX,ess.apple.com
 DOMAIN-SUFFIX,icloud-content.com
 DOMAIN-SUFFIX,icloud.apple.com
 DOMAIN-SUFFIX,icloud.com

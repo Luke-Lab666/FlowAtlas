@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: OpenAI (DOMAIN-SET)
-# Rules: 18 (DOMAIN: 14, DOMAIN-SUFFIX: 4)
+# Rules: 19 (DOMAIN: 14, DOMAIN-SUFFIX: 5)
 # Sources: 4 files
 android.chat.openai.com
 api.openai.com
@@ -19,3 +19,4 @@ www.openai.com
 .chatgpt.com
 .oaistatic.com
 .oaiusercontent.com
+.sora.com

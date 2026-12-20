@@ -1,6 +1,6 @@
 # 精确主机目录
 
-共 695 份文件、2788 个主机，仅使用 `DOMAIN`。文件名指向精确版，原文链接指向 main 分支的纯文本文件。服务名称沿用[主库目录](CATALOG.md)。
+共 697 份文件、2821 个主机，仅使用 `DOMAIN`。文件名指向精确版，原文链接指向 main 分支的纯文本文件。服务名称沿用[主库目录](CATALOG.md)。
 
 主机来自[已补证的主库精确规则](SOURCES.md)、[细分目录](SPECIFIC.md)和[补充主机表](tools/exact_hosts.csv)。同一主机只列一次。未列出的子域、租户站点或动态下载节点不会命中。[覆盖范围与核对记录](docs/audits/AUDIT-10.md)
 
@@ -34,12 +34,12 @@
 | [fal平台 · Fal](Exact/AI/Fal.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Fal.list) |
 | [Fireworks](Exact/AI/Fireworks.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Fireworks.list) |
 | [Fish语音 · FishAudio](Exact/AI/FishAudio.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/FishAudio.list) |
-| [Gemini](Exact/AI/Gemini.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Gemini.list) |
+| [Gemini](Exact/AI/Gemini.list) | 6 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Gemini.list) |
 | [GeminiEnterprise](Exact/AI/GeminiEnterprise.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/GeminiEnterprise.list) |
 | [Genspark](Exact/AI/Genspark.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Genspark.list) |
 | [GitHubCopilot](Exact/AI/GitHubCopilot.list) | 10 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/GitHubCopilot.list) |
 | [GoogleLabs](Exact/AI/GoogleLabs.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/GoogleLabs.list) |
-| [Grok-Platform](Exact/AI/Grok-Platform.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Grok-Platform.list) |
+| [Grok-Platform](Exact/AI/Grok-Platform.list) | 6 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Grok-Platform.list) |
 | [Grok](Exact/AI/Grok.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Grok.list) |
 | [Groq](Exact/AI/Groq.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Groq.list) |
 | [HuggingFace](Exact/AI/HuggingFace.list) | 9 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/HuggingFace.list) |
@@ -63,7 +63,7 @@
 | [Ollama](Exact/AI/Ollama.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Ollama.list) |
 | [OpenAI-API](Exact/AI/OpenAI-API.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/OpenAI-API.list) |
 | [OpenAI-Auth](Exact/AI/OpenAI-Auth.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/OpenAI-Auth.list) |
-| [OpenAI](Exact/AI/OpenAI.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/OpenAI.list) |
+| [OpenAI](Exact/AI/OpenAI.list) | 7 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/OpenAI.list) |
 | [OpenRouter](Exact/AI/OpenRouter.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/OpenRouter.list) |
 | [OpenWebUI](Exact/AI/OpenWebUI.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/OpenWebUI.list) |
 | [Perplexity](Exact/AI/Perplexity.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Perplexity.list) |
@@ -86,7 +86,7 @@
 | [Together](Exact/AI/Together.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Together.list) |
 | [V0](Exact/AI/V0.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/V0.list) |
 | [Wenxin](Exact/AI/Wenxin.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Wenxin.list) |
-| [Windsurf](Exact/AI/Windsurf.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Windsurf.list) |
+| [Windsurf](Exact/AI/Windsurf.list) | 7 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Windsurf.list) |
 | [腾讯元宝 · Yuanbao](Exact/AI/Yuanbao.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Yuanbao.list) |
 | [Zhipu](Exact/AI/Zhipu.list) | 7 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/AI/Zhipu.list) |
 
@@ -118,6 +118,7 @@
 | [GarageBand](Exact/Apple/GarageBand.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/GarageBand.list) |
 | [iCloud](Exact/Apple/iCloud.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/iCloud.list) |
 | [IDVerifier](Exact/Apple/IDVerifier.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/IDVerifier.list) |
+| [Apple iMessage 与 FaceTime · Messaging](Exact/Apple/Messaging.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/Messaging.list) |
 | [Push](Exact/Apple/Push.list) | 8 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/Push.list) |
 | [RCS](Exact/Apple/RCS.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/RCS.list) |
 | [Search](Exact/Apple/Search.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/Search.list) |
@@ -129,6 +130,7 @@
 | [TestFlight](Exact/Apple/TestFlight.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/TestFlight.list) |
 | [Time](Exact/Apple/Time.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/Time.list) |
 | [Wallpaper](Exact/Apple/Wallpaper.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/Wallpaper.list) |
+| [Apple 天气 · Weather](Exact/Apple/Weather.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/Weather.list) |
 
 ## Google
 
@@ -139,7 +141,7 @@
 | [AppsScript](Exact/Google/AppsScript.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Google/AppsScript.list) |
 | [Calendar](Exact/Google/Calendar.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Google/Calendar.list) |
 | [Chat](Exact/Google/Chat.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Google/Chat.list) |
-| [Cloud](Exact/Google/Cloud.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Google/Cloud.list) |
+| [Cloud](Exact/Google/Cloud.list) | 6 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Google/Cloud.list) |
 | [CloudDocs](Exact/Google/CloudDocs.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Google/CloudDocs.list) |
 | [Developers](Exact/Google/Developers.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Google/Developers.list) |
 | [Docs](Exact/Google/Docs.list) | 8 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Google/Docs.list) |
@@ -150,7 +152,7 @@
 | [Maps](Exact/Google/Maps.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Google/Maps.list) |
 | [Meet](Exact/Google/Meet.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Google/Meet.list) |
 | [Photos](Exact/Google/Photos.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Google/Photos.list) |
-| [Play](Exact/Google/Play.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Google/Play.list) |
+| [Play](Exact/Google/Play.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Google/Play.list) |
 | [Scholar](Exact/Google/Scholar.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Google/Scholar.list) |
 | [Search](Exact/Google/Search.list) | 9 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Google/Search.list) |
 | [Sites](Exact/Google/Sites.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Google/Sites.list) |
@@ -295,7 +297,7 @@
 | [Instagram](Exact/Social/Instagram.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Instagram.list) |
 | [Jitsi会议 · JitsiMeet](Exact/Social/JitsiMeet.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/JitsiMeet.list) |
 | [Kakao](Exact/Social/Kakao.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Kakao.list) |
-| [LINE](Exact/Social/LINE.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/LINE.list) |
+| [LINE](Exact/Social/LINE.list) | 9 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/LINE.list) |
 | [LinkedIn](Exact/Social/LinkedIn.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/LinkedIn.list) |
 | [Mastodon.social · MastodonSocial](Exact/Social/MastodonSocial.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/MastodonSocial.list) |
 | [Matrix](Exact/Social/Matrix.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Matrix.list) |
@@ -325,7 +327,7 @@
 | [Crates](Exact/Developer/Crates.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Developer/Crates.list) |
 | [Docker](Exact/Developer/Docker.list) | 12 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Developer/Docker.list) |
 | [Gitee](Exact/Developer/Gitee.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Developer/Gitee.list) |
-| [GitHub](Exact/Developer/GitHub.list) | 83 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Developer/GitHub.list) |
+| [GitHub](Exact/Developer/GitHub.list) | 88 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Developer/GitHub.list) |
 | [GitHubActionsCompute](Exact/Developer/GitHubActionsCompute.list) | 6 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Developer/GitHubActionsCompute.list) |
 | [GitHubActionsStorage](Exact/Developer/GitHubActionsStorage.list) | 140 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Developer/GitHubActionsStorage.list) |
 | [GitHubAttestations](Exact/Developer/GitHubAttestations.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Developer/GitHubAttestations.list) |

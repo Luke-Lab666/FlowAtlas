@@ -1,3 +1,6 @@
+DOMAIN,aiplatform.googleapis.com
 DOMAIN,cloud.google.com
 DOMAIN,console.cloud.google.com
+DOMAIN,gcr.io
+DOMAIN,pkg.dev
 DOMAIN,status.cloud.google.com

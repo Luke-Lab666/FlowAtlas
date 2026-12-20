@@ -1,8 +1,9 @@
 # FlowAtlas Bundle: GitHub (RULE-SET)
-# Rules: 167 (DOMAIN: 162, DOMAIN-SUFFIX: 5)
+# Rules: 172 (DOMAIN: 165, DOMAIN-SUFFIX: 7)
 # Sources: 4 files
 DOMAIN,avatars.githubusercontent.com
 DOMAIN,camo.githubusercontent.com
+DOMAIN,desktop.githubusercontent.com
 DOMAIN,fulcio.githubapp.com
 DOMAIN,github-cloud.githubusercontent.com
 DOMAIN,github-registry-files.githubusercontent.com
@@ -14,10 +15,12 @@ DOMAIN,hosted-compute-request-orchestrator-prod-eus-02.githubapp.com
 DOMAIN,hosted-compute-request-orchestrator-prod-iad-01.githubapp.com
 DOMAIN,hosted-compute-request-orchestrator-prod-iad-02.githubapp.com
 DOMAIN,mavenregistryv2prod.blob.core.windows.net
+DOMAIN,media.githubusercontent.com
 DOMAIN,npmregistryv2prod.blob.core.windows.net
 DOMAIN,nugetregistryv2prod.blob.core.windows.net
 DOMAIN,objects-origin.githubusercontent.com
 DOMAIN,objects.githubusercontent.com
+DOMAIN,private-user-images.githubusercontent.com
 DOMAIN,productionresultssa0.blob.core.windows.net
 DOMAIN,productionresultssa1.blob.core.windows.net
 DOMAIN,productionresultssa10.blob.core.windows.net
@@ -165,6 +168,8 @@ DOMAIN,timestamp.githubapp.com
 DOMAIN,user-images.githubusercontent.com
 DOMAIN-SUFFIX,actions.githubusercontent.com
 DOMAIN-SUFFIX,ghcr.io
+DOMAIN-SUFFIX,github.blog
 DOMAIN-SUFFIX,github.com
 DOMAIN-SUFFIX,github.dev
 DOMAIN-SUFFIX,githubassets.com
+DOMAIN-SUFFIX,githubstatus.com

@@ -1,10 +1,11 @@
 # FlowAtlas Bundle: AI-Global (DOMAIN-SET)
-# Rules: 211 (DOMAIN: 192, DOMAIN-SUFFIX: 19)
+# Rules: 211 (DOMAIN: 188, DOMAIN-SUFFIX: 23)
 # Sources: 61 files
 academy.claude.com
 ai.google.dev
 aicode.googleapis.com
 aistudio.google.com
+alkalimakersuite-pa.clients6.google.com
 android.chat.openai.com
 anthropic.com
 antigravity-cli-auto-updater-974169037036.us-central1.run.app
@@ -67,7 +68,6 @@ cohere.com
 console.anthropic.com
 console.deepgram.com
 console.groq.com
-console.x.ai
 copilot-proxy.githubusercontent.com
 coze.com
 creation-api.pika.art
@@ -83,7 +83,6 @@ dify.ai
 docs.anthropic.com
 docs.ollama.com
 docs.openwebui.com
-docs.x.ai
 download.manus.im
 elevenlabs.io
 enterprise.gemini.google.com
@@ -100,6 +99,7 @@ help.openai.com
 ideogram.ai
 image.civitai.com
 ios.chat.openai.com
+jules.google.com
 klingai.com
 labs.google
 lmstudio.ai
@@ -137,7 +137,6 @@ replicate.com
 runway.com
 runwayml.com
 sambanova.ai
-server.codeium.com
 siliconflow.com
 sso.claude.com
 stability.ai
@@ -150,8 +149,6 @@ tcr9i.chat.openai.com
 together.ai
 trust.anthropic.com
 v0.app
-windsurf-stable.codeium.com
-windsurf.com
 www.anthropic.com
 www.assemblyai.com
 www.cerebras.ai
@@ -192,12 +189,12 @@ www.suno.com
 www.tavily.com
 www.together.ai
 www.v0.app
-www.windsurf.com
 .antigravity.google
 .auth.openai.com
 .chatgpt.com
 .claude.ai
 .claudeusercontent.com
+.codeium.com
 .cursor.com
 .cursor.sh
 .githubcopilot.com
@@ -212,3 +209,6 @@ www.windsurf.com
 .oaiusercontent.com
 .perplexity.ai
 .poe.com
+.sora.com
+.windsurf.com
+.x.ai

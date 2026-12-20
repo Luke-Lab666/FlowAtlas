@@ -1,11 +1,12 @@
 # FlowAtlas Bundle: AI (DOMAIN-SET)
-# Rules: 257 (DOMAIN: 234, DOMAIN-SUFFIX: 23)
+# Rules: 257 (DOMAIN: 230, DOMAIN-SUFFIX: 27)
 # Sources: 77 files
 academy.claude.com
 account.siliconflow.cn
 ai.google.dev
 aicode.googleapis.com
 aistudio.google.com
+alkalimakersuite-pa.clients6.google.com
 android.chat.openai.com
 anthropic.com
 antigravity-cli-auto-updater-974169037036.us-central1.run.app
@@ -79,7 +80,6 @@ cohere.com
 console.anthropic.com
 console.deepgram.com
 console.groq.com
-console.x.ai
 copilot-proxy.githubusercontent.com
 coze.com
 creation-api.pika.art
@@ -97,7 +97,6 @@ dify.ai
 docs.anthropic.com
 docs.ollama.com
 docs.openwebui.com
-docs.x.ai
 docs.z.ai
 download.manus.im
 elevenlabs.io
@@ -116,6 +115,7 @@ hunyuan.tencent.com
 ideogram.ai
 image.civitai.com
 ios.chat.openai.com
+jules.google.com
 kimi.moonshot.cn
 klingai.com
 klingai.kuaishou.com
@@ -163,7 +163,6 @@ replicate.com
 runway.com
 runwayml.com
 sambanova.ai
-server.codeium.com
 siliconflow.cn
 siliconflow.com
 sso.claude.com
@@ -182,8 +181,6 @@ tongyi.aliyun.com
 trust.anthropic.com
 v0.app
 wenxin.baidu.com
-windsurf-stable.codeium.com
-windsurf.com
 www.anthropic.com
 www.assemblyai.com
 www.cerebras.ai
@@ -230,7 +227,6 @@ www.suno.com
 www.tavily.com
 www.together.ai
 www.v0.app
-www.windsurf.com
 xinghuo.xfyun.cn
 yiyan.baidu.com
 yuanbao.tencent.com
@@ -240,6 +236,7 @@ z.ai
 .chatgpt.com
 .claude.ai
 .claudeusercontent.com
+.codeium.com
 .cursor.com
 .cursor.sh
 .deepseek.com
@@ -258,3 +255,6 @@ z.ai
 .perplexity.ai
 .poe.com
 .qwen.ai
+.sora.com
+.windsurf.com
+.x.ai

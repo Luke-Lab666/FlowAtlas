@@ -1,3 +1,7 @@
 DOMAIN,line.me
 DOMAIN,www.line.me
-DOMAIN,static.line-scdn.net
+DOMAIN,access.line.me
+DOMAIN,liff.line.me
+DOMAIN,store.line.me
+DOMAIN-SUFFIX,line-scdn.net
+DOMAIN-SUFFIX,line-apps.com

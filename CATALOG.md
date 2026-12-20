@@ -30,12 +30,12 @@
 | [fal平台 · Fal](Surge/AI/Fal.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Fal.list) |
 | [Fireworks](Surge/AI/Fireworks.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Fireworks.list) |
 | [Fish语音 · FishAudio](Surge/AI/FishAudio.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/FishAudio.list) |
-| [Gemini](Surge/AI/Gemini.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Gemini.list) |
+| [Gemini](Surge/AI/Gemini.list) | 6 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Gemini.list) |
 | [GeminiEnterprise](Surge/AI/GeminiEnterprise.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/GeminiEnterprise.list) |
 | [Genspark](Surge/AI/Genspark.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Genspark.list) |
 | [GitHubCopilot](Surge/AI/GitHubCopilot.list) | 10 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/GitHubCopilot.list) |
 | [GoogleLabs](Surge/AI/GoogleLabs.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/GoogleLabs.list) |
-| [Grok-Platform](Surge/AI/Grok-Platform.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Grok-Platform.list) |
+| [Grok-Platform](Surge/AI/Grok-Platform.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Grok-Platform.list) |
 | [Grok](Surge/AI/Grok.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Grok.list) |
 | [Groq](Surge/AI/Groq.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Groq.list) |
 | [HuggingFace](Surge/AI/HuggingFace.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/HuggingFace.list) |
@@ -59,7 +59,7 @@
 | [Ollama](Surge/AI/Ollama.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Ollama.list) |
 | [OpenAI-API](Surge/AI/OpenAI-API.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/OpenAI-API.list) |
 | [OpenAI-Auth](Surge/AI/OpenAI-Auth.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/OpenAI-Auth.list) |
-| [OpenAI](Surge/AI/OpenAI.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/OpenAI.list) |
+| [OpenAI](Surge/AI/OpenAI.list) | 6 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/OpenAI.list) |
 | [OpenRouter](Surge/AI/OpenRouter.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/OpenRouter.list) |
 | [OpenWebUI](Surge/AI/OpenWebUI.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/OpenWebUI.list) |
 | [Perplexity](Surge/AI/Perplexity.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Perplexity.list) |
@@ -82,7 +82,7 @@
 | [Together](Surge/AI/Together.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Together.list) |
 | [V0](Surge/AI/V0.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/V0.list) |
 | [Wenxin](Surge/AI/Wenxin.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Wenxin.list) |
-| [Windsurf](Surge/AI/Windsurf.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Windsurf.list) |
+| [Windsurf](Surge/AI/Windsurf.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Windsurf.list) |
 | [腾讯元宝 · Yuanbao](Surge/AI/Yuanbao.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Yuanbao.list) |
 | [Zhipu](Surge/AI/Zhipu.list) | 7 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/AI/Zhipu.list) |
 
@@ -114,6 +114,7 @@
 | [GarageBand](Surge/Apple/GarageBand.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/GarageBand.list) |
 | [iCloud](Surge/Apple/iCloud.list) | 8 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/iCloud.list) |
 | [IDVerifier](Surge/Apple/IDVerifier.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/IDVerifier.list) |
+| [Apple iMessage 与 FaceTime · Messaging](Surge/Apple/Messaging.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/Messaging.list) |
 | [Push](Surge/Apple/Push.list) | 12 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/Push.list) |
 | [RCS](Surge/Apple/RCS.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/RCS.list) |
 | [Search](Surge/Apple/Search.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/Search.list) |
@@ -125,6 +126,7 @@
 | [TestFlight](Surge/Apple/TestFlight.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/TestFlight.list) |
 | [Time](Surge/Apple/Time.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/Time.list) |
 | [Wallpaper](Surge/Apple/Wallpaper.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/Wallpaper.list) |
+| [Apple 天气 · Weather](Surge/Apple/Weather.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/Weather.list) |
 
 ## Google
 
@@ -135,7 +137,7 @@
 | [AppsScript](Surge/Google/AppsScript.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/AppsScript.list) |
 | [Calendar](Surge/Google/Calendar.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Calendar.list) |
 | [Chat](Surge/Google/Chat.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Chat.list) |
-| [Cloud](Surge/Google/Cloud.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Cloud.list) |
+| [Cloud](Surge/Google/Cloud.list) | 6 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Cloud.list) |
 | [CloudDocs](Surge/Google/CloudDocs.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/CloudDocs.list) |
 | [Developers](Surge/Google/Developers.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Developers.list) |
 | [Docs](Surge/Google/Docs.list) | 8 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Docs.list) |
@@ -146,7 +148,7 @@
 | [Maps](Surge/Google/Maps.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Maps.list) |
 | [Meet](Surge/Google/Meet.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Meet.list) |
 | [Photos](Surge/Google/Photos.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Photos.list) |
-| [Play](Surge/Google/Play.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Play.list) |
+| [Play](Surge/Google/Play.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Play.list) |
 | [Scholar](Surge/Google/Scholar.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Scholar.list) |
 | [Search](Surge/Google/Search.list) | 9 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Search.list) |
 | [Sites](Surge/Google/Sites.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Google/Sites.list) |
@@ -291,7 +293,7 @@
 | [Instagram](Surge/Social/Instagram.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Instagram.list) |
 | [Jitsi会议 · JitsiMeet](Surge/Social/JitsiMeet.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/JitsiMeet.list) |
 | [Kakao](Surge/Social/Kakao.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Kakao.list) |
-| [LINE](Surge/Social/LINE.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/LINE.list) |
+| [LINE](Surge/Social/LINE.list) | 7 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/LINE.list) |
 | [LinkedIn](Surge/Social/LinkedIn.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/LinkedIn.list) |
 | [Mastodon.social · MastodonSocial](Surge/Social/MastodonSocial.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/MastodonSocial.list) |
 | [Matrix](Surge/Social/Matrix.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Matrix.list) |
@@ -321,7 +323,7 @@
 | [Crates](Surge/Developer/Crates.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Developer/Crates.list) |
 | [Docker](Surge/Developer/Docker.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Developer/Docker.list) |
 | [Gitee](Surge/Developer/Gitee.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Developer/Gitee.list) |
-| [GitHub](Surge/Developer/GitHub.list) | 19 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Developer/GitHub.list) |
+| [GitHub](Surge/Developer/GitHub.list) | 24 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Developer/GitHub.list) |
 | [GitHubActionsCompute](Surge/Developer/GitHubActionsCompute.list) | 6 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Developer/GitHubActionsCompute.list) |
 | [GitHubActionsStorage](Surge/Developer/GitHubActionsStorage.list) | 140 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Developer/GitHubActionsStorage.list) |
 | [GitHubAttestations](Surge/Developer/GitHubAttestations.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Developer/GitHubAttestations.list) |

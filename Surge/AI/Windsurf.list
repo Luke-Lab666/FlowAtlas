@@ -1,4 +1,2 @@
-DOMAIN,windsurf.com
-DOMAIN,server.codeium.com
-DOMAIN,windsurf-stable.codeium.com
-DOMAIN,www.windsurf.com
+DOMAIN-SUFFIX,windsurf.com
+DOMAIN-SUFFIX,codeium.com

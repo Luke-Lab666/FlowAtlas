@@ -1,8 +1,9 @@
 # FlowAtlas Bundle: Google (DOMAIN-SET)
-# Rules: 84 (DOMAIN: 79, DOMAIN-SUFFIX: 5)
+# Rules: 89 (DOMAIN: 82, DOMAIN-SUFFIX: 7)
 # Sources: 26 files
 accounts.google.com
 admin.google.com
+aiplatform.googleapis.com
 alt1-mtalk.google.com
 alt2-mtalk.google.com
 alt3-mtalk.google.com
@@ -11,6 +12,7 @@ alt5-mtalk.google.com
 alt6-mtalk.google.com
 alt7-mtalk.google.com
 alt8-mtalk.google.com
+android.clients.google.com
 calendar-json.googleapis.com
 calendar.google.com
 chat.google.com
@@ -58,6 +60,7 @@ pay.google.com
 photos.app.goo.gl
 photos.google.com
 photoslibrary.googleapis.com
+play-fe.googleapis.com
 play-lh.googleusercontent.com
 play.google.com
 play.googleapis.com
@@ -82,6 +85,8 @@ www.google.com
 www.google.com.hk
 .docs.google.com
 .drive.google.com
+.gcr.io
 .gmail.com
+.pkg.dev
 .sites.google.com
 .translate.goog

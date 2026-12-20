@@ -1,6 +1,7 @@
 # FlowAtlas Bundle: Social-Global (RULE-SET)
-# Rules: 99 (DOMAIN: 36, DOMAIN-SUFFIX: 52, IP-CIDR: 7, IP-CIDR6: 4)
+# Rules: 103 (DOMAIN: 38, DOMAIN-SUFFIX: 54, IP-CIDR: 7, IP-CIDR6: 4)
 # Sources: 23 files
+DOMAIN,access.line.me
 DOMAIN,accounts.kakao.com
 DOMAIN,accounts.snapchat.com
 DOMAIN,api.jitsi.net
@@ -13,6 +14,7 @@ DOMAIN,files.mastodon.social
 DOMAIN,kakao.com
 DOMAIN,kapi.kakao.com
 DOMAIN,kauth.kakao.com
+DOMAIN,liff.line.me
 DOMAIN,line.me
 DOMAIN,mastodon.social
 DOMAIN,matrix.org
@@ -20,8 +22,8 @@ DOMAIN,matrix.to
 DOMAIN,meet.jit.si
 DOMAIN,signin.webex.com
 DOMAIN,snapchat.com
-DOMAIN,static.line-scdn.net
 DOMAIN,static.snapchat.com
+DOMAIN,store.line.me
 DOMAIN,streaming.mastodon.social
 DOMAIN,teams.webex.com
 DOMAIN,viber.com
@@ -57,6 +59,8 @@ DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,instagr.am
 DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,licdn.com
+DOMAIN-SUFFIX,line-apps.com
+DOMAIN-SUFFIX,line-scdn.net
 DOMAIN-SUFFIX,linkedin.com
 DOMAIN-SUFFIX,lnkd.in
 DOMAIN-SUFFIX,m.me

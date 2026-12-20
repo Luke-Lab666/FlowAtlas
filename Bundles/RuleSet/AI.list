@@ -1,11 +1,12 @@
 # FlowAtlas Bundle: AI (RULE-SET)
-# Rules: 257 (DOMAIN: 234, DOMAIN-SUFFIX: 23)
+# Rules: 257 (DOMAIN: 230, DOMAIN-SUFFIX: 27)
 # Sources: 77 files
 DOMAIN,academy.claude.com
 DOMAIN,account.siliconflow.cn
 DOMAIN,ai.google.dev
 DOMAIN,aicode.googleapis.com
 DOMAIN,aistudio.google.com
+DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,android.chat.openai.com
 DOMAIN,anthropic.com
 DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
@@ -79,7 +80,6 @@ DOMAIN,cohere.com
 DOMAIN,console.anthropic.com
 DOMAIN,console.deepgram.com
 DOMAIN,console.groq.com
-DOMAIN,console.x.ai
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,coze.com
 DOMAIN,creation-api.pika.art
@@ -97,7 +97,6 @@ DOMAIN,dify.ai
 DOMAIN,docs.anthropic.com
 DOMAIN,docs.ollama.com
 DOMAIN,docs.openwebui.com
-DOMAIN,docs.x.ai
 DOMAIN,docs.z.ai
 DOMAIN,download.manus.im
 DOMAIN,elevenlabs.io
@@ -116,6 +115,7 @@ DOMAIN,hunyuan.tencent.com
 DOMAIN,ideogram.ai
 DOMAIN,image.civitai.com
 DOMAIN,ios.chat.openai.com
+DOMAIN,jules.google.com
 DOMAIN,kimi.moonshot.cn
 DOMAIN,klingai.com
 DOMAIN,klingai.kuaishou.com
@@ -163,7 +163,6 @@ DOMAIN,replicate.com
 DOMAIN,runway.com
 DOMAIN,runwayml.com
 DOMAIN,sambanova.ai
-DOMAIN,server.codeium.com
 DOMAIN,siliconflow.cn
 DOMAIN,siliconflow.com
 DOMAIN,sso.claude.com
@@ -182,8 +181,6 @@ DOMAIN,tongyi.aliyun.com
 DOMAIN,trust.anthropic.com
 DOMAIN,v0.app
 DOMAIN,wenxin.baidu.com
-DOMAIN,windsurf-stable.codeium.com
-DOMAIN,windsurf.com
 DOMAIN,www.anthropic.com
 DOMAIN,www.assemblyai.com
 DOMAIN,www.cerebras.ai
@@ -230,7 +227,6 @@ DOMAIN,www.suno.com
 DOMAIN,www.tavily.com
 DOMAIN,www.together.ai
 DOMAIN,www.v0.app
-DOMAIN,www.windsurf.com
 DOMAIN,xinghuo.xfyun.cn
 DOMAIN,yiyan.baidu.com
 DOMAIN,yuanbao.tencent.com
@@ -240,6 +236,7 @@ DOMAIN-SUFFIX,auth.openai.com
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,codeium.com
 DOMAIN-SUFFIX,cursor.com
 DOMAIN-SUFFIX,cursor.sh
 DOMAIN-SUFFIX,deepseek.com
@@ -258,3 +255,6 @@ DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,windsurf.com
+DOMAIN-SUFFIX,x.ai
