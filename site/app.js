@@ -202,15 +202,44 @@
     return [];
   }
 
-  function primarySurgeLine(item) {
+  function primarySurgeLine(item, useRaw = false) {
     const policy = item.example.includes(',DIRECT') ? 'DIRECT' : 'PROXY';
     if (item.domainSetUrl) {
-      return `DOMAIN-SET,${item.domainSetUrl},${policy}`;
+      const target = useRaw ? item.domainSetUrl : (item.domainSetMirrorUrl || item.domainSetUrl);
+      return `DOMAIN-SET,${target},${policy}`;
     }
+    const target = useRaw ? item.rawUrl : (item.mirrorUrl || item.rawUrl);
     if (item.view === 'regions' && !item.name.startsWith('CN')) {
-      return `RULE-SET,${item.rawUrl},${policy},no-resolve`;
+      return `RULE-SET,${target},${policy},no-resolve`;
     }
-    return `RULE-SET,${item.rawUrl},${policy}`;
+    return `RULE-SET,${target},${policy}`;
+  }
+
+  function buildDailyCombo(useRaw = false) {
+    const prefix = useRaw
+      ? 'https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/'
+      : ((state.primary && state.primary.summary && state.primary.summary.listMirrorBase)
+        || 'https://luke-lab666.github.io/FlowAtlas/lists/');
+    const label = useRaw ? 'GitHub Raw 备选' : 'Pages 镜像（默认）';
+    return [
+      `# FlowAtlas 日常主力组合（10 条 · ${label}，策略名按需替换）`,
+      `# 1. 可选细分例外（须置顶）`,
+      `RULE-SET,${prefix}Specific/Apple/SystemRecovery.list,DIRECT`,
+      `# 2. 高频海外纯域名聚合包（与下方 China-Direct 互斥无重叠）`,
+      `DOMAIN-SET,${prefix}Bundles/DomainSet/AI-Global.list,PROXY_AI`,
+      `DOMAIN-SET,${prefix}Bundles/DomainSet/Streaming-Global.list,PROXY_MEDIA`,
+      `DOMAIN-SET,${prefix}Bundles/DomainSet/Developer.list,PROXY`,
+      `DOMAIN-SET,${prefix}Bundles/DomainSet/Game-Global.list,PROXY_GAME`,
+      `# 3. 含第一方官方 IP 的聚合包（已含 no-resolve 且相邻网段已折叠）`,
+      `RULE-SET,${prefix}Bundles/RuleSet/Social-Global.list,PROXY`,
+      `# 4. 跨区生态（按需选 DIRECT 或代理策略组）`,
+      `DOMAIN-SET,${prefix}Bundles/DomainSet/Apple.list,DIRECT`,
+      `DOMAIN-SET,${prefix}Bundles/DomainSet/Microsoft.list,DIRECT`,
+      `# 5. 国内直连总包（已含 Streaming-CN / AI-CN / Game-CN，勿重复叠加）`,
+      `DOMAIN-SET,${prefix}Bundles/DomainSet/China-Direct.list,DIRECT`,
+      `# 6. 地区 IP 放主配置 [Rule] 末尾做国内兜底直连（模块版默认带 no-resolve）`,
+      `RULE-SET,${prefix}Regions/APNIC/CN.list,DIRECT`,
+    ].join('\n');
   }
 
   function renderHeaderMeta(summary) {
@@ -258,6 +287,7 @@
         </article>
       `;
     }).join('');
+    $('comboSnippet').textContent = buildDailyCombo(false);
   }
 
   function syncRecommendedVisibility() {
@@ -397,7 +427,7 @@
           <div class="row-actions">
             <a class="btn btn-sm btn-primary" href="${escapeHtml(item.installUrl)}" data-stop="1">导入</a>
             <button type="button" class="btn btn-sm" data-copy-ref="${escapeHtml(item.id)}">复制引用</button>
-            <a class="btn btn-sm" href="${escapeHtml(item.rawUrl)}" target="_blank" rel="noopener" data-stop="1">原文</a>
+            <a class="btn btn-sm" href="${escapeHtml(item.mirrorUrl || item.rawUrl)}" target="_blank" rel="noopener" data-stop="1">原文</a>
           </div>
         </td>
       </tr>
@@ -573,22 +603,19 @@
     $('detailTitle').textContent = item.title;
     $('detailPath').textContent = item.subtitle;
 
+    const mirrorTarget = item.domainSetMirrorUrl || item.mirrorUrl || item.rawUrl;
+    const rawTarget = item.domainSetUrl || item.rawUrl;
     const actionButtons = [
       `<a class="btn btn-primary btn-sm" id="drawerImportBtn" href="${escapeHtml(item.installUrl)}">一键导入 Surge</a>`,
       `<button type="button" class="btn btn-sm" id="toggleDrawerQrBtn" aria-expanded="false">${QR_ICON_SVG}<span>扫码导入</span></button>`,
       `<button type="button" class="btn btn-sm" id="copyModuleUrlBtn">复制模块链接</button>`,
-      `<button type="button" class="btn btn-sm" id="copyPrimaryRefBtn">复制引用</button>`,
-      `<a class="btn btn-sm" href="${escapeHtml(item.rawUrl)}" target="_blank" rel="noopener">Raw 原文</a>`,
+      `<button type="button" class="btn btn-sm" id="copyPrimaryRefBtn">复制引用（镜像）</button>`,
+      `<button type="button" class="btn btn-sm" id="copyRawRefBtn">复制 Raw</button>`,
+      `<a class="btn btn-sm" href="${escapeHtml(mirrorTarget)}" target="_blank" rel="noopener">镜像原文</a>`,
+      `<a class="btn btn-sm" href="${escapeHtml(rawTarget)}" target="_blank" rel="noopener">GitHub Raw</a>`,
       `<button type="button" class="btn btn-sm" id="copyShareLinkBtn">分享链接</button>`,
       `<a class="btn btn-sm" href="${escapeHtml(item.githubUrl)}" target="_blank" rel="noopener">GitHub</a>`,
     ];
-    if (item.domainSetUrl) {
-      actionButtons.splice(
-        5,
-        0,
-        `<a class="btn btn-sm" href="${escapeHtml(item.domainSetUrl)}" target="_blank" rel="noopener">DOMAIN-SET 原文</a>`
-      );
-    }
     $('detailActions').innerHTML = actionButtons.join('');
 
     // Reset & populate desktop QR fallback panel
@@ -612,7 +639,11 @@
     });
 
     $('copyPrimaryRefBtn').addEventListener('click', () => {
-      copyText(primarySurgeLine(item), '已复制 Surge 引用行');
+      copyText(primarySurgeLine(item, false), '已复制 Surge 引用行（Pages 镜像）');
+    });
+
+    $('copyRawRefBtn').addEventListener('click', () => {
+      copyText(primarySurgeLine(item, true), '已复制 Surge 引用行（GitHub Raw）');
     });
 
     $('copyShareLinkBtn').addEventListener('click', () => {
@@ -806,6 +837,13 @@
     });
     $('drawerCopyModBtn').addEventListener('click', () => {
       if (state.activeItem) copyText(state.activeItem.moduleUrl, '已复制 .sgmodule 模块链接');
+    });
+
+    $('copyComboMirrorBtn').addEventListener('click', () => {
+      copyText(buildDailyCombo(false) + '\n', '已复制 10 条日常主力配置（Pages 镜像）');
+    });
+    $('copyComboRawBtn').addEventListener('click', () => {
+      copyText(buildDailyCombo(true) + '\n', '已复制 10 条日常主力配置（GitHub Raw 备选）');
     });
 
     $('viewTabs').addEventListener('click', (e) => {

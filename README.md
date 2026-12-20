@@ -6,9 +6,9 @@
 
 ## 怎么选与怎么用
 
-1. **按场景直接引用（推荐）**：打开 [在线检索站](https://luke-lab666.github.io/FlowAtlas/) 或 [聚合规则目录](BUNDLES.md)，直接用 5～15 条 `DOMAIN-SET` / `RULE-SET` 搭完日常分流；纯域名聚合包优先用 `DOMAIN-SET`，含官方服务 IP 的聚合包用 `RULE-SET`。
-2. **复制单条或整份规则到自己的配置**：在 [GitHub Pages](https://luke-lab666.github.io/FlowAtlas/) 按分类或关键词搜索，一键复制单条规则、整份规则或 Surge 引用行，粘贴到自己的 `[Rule]` 或内联 `[Ruleset]`。
-3. **固定版本或离线使用**：在线订阅可将链接中的 `/main/` 替换为发布标签（例如 `/v1.1.0/`）；离线使用可在 [Releases](https://github.com/Luke-Lab666/FlowAtlas/releases) 下载对应 ZIP 并用 `SHA256SUMS` 校验。
+1. **按场景直接引用（推荐）**：打开 [在线检索站](https://luke-lab666.github.io/FlowAtlas/) 或 [聚合规则目录](BUNDLES.md)，直接用 **8～12 条** `DOMAIN-SET` / `RULE-SET` 搭完日常分流；纯域名聚合包优先用 `DOMAIN-SET`，含官方服务 IP 的聚合包用 `RULE-SET`。规则文件同时提供 **Pages 镜像（默认）**（`https://luke-lab666.github.io/FlowAtlas/lists/...`）与 **GitHub Raw（备选）**（`https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/...`），均由仓库规则文件自动构建。
+2. **一键导入 Surge 模块或复制规则**：在 [GitHub Pages](https://luke-lab666.github.io/FlowAtlas/) 按分类或关键词搜索，一键导入自动生成的 `.sgmodule` 模块（启用时将 `policy` 改为你自己的策略组名），或复制单条规则、整份规则与引用行。
+3. **固定版本或离线使用**：GitHub Raw 订阅可将链接中的 `/main/` 替换为发布标签（例如 `/v1.1.0/`）；离线使用可在 [Releases](https://github.com/Luke-Lab666/FlowAtlas/releases) 下载对应 ZIP 并用 `SHA256SUMS` 校验。
 
 ## 目录导航
 
@@ -42,26 +42,42 @@
 - **生态全家桶**：[OpenAI](Bundles/RuleSet/OpenAI.list)（合入 ChatGPT + Auth + API + 官网）、[Claude](Bundles/RuleSet/Claude.list)、[Gemini](Bundles/RuleSet/Gemini.list)、[Apple](Bundles/RuleSet/Apple.list)、[Google](Bundles/RuleSet/Google.list)、[Microsoft](Bundles/RuleSet/Microsoft.list)、[GitHub](Bundles/RuleSet/GitHub.list)、[Steam](Bundles/RuleSet/Steam.list)、[Telegram](Bundles/RuleSet/Telegram.list)、[Disney](Bundles/RuleSet/Disney.list)、[Hulu](Bundles/RuleSet/Hulu.list)、[YouTube](Bundles/RuleSet/YouTube.list)、[WeChat](Bundles/RuleSet/WeChat.list)、[Alibaba](Bundles/RuleSet/Alibaba.list)。
 - **策略组聚合**：[AI-Global](Bundles/RuleSet/AI-Global.list)、[AI-CN](Bundles/RuleSet/AI-CN.list)、[Streaming-Global](Bundles/RuleSet/Streaming-Global.list)、[Streaming-CN](Bundles/RuleSet/Streaming-CN.list)、[Social-Global](Bundles/RuleSet/Social-Global.list)、[Developer](Bundles/RuleSet/Developer.list)、[Game-Global](Bundles/RuleSet/Game-Global.list)、[Game-CN](Bundles/RuleSet/Game-CN.list)、[Cloud-Global](Bundles/RuleSet/Cloud-Global.list)、[Productivity-Global](Bundles/RuleSet/Productivity-Global.list)、[Knowledge](Bundles/RuleSet/Knowledge.list)、[Finance-Global](Bundles/RuleSet/Finance-Global.list)、[Shopping-Global](Bundles/RuleSet/Shopping-Global.list)、[SpeedTest](Bundles/RuleSet/SpeedTest.list)、[Life-Global](Bundles/RuleSet/Life-Global.list)、[China-Direct](Bundles/RuleSet/China-Direct.list)、[Network-DNS](Bundles/RuleSet/Network-DNS.list)（主库全部 683 份服务文件实现 100% 聚合覆盖）。
 
-### Surge 接入示例
+### 互斥组合与日常推荐顺序（10 条以内）
 
-以下片段仅演示规则类型、顺序与 `no-resolve` 用法，策略名请按你的配置自行替换：
+> **避免重复叠加（减少规则集遍历与内存占用）**：
+> - 订阅了 **`China-Direct`** 后，**不要再叠加 `Streaming-CN`、`AI-CN`、`Game-CN`**（`China-Direct` 已完整包含三者）。
+> - 订阅了 **`AI-Global`** 后，**无需再叠加 `OpenAI`、`Claude`、`Gemini`**（仅当你希望为其中某一家单独指定不同策略组时，将该生态包放在 `AI-Global` 之前）。
+> - 订阅了 **`Social-Global`** 后，**无需再叠加 `Telegram`**（前者已包含折叠后的 Telegram 官方 IP 段与域名）。
+> - **地区 IP 兜底**：一键导入的 `Modules/Regions/APNIC/*.sgmodule`（含 `CN*.sgmodule`）因模块规则排在主配置之前，已**默认附带 `no-resolve`** 以免提前触发本地 DNS；若要对未命中域名做国内 IP 兜底直连，请将不带 `no-resolve` 的 `CN.list` 写在主配置 `[Rule]` 末尾。
+
+以下 **10 条日常主力组合** 按优先级与命中热度排序，**默认使用 Pages 镜像**（`https://luke-lab666.github.io/FlowAtlas/lists/...`），如需切换 **GitHub Raw（备选）**，只需把前缀 `https://luke-lab666.github.io/FlowAtlas/lists/` 替换为 `https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/`；策略名请按你的配置自行替换：
 
 ```ini
 [Rule]
-# 1. 需要单独指定策略的细分规则放在对应聚合/主库之前
-RULE-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Apple/SystemRecovery.list,DIRECT
+# 1. 需要单独指定策略的细分规则放最前（可选，按需增减）
+RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Specific/Apple/SystemRecovery.list,DIRECT
 
-# 2. 纯域名聚合包优先使用更省内存的 DOMAIN-SET
-DOMAIN-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/OpenAI.list,PROXY_AI
-DOMAIN-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Streaming-Global.list,PROXY_MEDIA
-DOMAIN-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/China-Direct.list,DIRECT
+# 2. 高频海外纯域名聚合包（DOMAIN-SET；以下与下方 China-Direct 互斥无重叠）
+DOMAIN-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/DomainSet/AI-Global.list,PROXY_AI
+DOMAIN-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/DomainSet/Streaming-Global.list,PROXY_MEDIA
+DOMAIN-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/DomainSet/Developer.list,PROXY
+DOMAIN-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/DomainSet/Game-Global.list,PROXY_GAME
 
-# 3. 含第一方官方服务 IP 的聚合包使用 RULE-SET（文件内 IP 行已附带 no-resolve）
-RULE-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Telegram.list,PROXY_TG
+# 3. 含第一方官方服务 IP 的聚合包用 RULE-SET（文件内 IP 行已附带 no-resolve 且相邻网段已折叠）
+RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/RuleSet/Social-Global.list,PROXY
 
-# 4. 地区 IP 规则放域名规则之后：境外/防本地 DNS 泄露加 no-resolve，国内兜底直连可省略
-RULE-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/JP.list,PROXY_JP,no-resolve
-RULE-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/CN.list,DIRECT
+# 4. 跨区生态（按自身网络习惯选 DIRECT 或代理策略组）
+DOMAIN-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/DomainSet/Apple.list,DIRECT
+DOMAIN-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/DomainSet/Microsoft.list,DIRECT
+
+# 5. 国内直连总包（已含 Streaming-CN / AI-CN / Game-CN，请勿重复叠加）
+DOMAIN-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/DomainSet/China-Direct.list,DIRECT
+
+# 6. 地区 IP 放主配置 [Rule] 末尾：国内兜底直连可省 no-resolve；境外地区加 no-resolve
+RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Regions/APNIC/CN.list,DIRECT
+
+# GitHub Raw 备选前缀示例：
+# DOMAIN-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/AI-Global.list,PROXY_AI
 ```
 
 ## 域名规则

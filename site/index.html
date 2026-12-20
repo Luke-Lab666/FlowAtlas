@@ -88,6 +88,30 @@
         <p class="import-note">导入的是模块，启用时把 <code>policy</code> 改成你自己的策略组名；模块规则会排在现有规则前面。</p>
       </div>
       <div class="rec-grid" id="recommendedGrid"></div>
+      <details class="combo-guide" id="comboGuide">
+        <summary class="combo-summary">
+          <span class="combo-summary-main">
+            <strong>日常主力组合（10 条推荐顺序）与互斥说明</strong>
+            <span class="combo-summary-hint">装了 <code>China-Direct</code> 勿再叠 <code>Streaming-CN</code> / <code>AI-CN</code> / <code>Game-CN</code> · 默认走 Pages 镜像（含 GitHub Raw 备选）</span>
+          </span>
+          <span class="combo-toggle-text">展开查看</span>
+        </summary>
+        <div class="combo-body">
+          <ul class="combo-rules">
+            <li><strong>国内直连互斥</strong>：启用 <code>China-Direct</code> 后不要再叠加 <code>Streaming-CN</code>、<code>AI-CN</code>、<code>Game-CN</code>（已完整包含，重复叠加会增加遍历与内存）。</li>
+            <li><strong>海外 AI / 社交互斥</strong>：启用 <code>AI-Global</code> 后无需再叠 <code>OpenAI</code> / <code>Claude</code> / <code>Gemini</code>（仅单独拆节点时前置）；启用 <code>Social-Global</code> 后无需再叠 <code>Telegram</code>。</li>
+            <li><strong>地区 IP 顺序</strong>：<code>Regions/APNIC/*.sgmodule</code> 模块默认带 <code>no-resolve</code> 防止前置触发本地 DNS；如需对未命中域名做国内 IP 兜底直连，请把不带 <code>no-resolve</code> 的 <code>CN.list</code> 写在主配置 <code>[Rule]</code> 末尾。</li>
+          </ul>
+          <div class="combo-snippet-head">
+            <span class="combo-snippet-title">建议顺序（共 10 条 · 默认 Pages 镜像，策略名按需替换）</span>
+            <div class="combo-snippet-actions">
+              <button type="button" class="btn btn-sm btn-primary" id="copyComboMirrorBtn">复制 10 条配置（Pages 镜像）</button>
+              <button type="button" class="btn btn-sm" id="copyComboRawBtn">复制 GitHub Raw 备选</button>
+            </div>
+          </div>
+          <pre class="code-block"><code id="comboSnippet"></code></pre>
+        </div>
+      </details>
     </section>
 
     <section class="browse" id="browseSection" aria-label="分类浏览与全部规则">
