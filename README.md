@@ -25,7 +25,7 @@
 2. **区分规则格式（不可混用）**：
    - `Bundles/DomainSet/*.list` 为纯域名格式（`host` / `.suffix`），仅用于 Surge `DOMAIN-SET`。
    - 其余全部 `.list` 文件（含规则类型前缀或官方服务 IP）仅用于 Surge `RULE-SET`。
-3. **版本固定与离线校验**：Pages 镜像与 GitHub Raw 随 `main` 自动更新。如需固定快照，将 Raw URL 中的 `/main/` 替换为发布标签（例如 `/v1.1.2/`），或从 [Releases](https://github.com/Luke-Lab666/FlowAtlas/releases) 下载压缩包并校验 `SHA256SUMS`。
+3. **版本固定与离线校验**：Pages 镜像与 GitHub Raw 随 `main` 自动更新。如需固定快照，将 Raw URL 中的 `/main/` 替换为发布标签（例如 `/v2.0.0/`），或从 [Releases](https://github.com/Luke-Lab666/FlowAtlas/releases) 下载压缩包并校验 `SHA256SUMS`。
 4. **顺序与交集**：同一请求命中多个规则文件时，Surge 按 `[Rule]` 顺序取首个匹配。细分版需排在对应主库/聚合包之前；地区 IP 建议放 `[Rule]` 末尾按需附加 `no-resolve`。聚合包重叠关系见 [聚合包交集](BUNDLES.md#聚合包交集)。
 
 ```ini

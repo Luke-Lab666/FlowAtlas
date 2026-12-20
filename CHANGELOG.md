@@ -1,6 +1,6 @@
 # 变更记录
 
-## 未发布（main）
+## v2.0.0 · 四视图架构重构、业务细分重整与全库 23 分类补全
 
 - **架构精简与四视图重构（删除 `Exact/`、合并过碎系统文件、重写 `Specific/`）**：
   - 彻底移除冗余的 `Exact/` 视图（`Exact/` 目录、`EXACT.md`、`tools/exact.py`、`tools/exact_hosts.csv` 与 `Surge-Exact.zip`），全库精简为 **聚合包（`Bundles/`）· 主库服务（`Surge/`）· 业务细分（`Specific/`）· 地区 IP（`Regions/`）** 四个清晰视图，同步更新发布工作流与 Pages 界面。
