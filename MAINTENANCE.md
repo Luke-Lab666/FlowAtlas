@@ -26,7 +26,7 @@ python3 tools/build.py --output dist
 
 修改域名规则时，同步维护 [来源索引](SOURCES.md) 或 [待补证清单](REVIEW.md#待补证)。运行 `python3 tools/build.py --refresh` 更新 README 数量和 [规则文件目录](CATALOG.md)。新增分类时先在 README 增加分类示例行。若来源表使用“服务名 · 文件名”作为链接文字，文件目录会沿用这个名称。文件名省略 .list，同一文件在各行使用相同名称。
 
-新增细分文件时，同步更新 [细分目录](SPECIFIC.md)。每份文件在表中占一行，依次填写细分文件、主库原文件、按文件顺序列出的主机、官方依据和原文链接。每个主机必须是原文件后缀下的具体子域，或该文件已在来源索引中登记的精确主机。禁止复制整份原文件、跨文件归类、重复收录同一细分主机、附加策略字段或写入后缀规则。资料内容和主机用途需要人工核对。
+新增细分文件时，同步更新 [细分目录](SPECIFIC.md)。每份文件在表中占一行，依次填写细分文件、主库原文件、按文件顺序列出的主机、官方依据和原文链接。每个主机必须是原文件中有来源记录的后缀下的具体子域，或该文件已在来源索引中登记的精确主机。禁止复制整份原文件、跨文件归类、重复收录同一细分主机、附加策略字段或写入后缀规则。资料内容和主机用途需要人工核对。
 
 ## 在线复核
 
@@ -52,12 +52,23 @@ git diff --stat
 
 复现现有版本时，使用 [清单](Regions/APNIC/manifest.json) 中记录的原始报告和 SHA-256 摘要。若源站调整归档目录，可按快照编号查找相应年份。发布前核对地区范围和变化量，在 [变更记录](CHANGELOG.md) 写明变动。回退时从对应历史提交恢复规则、清单和说明，再重新检查。
 
+### 图标对照
+
+运行 `python3 tools/verify_assets.py` 单独复查[第九阶段的 Hulu 和 Netflix 图标](AUDIT-9.md#图标对照)。脚本只下载表中对应的公开资源，拒绝跳转，检查文件头和大小，再逐字节比较同组文件。网络错误或差异会返回非零退出码，需重新核对原站引用。相同的资源只能证明主机关联，不能确认请求频率和整个后缀的用途。
+
 ## Surge 真机验证
 
 当前仅完成离线检查和 DNS 查询。以下记录留待 Surge 客户端测试。记录平台、Surge 版本、命中的文件、覆盖冲突和测试日期。测试用例只说明匹配范围。
 
 | 输入 | 预期匹配 | 真机结果 |
 | --- | --- | --- |
+| cdn-0.nflximg.com | Media/Netflix.list | 未测 |
+| other.nflximg.com | 不命中 Netflix | 未测 |
+| assets.huluim.com | Media/Hulu.list | 未测 |
+| other.huluim.com | 不命中 Hulu | 未测 |
+| jtvnw.twitchcdn.net | Media/Twitch.list | 未测 |
+| other.twitchcdn.net | 不命中 Twitch | 未测 |
+| www-apple-com.translate.goog | Google/Translate.list | 未测 |
 | ws.chatgpt.com | AI/ChatGPT.list | 未测 |
 | examplechatgpt.com | 不命中 ChatGPT | 未测 |
 | prod-static.disney-plus.net | Media/DisneyShared.list | 未测 |

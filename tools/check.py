@@ -69,9 +69,10 @@ def check_specific(rules, documented):
                     raise ValueError(f"{name} 的 {host} 必须是 {parent} 中有依据的精确主机")
                 continue
             parts = host.split(".")
-            if not any(rules.get(".".join(parts[i:])) == ("DOMAIN-SUFFIX", parent)
-                       for i in range(1, len(parts))):
-                raise ValueError(f"{parent} 未覆盖 {name} 中的 {host}")
+            suffixes = (".".join(parts[i:]) for i in range(1, len(parts)))
+            if not any(suffix in documented and rules.get(suffix) == ("DOMAIN-SUFFIX", parent)
+                       for suffix in suffixes):
+                raise ValueError(f"{parent} 缺少覆盖 {name} 中 {host} 的已补证后缀")
     if by_file:
         raise ValueError(f"缺少细分索引 {sorted(by_file)}")
     return details

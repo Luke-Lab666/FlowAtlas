@@ -1,8 +1,10 @@
 suffix,sample,reference
 actions.githubusercontent.com,mpsghub.actions.githubusercontent.com,https://api.github.com/meta
 appattest.apple.com,register.appattest.apple.com,https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps
+apple-livephotoskit.com,cdn.apple-livephotoskit.com,https://cdn.apple-livephotoskit.com/lpk/1/livephotoskit.js
 apple-mapkit.com,cdn.apple-mapkit.com,https://maps.apple.com/
 bilivideo.com,bvc-drm.bilivideo.com,https://s1.hdslb.com/bfs/static/player/main/core.6dcbfdb4.js
+blzstatic.com,catalog.blzstatic.com,https://account.battle.net/
 cdninstagram.com,static.cdninstagram.com,https://www.instagram.com
 delivery.mp.microsoft.com,msedge.b.dl.delivery.mp.microsoft.com,https://learn.microsoft.com/en-us/deployedge/microsoft-edge-security-endpoints
 discordapp.net,media.discordapp.net,https://docs.discord.com/developers/reference
@@ -14,7 +16,6 @@ githubassets.com,github.githubassets.com,https://docs.github.com/en/copilot/refe
 gitlab-static.net,cdn.registry.gitlab-static.net,https://docs.gitlab.com/user/gitlab_com/
 hdslb.com,s1.hdslb.com,https://www.bilibili.tv
 hitv.com,s1.hitv.com,https://www.mgtv.com
-huluim.com,assets.huluim.com,https://dns.google/resolve?name=assets.huluim.com&type=A
 jtvnw.net,static-cdn.jtvnw.net,https://www.twitch.tv
 kastatic.org,cdn.kastatic.org,https://support.khanacademy.org/hc/en-us
 licdn.com,static.licdn.com,https://www.linkedin.com
@@ -38,6 +39,7 @@ slack-edge.com,a.slack-edge.com,https://slack.com
 spotifycdn.com,open.spotifycdn.com,https://open.spotify.com
 tiktokcdn-us.com,lf16-config.tiktokcdn-us.com,https://www.tiktok.com
 tiktokcdn.com,sf16-sg.tiktokcdn.com,https://www.tiktok.com
+translate.goog,www-apple-com.translate.goog,https://translate.google.com/translate?sl=auto&tl=zh-CN&u=https%3A%2F%2Fwww.apple.com%2F
 ttvnw.net,usher.ttvnw.net,https://www.twitch.tv
 twimg.com,ton.twimg.com,https://help.x.com/en/using-x/url-shortener
 vscode-cdn.net,main.vscode-cdn.net,https://vscode.dev

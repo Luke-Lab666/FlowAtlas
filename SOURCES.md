@@ -1313,3 +1313,17 @@
 | [V0](Surge/AI/V0.list) | `v0.app` | [v0.app](https://v0.app/) |
 | [Windsurf](Surge/AI/Windsurf.list) | `windsurf.com`、`server.codeium.com`、`windsurf-stable.codeium.com` | [docs.windsurf.com](https://docs.windsurf.com/troubleshooting/windsurf-common-issues) |
 | [腾讯元宝 · Yuanbao](Surge/AI/Yuanbao.list) | `yuanbao.tencent.com`、`static.yuanbao.tencent.com` | [yuanbao.tencent.com](https://yuanbao.tencent.com/) |
+
+## 第九阶段复核
+
+证据范围与调整记录见[第九阶段复核](AUDIT-9.md)。图标比对使用原始文件字节。响应头、跳转与 DNS 别名可能随时间或地区变化。
+
+| 规则文件 | 匹配范围 | 依据与核对结果 |
+| --- | --- | --- |
+| [Apple/AppleMusic](Surge/Apple/AppleMusic.list) | `audio-ssl.itunes.apple.com` | [Apple 歌曲查询](https://itunes.apple.com/search?term=apple&entity=song&limit=5)中歌曲的 previewUrl 返回此音频试听主机，trackViewUrl 指向 Apple Music。 |
+| [Game/Blizzard](Surge/Game/Blizzard.list) | `*.blzstatic.com` | [战网导航脚本](https://navbar.blizzard.com/static/v1/nav-battlenet.js)的 _detectCDN 识别根域及带点边界的子域。[账号页](https://account.battle.net/)的响应头在 img-src 中允许 catalog.blzstatic.com。 |
+| [Media/Netflix](Surge/Media/Netflix.list) | `*.nflxvideo.net` | [Netflix 首页](https://www.netflix.com/)与[测试视频页面](https://www.netflix.com/watch/80018499)的 Via 响应头分别出现 c000.lax009.ix.nflxvideo.net 与 c000.lax001.ix.nflxvideo.net。可确认 Netflix 服务链路关联，不能据此区分播放器和网页请求。 |
+| [Media/Netflix](Surge/Media/Netflix.list) | `cdn-0.nflximg.com`、`cdn-1.nflximg.com`、`cdn-2.nflximg.com` | [官网图标](https://assets.nflxext.com/us/ffe/siteui/common/icons/nficon2023.ico)与 [cdn-0](https://cdn-0.nflximg.com/us/ffe/siteui/common/icons/nficon2023.ico)、[cdn-1](https://cdn-1.nflximg.com/us/ffe/siteui/common/icons/nficon2023.ico)、[cdn-2](https://cdn-2.nflximg.com/us/ffe/siteui/common/icons/nficon2023.ico) 对应资源逐字节一致。 |
+| [Media/Hulu](Surge/Media/Hulu.list) | `assets.huluim.com`、`assetshuluimcom-a.akamaihd.net` | [登录页](https://auth.hulu.com/web/login)引用的[图标](https://assetshuluimcom-a.akamaihd.net/h3o/icons/favicon.ico.png)、[资源主机图标](https://assets.huluim.com/h3o/icons/favicon.ico.png)和[官网图标](https://www.hulu.com/favicon.ico)逐字节一致。 |
+| [Media/Twitch](Surge/Media/Twitch.list) | `jtvnw.twitchcdn.net` | [Twitch 首页](https://www.twitch.tv/)引用 static-cdn.jtvnw.net，其 [CNAME](https://dns.google/resolve?name=static-cdn.jtvnw.net&type=CNAME) 指向此主机。保留原始请求域的匹配，不假定客户端会匹配别名。 |
+| [Google/Translate](Surge/Google/Translate.list) | `*.translate.goog` | Google 网页翻译分别将 [Apple 官网](https://translate.google.com/translate?sl=auto&tl=zh-CN&u=https%3A%2F%2Fwww.apple.com%2F)与 [Google 开发者站](https://translate.google.com/translate?sl=auto&tl=zh-CN&u=https%3A%2F%2Fdevelopers.google.com%2F)转到 www-apple-com.translate.goog 和 developers-google-com.translate.goog。按翻译后的请求域归类，原站域名不受影响。 |

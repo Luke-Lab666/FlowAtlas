@@ -12,6 +12,7 @@ import build
 import check
 import dns_report
 import regions
+import verify_assets
 
 
 class DomainTests(unittest.TestCase):
@@ -28,6 +29,17 @@ class DomainTests(unittest.TestCase):
             "streaming.mastodon.social": "Social/MastodonSocial",
             "api.siliconflow.cn": "AI/SiliconFlow",
             "api.siliconflow.com": "AI/SiliconFlow",
+            "audio-ssl.itunes.apple.com": "Apple/AppleMusic",
+            "catalog.blzstatic.com": "Game/Blizzard",
+            "cdn-0.nflximg.com": "Media/Netflix",
+            "cdn-1.nflximg.com": "Media/Netflix",
+            "cdn-2.nflximg.com": "Media/Netflix",
+            "assets.huluim.com": "Media/Hulu",
+            "assetshuluimcom-a.akamaihd.net": "Media/Hulu",
+            "static-cdn.jtvnw.net": "Media/Twitch",
+            "jtvnw.twitchcdn.net": "Media/Twitch",
+            "www-apple-com.translate.goog": "Google/Translate",
+            "developers-google-com.translate.goog": "Google/Translate",
             "www.freshippo.com": "Food/Hema",
             "www.uber.com": "Transit/Uber",
             "www.ubereats.com": "Food/UberEats",
@@ -88,6 +100,10 @@ class DomainTests(unittest.TestCase):
             self.assertEqual(match(name), ["Surge/" + path + ".list"])
         for name in ("other.steamchina.com", "x.player.kick.com", "other.mastodon.social",
                      "test.api.siliconflow.cn", "api.siliconflow.com.example",
+                     "huluim.com", "www.huluim.com", "test.assets.huluim.com",
+                     "nflximg.com", "other.nflximg.com", "x.cdn-0.nflximg.com",
+                     "twitchcdn.net", "other.twitchcdn.net", "unrelated.akamaihd.net",
+                     "translate.goog.example", "othertranslate.goog", "other.goog",
                      "other.cloud.microsoft", "tenant.developers.google.cn",
                      "www.hema.com", "x.hotel.fliggy.com", "x.api.jdl.com",
                      "other.gov.cn", "other.www.gov.cn", "www.gov.cn.example",
@@ -101,6 +117,17 @@ class DomainTests(unittest.TestCase):
                      "examplechatgpt.com", "chatgpt.com.example", "x.api.openai.com",
                      "example.1drv.com", "bsky.video", "unrelated.googleapis.com"):
             self.assertEqual(match(name), [])
+
+    def test_public_icon_comparisons(self):
+        signature, *urls = verify_assets.ICONS["Hulu"]
+        image = signature + b"example"
+        with patch.object(verify_assets, "fetch", return_value=image):
+            self.assertEqual(len(verify_assets.verify(signature, *urls)), 64)
+        for data in (b"", b"<html>blocked", image + b"changed",
+                     signature + bytes(verify_assets.LIMIT)):
+            with patch.object(verify_assets, "fetch", side_effect=[image, data, image]):
+                with self.assertRaises(ValueError):
+                    verify_assets.verify(signature, *urls)
 
     def test_reject_bad_input(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(check, "ROOT", Path(tmp)):
@@ -157,19 +184,21 @@ class DomainTests(unittest.TestCase):
             rules = {"example.org": ("DOMAIN-SUFFIX", "Surge/Base.list")}
             item.write_text(f"DOMAIN,{host}\n")
             index.write_text(row)
-            self.assertIn(host, check.check_specific(rules, set()))
+            self.assertIn(host, check.check_specific(rules, {"example.org"}))
+            with self.assertRaises(ValueError):
+                check.check_specific(rules, set())
             for invalid in ("", row + "\n" + row, row.replace("Base.list", "Other.list"),
                             row.replace(host, "other.example.org"), row.replace(check.RAW, ""),
                             row.replace("[Docs](https://example.org)", "")):
                 index.write_text(invalid)
                 with self.assertRaises(ValueError):
-                    check.check_specific(rules, set())
+                    check.check_specific(rules, {"example.org"})
             for kind, name in (("DOMAIN-SUFFIX", host), ("DOMAIN", "example.org"),
                                ("DOMAIN", "play.badexample.org")):
                 item.write_text(f"{kind},{name}\n")
                 index.write_text(row.replace(host, name))
                 with self.assertRaises(ValueError):
-                    check.check_specific(rules, set())
+                    check.check_specific(rules, {"example.org"})
 
     def test_documented_subset_and_parent(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(check, "ROOT", Path(tmp)):

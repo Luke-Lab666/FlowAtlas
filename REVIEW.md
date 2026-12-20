@@ -43,24 +43,20 @@
 
 第五阶段逐条复核了余下 30 条。13 条已补充依据，其中 2 条收窄到精确主机。另有 2 条移出，保留历史记录。详见[第五阶段复核](AUDIT.md)。
 
+[第九阶段复核](AUDIT-9.md)核对了剩余 15 条，其中 3 条保留原匹配并补证，3 条收窄到具体主机，余下 9 条见下表。
+
 ## 待补证
 
 以下规则仍在对应文件中，保持原有匹配。所列链接是已经检查过的资料，不足以确认目标主机。无法从一个首页或一次请求推断域名已停用。后续可依据新的官方说明或经授权的实际请求复核。
 
 | 组别 | 规则文件 | 待查规则 | 查阅资料 | 尚缺依据 |
 | --- | --- | --- | --- | --- |
-| A | [Developer/Gitee](Surge/Developer/Gitee.list) | `DOMAIN-SUFFIX,gitee.io` | [gitee.com](https://gitee.com) | 需核对 Pages 业务当前的自定义站点与托管后缀。 |
+| A | [Developer/Gitee](Surge/Developer/Gitee.list) | `DOMAIN-SUFFIX,gitee.io` | [Gitee 官方博客](https://blog.gitee.com/2018/07/05/hexo_hugo/) | 旧文确认 Pages 服务，尚未确认当前使用 gitee.io 托管的范围。 |
 | B | [Apple/AppleMaps](Surge/Apple/AppleMaps.list) | `DOMAIN,gsp-ssl.ls.apple.com` | [maps.apple.com](https://maps.apple.com) | 地图网页未列出这两个位置服务主机，需区分地图和系统定位。 |
 | B | [Apple/AppleMaps](Surge/Apple/AppleMaps.list) | `DOMAIN,gspe35-ssl.ls.apple.com` | [maps.apple.com](https://maps.apple.com) | 地图网页未列出这两个位置服务主机，需区分地图和系统定位。 |
-| B | [Apple/AppleMusic](Surge/Apple/AppleMusic.list) | `DOMAIN,audio-ssl.itunes.apple.com` | [music.apple.com](https://music.apple.com) | Apple 列出了共享的 iTunes 域，未确认这个音频主机当前的业务范围。 |
 | B | [Apple/iCloud](Surge/Apple/iCloud.list) | `DOMAIN-SUFFIX,icloud.net` | [www.icloud.com](https://www.icloud.com/) | [SOA](https://dns.google/resolve?name=icloud.net&type=SOA) 指向 Apple 的域名管理系统，尚缺 iCloud 业务请求依据。 |
 | B | [Google/Drive](Surge/Google/Drive.list) | `DOMAIN,drive.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis/drive/v3/rest) | 控制台使用同名服务标识，但 Drive v3 发现文档指向共享的 www.googleapis.com。 |
-| B | [Google/Translate](Surge/Google/Translate.list) | `DOMAIN,translate.googleusercontent.com` | [docs.cloud.google.com](https://docs.cloud.google.com/translate/docs/reference/rest) | 翻译 API 文档未确认此内容主机。 |
+| B | [Google/Translate](Surge/Google/Translate.list) | `DOMAIN,translate.googleusercontent.com` | [docs.cloud.google.com](https://docs.cloud.google.com/translate/docs/reference/rest) | 网页翻译跳转使用 translate.goog，尚未确认这个旧主机。 |
 | C | [Productivity/Zoom](Surge/Productivity/Zoom.list) | `DOMAIN-SUFFIX,zoomcdn.net` | [support.zoom.com](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060548) | 官方防火墙说明中的同名地址清单文件并不能证明域名归属。 |
-| D | [Media/Bilibili](Surge/Media/Bilibili.list) | `DOMAIN-SUFFIX,bilivideo.cn` | [www.bilibili.tv](https://www.bilibili.tv) | 已找到静态资源域，尚缺 bilivideo.cn 的播放证据，播放器引用的是另一个后缀 bilivideo.com。 |
-| D | [Media/Hulu](Surge/Media/Hulu.list) | `DOMAIN-SUFFIX,huluim.com` | [help.hulu.com](https://help.hulu.com/) | [SOA](https://dns.google/resolve?name=huluim.com&type=SOA) 列出 Hulu 管理联系域，尚缺当前页面或应用的实际资源引用。 |
-| D | [Media/Netflix](Surge/Media/Netflix.list) | `DOMAIN-SUFFIX,nflximg.com` | [www.netflix.com](https://www.netflix.com) | [cdn-0 的别名](https://dns.google/resolve?name=cdn-0.nflximg.com&type=A) 含 Netflix 名称，仍缺当前图片引用。 |
-| D | [Media/Netflix](Surge/Media/Netflix.list) | `DOMAIN-SUFFIX,nflxvideo.net` | [www.netflix.com](https://www.netflix.com) | 需确认 Netflix 播放器或官方网络资料中的视频请求主机。 |
-| D | [Media/Twitch](Surge/Media/Twitch.list) | `DOMAIN-SUFFIX,twitchcdn.net` | [www.twitch.tv](https://www.twitch.tv) | 已核对其他流媒体及资源域，未找到该后缀的直接材料。 |
+| D | [Media/Bilibili](Surge/Media/Bilibili.list) | `DOMAIN-SUFFIX,bilivideo.cn` | [www.bilibili.tv](https://www.bilibili.tv) | [播放接口样本](https://api.bilibili.com/x/player/playurl?avid=170001&cid=279786&qn=16)使用 bilivideo.com，未确认 bilivideo.cn。 |
 | E | [Social/Discord](Surge/Social/Discord.list) | `DOMAIN-SUFFIX,discordcdn.com` | [docs.discord.com](https://docs.discord.com/developers/reference) | 官方文档列出 cdn.discordapp.com，未确认另一个独立后缀。 |
-| F | [Game/Blizzard](Surge/Game/Blizzard.list) | `DOMAIN-SUFFIX,blzstatic.com` | [www.blizzard.com](https://www.blizzard.com) | 暴雪首页使用多种资源域，未确认这一后缀仍在使用。 |
