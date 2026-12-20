@@ -4,3 +4,5 @@ DOMAIN,help.uber.com
 DOMAIN,m.uber.com
 DOMAIN,riders.uber.com
 DOMAIN,uber.com
+DOMAIN-SUFFIX,uberinternal.com
+DOMAIN-SUFFIX,uber-assets.com

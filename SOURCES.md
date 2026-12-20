@@ -2078,3 +2078,67 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [钉钉 · DingTalk](Surge/Productivity/DingTalk.list) | `*.dingtalk.jp`、`*.dingtalk.com.cn`、`*.qwenwork.cn` | [www.dingtalk.com](https://www.dingtalk.com/) | 钉钉官方备用域与官网引用生态域补全（alibabadns / taobao.com，DoH 核验） |
 | [WPS 国内版与金山文档 · WPSCN](Surge/Productivity/WPSCN.list) | `*.wpscdn.cn`、`*.wpscdn.com`、`*.kingsoft.com`、`*.ksord.com`、`*.qwps.cn`、`*.wps.com.cn` | [www.wps.cn](https://www.wps.cn/) | 金山办公 WPS 国内静态 CDN、在线文档与母公司官方域补全（kingsoft/kingclouddns，DoH 核验） |
 | [阿里云盘 · AliyunDrive](Surge/Productivity/AliyunDrive.list) | `*.aliyundrive.net` | [www.alipan.com](https://www.alipan.com/) | 阿里云盘官方基础设施域 aliyundrive.net 补全（alibabadns，DoH 核验） |
+
+## 第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics）
+
+基于 TLS SAN、权威 NS 与活区 DoH 独立核验，补齐航空、交通、旅行、餐饮与物流 5 大生活服务分类 59 份服务的第一方域名与地区站，严格保持国内/海外边界与公共政务域边界。
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [飞猪 · Fliggy](Surge/Travel/Fliggy.list) | `*.alitrip.com`、`*.feizhu.cn`、`*.feizhu.com`、`*.fliggy.hk` | [www.fliggy.com](https://www.fliggy.com/) | 飞猪 TLS SAN 实测发现的阿里旅行与香港域补全（taobao.com / alibabadns，DoH 核验） |
+| [Booking.com · Booking](Surge/Travel/Booking.list) | `*.priceline.com`、`*.kayak.com`、`*.rentalcars.com` | [www.booking.com](https://www.booking.com/) | Booking Holdings 旗下 Priceline / KAYAK / Rentalcars 官方域补全（DoH 核验） |
+| [爱彼迎 · Airbnb](Surge/Travel/Airbnb.list) | `*.airbnb.co.uk`、`*.airbnb.ca`、`*.airbnb.com.au`、`*.airbnb.jp`、`*.airbnb.de`、`*.airbnb.fr`、`*.airbnb.es`、`*.airbnb.it`、`*.airbnb.co.kr`、`*.airbnb.com.tw`、`*.airbnb.com.hk`、`*.airbnb.com.sg`、`*.abnb.me` | [www.airbnb.com](https://www.airbnb.com/) | Airbnb 全球主要地区站点与短链 abnb.me 补全（DoH 核验） |
+| [Travel/Agoda](Surge/Travel/Agoda.list) | `*.agoda.com.hk`、`*.agoda.jp` | [www.agoda.com](https://www.agoda.com/) | Agoda 香港与日本站官方域补全（ultradns，DoH 核验） |
+| [Travel/Expedia](Surge/Travel/Expedia.list) | `*.expedia.co.uk`、`*.expedia.ca`、`*.expedia.co.jp`、`*.expedia.com.au`、`*.expedia.de`、`*.expedia.fr`、`*.expedia.com.hk`、`*.expedia.com.sg`、`*.expedia.com.tw`、`*.expedia.co.kr`、`*.vrbo.com`、`*.orbitz.com`、`*.travelocity.com`、`*.hotwire.com`、`*.expediagroup.com` | [www.expedia.com](https://www.expedia.com/) | Expedia Group 全球地区站及旗下 Vrbo / Orbitz / Travelocity / Hotwire 补全（ultradns2，DoH 核验） |
+| [Hotels.com · Hotels](Surge/Travel/Hotels.list) | `*.hotels.co.uk` | [www.hotels.com](https://www.hotels.com/) | Hotels.com 英国官方站补全（ultradns2，DoH 核验） |
+| [万豪 · Marriott](Surge/Travel/Marriott.list) | `*.marriott.co.jp`、`*.marriott.co.uk`、`*.marriott.de`、`*.marriottbonvoy.com`、`*.ritzcarlton.com` | [www.marriott.com](https://www.marriott.com/) | 万豪旅享家与丽思卡尔顿官方域补全（DoH 核验） |
+| [希尔顿 · Hilton](Surge/Travel/Hilton.list) | `*.hilton.co.uk`、`*.hilton.co.jp`、`*.hiltonhonors.com`、`*.waldorfastoria.com` | [www.hilton.com](https://www.hilton.com/) | 希尔顿荣誉客会与华尔道夫官方域补全（DoH 核验） |
+| [凯悦 · Hyatt](Surge/Travel/Hyatt.list) | `*.hyatt.co.jp`、`*.worldofhyatt.com` | [www.hyatt.com](https://www.hyatt.com/) | 凯悦天地与日本站官方域补全（DoH 核验） |
+| [雅高 · Accor](Surge/Travel/Accor.list) | `*.accorhotels.com`、`*.all.com` | [all.accor.com](https://all.accor.com/) | 雅高心悦界 ALL 与雅高酒店官方域补全（DoH 核验） |
+| [客路 · Klook](Surge/Travel/Klook.list) | `*.klook.io`、`*.klktech.com` | [www.klook.com](https://www.klook.com/) | 客路 Klook 静态/技术域补全（DoH 核验） |
+| [Travel/KKday](Surge/Travel/KKday.list) | `*.kkday.me` | [www.kkday.com](https://www.kkday.com/) | KKday 官方短链域补全（DoH 核验） |
+| [天巡 · Skyscanner](Surge/Travel/Skyscanner.list) | `*.skyscanner.co.uk`、`*.skyscanner.jp`、`*.skyscanner.com.hk`、`*.skyscanner.com.sg`、`*.skyscanner.com.tw`、`*.skyscanner.de`、`*.skyscanner.fr`、`*.skyscanner.com.au`、`*.skyscanner.ca`、`*.skyscanner.co.kr`、`*.skyscnr.com` | [www.skyscanner.com](https://www.skyscanner.com/) | Skyscanner 全球各地区站与静态资源域 skyscnr.com 补全（DoH 核验） |
+| [马蜂窝 · Mafengwo](Surge/Travel/Mafengwo.list) | `*.mafengwo.com`、`*.mafengwo.net` | [www.mafengwo.cn](https://www.mafengwo.cn/) | 马蜂窝静态资源域与 .com 官方域补全（DoH 核验） |
+| [同程旅行 · Tongcheng](Surge/Travel/Tongcheng.list) | `*.17u.cn`、`*.17u.com`、`*.17usoft.com`、`*.ly.cn` | [www.ly.com](https://www.ly.com/) | 同程旅行 17u / 17usoft / ly.cn 官方域补全（DoH 核验） |
+| [华住 · HWorld](Surge/Travel/HWorld.list) | `*.huazhu.cn` | [www.huazhu.com](https://www.huazhu.com/) | 华住会国内短域 huazhu.cn 补全（DoH 核验） |
+| [锦江 · JinJiang](Surge/Travel/JinJiang.list) | `*.jinjiang.com` | [www.jinjianghotels.com](https://www.jinjianghotels.com/) | 锦江集团官方主域 jinjiang.com 补全（DoH 核验） |
+| [途家 · Tujia](Surge/Travel/Tujia.list) | `*.tujia.cn` | [www.tujia.com](https://www.tujia.com/) | 途家民宿国内域补全（DoH 核验） |
+| [优步 · Uber](Surge/Transit/Uber.list) | `*.uberinternal.com`、`*.uber-assets.com` | [www.uber.com](https://www.uber.com/) | Uber 静态资源与接口域补全（与 UberEats 保持 uber.com 精确拆分，DoH 核验） |
+| [Grab](Surge/Transit/Grab.list) | `*.grabtaxi.com`、`*.myteksi.com`、`*.grabpay.com` | [www.grab.com](https://www.grab.com/) | Grab 旗下 GrabTaxi / GrabPay / MyTeksi 官方域补全（与 GrabFood 保持 grab.com 精确拆分，DoH 核验） |
+| [Transit/Lyft](Surge/Transit/Lyft.list) | `*.lyft.net` | [www.lyft.com](https://www.lyft.com/) | Lyft 官方基础设施域 lyft.net 补全（DoH 核验） |
+| [Transit/Gojek](Surge/Transit/Gojek.list) | `*.gojek.io`、`*.gojekapi.com`、`*.gopay.co.id` | [www.gojek.com](https://www.gojek.com/) | Gojek API 与 GoPay 官方域补全（DoH 核验） |
+| [赫兹 · Hertz](Surge/Transit/Hertz.list) | `*.hertz.co.uk`、`*.hertz.ca`、`*.hertz.com.au`、`*.hertz.de`、`*.hertz.fr` | [www.hertz.com](https://www.hertz.com/) | 赫兹租车主要海外地区站补全（ns*.hertz.com，DoH 核验） |
+| [安飞士 · Avis](Surge/Transit/Avis.list) | `*.avis.co.uk`、`*.avis.ca`、`*.avis.com.au`、`*.budget.com` | [www.avis.com](https://www.avis.com/) | Avis Budget Group 官方域补全（DoH 核验） |
+| [Transit/Enterprise](Surge/Transit/Enterprise.list) | `*.enterprise.co.uk`、`*.enterprise.ca`、`*.alamo.com`、`*.nationalcar.com` | [www.enterprise.com](https://www.enterprise.com/) | Enterprise Holdings 及旗下 Alamo / National 租车官方域补全（ns*.enterprise.com，DoH 核验） |
+| [Sixt租车 · Sixt](Surge/Transit/Sixt.list) | `*.sixt.de`、`*.sixt.co.uk`、`*.sixt.fr`、`*.sixt.es`、`*.sixt.it` | [www.sixt.com](https://www.sixt.com/) | Sixt 欧洲地区官方站点补全（ns14.net，DoH 核验） |
+| [德铁 · DeutscheBahn](Surge/Transit/DeutscheBahn.list) | `*.deutschebahn.com`、`*.db.de`、`*.bahn.com` | [www.bahn.de](https://www.bahn.de/) | 德国铁路 Deutsche Bahn 官方主域与短域补全（DoH 核验） |
+| [Transit/Trainline](Surge/Transit/Trainline.list) | `*.trainline.com`、`*.trainline.eu`、`*.trainline.fr` | [www.thetrainline.com](https://www.thetrainline.com/) | Trainline 欧洲多地区官方域补全（同 Cloudflare NS，DoH 核验） |
+| [Food/DoorDash](Surge/Food/DoorDash.list) | `*.cdn4dd.com`、`*.caviar.com`、`*.wolt.com` | [www.doordash.com](https://www.doordash.com/) | DoorDash 静态资源 CDN（cdn4dd.com）及旗下 Wolt / Caviar 官方域补全（DoH 核验） |
+| [Food/Deliveroo](Surge/Food/Deliveroo.list) | `*.deliveroo.fr`、`*.deliveroo.it`、`*.deliveroo.com.sg`、`*.deliveroo.hk`、`*.deliveroo.ae`、`*.roocdn.com` | [deliveroo.co.uk](https://deliveroo.co.uk/) | Deliveroo 各地区站点与静态 CDN roocdn.com 补全（同 mona/phil.ns.cloudflare.com，DoH 核验） |
+| [Food/Grubhub](Surge/Food/Grubhub.list) | `*.seamless.com` | [www.grubhub.com](https://www.grubhub.com/) | Grubhub 旗下 Seamless 官方域补全（DoH 核验） |
+| [Food/JustEat](Surge/Food/JustEat.list) | `*.just-eat.com`、`*.just-eat.es`、`*.just-eat.it`、`*.justeattakeaway.com`、`*.takeaway.com`、`*.lieferando.de`、`*.thuisbezorgd.nl`、`*.skipthedishes.com` | [www.just-eat.co.uk](https://www.just-eat.co.uk/) | Just Eat Takeaway 集团旗下欧洲与加拿大品牌官方域补全（DoH 核验） |
+| [星巴克 · Starbucks](Surge/Food/Starbucks.list) | `*.starbucks.co.jp`、`*.starbucks.co.uk`、`*.starbucks.ca`、`*.starbucks.com.hk`、`*.starbucks.com.sg`、`*.starbucks.com.tw`、`*.sbux.co` | [www.starbucks.com](https://www.starbucks.com/) | 星巴克海外地区官方站点与短链 sbux.co 补全（中国区已独立为 StarbucksChina，DoH 核验） |
+| [麦当劳 · McDonalds](Surge/Food/McDonalds.list) | `*.mcdonalds.co.uk`、`*.mcdonalds.co.jp`、`*.mcdonalds.de`、`*.mcdonalds.fr`、`*.mcdonalds.com.au`、`*.mcdonalds.com.hk`、`*.mcdonalds.com.sg`、`*.mcdonalds.com.tw`、`*.mcd.com` | [www.mcdonalds.com](https://www.mcdonalds.com/) | 麦当劳海外各地区官方站点与 mcd.com 补全（中国区已独立为 McDonaldsChina，DoH 核验） |
+| [达美乐 · Dominos](Surge/Food/Dominos.list) | `*.dominos.co.uk`、`*.dominos.ca`、`*.dominos.com.au`、`*.dominos.jp` | [www.dominos.com](https://www.dominos.com/) | 达美乐主要海外地区官方域补全（DoH 核验） |
+| [瑞幸咖啡 · Luckin](Surge/Food/Luckin.list) | `*.luckincoffee.com` | [www.lkcoffee.com](https://www.lkcoffee.com/) | 瑞幸咖啡官方主域 luckincoffee.com 补全（DoH 核验） |
+| [盒马 · Hema](Surge/Food/Hema.list) | `*.freshhema.com` | [www.freshippo.com](https://www.freshippo.com/) | 盒马鲜生官方主域 freshhema.com 补全（ns*.taobao.com，DoH 核验） |
+| [DHL](Surge/Logistics/DHL.list) | `*.dhl.de`、`*.dhl.co.uk`、`*.dhl.fr`、`*.dhl.nl`、`*.dhl.it`、`*.dhl.es`、`*.dhl.com.hk`、`*.dhl.com.sg`、`*.dhl.com.tw`、`*.dhl.co.jp`、`*.dhl.com.au`、`*.dhl.ca` | [www.dhl.com](https://www.dhl.com/) | DHL 全球主要地区官方站点补全（f5clouddns，DoH 核验） |
+| [Logistics/FedEx](Surge/Logistics/FedEx.list) | `*.fedex.ca`、`*.fedex.co.jp`、`*.tnt.com` | [www.fedex.com](https://www.fedex.com/) | FedEx 地区站及旗下 TNT 官方域补全（*.dns.fedex.com，DoH 核验） |
+| [Logistics/UPS](Surge/Logistics/UPS.list) | `*.upsmailinnovations.com` | [www.ups.com](https://www.ups.com/) | UPS Mail Innovations 官方域补全（ns*.ups.com，DoH 核验） |
+| [美国邮政 · USPS](Surge/Logistics/USPS.list) | `*.usps.gov` | [www.usps.com](https://www.usps.com/) | USPS 官方政府域 usps.gov 补全（dns*.usps.com，DoH 核验） |
+| [皇家邮政 · RoyalMail](Surge/Logistics/RoyalMail.list) | `*.parcelforce.com` | [www.royalmail.com](https://www.royalmail.com/) | 英国皇家邮政旗下 Parcelforce 官方域补全（consignia.com，DoH 核验） |
+| [日本邮便 · JapanPost](Surge/Logistics/JapanPost.list) | `*.yu-bin.jp` | [www.post.japanpost.jp](https://www.post.japanpost.jp/) | 日本邮便官方服务域 yu-bin.jp 补全（DoH 核验） |
+| [中通快递 · ZTO](Surge/Logistics/ZTO.list) | `*.zto.cn` | [www.zto.com](https://www.zto.com/) | 中通快递国内短域 zto.cn 补全（DoH 核验） |
+| [韵达快递 · Yunda](Surge/Logistics/Yunda.list) | `*.yundasys.com` | [www.yundaex.com](https://www.yundaex.com/) | 韵达快递官方系统域 yundasys.com 补全（DoH 核验） |
+| [邮政速递 · EMS](Surge/Logistics/EMS.list) | `*.11183.com.cn` | [www.ems.com.cn](https://www.ems.com.cn/) | 中国邮政速递物流 EMS 11183 官方域补全（DoH 核验） |
+| [中国国航 · AirChina](Surge/Airlines/AirChina.list) | `*.airchina.com`、`*.airchina.us`、`*.airchina.de`、`*.airchina.co.uk` | [www.airchina.com.cn](https://www.airchina.com.cn/) | 中国国际航空国际站点公式域补全（DoH 核验） |
+| [南方航空 · ChinaSouthern](Surge/Airlines/ChinaSouthern.list) | `*.cs-air.com` | [www.csair.com](https://www.csair.com/) | 中国南方航空基础设施域 cs-air.com 补全（DoH 核验） |
+| [全日空 · ANA](Surge/Airlines/ANA.list) | `*.anaskyweb.com` | [www.ana.co.jp](https://www.ana.co.jp/) | 全日空 ANA Sky Web 官方订票域补全（DoH 核验） |
+| [日本航空 · JAL](Surge/Airlines/JAL.list) | `*.jal.com` | [www.jal.co.jp](https://www.jal.co.jp/) | 日本航空 JAL 国际主域 jal.com 补全（DoH 核验） |
+| [美联航 · United](Surge/Airlines/United.list) | `*.ual.com` | [www.united.com](https://www.united.com/) | 美联航 United Airlines 官方域 ual.com 补全（DoH 核验） |
+| [汉莎航空 · Lufthansa](Surge/Airlines/Lufthansa.list) | `*.lufthansagroup.com`、`*.miles-and-more.com` | [www.lufthansa.com](https://www.lufthansa.com/) | 汉莎航空集团与 Miles & More 常旅客官方域补全（DoH 核验） |
+| [阿联酋航空 · Emirates](Surge/Airlines/Emirates.list) | `*.ek.ae` | [www.emirates.com](https://www.emirates.com/) | 阿联酋航空官方短域 ek.ae 补全（DoH 核验） |
+| [英国航空 · BritishAirways](Surge/Airlines/BritishAirways.list) | `*.ba.com` | [www.britishairways.com](https://www.britishairways.com/) | 英国航空官方短域 ba.com 补全（ns2.britishairways.com，DoH 核验） |
+| [国泰航空 · Cathay](Surge/Airlines/Cathay.list) | `*.cathay.com`、`*.asiamiles.com` | [www.cathaypacific.com](https://www.cathaypacific.com/) | 国泰航空 cathay.com 与亚洲万里通官方域补全（DoH 核验） |
+| [美国航空 · AmericanAir](Surge/Airlines/AmericanAir.list) | `*.americanairlines.co.uk`、`*.americanairlines.jp` | [www.aa.com](https://www.aa.com/) | 美国航空英日地区站官方域补全（DoH 核验） |
+| [新加坡航空 · SingaporeAir](Surge/Airlines/SingaporeAir.list) | `*.krisflyer.com` | [www.singaporeair.com](https://www.singaporeair.com/) | 新加坡航空 KrisFlyer 常旅客官方域补全（DoH 核验） |

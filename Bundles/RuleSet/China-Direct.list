@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: China-Direct (RULE-SET)
-# Rules: 903 (DOMAIN: 251, DOMAIN-SUFFIX: 652)
+# Rules: 926 (DOMAIN: 251, DOMAIN-SUFFIX: 675)
 # Sources: 202 files
 DOMAIN,12366.chinatax.gov.cn
 DOMAIN,3g.163.com
@@ -256,6 +256,7 @@ DOMAIN-SUFFIX,100.me
 DOMAIN-SUFFIX,10010.cn
 DOMAIN-SUFFIX,10010.com
 DOMAIN-SUFFIX,10086.cn
+DOMAIN-SUFFIX,11183.com.cn
 DOMAIN-SUFFIX,122.gov.cn
 DOMAIN-SUFFIX,12306.cn
 DOMAIN-SUFFIX,12333.gov.cn
@@ -264,6 +265,9 @@ DOMAIN-SUFFIX,126.com
 DOMAIN-SUFFIX,139.com
 DOMAIN-SUFFIX,163yun.com
 DOMAIN-SUFFIX,1688.com
+DOMAIN-SUFFIX,17u.cn
+DOMAIN-SUFFIX,17u.com
+DOMAIN-SUFFIX,17usoft.com
 DOMAIN-SUFFIX,188.com
 DOMAIN-SUFFIX,189.cn
 DOMAIN-SUFFIX,1hai.cn
@@ -286,7 +290,11 @@ DOMAIN-SUFFIX,acfun.cn
 DOMAIN-SUFFIX,acg.tv
 DOMAIN-SUFFIX,acgvideo.com
 DOMAIN-SUFFIX,airbnb.cn
+DOMAIN-SUFFIX,airchina.co.uk
+DOMAIN-SUFFIX,airchina.com
 DOMAIN-SUFFIX,airchina.com.cn
+DOMAIN-SUFFIX,airchina.de
+DOMAIN-SUFFIX,airchina.us
 DOMAIN-SUFFIX,aixifan.com
 DOMAIN-SUFFIX,alibaba-dme.com
 DOMAIN-SUFFIX,alibaba.com
@@ -301,6 +309,7 @@ DOMAIN-SUFFIX,alipay.com
 DOMAIN-SUFFIX,alipaydev.com
 DOMAIN-SUFFIX,alipaydns.com
 DOMAIN-SUFFIX,alipayobjects.com
+DOMAIN-SUFFIX,alitrip.com
 DOMAIN-SUFFIX,aliyun-inc.com
 DOMAIN-SUFFIX,aliyun.cn
 DOMAIN-SUFFIX,aliyuncdn.com
@@ -424,6 +433,7 @@ DOMAIN-SUFFIX,cntv.com.cn
 DOMAIN-SUFFIX,coloros.com
 DOMAIN-SUFFIX,console.aliyun.com
 DOMAIN-SUFFIX,coze.cn
+DOMAIN-SUFFIX,cs-air.com
 DOMAIN-SUFFIX,csair.com
 DOMAIN-SUFFIX,ct10000.com
 DOMAIN-SUFFIX,ctrip-ttd.hk
@@ -503,8 +513,12 @@ DOMAIN-SUFFIX,feishuapp.cn
 DOMAIN-SUFFIX,feishucdn.com
 DOMAIN-SUFFIX,feishudoc.com
 DOMAIN-SUFFIX,feishupkg.com
+DOMAIN-SUFFIX,feizhu.cn
+DOMAIN-SUFFIX,feizhu.com
 DOMAIN-SUFFIX,fliggy.com
+DOMAIN-SUFFIX,fliggy.hk
 DOMAIN-SUFFIX,foxmail.com
+DOMAIN-SUFFIX,freshhema.com
 DOMAIN-SUFFIX,freshippo.com
 DOMAIN-SUFFIX,gaode.com
 DOMAIN-SUFFIX,gdzwfw.gov.cn
@@ -552,6 +566,7 @@ DOMAIN-SUFFIX,huaweicloud-dns.org
 DOMAIN-SUFFIX,huaweicloud.cn
 DOMAIN-SUFFIX,huaweicloud.com
 DOMAIN-SUFFIX,huaweicloudapis.com
+DOMAIN-SUFFIX,huazhu.cn
 DOMAIN-SUFFIX,huazhu.com
 DOMAIN-SUFFIX,hujing-dme.com
 DOMAIN-SUFFIX,hunantv.com
@@ -595,6 +610,7 @@ DOMAIN-SUFFIX,jdpay.com
 DOMAIN-SUFFIX,jdwl.com
 DOMAIN-SUFFIX,jdx.com
 DOMAIN-SUFFIX,jingxi.com
+DOMAIN-SUFFIX,jinjiang.com
 DOMAIN-SUFFIX,jinjianghotels.com
 DOMAIN-SUFFIX,joybuy.com
 DOMAIN-SUFFIX,jszwfw.gov.cn
@@ -633,8 +649,12 @@ DOMAIN-SUFFIX,lf127.net
 DOMAIN-SUFFIX,lizhi.fm
 DOMAIN-SUFFIX,lizhifm.com
 DOMAIN-SUFFIX,lkcoffee.com
+DOMAIN-SUFFIX,luckincoffee.com
+DOMAIN-SUFFIX,ly.cn
 DOMAIN-SUFFIX,ly.com
 DOMAIN-SUFFIX,mafengwo.cn
+DOMAIN-SUFFIX,mafengwo.com
+DOMAIN-SUFFIX,mafengwo.net
 DOMAIN-SUFFIX,maoercdn.com
 DOMAIN-SUFFIX,maoyan.com
 DOMAIN-SUFFIX,mcdonalds.com.cn
@@ -788,6 +808,7 @@ DOMAIN-SUFFIX,toutiaovod.com
 DOMAIN-SUFFIX,trae.cn
 DOMAIN-SUFFIX,tripcdn.cn
 DOMAIN-SUFFIX,tudou.com
+DOMAIN-SUFFIX,tujia.cn
 DOMAIN-SUFFIX,tujia.com
 DOMAIN-SUFFIX,udache.com
 DOMAIN-SUFFIX,umetrip.com
@@ -888,6 +909,7 @@ DOMAIN-SUFFIX,yuanshen.cn
 DOMAIN-SUFFIX,yuanshen.com
 DOMAIN-SUFFIX,yun.baidu.com
 DOMAIN-SUFFIX,yundaex.com
+DOMAIN-SUFFIX,yundasys.com
 DOMAIN-SUFFIX,yuque.com
 DOMAIN-SUFFIX,yximgs.com
 DOMAIN-SUFFIX,yy.com
@@ -901,6 +923,7 @@ DOMAIN-SUFFIX,zijieapi.com
 DOMAIN-SUFFIX,zjbyte.com
 DOMAIN-SUFFIX,zjcdn.com
 DOMAIN-SUFFIX,zmxy.com.cn
+DOMAIN-SUFFIX,zto.cn
 DOMAIN-SUFFIX,zto.com
 DOMAIN-SUFFIX,zuche.com
 DOMAIN-SUFFIX,zuchecdn.com

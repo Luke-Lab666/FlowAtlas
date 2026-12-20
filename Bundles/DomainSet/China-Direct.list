@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: China-Direct (DOMAIN-SET)
-# Rules: 903 (DOMAIN: 251, DOMAIN-SUFFIX: 652)
+# Rules: 926 (DOMAIN: 251, DOMAIN-SUFFIX: 675)
 # Sources: 202 files
 12366.chinatax.gov.cn
 3g.163.com
@@ -256,6 +256,7 @@ zwdt.sh.gov.cn
 .10010.cn
 .10010.com
 .10086.cn
+.11183.com.cn
 .122.gov.cn
 .12306.cn
 .12333.gov.cn
@@ -264,6 +265,9 @@ zwdt.sh.gov.cn
 .139.com
 .163yun.com
 .1688.com
+.17u.cn
+.17u.com
+.17usoft.com
 .188.com
 .189.cn
 .1hai.cn
@@ -286,7 +290,11 @@ zwdt.sh.gov.cn
 .acg.tv
 .acgvideo.com
 .airbnb.cn
+.airchina.co.uk
+.airchina.com
 .airchina.com.cn
+.airchina.de
+.airchina.us
 .aixifan.com
 .alibaba-dme.com
 .alibaba.com
@@ -301,6 +309,7 @@ zwdt.sh.gov.cn
 .alipaydev.com
 .alipaydns.com
 .alipayobjects.com
+.alitrip.com
 .aliyun-inc.com
 .aliyun.cn
 .aliyuncdn.com
@@ -424,6 +433,7 @@ zwdt.sh.gov.cn
 .coloros.com
 .console.aliyun.com
 .coze.cn
+.cs-air.com
 .csair.com
 .ct10000.com
 .ctrip-ttd.hk
@@ -503,8 +513,12 @@ zwdt.sh.gov.cn
 .feishucdn.com
 .feishudoc.com
 .feishupkg.com
+.feizhu.cn
+.feizhu.com
 .fliggy.com
+.fliggy.hk
 .foxmail.com
+.freshhema.com
 .freshippo.com
 .gaode.com
 .gdzwfw.gov.cn
@@ -552,6 +566,7 @@ zwdt.sh.gov.cn
 .huaweicloud.cn
 .huaweicloud.com
 .huaweicloudapis.com
+.huazhu.cn
 .huazhu.com
 .hujing-dme.com
 .hunantv.com
@@ -595,6 +610,7 @@ zwdt.sh.gov.cn
 .jdwl.com
 .jdx.com
 .jingxi.com
+.jinjiang.com
 .jinjianghotels.com
 .joybuy.com
 .jszwfw.gov.cn
@@ -633,8 +649,12 @@ zwdt.sh.gov.cn
 .lizhi.fm
 .lizhifm.com
 .lkcoffee.com
+.luckincoffee.com
+.ly.cn
 .ly.com
 .mafengwo.cn
+.mafengwo.com
+.mafengwo.net
 .maoercdn.com
 .maoyan.com
 .mcdonalds.com.cn
@@ -788,6 +808,7 @@ zwdt.sh.gov.cn
 .trae.cn
 .tripcdn.cn
 .tudou.com
+.tujia.cn
 .tujia.com
 .udache.com
 .umetrip.com
@@ -888,6 +909,7 @@ zwdt.sh.gov.cn
 .yuanshen.com
 .yun.baidu.com
 .yundaex.com
+.yundasys.com
 .yuque.com
 .yximgs.com
 .yy.com
@@ -901,6 +923,7 @@ zwdt.sh.gov.cn
 .zjbyte.com
 .zjcdn.com
 .zmxy.com.cn
+.zto.cn
 .zto.com
 .zuche.com
 .zuchecdn.com
