@@ -13,12 +13,30 @@ import exact
 import regions
 
 REPO_BLOB = "https://github.com/Luke-Lab666/FlowAtlas/blob/main/"
-STALE_DNS_HOSTS = {
-    "desktop.chat.openai.com": "OpenAI 官方网络清单仍列出该主机，复核时 DNS 暂未返回地址，按官方清单保留。",
-    "ebank.95559.com.cn": "交通银行官网仍链接至该主机，复核时 DNS 暂未返回地址，按官网入口保留。",
-    "playground-assets-cdn.apple.com": "Apple 企业网络清单仍列出该主机，复核时 DNS 暂未返回地址，按官方清单保留。",
-    "playground-cdn.apple.com": "Apple 企业网络清单仍列出该主机，复核时 DNS 暂未返回地址，按官方清单保留。",
-}
+
+
+def load_stale_dns_hosts(root):
+    """Parse DNS-unresolvable official hosts directly from AUDIT-11.md."""
+    audit_path = root / "AUDIT-11.md"
+    if not audit_path.exists():
+        return {}
+    in_section = False
+    stale = {}
+    for line in audit_path.read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            in_section = "未解析主机" in line
+            continue
+        if not in_section or not line.startswith("| "):
+            continue
+        cells = [c.strip() for c in line.strip("|").split("|")]
+        if len(cells) != 3 or cells[0] in ("主机", "---") or set(cells[0]) <= {"-", " "}:
+            continue
+        note = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", cells[2]).strip()
+        for host in re.split(r"[、,\s]+", cells[0]):
+            host = host.strip("` ")
+            if host:
+                stale[host] = f"{note}（复核时 DNS 暂未返回地址，按官方资料保留。）"
+    return stale
 REGION_NAMES = {
     "CN": "中国大陆",
     "HK": "中国香港",
@@ -79,7 +97,7 @@ def load_specific_meta(root):
     return meta
 
 
-def parse_rule_lines(text):
+def parse_rule_lines(text, stale_hosts):
     lines = []
     counts = Counter()
     stale = []
@@ -92,7 +110,7 @@ def parse_rule_lines(text):
         kind = parts[0]
         value = parts[1] if len(parts) > 1 else ""
         counts[kind] += 1
-        if value in STALE_DNS_HOSTS:
+        if value in stale_hosts:
             stale.append(value)
     return lines, dict(counts), sorted(set(stale))
 
@@ -139,6 +157,7 @@ def build_data(root=check.ROOT):
     )}
     service_labels = load_service_labels(root)
     specific_meta = load_specific_meta(root)
+    stale_hosts = load_stale_dns_hosts(root)
 
     # 1. Bundles
     bundle_items = []
@@ -146,7 +165,7 @@ def build_data(root=check.ROOT):
         spec = item["spec"]
         rs_path = item["ruleset"]
         ds_path = item["domainset"]
-        lines, counts, stale = parse_rule_lines(bundle_outputs[rs_path])
+        lines, counts, stale = parse_rule_lines(bundle_outputs[rs_path], stale_hosts)
         policy = make_policy("bundles", spec["group"], spec["name"])
         rs_url = check.RAW + quote(rs_path)
         ds_url = (check.RAW + quote(ds_path)) if ds_path else None
@@ -199,7 +218,7 @@ def build_data(root=check.ROOT):
         stem = Path(rel).stem
         cat_label = cat_titles.get(cat, cat)
         title = service_labels.get(rel, stem)
-        lines, counts, stale = parse_rule_lines(text)
+        lines, counts, stale = parse_rule_lines(text, stale_hosts)
         has_ip = bool(counts.get("IP-CIDR") or counts.get("IP-CIDR6"))
         policy = make_policy("surge", cat, stem)
         raw_url = check.RAW + quote(rel)
@@ -301,7 +320,7 @@ def build_data(root=check.ROOT):
         stem = Path(rel).stem
         cat_label = cat_titles.get(cat, cat)
         title = service_labels.get(surge_rel, stem)
-        lines, counts, stale = parse_rule_lines(content)
+        lines, counts, stale = parse_rule_lines(content, stale_hosts)
         raw_url = check.RAW + quote(rel)
         policy = make_policy("exact", cat, stem)
         exact_items.append({
@@ -337,7 +356,7 @@ def build_data(root=check.ROOT):
         title = info.get("title", stem)
         parent = info.get("parentPath", "")
         parent_label = info.get("parentLabel", "")
-        lines, counts, stale = parse_rule_lines(p.read_text(encoding="utf-8"))
+        lines, counts, stale = parse_rule_lines(p.read_text(encoding="utf-8"), stale_hosts)
         raw_url = check.RAW + quote(rel)
         specific_items.append({
             "id": rel,
@@ -375,7 +394,7 @@ def build_data(root=check.ROOT):
         "specificRuleCount": len(details),
         "regionFileCount": len(region_items),
         "apnicSerial": meta_regions["serial"],
-        "staleHosts": STALE_DNS_HOSTS,
+        "staleHosts": stale_hosts,
     }
 
     primary = {
