@@ -1,0 +1,242 @@
+"""Watch official first-party upstream docs/APIs for rule drift without blindly mutating domains.
+
+Only stdlib (Python 3.9+). Intended for scheduled CI monitoring to open/update a tracking Issue
+whenever an official vendor source adds or removes documented endpoints or IP blocks.
+"""
+import argparse
+import ipaddress as ip
+import json
+import os
+import re
+import time
+import urllib.request
+from pathlib import Path
+
+import build_pages
+import check
+import dns_report
+
+USER_AGENT = "FlowAtlas/1.1 (+https://github.com/Luke-Lab666/FlowAtlas)"
+APPLE_APNS_URL = "https://support.apple.com/en-us/102266"
+GITHUB_META_URL = "https://api.github.com/meta"
+ANTIGRAVITY_NET_URL = "https://antigravity.google/docs/business/networking/"
+
+CIDR_RE = re.compile(r"\b(?:\d{1,3}(?:\.\d{1,3}){3}/\d{1,2}|[0-9a-fA-F:]*:[0-9a-fA-F:]+/\d{1,3})\b")
+GH_STORAGE_RE = re.compile(r"^productionresultssa\d+\.blob\.core\.windows\.net$")
+GH_COMPUTE_RE = re.compile(r"^hosted-compute-request-orchestrator-[a-z0-9-]+\.githubapp\.com$")
+ANTIGRAVITY_HOST_RE = re.compile(
+    r"\b(?:"
+    r"antigravity\.google(?:\.com)?"
+    r"|antigravity-[a-z0-9-]+\.[a-z0-9-]+\.run\.app"
+    r"|[a-z0-9-]*aicode(?:\.[a-z0-9-]+)*\.googleapis\.com"
+    r"|[a-z0-9-]*cloudcode-pa\.googleapis\.com"
+    r")\b",
+    re.I,
+)
+
+
+def fetch_text(url, *, headers=None, timeout=20):
+    req_headers = {"User-Agent": USER_AGENT}
+    if headers:
+        req_headers.update(headers)
+    last_error = None
+    for delay in (0, 2, 5):
+        if delay:
+            time.sleep(delay)
+        req = urllib.request.Request(url, headers=req_headers)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as response:
+                if response.status != 200:
+                    raise OSError(f"HTTP {response.status}")
+                return response.read().decode("utf-8", errors="replace")
+        except OSError as exc:
+            last_error = exc
+    raise last_error
+
+
+def parse_apple_apns_cidrs(html):
+    """Extract dedicated APNs IPv4/IPv6 CIDRs from Apple's official APNs support page."""
+    found = set()
+    for token in CIDR_RE.findall(html):
+        try:
+            net = ip.ip_network(token, strict=True)
+        except ValueError:
+            continue
+        if not net.is_global or net.is_multicast or net.prefixlen == 0:
+            continue
+        # Exclude the Apple-wide 17.0.0.0/8 block; only track dedicated APNs ranges.
+        if str(net) == "17.0.0.0/8":
+            continue
+        if (net.version == 4 and net.subnet_of(ip.IPv4Network("17.0.0.0/8"))) or net.version == 6:
+            found.add(str(net))
+    if len(found) < 3:
+        raise ValueError(f"Apple APNs 页面仅提取到 {len(found)} 条网段，可能页面改版或抓取受限")
+    return sorted(found)
+
+
+def check_apple_apns(html, *, root=None):
+    base = check.ROOT if root is None else root
+    upstream = set(parse_apple_apns_cidrs(html))
+    local_lines = (base / "Surge/Apple/Push.list").read_text(encoding="utf-8").splitlines()
+    local = {l.split(",")[1] for l in local_lines if l.startswith("IP-CIDR")}
+    return sorted(upstream - local), sorted(local - upstream)
+
+
+def parse_github_actions_hosts(meta_json):
+    data = json.loads(meta_json) if isinstance(meta_json, str) else meta_json
+    domains = data.get("domains") or {}
+    pool = set()
+    for key in ("actions",):
+        vals = domains.get(key) or []
+        if isinstance(vals, list):
+            pool.update(str(v).lower() for v in vals)
+    inbound = domains.get("actions_inbound") or {}
+    for key in ("full_domains",):
+        vals = inbound.get(key) or []
+        if isinstance(vals, list):
+            pool.update(str(v).lower() for v in vals)
+    storage = sorted(h for h in pool if GH_STORAGE_RE.fullmatch(h))
+    compute = sorted(h for h in pool if GH_COMPUTE_RE.fullmatch(h))
+    if not storage:
+        raise ValueError("GitHub /meta 未返回预期的 Actions 存储主机，跳过比对")
+    return storage, compute
+
+
+def check_github_meta(meta_json, *, root=None):
+    base = check.ROOT if root is None else root
+    up_storage, up_compute = parse_github_actions_hosts(meta_json)
+    loc_storage = {
+        l.split(",")[1]
+        for l in (base / "Surge/Developer/GitHubActionsStorage.list").read_text(encoding="utf-8").splitlines()
+        if l.startswith("DOMAIN,")
+    }
+    loc_compute = {
+        l.split(",")[1]
+        for l in (base / "Surge/Developer/GitHubActionsCompute.list").read_text(encoding="utf-8").splitlines()
+        if l.startswith("DOMAIN,")
+    }
+    added = sorted((set(up_storage) - loc_storage) | (set(up_compute) - loc_compute))
+    removed = sorted((loc_storage - set(up_storage)) | (loc_compute - set(up_compute)))
+    return added, removed
+
+
+def parse_antigravity_hosts(html):
+    found = {m.group(0).lower() for m in ANTIGRAVITY_HOST_RE.finditer(html)}
+    if "antigravity.google" not in found:
+        raise ValueError("Antigravity 官方网络文档未能解析出核心域名，跳过比对")
+    return sorted(found)
+
+
+def check_antigravity(html, *, root=None):
+    base = check.ROOT if root is None else root
+    upstream = set(parse_antigravity_hosts(html))
+    local_lines = (base / "Surge/AI/Antigravity.list").read_text(encoding="utf-8").splitlines()
+    local_exact = {l.split(",")[1] for l in local_lines if l.startswith("DOMAIN,")}
+    local_suffixes = {l.split(",")[1] for l in local_lines if l.startswith("DOMAIN-SUFFIX,")}
+
+    def covered(host):
+        if host in local_exact or host in local_suffixes:
+            return True
+        return any(host.endswith("." + s) for s in local_suffixes)
+
+    added = sorted(h for h in upstream if not covered(h))
+    removed = sorted(h for h in local_exact if h not in upstream)
+    return added, removed
+
+
+def check_dns_anomalies(*, root=None, provider="google"):
+    base = check.ROOT if root is None else root
+    rules = check.load_rules(root=base)
+    samples = check.load_samples(rules, root=base)
+    stale = set(build_pages.load_stale_dns_hosts(base))
+    rows, probes = dns_report.observe(dns_report.query_rules(rules), samples, doh=provider)
+    new_nx = sorted(
+        f"`{host}`（{path} · {status}）"
+        for path, _, host, status in rows
+        if status in ("主机NXDOMAIN", "后缀NXDOMAIN") and host not in stale
+    )
+    bad_samples = sorted(
+        f"`{host}`（后缀 `{suffix}` · {result}）"
+        for suffix, _, host, result in probes
+        if result != "已解析"
+    )
+    return new_nx, bad_samples
+
+
+def format_diff_section(title, source_url, added, removed):
+    if not added and not removed:
+        return None
+    lines = [f"### {title}", f"官方来源：{source_url}", ""]
+    if added:
+        lines.append(f"- **上游新增（{len(added)}）**：" + "、".join(f"`{x}`" for x in added[:30]) + (" 等" if len(added) > 30 else ""))
+    if removed:
+        lines.append(f"- **上游移除（{len(removed)}）**：" + "、".join(f"`{x}`" for x in removed[:30]) + (" 等" if len(removed) > 30 else ""))
+    return "\n".join(lines)
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Watch official first-party upstream sources for FlowAtlas rule drift.")
+    parser.add_argument("--report", type=Path, help="Write Markdown drift report here only if drift is detected")
+    parser.add_argument("--dns", action="store_true", help="Also run full DoH NXDOMAIN & sample check")
+    args = parser.parse_args()
+
+    sections = []
+    warnings = []
+
+    gh_headers = {"Accept": "application/vnd.github+json"}
+    gh_token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if gh_token:
+        gh_headers["Authorization"] = f"Bearer {gh_token}"
+
+    checks = (
+        ("Apple APNs 官方 IP 网段（Surge/Apple/Push.list）", APPLE_APNS_URL, {}, check_apple_apns),
+        ("GitHub Actions 官方主机清单（GitHubActionsStorage / Compute）", GITHUB_META_URL, gh_headers, check_github_meta),
+        ("Google Antigravity 官方网络清单（Surge/AI/Antigravity.list）", ANTIGRAVITY_NET_URL, {}, check_antigravity),
+    )
+    for title, url, headers, checker in checks:
+        try:
+            body = fetch_text(url, headers=headers)
+            added, removed = checker(body)
+            sec = format_diff_section(title, url, added, removed)
+            if sec:
+                sections.append(sec)
+                print(f"[DRIFT] {title}: +{len(added)} / -{len(removed)}")
+            else:
+                print(f"[OK] {title}: 无变化")
+        except (OSError, ValueError) as exc:
+            warnings.append(f"- {title}：{exc}")
+            print(f"[WARN] {title}: {exc}")
+
+    if args.dns:
+        try:
+            new_nx, bad_samples = check_dns_anomalies()
+            if new_nx or bad_samples:
+                lines = ["### 全库 DoH 解析异常（排除已知未解析主机）", ""]
+                if new_nx:
+                    lines.append(f"- **新增 NXDOMAIN（{len(new_nx)}）**：" + "、".join(new_nx[:30]) + (" 等" if len(new_nx) > 30 else ""))
+                if bad_samples:
+                    lines.append(f"- **子域样本异常（{len(bad_samples)}）**：" + "、".join(bad_samples[:30]) + (" 等" if len(bad_samples) > 30 else ""))
+                sections.append("\n".join(lines))
+                print(f"[DRIFT] DoH: nx={len(new_nx)}, bad_samples={len(bad_samples)}")
+            else:
+                print("[OK] 全库 DoH 解析观测无新增 NXDOMAIN")
+        except (OSError, ValueError) as exc:
+            warnings.append(f"- DoH 观测：{exc}")
+            print(f"[WARN] DoH 观测: {exc}")
+
+    if args.report:
+        if sections:
+            body = [
+                "自动巡检检测到第一方官方上游存在以下变动，请人工核对后按需更新主库并执行 `python3 tools/build.py --refresh`：",
+                "",
+                "\n\n".join(sections),
+            ]
+            if warnings:
+                body += ["", "### 本次巡检警告", "", *warnings]
+            args.report.write_text("\n".join(body) + "\n", encoding="utf-8")
+        elif args.report.exists():
+            args.report.unlink()
+
+
+if __name__ == "__main__":
+    main()

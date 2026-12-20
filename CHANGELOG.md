@@ -11,6 +11,9 @@
   - [site/networks.js](site/networks.js) 支持输入具体子域反查覆盖它的 `DOMAIN-SUFFIX` 规则，并自动规范化粘贴的 `https://...` URL、`host:port`、`[ipv6]:port` 与末尾根点；详情抽屉补齐 `role="dialog"` / `aria-modal`、焦点管理、`:focus-visible` 轮廓、双格式「复制 Raw 备选」按钮及移动端顶部操作栏高度收敛。
   - [SOURCES.md](SOURCES.md) 为 113 份早期核心服务补全 `中文名 · Stem` 双语标题（微信、淘宝、京东、百度、支付宝、哔哩哔哩、抖音、美团、携程、各大银行与国内云等），显著提升目录可读性与 Pages 中文检索命中率。
   - `Alibaba` 生态包并入 [ModelScope](Surge/AI/ModelScope.list) 与 [Yuque](Surge/Productivity/Yuque.list)；全量复测剩余 85 份 `www.*` 服务裸域，补入实测通过 DoH 与 HTTPS 验证的 5 个裸域（`linode.com`、`flypeach.com`、`caocaokeji.cn`、`rocketleague.com`、`amtrak.com`）；[pages.yml](.github/workflows/pages.yml) 升级至官方最新 Node 24 兼容 Actions 版本。
+- **每日自动更新与官方上游巡检**：
+  - 新增每日定时工作流 [.github/workflows/auto-update.yml](.github/workflows/auto-update.yml)（北京时间每日 04:23 自动运行，支持手动触发）：自动同步 APNIC 8 地区 IP 与 Telegram 官方 CIDR（`tools/service_ips.py --write` 同步维护 `SOURCES.md`），通过全量单测、边界审计、压缩包 SHA256 与 Pages 构建验证后自动提交至 `main` 并通过 `pages.yml`（`workflow_call`）联动重建与校验全部线上镜像。
+  - 新增第一方上游变动监测工具 [tools/watch_upstream.py](tools/watch_upstream.py)（附单测 [tools/test_watch_upstream.py](tools/test_watch_upstream.py)），每日监测 Apple APNs 官方网段（首次实测即捕获并补齐遗漏的欧洲区 IPv6 网段 `2a01:b740:a42::/48`）、GitHub `/meta` Actions 主机与 Google Antigravity 网络清单，每周一附带全库 DoH 巡检；发现变动自动创建/更新追踪 Issue，同步一致后自动关闭。
 
 ## v1.1.2 · 国内/海外双域拆分、核心服务补全与 Pages 优化
 

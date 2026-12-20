@@ -4,9 +4,14 @@
 
 ## GitHub 自动检查
 
-[FlowAtlas checks](https://github.com/Luke-Lab666/FlowAtlas/actions/workflows/check.yml) 在推送到 main 时运行离线测试、归属与边界检查、打包和文件摘要核对。每周一 UTC 04:17（北京时间 12:17）及手动触发时还会依次检查 Telegram 官方 CIDR、DoH 解析观测与 APNIC 最新报告；在 main 分支手动触发还会逐份比对线上订阅文件。在线观测步骤彼此独立，单步抖动不会中断其余观测日志。计划任务可能因 GitHub 排队延迟。
+[FlowAtlas checks](https://github.com/Luke-Lab666/FlowAtlas/actions/workflows/check.yml) 在推送或 PR 到 main 时运行离线测试、归属与边界检查、打包和文件摘要核对；手动触发时还会依次检查线上订阅文件、Telegram 官方 CIDR、DoH 解析观测与 APNIC 最新报告。该工作流仅读取公开仓库，无写入权限。
 
-检查工作流仅读取公开仓库，无写入权限。流程成功表示检查完成，仍可能有需要人工核实的记录。不会自动修改仓库或发布版本。
+### 每日自动更新与上游巡检
+
+[FlowAtlas auto-update](https://github.com/Luke-Lab666/FlowAtlas/actions/workflows/auto-update.yml) 每天 UTC 20:23（北京时间次日 04:23）自动运行，也支持手动触发：
+
+1. **官方机器可读源自动同步**：自动拉取 APNIC 8 地区最新分配报告（`tools/regions.py --latest --write`）与 Telegram 官方 CIDR 清单（`tools/service_ips.py --service telegram --latest --write`，同步更新 `SOURCES.md`）。仅当有实质变动且完整通过 `build.py --refresh`、全部单元测试、`audit.py` 边界审计、压缩包 `SHA256SUMS` 与 `build_pages.py` 校验后，才提交到 `main`，并通过可复用工作流 `pages.yml`（`workflow_call`）自动重建、部署并逐字节核对全部 Pages 镜像。
+2. **第一方上游变动监测（只提醒不盲改）**：通过 [tools/watch_upstream.py](tools/watch_upstream.py) 每日比对 Apple APNs 官方网段（`102266`）、GitHub `/meta` Actions 主机清单与 Google Antigravity 官方网络文档；每周一（或手动勾选 `check_dns`）同时执行全库 DoH 解析观测（排除已知未解析主机）。若检测到真实上游变动，自动创建或更新标题为 `[Auto-Watch] 上游官方来源变动提醒` 的 GitHub Issue；上游同步一致后自动关闭。
 
 ### 发布草稿附件
 
@@ -85,7 +90,7 @@ python3 tools/regions.py --latest
 
 订阅核对读取本仓库 main 分支的原文链接或 Pages 镜像，遵循 HTTPS_PROXY 和 NO_PROXY 设置（直连时复用 HTTPS 长连接，所有请求均拒绝跳转）。HTTP 状态必须为 200，内容须与本地文件逐字节相同。连续三次未通过会记录异常，命令以非零状态结束。发布前请确认本地规则已推送到 main。不带参数运行可只核对本地目录。
 
-官方服务 IP 核对命令直接读取第一方公布的 CIDR（如 `https://core.telegram.org/resources/cidr.txt`），与主库比对差异；确认变更后附加 `--write` 并同步更新 `SOURCES.md`，再执行 `python3 tools/build.py --refresh`。
+官方服务 IP 核对命令直接读取第一方公布的 CIDR（如 `https://core.telegram.org/resources/cidr.txt`），与主库比对差异；确认变更后附加 `--write` 会同时写回目标文件并同步更新 `SOURCES.md`，再执行 `python3 tools/build.py --refresh`。
 
 域名检查命令支持默认本机解析器或 `--doh google` / `--doh cloudflare`（DoH JSON API，规避本地 DNS 污染并区分后缀根域“活区无 A/AAAA”与 `NXDOMAIN`）。查询范围自动排除 IP 规则，同一域名只查询一次。结果只表示检查时的观测，不会自动删除规则。
 

@@ -1,6 +1,7 @@
 """Sync first-party service CIDR lists (e.g. Telegram) without third-party rules."""
 import argparse
 import ipaddress as ip
+import re
 import time
 import urllib.request
 from pathlib import Path
@@ -57,6 +58,20 @@ def merge_domain_and_ips(path, ip_lines):
     return "\n".join(domain_lines + ip_lines) + "\n"
 
 
+def sync_sources_text(sources_text, target_rel, source_url, ip_lines):
+    """Update the matching official CIDR table row in SOURCES.md while preserving all other text."""
+    cidrs = [line.split(",")[1] for line in ip_lines]
+    joined = "、".join(f"`{c}`" for c in cidrs)
+    pattern = re.compile(
+        rf"^(\| \[[^\]]+\]\({re.escape(target_rel)}\) \| )([^|]+)( \| \[[^\]]+\]\({re.escape(source_url)}\) \|.*)$",
+        re.M,
+    )
+    updated, count = pattern.subn(rf"\g<1>{joined}\g<3>", sources_text)
+    if count != 1:
+        raise ValueError(f"未能唯一定位 SOURCES.md 中的官方 CIDR 行 ({target_rel}, 匹配 {count} 次)")
+    return updated
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--service", choices=sorted(SOURCES), default="telegram")
@@ -77,8 +92,13 @@ def main():
     updated = merge_domain_and_ips(target, ip_lines)
     current = target.read_text(encoding="utf-8")
     if args.write:
+        sources_path = check.ROOT / "SOURCES.md"
+        sources_current = sources_path.read_text(encoding="utf-8")
+        sources_updated = sync_sources_text(sources_current, spec["target"], spec["url"], ip_lines)
         target.write_text(updated, encoding="utf-8")
-        print(f"已更新 {spec['target']}，写入 {len(ip_lines)} 条官方 CIDR")
+        if sources_updated != sources_current:
+            sources_path.write_text(sources_updated, encoding="utf-8")
+        print(f"已更新 {spec['target']} 并同步 SOURCES.md，共 {len(ip_lines)} 条官方 CIDR")
     else:
         if current == updated:
             print(f"{args.service} 官方 CIDR 无变化（共 {len(ip_lines)} 条）")

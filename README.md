@@ -60,12 +60,12 @@ RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Regions/APNIC/CN.list,<�
 
 ## 主库服务分类
 
-**730 份文件 · 2584 条规则**　[主库原文链接](CATALOG.md) · [来源依据](SOURCES.md) · [第十三阶段核验](docs/audits/AUDIT-13.md) · [完整仓库 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
+**730 份文件 · 2585 条规则**　[主库原文链接](CATALOG.md) · [来源依据](SOURCES.md) · [第十三阶段核验](docs/audits/AUDIT-13.md) · [完整仓库 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
 
 | 分类 | 文件 | 规则 | 代表服务 |
 | --- | ---: | ---: | --- |
 | [AI](Surge/AI) | 90 | 273 | [ChatGPT](Surge/AI/ChatGPT.list)、[Claude](Surge/AI/Claude.list)、[GitHub Copilot](Surge/AI/GitHubCopilot.list) |
-| [Apple](Surge/Apple) | 37 | 144 | [Apple Intelligence](Surge/Apple/AppleIntelligence.list)、[App Store](Surge/Apple/AppStore.list)、[Push (APNs)](Surge/Apple/Push.list) |
+| [Apple](Surge/Apple) | 37 | 145 | [Apple Intelligence](Surge/Apple/AppleIntelligence.list)、[App Store](Surge/Apple/AppStore.list)、[Push (APNs)](Surge/Apple/Push.list) |
 | [Google](Surge/Google) | 24 | 86 | [Drive](Surge/Google/Drive.list)、[Meet](Surge/Google/Meet.list)、[FCM](Surge/Google/FCM.list) |
 | [Microsoft](Surge/Microsoft) | 22 | 100 | [OneDrive](Surge/Microsoft/OneDrive.list)、[Teams](Surge/Microsoft/Teams.list)、[SharePoint](Surge/Microsoft/SharePoint.list) |
 | [流媒体](Surge/Media) | 68 | 216 | [YouTube](Surge/Media/YouTube.list)、[Netflix](Surge/Media/Netflix.list)、[Disney+](Surge/Media/DisneyPlus.list) |
@@ -150,7 +150,7 @@ RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Regions/APNIC/CN.list,<�
 - **匹配规则**：`DOMAIN` 仅匹配精确主机；`DOMAIN-SUFFIX` 匹配根域及全部层级子域。`hf.space`、`bitbucket.io`、`notion.site`、`oraclecloud.com`、`atlassian.net` 等后缀会覆盖客户与租户自建站点，严格需求请改用 [精确版](EXACT.md)。
 - **官方服务 IP**：主库中的 [Apple Push (APNs)](Surge/Apple/Push.list)、[Telegram](Surge/Social/Telegram.list) 与四大公共 DNS（[AliDNS](Surge/Network/AliDNS.list)、[Cloudflare](Surge/Network/CloudflareDNS.list)、[Google](Surge/Network/GoogleDNS.list)、[Quad9](Surge/Network/Quad9.list)）均含第一方官方 IP 网段且统一自带 `no-resolve`。
 - **生态拆分说明**：多业务共享域独立归档（例如 `disney-plus.net` 归入 [DisneyShared](Surge/Media/DisneyShared.list)，由 [Disney](Bundles/RuleSet/Disney.list) 与 [Hulu](Bundles/RuleSet/Hulu.list) 共同引用；ChatGPT / Auth / API 合并于 [OpenAI](Bundles/RuleSet/OpenAI.list)）。国内/海外双域服务已拆分为独立文件，避免误入 `*-Global` 聚合包。
-- **零第三方溯源**：主库当前 2584 条规则有[来源记录](SOURCES.md)（0 条待补证），历次调整与历史审计归档见 [REVIEW.md](REVIEW.md) 与 [docs/audits/](docs/audits/)。[v1.0.0 起已通过 Surge 官方解析器语法检查](docs/audits/AUDIT-12.md)，另有 4 个官方清单仍在列但复核时暂未解析的主机按实标注保留（[AUDIT-11](docs/audits/AUDIT-11.md)）。
+- **零第三方溯源**：主库当前 2585 条规则有[来源记录](SOURCES.md)（0 条待补证），历次调整与历史审计归档见 [REVIEW.md](REVIEW.md) 与 [docs/audits/](docs/audits/)。[v1.0.0 起已通过 Surge 官方解析器语法检查](docs/audits/AUDIT-12.md)，另有 4 个官方清单仍在列但复核时暂未解析的主机按实标注保留（[AUDIT-11](docs/audits/AUDIT-11.md)）。
 
 ### 本地工具（仅依赖 Python 标准库）
 

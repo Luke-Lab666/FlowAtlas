@@ -76,9 +76,9 @@ class BundleTests(unittest.TestCase):
             if value in docs:
                 by_file.setdefault(path, []).append((kind, value))
 
-        # Main library Surge/Social/Telegram.list stays untouched (14 raw IP CIDRs).
+        # Main library Surge/Social/Telegram.list stays uncollapsed with canonical IP CIDRs.
         tg_raw_ips = [v for k, v in by_file["Surge/Social/Telegram.list"] if k in check.IP_KINDS]
-        self.assertEqual(len(tg_raw_ips), 14)
+        self.assertGreaterEqual(len(tg_raw_ips), 10)
 
         for item in compiled:
             if not item["has_ip"]:
@@ -92,13 +92,31 @@ class BundleTests(unittest.TestCase):
             self.assertEqual(_merge_intervals(src_v6), _merge_intervals(out_v6), item["spec"]["name"])
             self.assertEqual(sum(n.num_addresses for n in src_v4), sum(n.num_addresses for n in out_v4))
             self.assertEqual(sum(n.num_addresses for n in src_v6), sum(n.num_addresses for n in out_v6))
+            # Output CIDRs must be maximally collapsed (idempotent under collapse_addresses).
+            self.assertEqual(out_v4, list(ip.collapse_addresses(out_v4)), item["spec"]["name"])
+            self.assertEqual(out_v6, list(ip.collapse_addresses(out_v6)), item["spec"]["name"])
 
         by_name = {item["spec"]["name"]: item for item in compiled}
         tg_out_ips = [v for k, v in by_name["Telegram"]["ordered"] if k in check.IP_KINDS]
         sg_out_ips = [v for k, v in by_name["Social-Global"]["ordered"] if k in check.IP_KINDS]
-        self.assertEqual(len(tg_out_ips), 11)
-        self.assertEqual(len(sg_out_ips), 11)
-        self.assertEqual(len(by_name["Telegram"]["ordered"]), len(by_file["Surge/Social/Telegram.list"]) - 3)
+        self.assertEqual(tg_out_ips, sg_out_ips)
+        self.assertLessEqual(len(tg_out_ips), len(tg_raw_ips))
+        # Synthetic collapse check for adjacent Telegram-like /22 blocks
+        collapsed = bundles.deduplicate_and_sort([
+            ("IP-CIDR", "91.108.4.0/22"),
+            ("IP-CIDR", "91.108.8.0/22"),
+            ("IP-CIDR", "91.108.12.0/22"),
+            ("IP-CIDR", "91.108.16.0/22"),
+            ("IP-CIDR", "91.108.20.0/22"),
+        ])
+        self.assertEqual(
+            collapsed,
+            [
+                ("IP-CIDR", "91.108.4.0/22"),
+                ("IP-CIDR", "91.108.8.0/21"),
+                ("IP-CIDR", "91.108.16.0/21"),
+            ],
+        )
 
     def test_domainset_rendering_and_ip_exclusion(self):
         rules = check.load_rules()

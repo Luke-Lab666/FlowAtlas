@@ -20,6 +20,7 @@ class ServiceIPTests(unittest.TestCase):
         self.assertEqual(list(audit.matches_ip("17.188.143.157", rules)), ["Surge/Apple/Push.list"])
         self.assertEqual(list(audit.matches_ip("2620:149:a44::1", rules)), ["Surge/Apple/Push.list"])
         self.assertEqual(list(audit.matches_ip("2403:300:a42::1", rules)), ["Surge/Apple/Push.list"])
+        self.assertEqual(list(audit.matches_ip("2a01:b740:a42::1", rules)), ["Surge/Apple/Push.list"])
         self.assertEqual(list(audit.matches_ip("1.1.1.1", rules)), ["Surge/Network/CloudflareDNS.list"])
         self.assertEqual(list(audit.matches_ip("8.8.8.8", rules)), ["Surge/Network/GoogleDNS.list"])
         self.assertEqual(list(audit.matches_ip("223.5.5.5", rules)), ["Surge/Network/AliDNS.list"])
@@ -74,6 +75,22 @@ class ServiceIPTests(unittest.TestCase):
         ])
         with self.assertRaises(ValueError):
             service_ips.parse_cidrs(b"91.108.4.0/22\n91.108.5.0/24\n")
+
+    def test_sync_sources_text_updates_exact_cidr_row(self):
+        sample = (
+            "| [Social/Telegram](Surge/Social/Telegram.list) | `*.t.me` | [t.me](https://t.me) | 入口 |\n"
+            "| [Social/Telegram](Surge/Social/Telegram.list) | `91.108.4.0/22` | [core.telegram.org](https://core.telegram.org/resources/cidr.txt) | 清单 |\n"
+        )
+        updated = service_ips.sync_sources_text(
+            sample,
+            "Surge/Social/Telegram.list",
+            "https://core.telegram.org/resources/cidr.txt",
+            ["IP-CIDR,91.108.4.0/22,no-resolve", "IP-CIDR6,2001:b28:f23d::/48,no-resolve"],
+        )
+        self.assertIn("`91.108.4.0/22`、`2001:b28:f23d::/48`", updated)
+        self.assertIn("`*.t.me`", updated)
+        with self.assertRaises(ValueError):
+            service_ips.sync_sources_text(sample, "Surge/Social/Missing.list", "https://core.telegram.org/resources/cidr.txt", ["IP-CIDR,1.1.1.1/32,no-resolve"])
 
     def test_sources_subheading_keeps_section_reference(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(check, "ROOT", Path(tmp)):

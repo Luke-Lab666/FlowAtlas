@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Apple (RULE-SET)
-# Rules: 148 (DOMAIN: 119, DOMAIN-SUFFIX: 21, IP-CIDR: 5, IP-CIDR6: 3)
+# Rules: 149 (DOMAIN: 119, DOMAIN-SUFFIX: 21, IP-CIDR: 5, IP-CIDR6: 4)
 # Sources: 38 files
 DOMAIN,account.apple.com
 DOMAIN,albert.apple.com
@@ -149,3 +149,4 @@ IP-CIDR,17.252.0.0/16,no-resolve
 IP-CIDR6,2403:300:a42::/48,no-resolve
 IP-CIDR6,2403:300:a51::/48,no-resolve
 IP-CIDR6,2620:149:a44::/48,no-resolve
+IP-CIDR6,2a01:b740:a42::/48,no-resolve

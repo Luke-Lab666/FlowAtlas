@@ -1,0 +1,138 @@
+name: FlowAtlas auto-update
+on:
+  schedule:
+    - cron: '23 20 * * *'
+  workflow_dispatch:
+    inputs:
+      check_dns:
+        description: Also run full DoH NXDOMAIN and subdomain sample check
+        required: false
+        type: boolean
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: auto-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Sync official APNIC regional IP rules
+        run: python3 -B tools/regions.py --latest --write
+
+      - name: Sync official Telegram DC CIDR rules and SOURCES
+        run: python3 -B tools/service_ips.py --service telegram --latest --write
+
+      - name: Refresh catalogs, validate, and push if changed
+        id: commit
+        run: |
+          set -euo pipefail
+          if git diff --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "APNIC 与 Telegram 官方网段均无变化，跳过提交。"
+            exit 0
+          fi
+
+          python3 -B tools/build.py --refresh
+          python3 -B -m unittest discover -s tools -v
+          python3 -B tools/audit.py
+          python3 -B tools/build.py --output dist
+          (cd dist && sha256sum --check SHA256SUMS)
+          python3 -B tools/build_pages.py --output _site
+          rm -rf dist _site
+
+          parts=()
+          if ! git diff --quiet Regions/APNIC/; then
+            serial=$(python3 -B -c "import json; print(json.load(open('Regions/APNIC/manifest.json'))['serial'])")
+            parts+=("APNIC ${serial}")
+          fi
+          if ! git diff --quiet Surge/Social/Telegram.list; then
+            parts+=("Telegram CIDR")
+          fi
+          summary=$(IFS=' + '; echo "${parts[*]:-official feeds}")
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore(auto): update ${summary}"
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  deploy_pages:
+    needs: update
+    if: needs.update.outputs.changed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml
+    with:
+      ref: main
+
+  watch_upstream:
+    needs: update
+    if: always() && !cancelled()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      issues: write
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Watch first-party upstream docs and APIs
+        run: |
+          set -euo pipefail
+          dns_flag=""
+          if [ "${{ inputs.check_dns }}" = "true" ] || [ "$(date -u +%u)" = "1" ]; then
+            dns_flag="--dns"
+          fi
+          python3 -B tools/watch_upstream.py --report /tmp/upstream-drift.md $dns_flag
+
+      - name: Create, update, or close tracking issue
+        run: |
+          set -euo pipefail
+          TITLE="[Auto-Watch] 上游官方来源变动提醒"
+          RUN_URL="https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+          EXISTING=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search "\"${TITLE}\" in:title" --json number,title --jq ".[] | select(.title == \"${TITLE}\") | .number" | head -n 1 || true)
+
+          if [ -s /tmp/upstream-drift.md ]; then
+            BODY="$(cat /tmp/upstream-drift.md)"$'\n\n'"触发记录：${RUN_URL}"
+            if [ -n "$EXISTING" ]; then
+              gh issue edit "$EXISTING" -R "$GITHUB_REPOSITORY" --body "$BODY"
+              echo "已更新跟踪 Issue #${EXISTING}"
+            else
+              gh issue create -R "$GITHUB_REPOSITORY" --title "$TITLE" --body "$BODY"
+              echo "已新建跟踪 Issue"
+            fi
+          else
+            echo "所有受监测官方上游均无变动。"
+            if [ -n "$EXISTING" ]; then
+              gh issue close "$EXISTING" -R "$GITHUB_REPOSITORY" --comment "最新自动巡检确认所有受监测的第一方上游已与仓库一致（${RUN_URL}），自动关闭本提醒。"
+              echo "已自动关闭旧跟踪 Issue #${EXISTING}"
+            fi
+          fi
