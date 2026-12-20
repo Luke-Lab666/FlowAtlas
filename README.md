@@ -4,7 +4,7 @@ Surge 分流规则库，包含按服务划分的域名规则和独立的[地区 
 
 ## 域名规则
 
-**663 份文件 · 1876 条规则**　[主库目录与原文链接](CATALOG.md) · [可选细分目录](SPECIFIC.md) · [第九阶段复核](AUDIT-9.md) · [第五阶段复核](AUDIT.md) · [查看域名依据](SOURCES.md) · [下载 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
+**663 份文件 · 1876 条规则**　[主库目录与原文链接](CATALOG.md) · [精确版目录](EXACT.md) · [可选细分目录](SPECIFIC.md) · [第九阶段复核](AUDIT-9.md) · [第五阶段复核](AUDIT.md) · [查看域名依据](SOURCES.md) · [下载 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
 
 | 分类 | 文件 | 规则 | 示例 |
 | --- | ---: | ---: | --- |
@@ -35,6 +35,12 @@ Surge 分流规则库，包含按服务划分的域名规则和独立的[地区 
 部分生活服务已经收录在国内服务分类，保留原有路径。可按业务查找 [铁路 12306](Surge/China/ChinaRail.list)、[滴滴](Surge/China/DiDi.list)、[携程](Surge/China/Ctrip.list)、[美团](Surge/China/Meituan.list)、[大众点评](Surge/China/Dianping.list)、[饿了么](Surge/China/Eleme.list)、[顺丰](Surge/China/SFExpress.list) 和 [菜鸟](Surge/China/Cainiao.list)。[生活服务细分目录](SPECIFIC.md#life)另列订票、酒店、外卖和物流查询等主机。
 
 原有音乐文件保留在原路径，包含 [Apple Music](Surge/Apple/AppleMusic.list)、[QQ 音乐](Surge/Media/QQMusic.list)、[网易云音乐](Surge/Media/NetEaseMusic.list)、[Spotify](Surge/Media/Spotify.list)、[SoundCloud](Surge/Media/SoundCloud.list)、[Tidal](Surge/Media/Tidal.list) 和 [Deezer](Surge/Media/Deezer.list)。
+
+## 精确主机规则
+
+[精确版目录与原文链接](EXACT.md)按服务列出已核对的具体主机。精确版共 662 份文件、2108 个主机，只含 `DOMAIN`，与主库分开统计。每份文件合并该服务的已补证精确规则、细分主机和[补充主机](tools/exact_hosts.csv)。
+
+例如 [Notion 精确版](Exact/Productivity/Notion.list)包含 www.notion.so 和 api.notion.com，未列出的 notion.site 站点不会命中。[Steam 下载](Surge/Game/SteamDownload.list)使用动态节点，仅保留主库后缀版。[第十阶段复核](AUDIT-10.md)
 
 ## 可选细分规则
 
@@ -91,7 +97,7 @@ Surge 按顺序匹配。若原文件排在对应细分文件之前，原文件�
 
 ## 来源与验证
 
-首版依据模型已有知识整理，后续按服务商官方资料逐条核对。未导入或转换第三方分流规则库。主库当前 1867 条规则有[来源记录](SOURCES.md)，包括官方文档、服务入口、页面引用、跳转、资源对照及公开 DNS 别名。另有 [9 条待补证规则](REVIEW.md#待补证)仍保留在原文件中。来源能说明主机与服务有关，不能证明后缀下所有子域都属于同一业务。尚未在 Surge 真机逐项验证。
+首版依据模型已有知识整理，后续按服务商官方资料逐条核对。未导入或转换第三方分流规则库。主库当前 1868 条规则有[来源记录](SOURCES.md)，包括官方文档、服务入口、页面引用、跳转、资源对照及公开 DNS 别名。另有 [8 条待补证规则](REVIEW.md#待补证)仍保留在原文件中。来源能说明主机与服务有关，不能证明后缀下所有子域都属于同一业务。尚未在 Surge 真机逐项验证。
 
 在仓库根目录运行 `python3 tools/check.py` 可离线检查格式、重复项、父域覆盖，以及来源索引、待补证清单与规则文件的一致性。检查不访问网络，无法判断域名是否仍在使用。
 

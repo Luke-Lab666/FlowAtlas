@@ -8,6 +8,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
+import exact
 from check import load_rules, check_sources, check_specific, load_samples
 
 
@@ -30,8 +31,11 @@ def lookup(item):
 
 def query_rules(rules):
     """Query shared exact hosts once and keep the base file in the report."""
-    details = check_specific(rules, check_sources(rules))
-    return details | rules
+    documented = check_sources(rules)
+    details = check_specific(rules, documented)
+    hosts = exact.collect(rules, documented, details)
+    extra = {h: ("DOMAIN", exact.target(path)) for h, path in hosts.items()}
+    return extra | details | rules
 
 
 def observe(rules, samples):

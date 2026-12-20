@@ -43,7 +43,9 @@
 
 第五阶段逐条复核了余下 30 条。13 条已补充依据，其中 2 条收窄到精确主机。另有 2 条移出，保留历史记录。详见[第五阶段复核](AUDIT.md)。
 
-[第九阶段复核](AUDIT-9.md)核对了剩余 15 条，其中 3 条保留原匹配并补证，3 条收窄到具体主机，余下 9 条见下表。
+[第九阶段复核](AUDIT-9.md)核对了剩余 15 条，其中 3 条保留原匹配并补证，3 条收窄到具体主机，当时余下 9 条。
+
+第十阶段在[哔哩哔哩下载中心](https://app.bilibili.com/)的响应头中找到 bilivideo.cn 的明确声明。保留后缀，另有 8 条仍待核实。[复核范围](AUDIT-10.md)
 
 ## 待补证
 
@@ -58,5 +60,4 @@
 | B | [Google/Drive](Surge/Google/Drive.list) | `DOMAIN,drive.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis/drive/v3/rest) | 控制台使用同名服务标识，但 Drive v3 发现文档指向共享的 www.googleapis.com。 |
 | B | [Google/Translate](Surge/Google/Translate.list) | `DOMAIN,translate.googleusercontent.com` | [docs.cloud.google.com](https://docs.cloud.google.com/translate/docs/reference/rest) | 网页翻译跳转使用 translate.goog，尚未确认这个旧主机。 |
 | C | [Productivity/Zoom](Surge/Productivity/Zoom.list) | `DOMAIN-SUFFIX,zoomcdn.net` | [support.zoom.com](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060548) | 官方防火墙说明中的同名地址清单文件并不能证明域名归属。 |
-| D | [Media/Bilibili](Surge/Media/Bilibili.list) | `DOMAIN-SUFFIX,bilivideo.cn` | [www.bilibili.tv](https://www.bilibili.tv) | [播放接口样本](https://api.bilibili.com/x/player/playurl?avid=170001&cid=279786&qn=16)使用 bilivideo.com，未确认 bilivideo.cn。 |
 | E | [Social/Discord](Surge/Social/Discord.list) | `DOMAIN-SUFFIX,discordcdn.com` | [docs.discord.com](https://docs.discord.com/developers/reference) | 官方文档列出 cdn.discordapp.com，未确认另一个独立后缀。 |

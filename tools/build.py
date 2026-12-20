@@ -8,6 +8,7 @@ from urllib.parse import quote
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 from check import RAW, ROOT, load_rules, load_samples, check_sources, check_pending, check_specific
+import exact
 import regions
 
 
@@ -63,7 +64,7 @@ def refresh(text, rules, documented, meta, details):
     return left + start + "\n" + "\n".join(table) + "\n" + end + right
 
 
-def catalog(readme, rules, documented, meta):
+def catalog(readme, rules, documented, meta, *, exact_files=None):
     """List every rule file once, including the number of outstanding reviews."""
     raw = RAW
     counts = Counter(name for _, name in rules.values())
@@ -77,6 +78,8 @@ def catalog(readme, rules, documented, meta):
         if not label.endswith(" · " + Path(path).stem) or labels.get(path, label) != label:
             raise ValueError(f"来源索引的服务名与文件不一致 {path}")
         labels[path] = label
+    if exact_files is not None:
+        return exact_catalog(categories, labels, counts, exact_files)
     lines = ["# 规则文件目录", "",
              "文件名链接到仓库内的内容，原文链接指向 main 分支的纯文本文件。"
              "待补证数量来自[复核清单](REVIEW.md#待补证)。", "",
@@ -98,6 +101,32 @@ def catalog(readme, rules, documented, meta):
     return "\n".join(lines) + "\n"
 
 
+def exact_catalog(categories, labels, counts, files):
+    total = sum(len(text.splitlines()) for text in files.values())
+    lines = ["# 精确主机目录", "",
+             f"共 {len(files)} 份文件、{total} 个主机，仅使用 `DOMAIN`。"
+             "文件名指向精确版，原文链接指向 main 分支的纯文本文件。"
+             "服务名称沿用[主库目录](CATALOG.md)。", "",
+             "主机来自[已补证的主库精确规则](SOURCES.md)、[细分目录](SPECIFIC.md)和"
+             "[补充主机表](tools/exact_hosts.csv)。同一主机只列一次。"
+             "未列出的子域、租户站点或动态下载节点不会命中。"
+             "[覆盖范围与核对记录](AUDIT-10.md)", ""]
+    missing = sorted(counts.keys() - files.keys())
+    if missing:
+        lines += ["未生成精确文件的服务包括 " + "、".join(
+            f"[{Path(name).stem}]({quote(name)})" for name in missing) + "。", ""]
+    lines.append(" · ".join(f"[{title}](#{key.lower()})" for title, key in categories))
+    for title, key in categories:
+        lines += ["", f"## {key}", "", f"| {title} | 主机数 | 纯文本 |", "| --- | ---: | --- |"]
+        for name in sorted(files, key=str.casefold):
+            if name.split("/")[1] == key:
+                link = quote(exact.target(name))
+                label = labels.get(name, Path(name).stem)
+                lines.append(f"| [{label}]({link}) | {len(files[name].splitlines())} | "
+                             f"[原文]({RAW}{link}) |")
+    return "\n".join(lines) + "\n"
+
+
 def archive(output, files):
     with ZipFile(output, "w") as stream:
         for name, data in sorted(files.items()):
@@ -110,7 +139,7 @@ def archive(output, files):
     return hashlib.sha256(output.read_bytes()).hexdigest()
 
 
-def export(folder, rules, documented, details):
+def export(folder, rules, documented, details, exact_files):
     folder.mkdir(exist_ok=True, parents=True)
     names = {name for _, name in rules.values()}
     full = {n: (ROOT / n).read_bytes() for n in names}
@@ -120,6 +149,7 @@ def export(folder, rules, documented, details):
             sourced[name].append(f"{kind},{host}\n")
     ip_files = {p.relative_to(ROOT).as_posix(): p.read_bytes() for p in regions.ROOT.glob("*.list")}
     bundles = {"Surge-Rules.zip": full,
+               "Surge-Exact.zip": {exact.target(n): v.encode() for n, v in exact_files.items()},
                "Surge-Specific.zip": {n: (ROOT / n).read_bytes() for _, n in set(details.values())},
                "Surge-Sourced.zip": {n: "".join(v).encode() for n, v in sourced.items()},
                "Surge-APNIC.zip": ip_files}
@@ -129,7 +159,7 @@ def export(folder, rules, documented, details):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--refresh", action="store_true", help="Update README and file catalog")
+    parser.add_argument("--refresh", action="store_true", help="Refresh indexes, README and exact lists")
     parser.add_argument("--output", type=Path, help="Directory for ZIPs and SHA256SUMS")
     args = parser.parse_args()
     rules = load_rules()
@@ -143,14 +173,26 @@ def main():
     readme = ROOT / "README.md"
     text = readme.read_text(encoding="utf-8")
     updated = refresh(text, rules, docs, meta, details)
-    outputs = {readme: updated, ROOT / "CATALOG.md": catalog(updated, rules, docs, meta)}
+    hosts = exact.collect(rules, docs, details)
+    exact_files = exact.files(hosts)
+    print(f"精确版 {len(exact_files)} 份文件，{len(hosts)} 个主机")
+    updated = re.sub(r"精确版共 \d+ 份文件、\d+ 个主机",
+                     f"精确版共 {len(exact_files)} 份文件、{len(hosts)} 个主机", updated)
+    outputs = {readme: updated, ROOT / "CATALOG.md": catalog(updated, rules, docs, meta),
+               ROOT / "EXACT.md": catalog(updated, rules, docs, meta, exact_files=exact_files)}
+    generated = {ROOT / exact.target(n): v for n, v in exact_files.items()}
+    stale = set((ROOT / "Exact").rglob("*.list")) - generated.keys()
+    if stale:
+        raise ValueError(f"请核对不再生成的精确文件 {sorted(stale)}")
+    outputs.update(generated)
     for path, content in outputs.items():
         if not path.exists() or path.read_text(encoding="utf-8") != content:
             if not args.refresh:
                 raise ValueError(f"{path.name} 已变化，请执行 python3 tools/build.py --refresh")
+            path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(content, encoding="utf-8")
     if args.output:
-        export(args.output, rules, docs, details)
+        export(args.output, rules, docs, details, exact_files)
 
 
 if __name__ == "__main__":

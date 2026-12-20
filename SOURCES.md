@@ -1327,3 +1327,11 @@
 | [Media/Hulu](Surge/Media/Hulu.list) | `assets.huluim.com`、`assetshuluimcom-a.akamaihd.net` | [登录页](https://auth.hulu.com/web/login)引用的[图标](https://assetshuluimcom-a.akamaihd.net/h3o/icons/favicon.ico.png)、[资源主机图标](https://assets.huluim.com/h3o/icons/favicon.ico.png)和[官网图标](https://www.hulu.com/favicon.ico)逐字节一致。 |
 | [Media/Twitch](Surge/Media/Twitch.list) | `jtvnw.twitchcdn.net` | [Twitch 首页](https://www.twitch.tv/)引用 static-cdn.jtvnw.net，其 [CNAME](https://dns.google/resolve?name=static-cdn.jtvnw.net&type=CNAME) 指向此主机。保留原始请求域的匹配，不假定客户端会匹配别名。 |
 | [Google/Translate](Surge/Google/Translate.list) | `*.translate.goog` | Google 网页翻译分别将 [Apple 官网](https://translate.google.com/translate?sl=auto&tl=zh-CN&u=https%3A%2F%2Fwww.apple.com%2F)与 [Google 开发者站](https://translate.google.com/translate?sl=auto&tl=zh-CN&u=https%3A%2F%2Fdevelopers.google.com%2F)转到 www-apple-com.translate.goog 和 developers-google-com.translate.goog。按翻译后的请求域归类，原站域名不受影响。 |
+
+## 第十阶段复核
+
+| 规则文件 | 匹配范围 | 核对依据 |
+| --- | --- | --- |
+| [Media/Bilibili](Surge/Media/Bilibili.list) | `*.bilivideo.cn` | [哔哩哔哩下载中心](https://app.bilibili.com/)响应头 Content-Security-Policy-Report-Only 的 default-src 明确列出该通配域。这是报告模式的资源域声明，未确认具体播放请求或根域可用性。 |
+
+[精确版补充主机表](tools/exact_hosts.csv)单独列出从已核对后缀中选出的具体主机、原文件及核对链接。精确版不增加主库的规则总数。

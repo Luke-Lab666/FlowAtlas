@@ -11,6 +11,7 @@ from zipfile import ZipFile
 import build
 import check
 import dns_report
+import exact
 import regions
 import verify_assets
 
@@ -227,7 +228,10 @@ class DomainTests(unittest.TestCase):
         rules = check.load_rules()
         details = check.check_specific(rules, check.check_sources(rules))
         queries = dns_report.query_rules(rules)
-        self.assertEqual(queries.keys(), rules.keys() | details.keys())
+        hosts = exact.collect(rules, check.check_sources(rules), details)
+        self.assertEqual(queries.keys(), rules.keys() | details.keys() | hosts.keys())
+        self.assertEqual(queries["api.github.com"], ("DOMAIN", "Exact/Developer/GitHub.list"))
+        self.assertEqual(queries["github.com"], rules["github.com"])
         for host in rules.keys() & details.keys():
             self.assertEqual(queries[host], rules[host])
         for host, name in (("osrecovery.apple.com", "Apple/SystemRecovery"),
@@ -315,6 +319,56 @@ class DomainTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 build.refresh(readme.replace(row, replacement), rules, docs, meta, details)
 
+    def test_exact_services(self):
+        rules = check.load_rules()
+        docs = check.check_sources(rules)
+        details = check.check_specific(rules, docs)
+        hosts = exact.collect(rules, docs, details)
+        actual = check.load_rules("Exact")
+        self.assertEqual(actual, {h: ("DOMAIN", exact.target(path)) for h, path in hosts.items()})
+        self.assertTrue(details.keys() <= hosts.keys())
+        self.assertTrue({h for h in docs if rules[h][0] == "DOMAIN"} <= hosts.keys())
+        self.assertFalse((rules.keys() - docs) & hosts.keys())
+        for h, path in (("www.notion.so", "Productivity/Notion"),
+                        ("github.com", "Developer/GitHub"), ("api.github.com", "Developer/GitHub"),
+                        ("ws.chatgpt.com", "AI/ChatGPT"), ("api.openai.com", "AI/OpenAI-API"),
+                        ("api.hf.space", "AI/HuggingFace"), ("api.bitbucket.org", "Developer/Bitbucket")):
+            self.assertEqual(actual[h], ("DOMAIN", "Exact/" + path + ".list"))
+        for h in ("tenant.notion.site", "tenant.hf.space", "tenant.canva.site", "other.github.com",
+                  "tenant.bitbucket.io", "other.api.openai.com", "cache.example.steamcontent.com"):
+            self.assertNotIn(h, actual)
+        self.assertIn("bilivideo.cn", docs)
+        self.assertNotIn("bilivideo.cn", actual)
+
+    def test_exact_supplement_validation(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(check, "ROOT", Path(tmp)):
+            path = Path(tmp) / "tools/exact_hosts.csv"
+            path.parent.mkdir()
+            header = "file,host,reference\n"
+            row = "Surge/A.list,web.example.org,https://example.org/\n"
+            rules = {"example.org": ("DOMAIN-SUFFIX", "Surge/A.list"),
+                     "cdn.example.net": ("DOMAIN", "Surge/B.list")}
+            path.write_text(header + row)
+            docs = set(rules)
+            self.assertEqual(exact.collect(rules, docs, {})["web.example.org"], "Surge/A.list")
+            with self.assertRaises(ValueError):
+                exact.collect(rules, {"cdn.example.net"}, {})
+            with self.assertRaises(ValueError):
+                exact.collect(rules, docs, {"web.example.org": ("DOMAIN", "Specific/A.list")})
+            for bad in (row + row, row.replace("A.list", "B.list"), row.replace("web.", "bad"),
+                        row.replace("web.", "*."), row.replace("https:", "http:"),
+                        row.replace("https://example.org/", ""), row.replace("web.example.org", "cdn.example.net"),
+                        "Surge/B.list,x.cdn.example.net,https://example.net/\n"):
+                path.write_text(header + bad)
+                with self.assertRaises(ValueError):
+                    exact.collect(rules, docs, {})
+
+    def test_exact_catalog(self):
+        text = (check.ROOT / "EXACT.md").read_text(encoding="utf-8")
+        urls = re.findall(r"\[原文\]\(" + re.escape(check.RAW) + r"([^)]+)\)", text)
+        files = [p.relative_to(check.ROOT).as_posix() for p in (check.ROOT / "Exact").rglob("*.list")]
+        self.assertCountEqual([unquote(url) for url in urls], files)
+
     def test_catalog_links(self):
         text = (check.ROOT / "CATALOG.md").read_text(encoding="utf-8")
         urls = re.findall(r"\[原文\]\(https://raw\.githubusercontent\.com/Luke-Lab666/FlowAtlas/main/([^)]+)\)", text)
@@ -330,7 +384,12 @@ class DomainTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             dest = Path(tmp)
             details = check.check_specific(rules, docs)
-            build.export(dest, rules, docs, details)
+            files = exact.files(exact.collect(rules, docs, details))
+            build.export(dest, rules, docs, details, files)
+            with ZipFile(dest / "Surge-Exact.zip") as z:
+                self.assertCountEqual(z.namelist(), [exact.target(n) for n in files])
+                for path in z.namelist():
+                    self.assertEqual(z.read(path), (check.ROOT / path).read_bytes())
             for name, hosts in (("Rules", set(rules)), ("Sourced", docs), ("Specific", set(details))):
                 with ZipFile(dest / f"Surge-{name}.zip") as z:
                     actual = {line.split(",")[1] for p in z.namelist()

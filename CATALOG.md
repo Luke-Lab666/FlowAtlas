@@ -170,7 +170,7 @@
 | [AcFun](Surge/Media/AcFun.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/AcFun.list) |
 | [BBCiPlayer](Surge/Media/BBCiPlayer.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/BBCiPlayer.list) |
 | [BIGO直播 · BigoLive](Surge/Media/BigoLive.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/BigoLive.list) |
-| [Bilibili](Surge/Media/Bilibili.list) | 8 | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Bilibili.list) |
+| [Bilibili](Surge/Media/Bilibili.list) | 8 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Bilibili.list) |
 | [BritBox](Surge/Media/BritBox.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/BritBox.list) |
 | [Catchplay](Surge/Media/Catchplay.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Catchplay.list) |
 | [CCTV](Surge/Media/CCTV.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/CCTV.list) |
