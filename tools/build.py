@@ -22,10 +22,16 @@ def refresh(text, rules, documented, meta, details):
     detail_files = len({name for _, name in details.values()})
     text = re.sub(r"细分目录共 \d+ 份文件、\d+ 条精确规则",
                   f"细分目录共 {detail_files} 份文件、{len(details)} 条精确规则", text)
-    for key in re.findall(r"\(SPECIFIC.md#(\w+)\) \| \d+ \| \d+ \|", text):
-        files = [name for _, name in details.values() if name.split("/")[1].lower() == key]
-        if not files:
-            raise ValueError(f"README 细分分类不存在 {key}")
+    # Keep the original Chinese section links in SPECIFIC.md.
+    aliases = {"游戏": "game", "流媒体": "media", "音乐与音频": "music"}
+    groups = defaultdict(list)
+    for _, name in details.values():
+        groups[name.split("/")[1].lower()].append(name)
+    anchors = re.findall(r"\(SPECIFIC.md#(\w+)\) \| \d+ \| \d+ \|", text)
+    if sorted(aliases.get(key, key) for key in anchors) != sorted(groups):
+        raise ValueError("README 细分目录与规则文件不一致")
+    for key in anchors:
+        files = groups[aliases.get(key, key)]
         text = re.sub(rf"\(SPECIFIC.md#{key}\) \| \d+ \| \d+ \|",
                       f"(SPECIFIC.md#{key}) | {len(set(files))} | {len(files)} |", text)
     text = re.sub(r"\*\*\d+ 份文件 · \d+ 条规则\*\*", f"**{total} 份文件 · {len(rules)} 条规则**", text)

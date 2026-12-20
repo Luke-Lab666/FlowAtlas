@@ -1220,3 +1220,96 @@
 | [中国天气网 · WeatherChina](Surge/PublicService/WeatherChina.list) | `www.weather.com.cn`、`typhoon.weather.com.cn`、`i.weather.com.cn` | [www.weather.com.cn](https://www.weather.com.cn/) | 入口、引用 |
 | [新加坡气象署 · WeatherSG](Surge/PublicService/WeatherSG.list) | `www.weather.gov.sg` | [www.weather.gov.sg](https://www.weather.gov.sg/) | 入口 |
 | [美国天气预报 · WeatherUS](Surge/PublicService/WeatherUS.list) | `forecast.weather.gov` | [www.noaa.gov](https://www.noaa.gov/) | 美国海洋和大气管理局官网链接 |
+
+## 第八阶段
+
+本阶段新增精确主机。各项可选细分的依据另列在[细分目录](SPECIFIC.md)。
+
+### 游戏
+
+| 规则文件 | 精确主机 | 核对链接 |
+| --- | --- | --- |
+| [糖豆人 · FallGuys](Surge/Game/FallGuys.list) | `www.fallguys.com` | [www.fallguys.com](https://www.fallguys.com/) |
+| [堡垒之夜 · Fortnite](Surge/Game/Fortnite.list) | `www.fortnite.com`、`watch.fortnite.com` | [www.fortnite.com](https://www.fortnite.com/download) |
+| [我的世界中国版 · MinecraftCN](Surge/Game/MinecraftCN.list) | `mc.163.com`、`mc.res.netease.com` | [mc.163.com](https://mc.163.com/) |
+| [osu! · Osu](Surge/Game/Osu.list) | `osu.ppy.sh` | [osu.ppy.sh](https://osu.ppy.sh/home/download) |
+| [绝地求生手游 · PUBGMobile](Surge/Game/PUBGMobile.list) | `www.pubgmobile.com` | [www.pubgmobile.com](https://www.pubgmobile.com/) |
+| [火箭联盟 · RocketLeague](Surge/Game/RocketLeague.list) | `www.rocketleague.com` | [www.rocketleague.com](https://www.rocketleague.com/) |
+| [蒸汽平台 · SteamChina](Surge/Game/SteamChina.list) | `store.steamchina.com`、`login.steamchina.com`、`api.steamchina.com`、`checkout.steamchina.com`、`my.steamchina.com` | [store.steamchina.com](https://store.steamchina.com/) |
+| [Steamworks](Surge/Game/Steamworks.list) | `partner.steam-api.com`、`partner.steamgames.com`、`partner.steampowered.com` | [partner.steamgames.com](https://partner.steamgames.com/doc/webapi_overview) |
+| [TapTap](Surge/Game/TapTap.list) | `www.taptap.cn` | [www.taptap.cn](https://www.taptap.cn/) |
+| [TapTap](Surge/Game/TapTap.list) | `www.taptap.io`、`m.taptap.io`、`accounts.taptap.io` | [www.taptap.io](https://www.taptap.io/) |
+| [战舰世界 · WorldOfWarships](Surge/Game/WorldOfWarships.list) | `worldofwarships.com`、`worldofwarships.asia`、`worldofwarships.eu`、`storefront.worldofwarships.com` | [worldofwarships.com](https://worldofwarships.com/en/content/game/) |
+| [魔兽世界国服 · WoWCN](Surge/Game/WoWCN.list) | `wow.blizzard.cn`、`wow.res.netease.com` | [wow.blizzard.cn](https://wow.blizzard.cn/) |
+| [鸣潮 · WutheringWaves](Surge/Game/WutheringWaves.list) | `wutheringwaves.kurogames.com` | [wutheringwaves.kurogames.com](https://wutheringwaves.kurogames.com/en/) |
+
+### 流媒体
+
+| 规则文件 | 精确主机 | 核对链接 |
+| --- | --- | --- |
+| [BIGO直播 · BigoLive](Surge/Media/BigoLive.list) | `bigo.tv`、`www.bigo.tv` | [www.bigo.tv](https://www.bigo.tv/) |
+| [Dailymotion](Surge/Media/Dailymotion.list) | `www.dailymotion.com`、`pro.dailymotion.com`、`static.neon-ssr.dailymotion.com` | [www.dailymotion.com](https://www.dailymotion.com/) |
+| [Emby](Surge/Media/Emby.list) | `emby.media` | [emby.media](https://emby.media/) |
+| [ESPN](Surge/Media/ESPN.list) | `www.espn.com`、`watch.product.api.espn.com`、`site.web.api.espn.com` | [www.espn.com](https://www.espn.com/watch/) |
+| [Vudu · FandangoAtHome](Surge/Media/FandangoAtHome.list) | `www.vudu.com`、`watch.vudu.com`、`api.vudu.com`、`apicache.vudu.com`、`images2.vudu.com` | [athome.fandango.com](https://athome.fandango.com/) |
+| [Fubo](Surge/Media/Fubo.list) | `www.fubo.tv`、`images.fubo.tv`、`imgx.fubo.tv` | [www.fubo.tv](https://www.fubo.tv/) |
+| [Jellyfin](Surge/Media/Jellyfin.list) | `jellyfin.org`、`repo.jellyfin.org` | [jellyfin.org](https://jellyfin.org/downloads/) |
+| [Kick](Surge/Media/Kick.list) | `kick.com`、`player.kick.com` | [help.kick.com](https://help.kick.com/en/articles/8010826-how-to-embed-your-kick-livestream) |
+| [Philo](Surge/Media/Philo.list) | `www.philo.com` | [www.philo.com](https://www.philo.com/) |
+| [Sling电视 · SlingTV](Surge/Media/SlingTV.list) | `www.sling.com`、`watch.sling.com`、`id.sling.com`、`webapi.p.sling.com` | [www.sling.com](https://www.sling.com/) |
+| [Streamable](Surge/Media/Streamable.list) | `streamable.com`、`statics.streamable.com`、`ui-statics-cf.streamable.com` | [streamable.com](https://streamable.com/) |
+| [儿童版 · YouTubeKids](Surge/Media/YouTubeKids.list) | `www.youtubekids.com` | [www.youtubekids.com](https://www.youtubekids.com/) |
+
+### 社交通讯
+
+| 规则文件 | 精确主机 | 核对链接 |
+| --- | --- | --- |
+| [Element](Surge/Social/Element.list) | `element.io`、`app.element.io` | [element.io](https://element.io/download) |
+| [Jitsi会议 · JitsiMeet](Surge/Social/JitsiMeet.list) | `meet.jit.si`、`api.jitsi.net` | [meet.jit.si](https://meet.jit.si/) |
+| [Kakao](Surge/Social/Kakao.list) | `kakao.com`、`accounts.kakao.com`、`kapi.kakao.com`、`kauth.kakao.com` | [developers.kakao.com](https://developers.kakao.com/docs/latest/en/kakaologin/rest-api) |
+| [LINE](Surge/Social/LINE.list) | `line.me`、`www.line.me` | [www.line.me](https://www.line.me/en/) |
+| [LINE](Surge/Social/LINE.list) | `static.line-scdn.net` | [developers.line.biz](https://developers.line.biz/en/reference/messaging-api/) |
+| [Mastodon.social · MastodonSocial](Surge/Social/MastodonSocial.list) | `mastodon.social`、`files.mastodon.social`、`streaming.mastodon.social` | [mastodon.social](https://mastodon.social/) |
+| [Matrix](Surge/Social/Matrix.list) | `matrix.org`、`matrix.to` | [matrix.org](https://matrix.org/) |
+| [Snapchat](Surge/Social/Snapchat.list) | `www.snapchat.com`、`accounts.snapchat.com`、`static.snapchat.com` | [www.snapchat.com](https://www.snapchat.com/) |
+| [Snapchat](Surge/Social/Snapchat.list) | `web.snapchat.com` | [web.snapchat.com](https://web.snapchat.com/) |
+| [Viber](Surge/Social/Viber.list) | `www.viber.com`、`download.viber.com`、`download.cdn.viber.com` | [www.viber.com](https://www.viber.com/en/download/) |
+| [Viber](Surge/Social/Viber.list) | `chatapi.viber.com` | [developers.viber.com](https://developers.viber.com/docs/api/rest-bot-api/) |
+| [Webex](Surge/Social/Webex.list) | `www.webex.com`、`signin.webex.com`、`teams.webex.com` | [help.webex.com](https://help.webex.com/en-us/article/WBX000028782/Network-Requirements-for-Webex-Services) |
+| [Whereby](Surge/Social/Whereby.list) | `whereby.com` | [whereby.com](https://whereby.com/) |
+
+### AI
+
+| 规则文件 | 精确主机 | 核对链接 |
+| --- | --- | --- |
+| [AssemblyAI](Surge/AI/AssemblyAI.list) | `www.assemblyai.com`、`api.assemblyai.com` | [www.assemblyai.com](https://www.assemblyai.com/docs/getting-started/transcribe-an-audio-file) |
+| [FLUX · BlackForestLabs](Surge/AI/BlackForestLabs.list) | `bfl.ai`、`dashboard.bfl.ai`、`api.bfl.ai` | [docs.bfl.ai](https://docs.bfl.ai/quick_start/introduction) |
+| [Cerebras](Surge/AI/Cerebras.list) | `www.cerebras.ai`、`cloud.cerebras.ai`、`api.cerebras.ai` | [inference-docs.cerebras.ai](https://inference-docs.cerebras.ai/quickstart) |
+| [Civitai](Surge/AI/Civitai.list) | `civitai.com`、`image.civitai.com` | [civitai.com](https://civitai.com/) |
+| [Deepgram](Surge/AI/Deepgram.list) | `deepgram.com`、`api.deepgram.com`、`console.deepgram.com`、`playground.deepgram.com` | [developers.deepgram.com](https://developers.deepgram.com/docs/getting-started-with-pre-recorded-audio) |
+| [Exa](Surge/AI/Exa.list) | `exa.ai`、`dashboard.exa.ai`、`api.exa.ai`、`mcp.exa.ai` | [docs.exa.ai](https://docs.exa.ai/reference/search) |
+| [fal平台 · Fal](Surge/AI/Fal.list) | `fal.ai` | [fal.ai](https://fal.ai/) |
+| [fal平台 · Fal](Surge/AI/Fal.list) | `queue.fal.run` | [docs.fal.ai](https://docs.fal.ai/model-apis/model-endpoints/queue) |
+| [Fish语音 · FishAudio](Surge/AI/FishAudio.list) | `fish.audio`、`api.fish.audio` | [fish.audio](https://fish.audio/) |
+| [Genspark](Surge/AI/Genspark.list) | `www.genspark.ai`、`cdn-static.genspark.ai` | [www.genspark.ai](https://www.genspark.ai/) |
+| [腾讯混元 · Hunyuan](Surge/AI/Hunyuan.list) | `hunyuan.tencent.com`、`api.hunyuan.tencent.com` | [hunyuan.tencent.com](https://hunyuan.tencent.com/) |
+| [Ideogram](Surge/AI/Ideogram.list) | `ideogram.ai`、`developer.ideogram.ai`、`api.ideogram.ai` | [developer.ideogram.ai](https://developer.ideogram.ai/api-reference/api-reference/generate-v3) |
+| [可灵 · Kling](Surge/AI/Kling.list) | `klingai.kuaishou.com`、`klingai.com` | [klingai.kuaishou.com](https://klingai.kuaishou.com/) |
+| [LMStudio](Surge/AI/LMStudio.list) | `lmstudio.ai`、`files.lmstudio.ai` | [lmstudio.ai](https://lmstudio.ai/download) |
+| [Lovable](Surge/AI/Lovable.list) | `lovable.dev`、`assets.lovable.dev` | [lovable.dev](https://lovable.dev/) |
+| [Luma](Surge/AI/Luma.list) | `lumalabs.ai`、`platform.lumalabs.ai`、`api.lumalabs.ai` | [docs.lumalabs.ai](https://docs.lumalabs.ai/docs/video-generation) |
+| [Manus](Surge/AI/Manus.list) | `manus.im`、`api.manus.im`、`download.manus.im` | [manus.im](https://manus.im/) |
+| [Ollama](Surge/AI/Ollama.list) | `ollama.com`、`docs.ollama.com` | [docs.ollama.com](https://docs.ollama.com/api/introduction) |
+| [OpenWebUI](Surge/AI/OpenWebUI.list) | `openwebui.com`、`docs.openwebui.com` | [openwebui.com](https://openwebui.com/) |
+| [Pika](Surge/AI/Pika.list) | `pika.art`、`cdn.pika.art`、`creation-api.pika.art` | [pika.art](https://pika.art/) |
+| [Runway开发接口 · RunwayAPI](Surge/AI/RunwayAPI.list) | `api.dev.runwayml.com` | [docs.dev.runwayml.com](https://docs.dev.runwayml.com/api/) |
+| [SambaNova](Surge/AI/SambaNova.list) | `sambanova.ai`、`cloud.sambanova.ai` | [docs.sambanova.ai](https://docs.sambanova.ai/cloud/docs/get-started/quickstart) |
+| [硅基流动 · SiliconFlow](Surge/AI/SiliconFlow.list) | `www.siliconflow.cn`、`cloud.siliconflow.cn`、`account.siliconflow.cn` | [siliconflow.cn](https://siliconflow.cn/) |
+| [硅基流动 · SiliconFlow](Surge/AI/SiliconFlow.list) | `api.siliconflow.cn` | [docs.siliconflow.cn](https://docs.siliconflow.cn/cn/userguide/quickstart) |
+| [硅基流动 · SiliconFlow](Surge/AI/SiliconFlow.list) | `www.siliconflow.com`、`cloud.siliconflow.com`、`api.siliconflow.com` | [docs.siliconflow.com](https://docs.siliconflow.com/en/userguide/quickstart) |
+| [讯飞星火 · Spark](Surge/AI/Spark.list) | `xinghuo.xfyun.cn` | [www.xfyun.cn](https://www.xfyun.cn/doc/spark/HTTP调用文档.html) |
+| [阶跃星辰 · StepFun](Surge/AI/StepFun.list) | `www.stepfun.com`、`platform.stepfun.com`、`api.stepfun.com`、`studio.stepfun.com` | [platform.stepfun.com](https://platform.stepfun.com/) |
+| [Tavily](Surge/AI/Tavily.list) | `tavily.com`、`app.tavily.com`、`api.tavily.com`、`mcp.tavily.com` | [docs.tavily.com](https://docs.tavily.com/documentation/quickstart) |
+| [V0](Surge/AI/V0.list) | `v0.app` | [v0.app](https://v0.app/) |
+| [Windsurf](Surge/AI/Windsurf.list) | `windsurf.com`、`server.codeium.com`、`windsurf-stable.codeium.com` | [docs.windsurf.com](https://docs.windsurf.com/troubleshooting/windsurf-common-issues) |
+| [腾讯元宝 · Yuanbao](Surge/AI/Yuanbao.list) | `yuanbao.tencent.com`、`static.yuanbao.tencent.com` | [yuanbao.tencent.com](https://yuanbao.tencent.com/) |

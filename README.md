@@ -4,19 +4,19 @@ Surge 分流规则库，包含按服务划分的域名规则和独立的[地区 
 
 ## 域名规则
 
-**601 份文件 · 1714 条规则**　[主库目录与原文链接](CATALOG.md) · [可选细分目录](SPECIFIC.md) · [第五阶段复核](AUDIT.md) · [查看域名依据](SOURCES.md) · [下载 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
+**663 份文件 · 1872 条规则**　[主库目录与原文链接](CATALOG.md) · [可选细分目录](SPECIFIC.md) · [第五阶段复核](AUDIT.md) · [查看域名依据](SOURCES.md) · [下载 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
 
 | 分类 | 文件 | 规则 | 示例 |
 | --- | ---: | ---: | --- |
-| [AI](Surge/AI) | 43 | 119 | [ChatGPT](Surge/AI/ChatGPT.list)、[Claude](Surge/AI/Claude.list)、[GitHub Copilot](Surge/AI/GitHubCopilot.list) |
+| [AI](Surge/AI) | 71 | 192 | [ChatGPT](Surge/AI/ChatGPT.list)、[Claude](Surge/AI/Claude.list)、[GitHub Copilot](Surge/AI/GitHubCopilot.list) |
 | [Apple](Surge/Apple) | 27 | 103 | [Apple Intelligence](Surge/Apple/AppleIntelligence.list)、[Siri](Surge/Apple/Siri.list)、[系统更新](Surge/Apple/SoftwareUpdate.list) |
 | [Google](Surge/Google) | 21 | 70 | [Drive](Surge/Google/Drive.list)、[Meet](Surge/Google/Meet.list)、[FCM](Surge/Google/FCM.list) |
 | [Microsoft](Surge/Microsoft) | 19 | 82 | [OneDrive](Surge/Microsoft/OneDrive.list)、[Teams](Surge/Microsoft/Teams.list)、[SharePoint](Surge/Microsoft/SharePoint.list) |
-| [流媒体](Surge/Media) | 56 | 146 | [YouTube](Surge/Media/YouTube.list)、[Netflix](Surge/Media/Netflix.list) |
+| [流媒体](Surge/Media) | 68 | 176 | [YouTube](Surge/Media/YouTube.list)、[Netflix](Surge/Media/Netflix.list) |
 | [音乐与音频](Surge/Music) | 20 | 57 | [酷狗](Surge/Music/Kugou.list)、[喜马拉雅](Surge/Music/Ximalaya.list)、[Bandcamp](Surge/Music/Bandcamp.list) |
-| [社交](Surge/Social) | 17 | 57 | [Discord](Surge/Social/Discord.list)、[Telegram](Surge/Social/Telegram.list) |
+| [社交](Surge/Social) | 27 | 85 | [Discord](Surge/Social/Discord.list)、[Telegram](Surge/Social/Telegram.list) |
 | [开发](Surge/Developer) | 19 | 55 | [GitHub](Surge/Developer/GitHub.list)、[Docker](Surge/Developer/Docker.list) |
-| [游戏](Surge/Game) | 39 | 92 | [Steam 商店](Surge/Game/SteamStore.list)、[Steam 社区](Surge/Game/SteamCommunity.list) |
+| [游戏](Surge/Game) | 51 | 119 | [Steam 商店](Surge/Game/SteamStore.list)、[Steam 社区](Surge/Game/SteamCommunity.list) |
 | [办公](Surge/Productivity) | 12 | 31 | [Notion](Surge/Productivity/Notion.list)、[Slack](Surge/Productivity/Slack.list) |
 | [知识与教育](Surge/Knowledge) | 8 | 11 | [Wikipedia](Surge/Knowledge/Wikipedia.list)、[arXiv](Surge/Knowledge/Arxiv.list) |
 | [国内服务](Surge/China) | 27 | 80 | [Baidu](Surge/China/Baidu.list)、[ChinaRail](Surge/China/ChinaRail.list)、[AMap](Surge/China/AMap.list) |
@@ -38,14 +38,21 @@ Surge 分流规则库，包含按服务划分的域名规则和独立的[地区 
 
 ## 可选细分规则
 
-[服务细分目录](SPECIFIC.md)列出可单独匹配的主机，包括 [Spotify 登录](Specific/Music/SpotifyAuth.list)、[Xbox 多人会话](Specific/Game/XboxSessions.list)、[英雄联盟下载](Specific/Game/LeagueDownload.list)、[Twitch 播放列表](Specific/Media/TwitchPlayback.list) 和 [DeepSeek API](Specific/AI/DeepSeekAPI.list)。细分目录共 170 份文件、237 条精确规则，独立打包，不计入主库总数。
+[服务细分目录](SPECIFIC.md)列出可单独匹配的主机，包括 [Spotify 登录](Specific/Music/SpotifyAuth.list)、[Xbox 多人会话](Specific/Game/XboxSessions.list)、[英雄联盟下载](Specific/Game/LeagueDownload.list)、[Twitch 播放列表](Specific/Media/TwitchPlayback.list) 和 [DeepSeek API](Specific/AI/DeepSeekAPI.list)。细分目录共 335 份文件、434 条精确规则，独立打包，不计入主库总数。
 
 | 服务 | 细分文件 | 精确规则 | 示例 |
 | --- | ---: | ---: | --- |
+| [游戏](SPECIFIC.md#游戏) | 50 | 58 | [Steam 安装包](Specific/Game/SteamInstaller.list)、[PS5 更新](Specific/Game/PS5Update.list)、[Roblox 语音接口](Specific/Game/RobloxVoice.list) |
+| [流媒体](SPECIFIC.md#流媒体) | 57 | 66 | [哔哩哔哩播放授权](Specific/Media/BilibiliDRM.list)、[虎牙 HLS](Specific/Media/HuyaHLS.list)、[YouTube 直播推流](Specific/Media/YouTubeUpload.list) |
+| [社交通讯](SPECIFIC.md#social) | 35 | 48 | [Signal 通话转发](Specific/Social/SignalSFU.list)、[Discord 事件网关](Specific/Social/DiscordGateway.list)、[Telegram 机器人](Specific/Social/TelegramBots.list) |
+| [AI](SPECIFIC.md#ai) | 57 | 65 | [OpenAI API](Specific/AI/OpenAIAPI.list)、[Claude 控制台](Specific/AI/ClaudeConsole.list)、[硅基流动国内接口](Specific/AI/SiliconFlowAPI.list) |
+| [音乐与音频](SPECIFIC.md#音乐与音频) | 8 | 18 | [Spotify 登录](Specific/Music/SpotifyAuth.list)、[SoundCloud 播放器](Specific/Music/SoundCloudPlayer.list) |
 | [生活服务](SPECIFIC.md#life) | 48 | 54 | [携程酒店](Specific/Life/CtripHotels.list)、[美团外卖](Specific/Life/MeituanDelivery.list)、[日本邮便查件](Specific/Life/JapanPostTracking.list) |
 | [Apple](SPECIFIC.md#apple) | 27 | 41 | [更新下载](Specific/Apple/UpdateDownload.list)、[系统恢复](Specific/Apple/SystemRecovery.list)、[推送接口](Specific/Apple/APNsProduction.list) |
 | [Google](SPECIFIC.md#google) | 28 | 42 | [Drive 下载](Specific/Google/DriveDownload.list)、[Drive 导出](Specific/Google/DriveExport.list)、[消息长连接](Specific/Google/FCMDelivery.list) |
 | [Microsoft](SPECIFIC.md#microsoft) | 25 | 42 | [设备登录](Specific/Microsoft/DeviceSignIn.list)、[密码重置](Specific/Microsoft/PasswordReset.list)、[Edge 更新分发](Specific/Microsoft/EdgeDelivery.list) |
+
+部分主机承载多种业务。通话、对局和直播中动态分配的服务器可能不在表内。同一主机下的不同请求路径也无法用域名规则区分。
 
 Surge 按顺序匹配。若原文件排在对应细分文件之前，原文件的精确规则或后缀会先命中。例如，Drive 下载和导出主机都在 Drive 原文件中。细分文件仅提取各自的主机，原订阅范围不变。
 
@@ -84,7 +91,7 @@ Surge 按顺序匹配。若原文件排在对应细分文件之前，原文件�
 
 ## 来源与验证
 
-首版依据模型已有知识整理，后续按服务商官方资料逐条核对。未导入或转换第三方分流规则库。主库当前 1699 条规则有[来源记录](SOURCES.md)，包括官方文档、服务入口、页面引用、跳转、资源对照及公开 DNS 别名。另有 [15 条待补证规则](REVIEW.md#待补证)仍保留在原文件中。来源能说明主机与服务有关，不能证明后缀下所有子域都属于同一业务。尚未在 Surge 真机逐项验证。
+首版依据模型已有知识整理，后续按服务商官方资料逐条核对。未导入或转换第三方分流规则库。主库当前 1857 条规则有[来源记录](SOURCES.md)，包括官方文档、服务入口、页面引用、跳转、资源对照及公开 DNS 别名。另有 [15 条待补证规则](REVIEW.md#待补证)仍保留在原文件中。来源能说明主机与服务有关，不能证明后缀下所有子域都属于同一业务。尚未在 Surge 真机逐项验证。
 
 在仓库根目录运行 `python3 tools/check.py` 可离线检查格式、重复项、父域覆盖，以及来源索引、待补证清单与规则文件的一致性。检查不访问网络，无法判断域名是否仍在使用。
 

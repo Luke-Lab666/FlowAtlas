@@ -23,6 +23,11 @@ class DomainTests(unittest.TestCase):
                     if name == host or (kind == "DOMAIN-SUFFIX" and name.endswith("." + host))]
 
         cases = {
+            "login.steamchina.com": "Game/SteamChina",
+            "player.kick.com": "Media/Kick",
+            "streaming.mastodon.social": "Social/MastodonSocial",
+            "api.siliconflow.cn": "AI/SiliconFlow",
+            "api.siliconflow.com": "AI/SiliconFlow",
             "www.freshippo.com": "Food/Hema",
             "www.uber.com": "Transit/Uber",
             "www.ubereats.com": "Food/UberEats",
@@ -81,7 +86,9 @@ class DomainTests(unittest.TestCase):
         }
         for name, path in cases.items():
             self.assertEqual(match(name), ["Surge/" + path + ".list"])
-        for name in ("other.cloud.microsoft", "tenant.developers.google.cn",
+        for name in ("other.steamchina.com", "x.player.kick.com", "other.mastodon.social",
+                     "test.api.siliconflow.cn", "api.siliconflow.com.example",
+                     "other.cloud.microsoft", "tenant.developers.google.cn",
                      "www.hema.com", "x.hotel.fliggy.com", "x.api.jdl.com",
                      "other.gov.cn", "other.www.gov.cn", "www.gov.cn.example",
                      "unknown.uber.com", "unrelated.grab.com", "x.12306.cn",
@@ -116,6 +123,27 @@ class DomainTests(unittest.TestCase):
                              ("usher.ttvnw.net", "Media/TwitchPlayback")):
             self.assertEqual(details[host], ("DOMAIN", f"Specific/{target}.list"))
         self.assertNotIn("www.roblox.com", details)
+
+    def test_service_boundaries(self):
+        rules = check.load_rules()
+        details = check.check_specific(rules, check.check_sources(rules))
+        for host, target in (
+            ("piston-meta.mojang.com", "Game/MinecraftVersion"),
+            ("piston-data.mojang.com", "Game/MinecraftData"),
+            ("voice.roblox.com", "Game/RobloxVoice"),
+            ("gateway.discord.gg", "Social/DiscordGateway"),
+            ("latency.discord.media", "Social/DiscordVoiceLatency"),
+            ("sfu.voip.signal.org", "Social/SignalSFU"),
+            ("a.upload.youtube.com", "Media/YouTubeUpload"),
+            ("al.hls.huya.com", "Media/HuyaHLS"),
+            ("al.flv.huya.com", "Media/HuyaFLV"),
+            ("api.openai.com", "AI/OpenAIAPI"),
+            ("platform.openai.com", "AI/OpenAIPlatform"),
+            ("api.siliconflow.cn", "AI/SiliconFlowAPI"),
+            ("api.siliconflow.com", "AI/SiliconFlowGlobalAPI"),
+        ):
+            self.assertEqual(details[host], ("DOMAIN", f"Specific/{target}.list"))
+            self.assertNotIn("other." + host, details)
 
     def test_specific_index_validation(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(check, "ROOT", Path(tmp)):
@@ -243,6 +271,20 @@ class DomainTests(unittest.TestCase):
             self.assertEqual(rules[host], ("DOMAIN", f"Surge/{parent}.list"))
         catalog = (check.ROOT / "CATALOG.md").read_text(encoding="utf-8")
         self.assertIn("[京东物流 · JDL](Surge/Logistics/JDL.list)", catalog)
+
+    def test_specific_category_totals(self):
+        rules = check.load_rules()
+        docs = check.check_sources(rules)
+        details = check.check_specific(rules, docs)
+        meta = regions.check()
+        readme = (check.ROOT / "README.md").read_text(encoding="utf-8")
+        row = next(line for line in readme.splitlines() if "(SPECIFIC.md#游戏) |" in line)
+        stale = re.sub(r"\| \d+ \| \d+ \|", "| 0 | 0 |", row)
+        self.assertNotEqual(row, stale)
+        self.assertEqual(build.refresh(readme.replace(row, stale), rules, docs, meta, details), readme)
+        for replacement in ("", row + "\n" + row):
+            with self.assertRaises(ValueError):
+                build.refresh(readme.replace(row, replacement), rules, docs, meta, details)
 
     def test_catalog_links(self):
         text = (check.ROOT / "CATALOG.md").read_text(encoding="utf-8")
