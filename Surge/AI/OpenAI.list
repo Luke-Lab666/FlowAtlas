@@ -5,3 +5,7 @@ DOMAIN,status.openai.com
 DOMAIN,cdn.openai.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN,academy.openai.com
+DOMAIN-SUFFIX,chat.com
+DOMAIN,community.openai.com
+DOMAIN,cookbook.openai.com
+DOMAIN,labs.openai.com

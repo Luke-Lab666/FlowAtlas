@@ -3,3 +3,5 @@ DOMAIN-SUFFIX,docker.io
 DOMAIN,docker-pinata-support.s3.amazonaws.com
 DOMAIN-SUFFIX,dhi.io
 DOMAIN-SUFFIX,dockerstatic.com
+DOMAIN-SUFFIX,compose-spec.io
+DOMAIN-SUFFIX,mobyproject.org

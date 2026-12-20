@@ -184,7 +184,6 @@
 | [Developer/Go](Surge/Developer/Go.list) | `*.golang.org` | [golang.org](https://golang.org) | golang.org → go.dev |
 | [Developer/Homebrew](Surge/Developer/Homebrew.list) | `*.brew.sh` | [brew.sh](https://brew.sh) | 官方入口 brew.sh |
 | [Developer/JetBrains](Surge/Developer/JetBrains.list) | `*.jetbrains.com` | [www.jetbrains.com](https://www.jetbrains.com) | 官方入口 www.jetbrains.com |
-| [Developer/Maven](Surge/Developer/Maven.list) | `central.sonatype.com` | [central.sonatype.com](https://central.sonatype.com) | 官方入口 central.sonatype.com |
 | [Developer/Maven](Surge/Developer/Maven.list) | `repo.maven.apache.org` | [repo.maven.apache.org](https://repo.maven.apache.org/maven2/) | 官方入口 repo.maven.apache.org |
 | [Developer/NPM](Surge/Developer/NPM.list) | `*.npmjs.com` | [docs.npmjs.com](https://docs.npmjs.com/cli/v11/using-npm/registry) | 官方入口 docs.npmjs.com |
 | [Developer/NPM](Surge/Developer/NPM.list) | `*.npmjs.org` | [docs.npmjs.com](https://docs.npmjs.com/cli/v11/using-npm/registry) | 资料或网页引用 registry.npmjs.org |
@@ -867,7 +866,7 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | --- | --- | --- | --- |
 | [Social/Telegram](Surge/Social/Telegram.list) | `91.105.192.0/23`、`91.108.4.0/22`、`91.108.8.0/22`、`91.108.12.0/22`、`91.108.16.0/22`、`91.108.20.0/22`、`91.108.56.0/22`、`149.154.160.0/20`、`185.76.151.0/24`、`2001:67c:4e8::/48`、`2001:b28:f23c::/48`、`2001:b28:f23d::/48`、`2001:b28:f23f::/48`、`2a0a:f280::/32` | [core.telegram.org](https://core.telegram.org/resources/cidr.txt) | Telegram 官方公布的 DC IPv4/IPv6 网段清单 |
 | [Apple/Push](Surge/Apple/Push.list) | `init-p01md.apple.com`、`*.courier-push-apple.com.akadns.net`、`*.push-apple.com.akadns.net`、`17.57.144.0/22`、`17.188.20.0/23`、`17.188.128.0/18`、`17.249.0.0/16`、`17.252.0.0/16`、`2403:300:a42::/48`、`2403:300:a51::/48`、`2620:149:a44::/48`、`2a01:b740:a42::/48` | [support.apple.com/102266](https://support.apple.com/en-us/102266)、[support.apple.com/101555](https://support.apple.com/en-us/101555) | Apple 官方公布的 APNs 专用 IPv4/IPv6 网段与 DoH 实测 APNs 初始化及 CNAME 专属域 |
-| [Network/CloudflareDNS](Surge/Network/CloudflareDNS.list) | `one.one.one.one`、`1.0.0.1/32`、`1.1.1.1/32`、`2606:4700:4700::1001/128`、`2606:4700:4700::1111/128` | [developers.cloudflare.com](https://developers.cloudflare.com/1.1.1.1/ip-addresses/)、[DoH](https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/make-api-requests/)、[Setup](https://developers.cloudflare.com/1.1.1.1/setup/) | Cloudflare 1.1.1.1 官方文档 |
+| [Network/CloudflareDNS](Surge/Network/CloudflareDNS.list) | `1.0.0.1/32`、`1.1.1.1/32`、`2606:4700:4700::1001/128`、`2606:4700:4700::1111/128` | [developers.cloudflare.com](https://developers.cloudflare.com/1.1.1.1/ip-addresses/)、[DoH](https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/make-api-requests/)、[Setup](https://developers.cloudflare.com/1.1.1.1/setup/) | Cloudflare 1.1.1.1 官方文档 |
 | [Network/GoogleDNS](Surge/Network/GoogleDNS.list) | `8.8.4.4/32`、`8.8.8.8/32`、`2001:4860:4860::8844/128`、`2001:4860:4860::8888/128` | [developers.google.com](https://developers.google.com/speed/public-dns/docs/using) | Google Public DNS 官方文档 |
 | [Network/AliDNS](Surge/Network/AliDNS.list) | `223.5.5.5/32`、`223.6.6.6/32`、`2400:3200::1/128`、`2400:3200:baba::1/128` | [www.alidns.com](https://www.alidns.com/) | 阿里公共 DNS 官网 |
 | [Network/Quad9](Surge/Network/Quad9.list) | `9.9.9.9/32`、`149.112.112.112/32`、`2620:fe::9/128`、`2620:fe::fe/128` | [www.quad9.net](https://www.quad9.net/service/service-addresses-and-features) | Quad9 官方服务地址清单 |
@@ -1905,3 +1904,78 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Music/Shazam](Surge/Music/Shazam.list) | `*.shz.am` | [www.shazam.com](https://www.shazam.com/) | Shazam 官方短链 shz.am 补全（DoH 核验） |
 | [Music/Xiaoyuzhou](Surge/Music/Xiaoyuzhou.list) | `*.xyzcdn.net` | [www.xiaoyuzhoufm.com](https://www.xiaoyuzhoufm.com/) | 小宇宙播客静态资源 CDN 补全（DoH 核验） |
 | [Music/Lizhi](Surge/Music/Lizhi.list) | `*.lizhifm.com` | [www.lizhi.fm](https://www.lizhi.fm/) | 荔枝 FM 官方主域补全（DoH 核验） |
+
+## 第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest）
+
+基于 TLS SAN、CSP、HTTP 跳转与权威 NS 独立核验，补齐 AI、开发、云计算、网络、知识库与测速 6 大类 67 份服务的第一方域名，严格剔除非官方与停放域名。
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [AI/Grok](Surge/AI/Grok.list) | `*.grokipedia.com`、`*.grokbot.com` | [grok.com](https://grok.com/) | xAI Grok 官方子产品域（grokipedia.com 与 grok.com 同 Cloudflare NS；grokbot.com 308 跳转至 https://x.ai/bot，DoH 核验） |
+| [AI/OpenAI](Surge/AI/OpenAI.list) | `*.chat.com`、`community.openai.com`、`cookbook.openai.com`、`labs.openai.com` | [openai.com](https://openai.com/) | OpenAI 官方收购短域 chat.com（同 Cloudflare NS）及社区/文档主机补全（DoH 核验） |
+| [AI/Claude](Surge/AI/Claude.list) | `*.clau.de`、`*.claudemcpcontent.com` | [claude.ai](https://claude.ai/) | Anthropic Claude 官方短域与 MCP 内容域补全（同 randy/isla.ns.cloudflare.com，DoH 核验） |
+| [AI/Anthropic](Surge/AI/Anthropic.list) | `*.anthropic.ai` | [www.anthropic.com](https://www.anthropic.com/) | Anthropic 官方 .ai 品牌域补全（MarkMonitor，DoH 核验） |
+| [AI/Perplexity](Surge/AI/Perplexity.list) | `*.pplx.ai`、`*.perplexity.com` | [www.perplexity.ai](https://www.perplexity.ai/) | Perplexity 官方短域 pplx.ai 与 .com 域补全（同 jessica/emerson.ns.cloudflare.com，DoH 核验） |
+| [AI/Poe](Surge/AI/Poe.list) | `*.poecdn.net`、`*.poeusercontent.com`、`*.quoracdn.net` | [poe.com](https://poe.com/) | Poe TLS SAN 实测发现的静态与附件资源 CDN 补全（DoH 核验） |
+| [AI/Midjourney](Surge/AI/Midjourney.list) | `*.mj.run` | [www.midjourney.com](https://www.midjourney.com/) | Midjourney 官方短链域 mj.run 补全（DoH 核验） |
+| [Character.ai · CharacterAI](Surge/AI/CharacterAI.list) | `*.c.ai` | [character.ai](https://character.ai/) | Character.ai 官方短域 c.ai 补全（DoH 核验） |
+| [AI/HuggingFace](Surge/AI/HuggingFace.list) | `*.huggingface.com`、`*.gradio.app` | [huggingface.co](https://huggingface.co/) | Hugging Face .com 域与旗下 Gradio 官方域补全（DoH 核验） |
+| [AI/Cursor](Surge/AI/Cursor.list) | `*.anysphere.co`、`*.anysphere.inc`、`*.cursor-cdn.com` | [www.cursor.com](https://www.cursor.com/) | Cursor 母公司 Anysphere 与资源 CDN 域补全（DoH 核验） |
+| [Windsurf](Surge/AI/Windsurf.list) | `*.codeiumdata.com`、`*.exafunction.com` | [windsurf.com](https://windsurf.com/) | Windsurf / Codeium 官方数据与母公司域补全（DoH 核验） |
+| [Kimi 智能助手 · Kimi](Surge/AI/Kimi.list) | `moonshot.cn`、`www.moonshot.cn` | [kimi.moonshot.cn](https://kimi.moonshot.cn/) | 月之暗面官网主域（与 Kimi-API 保持精确拆分，DoH 核验） |
+| [DeepL](Surge/AI/DeepL.list) | `*.deepl-partners.com` | [www.deepl.com](https://www.deepl.com/) | DeepL 官网页面实测引用第一方域补全（DoH 核验） |
+| [Bolt.new · Bolt](Surge/AI/Bolt.list) | `*.webcontainer.io`、`*.webcontainer-api.io`、`*.stackblitz.io` | [bolt.new](https://bolt.new/) | Bolt.new / StackBlitz WebContainer 运行时官方域补全（同 zoe/igor.ns.cloudflare.com，DoH 核验） |
+| [Replit](Surge/AI/Replit.list) | `*.repl.it`、`*.replitcdn.com` | [replit.com](https://replit.com/) | Replit 官方短域与静态资源 CDN 补全（DoH 核验） |
+| [AI/ElevenLabs](Surge/AI/ElevenLabs.list) | `*.elevenlabs.com` | [elevenlabs.io](https://elevenlabs.io/) | ElevenLabs .com 官方域补全（DoH 核验） |
+| [AI/Cohere](Surge/AI/Cohere.list) | `*.cohere.ai` | [cohere.com](https://cohere.com/) | Cohere .ai 官方域补全（DoH 核验） |
+| [AI/Ollama](Surge/AI/Ollama.list) | `*.ollama.ai` | [ollama.com](https://ollama.com/) | Ollama .ai 官方域补全（DoH 核验） |
+| [AI/V0](Surge/AI/V0.list) | `*.v0.dev` | [v0.dev](https://v0.dev/) | Vercel v0 官方主域 v0.dev 补全（vercel-dns.com，DoH 核验） |
+| [Developer/GitHub](Surge/Developer/GitHub.list) | `*.githubnext.com`、`*.github.community`、`*.github.new`、`*.git.io`、`*.gh.io`、`*.dependabot.com`、`*.githubuniverse.com`、`*.opensource.guide`、`*.octocaptcha.com`、`*.myoctocat.com` | [github.com](https://github.com/) | GitHub CSP 实测及官方生态域（GitHub Next / Dependabot / OctoCaptcha / 短链等，nsone/azure-dns，DoH 核验） |
+| [Developer/GitLab](Surge/Developer/GitLab.list) | `*.gitlab.net`、`*.gitlab.org`、`*.gitter.im` | [gitlab.com](https://gitlab.com/) | GitLab 基础设施/源码域与 Gitter 官方域补全（同 Cloudflare NS，DoH 核验） |
+| [Developer/Bitbucket](Surge/Developer/Bitbucket.list) | `*.bytebucket.org`、`*.bitbucket.com` | [bitbucket.org](https://bitbucket.org/) | Bitbucket CSP / TLS SAN 实测附件域 bytebucket.org 与 bitbucket.com 补全（DoH 核验） |
+| [Developer/Crates](Surge/Developer/Crates.list) | `*.docs.rs`、`*.rustsec.org` | [crates.io](https://crates.io/) | Rust Crates 官方文档站 docs.rs 与安全公告站 rustsec.org 补全（crates.io 页面引用，DoH 核验） |
+| [Developer/JetBrains](Surge/Developer/JetBrains.list) | `*.jb.gg`、`*.kotlinlang.org`、`*.ktor.io`、`*.intellij.net` | [www.jetbrains.com](https://www.jetbrains.com/) | JetBrains 短链 jb.gg、Kotlin / Ktor 与 IntelliJ 官方域补全（DoH 核验） |
+| [Mozilla开发者 · Mozilla](Surge/Developer/Mozilla.list) | `*.mozillafoundation.org`、`*.thunderbird.net`、`*.mozilla.ai`、`*.mozilla.vc`、`*.mozaws.net`、`*.allizom.org` | [www.mozilla.org](https://www.mozilla.org/) | Mozilla 基金会、Thunderbird 与基础设施域补全（mozilla.org 页面引用，DoH 核验） |
+| [Sentry](Surge/Developer/Sentry.list) | `*.getsentry.net`、`*.sentry.dev`、`*.sentry-cdn.com` | [sentry.io](https://sentry.io/) | Sentry CSP 实测发现的 SDK CDN 与开发域补全（DoH 核验） |
+| [英伟达开发者 · NVIDIA](Surge/Developer/NVIDIA.list) | `*.nvidia.co.jp`、`*.nvidia.co.kr`、`*.nvidia.asia`、`*.nvidia.be`、`*.nvidia.in`、`*.nvidia.eu`、`*.nvidia.de`、`*.nvidia.fr`、`*.nvidia.co.uk`、`*.nvidia.tw`、`*.mellanox.com`、`*.gputechconf.com` | [www.nvidia.com](https://www.nvidia.com/) | NVIDIA TLS SAN 实测全球各地区站点、Mellanox 与 GTC 官方域补全（nsone 同集群，DoH 核验） |
+| [Developer/Docker](Surge/Developer/Docker.list) | `*.compose-spec.io`、`*.mobyproject.org` | [www.docker.com](https://www.docker.com/) | Docker 生态 Compose 规范与 Moby 项目官方域补全（DoH 核验） |
+| [Developer/NPM](Surge/Developer/NPM.list) | `*.npm.community` | [www.npmjs.com](https://www.npmjs.com/) | npm 官方社区域补全（nsone 同 GitHub/npm 集群，DoH 核验） |
+| [Python语言 · Python](Surge/Developer/Python.list) | `python.org`、`bugs.python.org`、`discuss.python.org` | [www.python.org](https://www.python.org/) | Python 官网裸域、社区与缺陷追踪主机补全（与 PyPI 保持精确拆分，DoH 核验） |
+| [Developer/StackOverflow](Surge/Developer/StackOverflow.list) | `*.stackexchange.com`、`*.sstatic.net`、`*.stackoverflow.blog`、`*.serverfault.com`、`*.superuser.com`、`*.askubuntu.com`、`*.mathoverflow.net`、`*.stackapps.com`、`*.stackoverflow.co` | [stackoverflow.com](https://stackoverflow.com/) | Stack Exchange 全系站点与静态资源域 sstatic.net 补全（同 damian/sureena.ns.cloudflare.com，DoH 核验） |
+| [Tailscale](Surge/Developer/Tailscale.list) | `*.tailscale.dev` | [tailscale.com](https://tailscale.com/) | Tailscale 官方开发者域补全（DoH 核验） |
+| [Postman](Surge/Developer/Postman.list) | `*.pstmn.io`、`*.postman.co` | [www.postman.com](https://www.postman.com/) | Postman 官方短域与云端服务域补全（DoH 核验） |
+| [Raycast](Surge/Developer/Raycast.list) | `*.ray.so`、`*.raycast.app` | [www.raycast.com](https://www.raycast.com/) | Raycast 官方代码分享工具 ray.so 与应用域补全（DoH 核验） |
+| [Debian系统 · Debian](Surge/Developer/Debian.list) | `*.debian.net` | [www.debian.org](https://www.debian.org/) | Debian 项目社区与镜像基础设施域 debian.net 补全（DoH 核验） |
+| [Ubuntu系统 · Ubuntu](Surge/Developer/Ubuntu.list) | `*.canonical.com`、`*.launchpad.net`、`*.launchpadlibrarian.net`、`*.snapcraft.io`、`archive.ubuntu.com`、`security.ubuntu.com`、`packages.ubuntu.com`、`changelogs.ubuntu.com`、`discourse.ubuntu.com`、`wiki.ubuntu.com`、`www.ubuntu.com`、`cdimage.ubuntu.com`、`cloud-images.ubuntu.com`、`old-releases.ubuntu.com`、`ports.ubuntu.com`、`esm.ubuntu.com`、`motd.ubuntu.com` | [ubuntu.com](https://ubuntu.com/) | Ubuntu 软件源（archive/security/ports/cdimage）、Canonical、Launchpad 与 Snapcraft 补全（ns*.canonical.com，DoH 核验） |
+| [容器编排 · Kubernetes](Surge/Developer/Kubernetes.list) | `*.k8s.dev`、`*.cncf.io` | [kubernetes.io](https://kubernetes.io/) | Kubernetes 社区域 k8s.dev 与 CNCF 官方域补全（DoH 核验） |
+| [Node.js运行时 · NodeJS](Surge/Developer/NodeJS.list) | `*.openjsf.org` | [nodejs.org](https://nodejs.org/) | OpenJS 基金会官方域补全（DoH 核验） |
+| [Developer/Maven](Surge/Developer/Maven.list) | `*.sonatype.org`、`*.sonatype.com` | [central.sonatype.com](https://central.sonatype.com/) | Maven Central 运营方 Sonatype 官方域补全（DoH 核验） |
+| [PHP软件包 · Packagist](Surge/Developer/Packagist.list) | `*.packagist.com` | [packagist.org](https://packagist.org/) | Private Packagist 官方域补全（DoH 核验） |
+| [Developer/VSCode](Surge/Developer/VSCode.list) | `vscode.blob.core.windows.net` | [code.visualstudio.com](https://code.visualstudio.com/docs/setup/network) | VS Code 官方网络文档中的安装包存储主机补全（DoH 核验） |
+| [Cloud/Cloudflare](Surge/Cloud/Cloudflare.list) | `*.cloudflarestream.com`、`*.videodelivery.net`、`*.imagedelivery.net`、`*.cloudflarewarp.com`、`*.cfargotunnel.com`、`*.argotunnel.com`、`*.cloudflare.tv`、`*.cfdata.org` | [www.cloudflare.com](https://www.cloudflare.com/) | Cloudflare CSP 实测及官方 WARP / Tunnel / Stream / Images 域补全（DoH / NS 核验） |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `*.aws.training`、`*.repost.aws`、`*.skillbuilder.aws` | [aws.amazon.com](https://aws.amazon.com/) | AWS re:Post 与官方培训门户域补全（DoH 核验） |
+| [阿里云 · Aliyun](Surge/Cloud/Aliyun.list) | `*.aliyun.cn`、`*.aliyun-inc.com`、`*.alicloud.com`、`*.hichina.com` | [www.aliyun.com](https://www.aliyun.com/) | 阿里云国内备用域与万网（HiChina）官方域补全（ns*.aliyun.com / hichina.com，DoH 核验） |
+| [百度智能云 · BaiduCloud](Surge/Cloud/BaiduCloud.list) | `*.baidubce.com`、`*.bdydns.com`、`*.baiduyundns.com` | [cloud.baidu.com](https://cloud.baidu.com/) | 百度智能云主域 baidubce.com 与官方 DNS 域补全（DoH / NS 核验） |
+| [华为云 · HuaweiCloud](Surge/Cloud/HuaweiCloud.list) | `*.huaweicloud.cn`、`*.huaweicloudapis.com`、`*.huaweicloud-dns.com`、`*.huaweicloud-dns.net`、`*.huaweicloud-dns.org`、`*.huaweicloud-dns.cn`、`*.hc-cdn.com`、`*.hiascend.com`、`*.hikunpeng.com` | [www.huaweicloud.com](https://www.huaweicloud.com/) | 华为云 API / DNS / 静态 CDN 及昇腾/鲲鹏官方域补全（hwclouds-dns，DoH 核验） |
+| [腾讯云 · TencentCloud](Surge/Cloud/TencentCloud.list) | `*.tencentcloud.com.cn` | [cloud.tencent.com](https://cloud.tencent.com/) | 腾讯云国内官方域补全（DoH 核验） |
+| [Cloud/Netlify](Surge/Cloud/Netlify.list) | `*.netlifyglobalcdn.com`、`*.bitballoon.com` | [www.netlify.com](https://www.netlify.com/) | Netlify TLS SAN 实测全局 CDN 与历史品牌域补全（DoH 核验） |
+| [Cloud/Vercel](Surge/Cloud/Vercel.list) | `*.vercel-storage.com`、`*.vercel.sh`、`*.vercel.live`、`*.nextjs.org`、`*.turborepo.com`、`*.turbo.build` | [vercel.com](https://vercel.com/) | Vercel 存储/预览域及旗下 Next.js / Turborepo 官方域补全（vercel-dns.com，DoH 核验） |
+| [Cloud/Heroku](Surge/Cloud/Heroku.list) | `*.herokucdn.com`、`*.herokudns.com`、`*.herokuspace.com` | [www.heroku.com](https://www.heroku.com/) | Heroku 页面实测 CDN 与 DNS 域补全（DoH 核验） |
+| [Cloud/FlyIO](Surge/Cloud/FlyIO.list) | `*.flyio.net` | [fly.io](https://fly.io/) | Fly.io 页面实测静态资源域补全（DoH 核验） |
+| [Cloud/OracleCloud](Surge/Cloud/OracleCloud.list) | `*.oracleimg.com`、`*.ateam-oracle.com`、`*.java.com`、`*.java.net`、`*.mysql.com`、`*.virtualbox.org` | [www.oracle.com](https://www.oracle.com/) | Oracle TLS SAN 实测资源域及旗下 Java / MySQL / VirtualBox 官方域补全（dns.oraclecloud.net，DoH 核验） |
+| [Cloud/DigitalOcean](Surge/Cloud/DigitalOcean.list) | `*.digitalocean.net` | [www.digitalocean.com](https://www.digitalocean.com/) | DigitalOcean 官方网络域补全（DoH 核验） |
+| [Cloud/Linode](Surge/Cloud/Linode.list) | `*.linode.net` | [www.linode.com](https://www.linode.com/) | Linode (Akamai) 基础设施域补全（akam.net，DoH 核验） |
+| [Cloud/Hetzner](Surge/Cloud/Hetzner.list) | `*.hetzner.de`、`*.your-server.de`、`*.hetzner.net` | [www.hetzner.com](https://www.hetzner.com/) | Hetzner 德国主域与服务器反向/控制域补全（second-ns / your-server.de，DoH 核验） |
+| [Cloud/OVH](Surge/Cloud/OVH.list) | `*.ovh.com`、`*.ovh.net`、`*.ovh.co.uk`、`*.ovh.ie`、`*.ovh.ca`、`*.ovh.us`、`*.kimsufi.com`、`*.soyoustart.com` | [www.ovhcloud.com](https://www.ovhcloud.com/) | OVHcloud 全地区主域及旗下 Kimsufi / SoYouStart 域补全（*.ovh.net，DoH 核验） |
+| [七牛云 · Qiniu](Surge/Cloud/Qiniu.list) | `*.qiniup.com`、`*.qbox.me` | [www.qiniu.com](https://www.qiniu.com/) | 七牛云官方上传入口 qiniup.com 与基础设施域 qbox.me 补全（DoH 核验） |
+| [火山引擎 · Volcengine](Surge/Cloud/Volcengine.list) | `*.volces.com`、`*.volcengineapi.com`、`*.volcimagex.com`、`*.volcvod.com`、`*.volcvideo.com`、`*.bytevcloudapi.com` | [www.volcengine.com](https://www.volcengine.com/) | 火山引擎官方 API（含火山方舟 volces.com）、ImageX 与点播/视频云域补全（DoH / NS 核验） |
+| [Cloud/Supabase](Surge/Cloud/Supabase.list) | `*.supabase.io`、`*.supabase.net`、`*.supabase.green` | [supabase.com](https://supabase.com/) | Supabase 官方域补全（同 neil/christina.ns.cloudflare.com，DoH 核验） |
+| [Network/CloudflareDNS](Surge/Network/CloudflareDNS.list) | `*.one.one` | [one.one](https://one.one/) | Cloudflare 1.1.1.1 官方门户域 one.one 补全（DoH 核验） |
+| [NextDNS](Surge/Network/NextDNS.list) | `*.nextdns.com` | [nextdns.io](https://nextdns.io/) | NextDNS 官方 .com 域补全（同 Cloudflare NS，DoH 核验） |
+| [AdGuard DNS · AdGuardDNS](Surge/Network/AdGuardDNS.list) | `*.adguard.com`、`*.adguard.org`、`*.adguard.io`、`*.adguard-vpn.com`、`*.agrd.io` | [adguard-dns.io](https://adguard-dns.io/) | AdGuard 官方服务与短链域补全（同 kim/todd.ns.cloudflare.com，DoH 核验） |
+| [Network/Quad9](Surge/Network/Quad9.list) | `*.quad9.org` | [www.quad9.net](https://www.quad9.net/) | Quad9 基金会官方 .org 域补全（同 PCH NS，DoH 核验） |
+| [Knowledge/Wikimedia](Surge/Knowledge/Wikimedia.list) | `*.w.wiki`、`*.wikinews.org` | [www.wikimedia.org](https://www.wikimedia.org/) | 维基媒体官方短链 w.wiki 与维基新闻补全（ns*.wikimedia.org，DoH 核验） |
+| [Knowledge/InternetArchive](Surge/Knowledge/InternetArchive.list) | `*.openlibrary.org`、`*.waybackmachine.org`、`*.archive-it.org` | [archive.org](https://archive.org/) | Internet Archive 旗下 Open Library / Wayback Machine / Archive-It 官方域补全（ns*.archive.org，DoH 核验） |
+| [Knowledge/Duolingo](Surge/Knowledge/Duolingo.list) | `*.duolingo.net` | [www.duolingo.com](https://www.duolingo.com/) | Duolingo 官方附属域补全（DoH 核验） |
+| [Knowledge/Coursera](Surge/Knowledge/Coursera.list) | `*.coursera.com` | [www.coursera.org](https://www.coursera.org/) | Coursera .com 官方跳转域补全（DoH 核验） |
+| [SpeedTest/Ookla](Surge/SpeedTest/Ookla.list) | `*.speedtestcustom.com`、`*.downdetector.com`、`*.downdetector.co.uk`、`*.ookla.net` | [www.speedtest.net](https://www.speedtest.net/) | Ookla Speedtest Custom 与旗下 Downdetector 官方域补全（DoH 核验） |

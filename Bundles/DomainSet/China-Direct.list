@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: China-Direct (DOMAIN-SET)
-# Rules: 716 (DOMAIN: 247, DOMAIN-SUFFIX: 469)
+# Rules: 743 (DOMAIN: 249, DOMAIN-SUFFIX: 494)
 # Sources: 202 files
 12366.chinatax.gov.cn
 3g.163.com
@@ -119,6 +119,7 @@ mimg.127.net
 mmbiz.qpic.cn
 mobile.qq.com
 mobile.sina.com.cn
+moonshot.cn
 my.qzone.qq.com
 news.baidu.com
 news.qq.com
@@ -236,6 +237,7 @@ www.gov.cn
 www.huawei.com
 www.huya.com
 www.kuaishou.com
+www.moonshot.cn
 www.qq.com
 www.sf-express.com
 www.sina.com.cn
@@ -279,11 +281,14 @@ zwdt.sh.gov.cn
 .alibaba-dme.com
 .alibabacloud.com
 .alicdn.com
+.alicloud.com
 .alipan.com
 .alipay-eco.com
 .alipay.cn
 .alipay.com
 .alipayobjects.com
+.aliyun-inc.com
+.aliyun.cn
 .aliyuncdn.com
 .aliyundrive.com
 .amap.com
@@ -296,9 +301,11 @@ zwdt.sh.gov.cn
 .aqqmusic.tc.qq.com
 .autonavi.com
 .b23.tv
+.baidubce.com
 .baiducontent.com
 .baidupcs.com
 .baidustatic.com
+.baiduyundns.com
 .bankcomm.cn
 .bankcomm.com
 .bankofchina.com
@@ -306,6 +313,7 @@ zwdt.sh.gov.cn
 .bdimg.com
 .bdstatic.com
 .bdurl.net
+.bdydns.com
 .bh3.com
 .bhsr.com
 .bigmodel.cn
@@ -337,6 +345,7 @@ zwdt.sh.gov.cn
 .byteimg.com
 .bytescm.com
 .bytetos.com
+.bytevcloudapi.com
 .c-ctrip.com
 .cainiao-inc.com
 .cainiao.com
@@ -438,19 +447,29 @@ zwdt.sh.gov.cn
 .hainanairlines.com
 .hao123.com
 .harmonyos.com
+.hc-cdn.com
 .hdslb.com
 .heytap.com
 .heytapdl.com
 .heytapimage.com
 .heytea.com
+.hiascend.com
+.hichina.com
 .hicloud.com
 .hifuntv.com
+.hikunpeng.com
 .hilton.com.cn
 .hitv.com
 .hnair.com
 .honor.com
 .hotels.cn
+.huaweicloud-dns.cn
+.huaweicloud-dns.com
+.huaweicloud-dns.net
+.huaweicloud-dns.org
+.huaweicloud.cn
 .huaweicloud.com
+.huaweicloudapis.com
 .huazhu.com
 .hujing-dme.com
 .hunantv.com
@@ -560,6 +579,7 @@ zwdt.sh.gov.cn
 .ppsimg.com
 .psbc.com
 .pstatp.com
+.qbox.me
 .qcloud.com
 .qcloudcdn.com
 .qcloudcos.com
@@ -567,6 +587,7 @@ zwdt.sh.gov.cn
 .qianwen.com
 .qiniu.com
 .qiniuapi.com
+.qiniup.com
 .qiyi.com
 .qiyipic.com
 .qlogo.cn
@@ -612,6 +633,7 @@ zwdt.sh.gov.cn
 .tencent-cloud.com
 .tencent-cloud.net
 .tencentcloud.com
+.tencentcloud.com.cn
 .tencentcloudapi.com
 .tencentmusic.com
 .tencentyun.com
@@ -650,6 +672,11 @@ zwdt.sh.gov.cn
 .vod.126.net
 .volccdn.com
 .volcengine.com
+.volcengineapi.com
+.volces.com
+.volcimagex.com
+.volcvideo.com
+.volcvod.com
 .voovmeeting.com
 .vqq.com
 .wbimg.cn

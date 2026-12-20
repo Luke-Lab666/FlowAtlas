@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: GitHub (DOMAIN-SET)
-# Rules: 173 (DOMAIN: 166, DOMAIN-SUFFIX: 7)
+# Rules: 183 (DOMAIN: 166, DOMAIN-SUFFIX: 17)
 # Sources: 4 files
 avatars.githubusercontent.com
 camo.githubusercontent.com
@@ -168,9 +168,19 @@ rubygemsregistryv2prod.blob.core.windows.net
 timestamp.githubapp.com
 user-images.githubusercontent.com
 .actions.githubusercontent.com
+.dependabot.com
+.gh.io
 .ghcr.io
+.git.io
 .github.blog
 .github.com
+.github.community
 .github.dev
+.github.new
 .githubassets.com
+.githubnext.com
 .githubstatus.com
+.githubuniverse.com
+.myoctocat.com
+.octocaptcha.com
+.opensource.guide

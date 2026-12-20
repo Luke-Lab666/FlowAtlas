@@ -8,3 +8,5 @@ DOMAIN,support.claude.com
 DOMAIN,academy.claude.com
 DOMAIN,mcp-proxy.anthropic.com
 DOMAIN,assets-proxy.anthropic.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claudemcpcontent.com

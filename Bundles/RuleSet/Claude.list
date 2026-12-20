@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Claude (RULE-SET)
-# Rules: 18 (DOMAIN: 16, DOMAIN-SUFFIX: 2)
+# Rules: 21 (DOMAIN: 16, DOMAIN-SUFFIX: 5)
 # Sources: 3 files
 DOMAIN,academy.claude.com
 DOMAIN,anthropic.com
@@ -17,5 +17,8 @@ DOMAIN,support.claude.com
 DOMAIN,trust.anthropic.com
 DOMAIN,www.anthropic.com
 DOMAIN,www.claude.com
+DOMAIN-SUFFIX,anthropic.ai
+DOMAIN-SUFFIX,clau.de
 DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,claudeusercontent.com

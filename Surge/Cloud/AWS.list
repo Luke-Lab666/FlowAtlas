@@ -172,3 +172,6 @@ DOMAIN,portal.aws.amazon.com
 DOMAIN,health.aws.amazon.com
 DOMAIN,status.aws.amazon.com
 DOMAIN,s3.amazonaws.com
+DOMAIN-SUFFIX,aws.training
+DOMAIN-SUFFIX,repost.aws
+DOMAIN-SUFFIX,skillbuilder.aws

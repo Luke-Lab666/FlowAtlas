@@ -12,3 +12,8 @@ IP-CIDR6,2a10:50c0::bad1:ff/128,no-resolve
 IP-CIDR6,2a10:50c0::bad2:ff/128,no-resolve
 IP-CIDR6,2a10:50c0::1:ff/128,no-resolve
 IP-CIDR6,2a10:50c0::2:ff/128,no-resolve
+DOMAIN-SUFFIX,adguard.com
+DOMAIN-SUFFIX,adguard.org
+DOMAIN-SUFFIX,adguard.io
+DOMAIN-SUFFIX,adguard-vpn.com
+DOMAIN-SUFFIX,agrd.io

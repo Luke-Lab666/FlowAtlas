@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: AI-CN (DOMAIN-SET)
-# Rules: 31 (DOMAIN: 13, DOMAIN-SUFFIX: 18)
+# Rules: 33 (DOMAIN: 15, DOMAIN-SUFFIX: 18)
 # Sources: 19 files
 api.hunyuan.tencent.com
 api.moonshot.cn
@@ -8,10 +8,12 @@ dashscope.aliyuncs.com
 hunyuan.tencent.com
 kimi.moonshot.cn
 klingai.kuaishou.com
+moonshot.cn
 platform.moonshot.cn
 static.yuanbao.tencent.com
 tongyi.aliyun.com
 wenxin.baidu.com
+www.moonshot.cn
 yiyan.baidu.com
 yuanbao.tencent.com
 .bigmodel.cn

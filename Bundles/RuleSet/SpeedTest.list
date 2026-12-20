@@ -1,8 +1,10 @@
 # FlowAtlas Bundle: SpeedTest (RULE-SET)
-# Rules: 15 (DOMAIN: 1, DOMAIN-SUFFIX: 14)
+# Rules: 19 (DOMAIN: 1, DOMAIN-SUFFIX: 18)
 # Sources: 12 files
 DOMAIN,speed.cloudflare.com
 DOMAIN-SUFFIX,cdnst.net
+DOMAIN-SUFFIX,downdetector.co.uk
+DOMAIN-SUFFIX,downdetector.com
 DOMAIN-SUFFIX,fast.com
 DOMAIN-SUFFIX,googlefiber.net
 DOMAIN-SUFFIX,librespeed.org
@@ -10,9 +12,11 @@ DOMAIN-SUFFIX,measurementlab.net
 DOMAIN-SUFFIX,meter.net
 DOMAIN-SUFFIX,nperf.com
 DOMAIN-SUFFIX,ookla.com
+DOMAIN-SUFFIX,ookla.net
 DOMAIN-SUFFIX,ooklaserver.net
 DOMAIN-SUFFIX,speedof.me
 DOMAIN-SUFFIX,speedtest.cn
 DOMAIN-SUFFIX,speedtest.im
 DOMAIN-SUFFIX,speedtest.net
+DOMAIN-SUFFIX,speedtestcustom.com
 DOMAIN-SUFFIX,testmy.net

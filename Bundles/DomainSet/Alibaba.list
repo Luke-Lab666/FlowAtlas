@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Alibaba (DOMAIN-SET)
-# Rules: 108 (DOMAIN: 52, DOMAIN-SUFFIX: 56)
+# Rules: 112 (DOMAIN: 52, DOMAIN-SUFFIX: 60)
 # Sources: 21 files
 account.aliyun.com
 aliyun.com
@@ -57,11 +57,14 @@ www.aliyun.com
 .alibaba-dme.com
 .alibabacloud.com
 .alicdn.com
+.alicloud.com
 .alipan.com
 .alipay-eco.com
 .alipay.cn
 .alipay.com
 .alipayobjects.com
+.aliyun-inc.com
+.aliyun.cn
 .aliyuncdn.com
 .aliyundrive.com
 .amap.com
@@ -89,6 +92,7 @@ www.aliyun.com
 .gaode.com
 .goofish.com
 .guoguo-app.com
+.hichina.com
 .hujing-dme.com
 .iytcdn.com
 .kumiao.com

@@ -3,3 +3,4 @@ IP-CIDR,149.112.112.112/32,no-resolve
 IP-CIDR6,2620:fe::9/128,no-resolve
 IP-CIDR6,2620:fe::fe/128,no-resolve
 DOMAIN-SUFFIX,quad9.net
+DOMAIN-SUFFIX,quad9.org

@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Microsoft (RULE-SET)
-# Rules: 214 (DOMAIN: 123, DOMAIN-SUFFIX: 91)
+# Rules: 215 (DOMAIN: 124, DOMAIN-SUFFIX: 91)
 # Sources: 20 files
 DOMAIN,account.activedirectory.windowsazure.com
 DOMAIN,account.live.com
@@ -116,6 +116,7 @@ DOMAIN,ux.console.azure.com
 DOMAIN,visualstudio.microsoft.com
 DOMAIN,vscode-sync-insiders.trafficmanager.net
 DOMAIN,vscode-sync.trafficmanager.net
+DOMAIN,vscode.blob.core.windows.net
 DOMAIN,vscode.download.prss.microsoft.com
 DOMAIN,wcpstatic.microsoft.com
 DOMAIN,wdcp.microsoft.com

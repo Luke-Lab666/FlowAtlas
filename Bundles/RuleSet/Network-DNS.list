@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Network-DNS (RULE-SET)
-# Rules: 70 (DOMAIN: 34, DOMAIN-SUFFIX: 8, IP-CIDR: 12, IP-CIDR6: 16)
+# Rules: 77 (DOMAIN: 33, DOMAIN-SUFFIX: 16, IP-CIDR: 12, IP-CIDR6: 16)
 # Sources: 13 files
 DOMAIN,1.ntp.ubuntu.com
 DOMAIN,2.ntp.ubuntu.com
@@ -9,7 +9,6 @@ DOMAIN,dns.google.com
 DOMAIN,ipv6.ntp.ubuntu.com
 DOMAIN,ntp-bootstrap.ubuntu.com
 DOMAIN,ntp.ubuntu.com
-DOMAIN,one.one.one.one
 DOMAIN,time-a-b.nist.gov
 DOMAIN,time-a-g.nist.gov
 DOMAIN,time-a-wwv.nist.gov
@@ -37,12 +36,20 @@ DOMAIN,time3.google.com
 DOMAIN,time4.google.com
 DOMAIN-SUFFIX,adguard-dns.com
 DOMAIN-SUFFIX,adguard-dns.io
+DOMAIN-SUFFIX,adguard-vpn.com
+DOMAIN-SUFFIX,adguard.com
+DOMAIN-SUFFIX,adguard.io
+DOMAIN-SUFFIX,adguard.org
+DOMAIN-SUFFIX,agrd.io
 DOMAIN-SUFFIX,alidns.com
 DOMAIN-SUFFIX,cloudflare-dns.com
 DOMAIN-SUFFIX,dns.google
+DOMAIN-SUFFIX,nextdns.com
 DOMAIN-SUFFIX,nextdns.io
+DOMAIN-SUFFIX,one.one
 DOMAIN-SUFFIX,pool.ntp.org
 DOMAIN-SUFFIX,quad9.net
+DOMAIN-SUFFIX,quad9.org
 IP-CIDR,1.0.0.1/32,no-resolve
 IP-CIDR,1.1.1.1/32,no-resolve
 IP-CIDR,8.8.4.4/32,no-resolve

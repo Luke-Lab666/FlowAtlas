@@ -5,3 +5,4 @@ DOMAIN,vscode.download.prss.microsoft.com
 DOMAIN-SUFFIX,visualstudio.com
 DOMAIN-SUFFIX,vscode.dev
 DOMAIN-SUFFIX,vsmarketplacebadges.dev
+DOMAIN,vscode.blob.core.windows.net

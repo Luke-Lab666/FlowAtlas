@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: OpenAI (DOMAIN-SET)
-# Rules: 22 (DOMAIN: 16, DOMAIN-SUFFIX: 6)
+# Rules: 26 (DOMAIN: 19, DOMAIN-SUFFIX: 7)
 # Sources: 4 files
 academy.openai.com
 android.chat.openai.com
@@ -8,16 +8,20 @@ auth0.openai.com
 cdn.openai.com
 cdn.platform.openai.com
 chat.openai.com
+community.openai.com
+cookbook.openai.com
 desktop.chat.openai.com
 developers.openai.com
 help.openai.com
 ios.chat.openai.com
+labs.openai.com
 openai.com
 platform.openai.com
 status.openai.com
 tcr9i.chat.openai.com
 www.openai.com
 .auth.openai.com
+.chat.com
 .chatgpt.com
 .oaistatic.com
 .oaiusercontent.com

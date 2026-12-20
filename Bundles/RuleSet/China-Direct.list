@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: China-Direct (RULE-SET)
-# Rules: 716 (DOMAIN: 247, DOMAIN-SUFFIX: 469)
+# Rules: 743 (DOMAIN: 249, DOMAIN-SUFFIX: 494)
 # Sources: 202 files
 DOMAIN,12366.chinatax.gov.cn
 DOMAIN,3g.163.com
@@ -119,6 +119,7 @@ DOMAIN,mimg.127.net
 DOMAIN,mmbiz.qpic.cn
 DOMAIN,mobile.qq.com
 DOMAIN,mobile.sina.com.cn
+DOMAIN,moonshot.cn
 DOMAIN,my.qzone.qq.com
 DOMAIN,news.baidu.com
 DOMAIN,news.qq.com
@@ -236,6 +237,7 @@ DOMAIN,www.gov.cn
 DOMAIN,www.huawei.com
 DOMAIN,www.huya.com
 DOMAIN,www.kuaishou.com
+DOMAIN,www.moonshot.cn
 DOMAIN,www.qq.com
 DOMAIN,www.sf-express.com
 DOMAIN,www.sina.com.cn
@@ -279,11 +281,14 @@ DOMAIN-SUFFIX,aixifan.com
 DOMAIN-SUFFIX,alibaba-dme.com
 DOMAIN-SUFFIX,alibabacloud.com
 DOMAIN-SUFFIX,alicdn.com
+DOMAIN-SUFFIX,alicloud.com
 DOMAIN-SUFFIX,alipan.com
 DOMAIN-SUFFIX,alipay-eco.com
 DOMAIN-SUFFIX,alipay.cn
 DOMAIN-SUFFIX,alipay.com
 DOMAIN-SUFFIX,alipayobjects.com
+DOMAIN-SUFFIX,aliyun-inc.com
+DOMAIN-SUFFIX,aliyun.cn
 DOMAIN-SUFFIX,aliyuncdn.com
 DOMAIN-SUFFIX,aliyundrive.com
 DOMAIN-SUFFIX,amap.com
@@ -296,9 +301,11 @@ DOMAIN-SUFFIX,anycross.com
 DOMAIN-SUFFIX,aqqmusic.tc.qq.com
 DOMAIN-SUFFIX,autonavi.com
 DOMAIN-SUFFIX,b23.tv
+DOMAIN-SUFFIX,baidubce.com
 DOMAIN-SUFFIX,baiducontent.com
 DOMAIN-SUFFIX,baidupcs.com
 DOMAIN-SUFFIX,baidustatic.com
+DOMAIN-SUFFIX,baiduyundns.com
 DOMAIN-SUFFIX,bankcomm.cn
 DOMAIN-SUFFIX,bankcomm.com
 DOMAIN-SUFFIX,bankofchina.com
@@ -306,6 +313,7 @@ DOMAIN-SUFFIX,bcebos.com
 DOMAIN-SUFFIX,bdimg.com
 DOMAIN-SUFFIX,bdstatic.com
 DOMAIN-SUFFIX,bdurl.net
+DOMAIN-SUFFIX,bdydns.com
 DOMAIN-SUFFIX,bh3.com
 DOMAIN-SUFFIX,bhsr.com
 DOMAIN-SUFFIX,bigmodel.cn
@@ -337,6 +345,7 @@ DOMAIN-SUFFIX,bytegoofy.com
 DOMAIN-SUFFIX,byteimg.com
 DOMAIN-SUFFIX,bytescm.com
 DOMAIN-SUFFIX,bytetos.com
+DOMAIN-SUFFIX,bytevcloudapi.com
 DOMAIN-SUFFIX,c-ctrip.com
 DOMAIN-SUFFIX,cainiao-inc.com
 DOMAIN-SUFFIX,cainiao.com
@@ -438,19 +447,29 @@ DOMAIN-SUFFIX,haidilao.com
 DOMAIN-SUFFIX,hainanairlines.com
 DOMAIN-SUFFIX,hao123.com
 DOMAIN-SUFFIX,harmonyos.com
+DOMAIN-SUFFIX,hc-cdn.com
 DOMAIN-SUFFIX,hdslb.com
 DOMAIN-SUFFIX,heytap.com
 DOMAIN-SUFFIX,heytapdl.com
 DOMAIN-SUFFIX,heytapimage.com
 DOMAIN-SUFFIX,heytea.com
+DOMAIN-SUFFIX,hiascend.com
+DOMAIN-SUFFIX,hichina.com
 DOMAIN-SUFFIX,hicloud.com
 DOMAIN-SUFFIX,hifuntv.com
+DOMAIN-SUFFIX,hikunpeng.com
 DOMAIN-SUFFIX,hilton.com.cn
 DOMAIN-SUFFIX,hitv.com
 DOMAIN-SUFFIX,hnair.com
 DOMAIN-SUFFIX,honor.com
 DOMAIN-SUFFIX,hotels.cn
+DOMAIN-SUFFIX,huaweicloud-dns.cn
+DOMAIN-SUFFIX,huaweicloud-dns.com
+DOMAIN-SUFFIX,huaweicloud-dns.net
+DOMAIN-SUFFIX,huaweicloud-dns.org
+DOMAIN-SUFFIX,huaweicloud.cn
 DOMAIN-SUFFIX,huaweicloud.com
+DOMAIN-SUFFIX,huaweicloudapis.com
 DOMAIN-SUFFIX,huazhu.com
 DOMAIN-SUFFIX,hujing-dme.com
 DOMAIN-SUFFIX,hunantv.com
@@ -560,6 +579,7 @@ DOMAIN-SUFFIX,pps.tv
 DOMAIN-SUFFIX,ppsimg.com
 DOMAIN-SUFFIX,psbc.com
 DOMAIN-SUFFIX,pstatp.com
+DOMAIN-SUFFIX,qbox.me
 DOMAIN-SUFFIX,qcloud.com
 DOMAIN-SUFFIX,qcloudcdn.com
 DOMAIN-SUFFIX,qcloudcos.com
@@ -567,6 +587,7 @@ DOMAIN-SUFFIX,qcloudimg.com
 DOMAIN-SUFFIX,qianwen.com
 DOMAIN-SUFFIX,qiniu.com
 DOMAIN-SUFFIX,qiniuapi.com
+DOMAIN-SUFFIX,qiniup.com
 DOMAIN-SUFFIX,qiyi.com
 DOMAIN-SUFFIX,qiyipic.com
 DOMAIN-SUFFIX,qlogo.cn
@@ -612,6 +633,7 @@ DOMAIN-SUFFIX,tbcdn.cn
 DOMAIN-SUFFIX,tencent-cloud.com
 DOMAIN-SUFFIX,tencent-cloud.net
 DOMAIN-SUFFIX,tencentcloud.com
+DOMAIN-SUFFIX,tencentcloud.com.cn
 DOMAIN-SUFFIX,tencentcloudapi.com
 DOMAIN-SUFFIX,tencentmusic.com
 DOMAIN-SUFFIX,tencentyun.com
@@ -650,6 +672,11 @@ DOMAIN-SUFFIX,vmallres.com
 DOMAIN-SUFFIX,vod.126.net
 DOMAIN-SUFFIX,volccdn.com
 DOMAIN-SUFFIX,volcengine.com
+DOMAIN-SUFFIX,volcengineapi.com
+DOMAIN-SUFFIX,volces.com
+DOMAIN-SUFFIX,volcimagex.com
+DOMAIN-SUFFIX,volcvideo.com
+DOMAIN-SUFFIX,volcvod.com
 DOMAIN-SUFFIX,voovmeeting.com
 DOMAIN-SUFFIX,vqq.com
 DOMAIN-SUFFIX,wbimg.cn
