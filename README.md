@@ -133,7 +133,7 @@ Apple 可独立订阅 [TestFlight](Specific/Apple/TestFlight.list) · [AppleNews
 ## 地区 IP 规则
 
 <!-- regions -->
-数据来自 [APNIC 分配报告 20261220](https://ftp.apnic.net/stats/apnic/delegated-apnic-20261220)。代码表示登记分配地区，不能据此确定服务器位置。仅统计 APNIC 这份报告所列地址。
+数据来自 [APNIC 分配报告 20261221](https://ftp.apnic.net/stats/apnic/delegated-apnic-20261221)。代码表示登记分配地区，不能据此确定服务器位置。仅统计 APNIC 这份报告所列地址。
 
 | 地区代码 | IPv4 网段 | IPv6 网段 | 合并版（v4+v6） |
 | --- | ---: | ---: | ---: |
