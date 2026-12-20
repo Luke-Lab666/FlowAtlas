@@ -1,6 +1,6 @@
 # 精确主机目录
 
-共 729 份文件、2928 个主机，仅使用 `DOMAIN`。文件名指向精确版，原文链接指向 main 分支的纯文本文件。服务名称沿用[主库目录](CATALOG.md)。
+共 729 份文件、2945 个主机，仅使用 `DOMAIN`。文件名指向精确版，原文链接指向 main 分支的纯文本文件。服务名称沿用[主库目录](CATALOG.md)。
 
 主机来自[已补证的主库精确规则](SOURCES.md)、[细分目录](SPECIFIC.md)和[补充主机表](tools/exact_hosts.csv)。同一主机只列一次。未列出的子域、租户站点或动态下载节点不会命中。[覆盖范围与核对记录](docs/audits/AUDIT-10.md)
 
@@ -129,7 +129,7 @@
 | [Education](Exact/Apple/Education.list) | 9 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/Education.list) |
 | [EncryptedDNS](Exact/Apple/EncryptedDNS.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/EncryptedDNS.list) |
 | [GarageBand](Exact/Apple/GarageBand.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/GarageBand.list) |
-| [iCloud](Exact/Apple/iCloud.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/iCloud.list) |
+| [iCloud](Exact/Apple/iCloud.list) | 7 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/iCloud.list) |
 | [IDVerifier](Exact/Apple/IDVerifier.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/IDVerifier.list) |
 | [Apple iMessage 与 FaceTime · Messaging](Exact/Apple/Messaging.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/Messaging.list) |
 | [Push](Exact/Apple/Push.list) | 8 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Apple/Push.list) |
@@ -190,12 +190,12 @@
 | [Microsoft365Endpoints](Exact/Microsoft/Microsoft365Endpoints.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Microsoft/Microsoft365Endpoints.list) |
 | [Microsoft365Portal](Exact/Microsoft/Microsoft365Portal.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Microsoft/Microsoft365Portal.list) |
 | [Microsoft365Security](Exact/Microsoft/Microsoft365Security.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Microsoft/Microsoft365Security.list) |
-| [Office](Exact/Microsoft/Office.list) | 11 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Microsoft/Office.list) |
-| [OneDrive](Exact/Microsoft/OneDrive.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Microsoft/OneDrive.list) |
+| [Office](Exact/Microsoft/Office.list) | 12 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Microsoft/Office.list) |
+| [OneDrive](Exact/Microsoft/OneDrive.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Microsoft/OneDrive.list) |
 | [OneNote](Exact/Microsoft/OneNote.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Microsoft/OneNote.list) |
 | [Outlook](Exact/Microsoft/Outlook.list) | 8 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Microsoft/Outlook.list) |
 | [PowerPlatform](Exact/Microsoft/PowerPlatform.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Microsoft/PowerPlatform.list) |
-| [SharePoint](Exact/Microsoft/SharePoint.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Microsoft/SharePoint.list) |
+| [SharePoint](Exact/Microsoft/SharePoint.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Microsoft/SharePoint.list) |
 | [Support](Exact/Microsoft/Support.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Microsoft/Support.list) |
 | [Sway](Exact/Microsoft/Sway.list) | 6 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Microsoft/Sway.list) |
 | [Teams](Exact/Microsoft/Teams.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Microsoft/Teams.list) |
@@ -217,7 +217,7 @@
 | [Crunchyroll](Exact/Media/Crunchyroll.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/Crunchyroll.list) |
 | [Dailymotion](Exact/Media/Dailymotion.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/Dailymotion.list) |
 | [DAZN](Exact/Media/DAZN.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/DAZN.list) |
-| [Deezer](Exact/Media/Deezer.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/Deezer.list) |
+| [Deezer](Exact/Media/Deezer.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/Deezer.list) |
 | [DiscoveryPlus](Exact/Media/DiscoveryPlus.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/DiscoveryPlus.list) |
 | [DisneyPlayback](Exact/Media/DisneyPlayback.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/DisneyPlayback.list) |
 | [DisneyPlus](Exact/Media/DisneyPlus.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/DisneyPlus.list) |
@@ -255,7 +255,7 @@
 | [QQMusic](Exact/Media/QQMusic.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/QQMusic.list) |
 | [Roku](Exact/Media/Roku.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/Roku.list) |
 | [Sling电视 · SlingTV](Exact/Media/SlingTV.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/SlingTV.list) |
-| [SoundCloud](Exact/Media/SoundCloud.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/SoundCloud.list) |
+| [SoundCloud](Exact/Media/SoundCloud.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/SoundCloud.list) |
 | [Spotify](Exact/Media/Spotify.list) | 13 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/Spotify.list) |
 | [Streamable](Exact/Media/Streamable.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/Streamable.list) |
 | [TencentVideo](Exact/Media/TencentVideo.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/TencentVideo.list) |
@@ -271,7 +271,7 @@
 | [Wowow](Exact/Media/Wowow.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/Wowow.list) |
 | [Yangshipin](Exact/Media/Yangshipin.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/Yangshipin.list) |
 | [Youku](Exact/Media/Youku.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/Youku.list) |
-| [YouTube](Exact/Media/YouTube.list) | 15 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/YouTube.list) |
+| [YouTube](Exact/Media/YouTube.list) | 16 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/YouTube.list) |
 | [儿童版 · YouTubeKids](Exact/Media/YouTubeKids.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Media/YouTubeKids.list) |
 
 ## Music
@@ -315,7 +315,7 @@
 | [Mastodon.social · MastodonSocial](Exact/Social/MastodonSocial.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/MastodonSocial.list) |
 | [Matrix](Exact/Social/Matrix.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Matrix.list) |
 | [Messenger](Exact/Social/Messenger.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Messenger.list) |
-| [Pinterest](Exact/Social/Pinterest.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Pinterest.list) |
+| [Pinterest](Exact/Social/Pinterest.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Pinterest.list) |
 | [Reddit](Exact/Social/Reddit.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Reddit.list) |
 | [Signal](Exact/Social/Signal.list) | 7 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Signal.list) |
 | [Snapchat](Exact/Social/Snapchat.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Snapchat.list) |
@@ -323,7 +323,7 @@
 | [Threads](Exact/Social/Threads.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Threads.list) |
 | [Viber](Exact/Social/Viber.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Viber.list) |
 | [Webex](Exact/Social/Webex.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Webex.list) |
-| [WeChat](Exact/Social/WeChat.list) | 8 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/WeChat.list) |
+| [WeChat](Exact/Social/WeChat.list) | 9 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/WeChat.list) |
 | [Weibo](Exact/Social/Weibo.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Weibo.list) |
 | [WhatsApp](Exact/Social/WhatsApp.list) | 6 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/WhatsApp.list) |
 | [Whereby](Exact/Social/Whereby.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Social/Whereby.list) |
@@ -433,14 +433,14 @@
 | [Atlassian 与 Trello · Atlassian](Exact/Productivity/Atlassian.list) | 6 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Productivity/Atlassian.list) |
 | [BaiduPan](Exact/Productivity/BaiduPan.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Productivity/BaiduPan.list) |
 | [Bitwarden](Exact/Productivity/Bitwarden.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Productivity/Bitwarden.list) |
-| [Canva](Exact/Productivity/Canva.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Productivity/Canva.list) |
+| [Canva](Exact/Productivity/Canva.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Productivity/Canva.list) |
 | [DingTalk](Exact/Productivity/DingTalk.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Productivity/DingTalk.list) |
 | [Dropbox](Exact/Productivity/Dropbox.list) | 8 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Productivity/Dropbox.list) |
 | [Feishu](Exact/Productivity/Feishu.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Productivity/Feishu.list) |
 | [Figma](Exact/Productivity/Figma.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Productivity/Figma.list) |
 | [飞书国际版 · Lark](Exact/Productivity/Lark.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Productivity/Lark.list) |
 | [Linear](Exact/Productivity/Linear.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Productivity/Linear.list) |
-| [Notion](Exact/Productivity/Notion.list) | 6 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Productivity/Notion.list) |
+| [Notion](Exact/Productivity/Notion.list) | 7 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Productivity/Notion.list) |
 | [Obsidian](Exact/Productivity/Obsidian.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Productivity/Obsidian.list) |
 | [ProtonMail](Exact/Productivity/ProtonMail.list) | 6 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Productivity/ProtonMail.list) |
 | [Slack](Exact/Productivity/Slack.list) | 8 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Productivity/Slack.list) |
