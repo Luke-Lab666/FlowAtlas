@@ -33,7 +33,18 @@
     activeItem: null,
     inFileQuery: '',
     filteredLines: [],
+    searchSeq: 0,
   };
+
+  function indexItems(items) {
+    for (const item of items) {
+      item._hay = `${item.title} ${item.name} ${item.subtitle} ${item.categoryLabel} ${item.scenario}`.toLowerCase();
+    }
+  }
+
+  function canMatchRegionRule(q) {
+    return /^[0-9a-f.:/,-]+$/.test(q) || 'ip-cidr6'.includes(q) || q.startsWith('ip-cidr');
+  }
 
   const $ = (id) => document.getElementById(id);
 
@@ -167,6 +178,8 @@
             ];
             if (item.fullRules.length !== item.count) throw new Error('地区索引与目录版本不一致');
           }
+          indexItems(data.exact);
+          indexItems(data.specific);
           state.extra = data;
           return data;
         }).catch((error) => {
@@ -272,9 +285,12 @@
     $('searchKbd').hidden = Boolean(state.query);
   }
 
-  function matchSingleView(rawItems) {
+  function matchSingleView(rawItems, viewName) {
     const q = state.query.trim().toLowerCase();
     const matches = ruleMatcher(q);
+    const isRegions = viewName === 'regions';
+    const scanRegionRules = !isRegions || !q || canMatchRegionRule(q);
+    const splitRegionHits = isRegions && q && scanRegionRules ? new Map() : null;
     const matched = [];
     for (const item of rawItems) {
       if (state.filter === 'ip' && !item.hasIp) continue;
@@ -282,8 +298,26 @@
 
       let matchedRule = null;
       if (q) {
-        const hay = `${item.title} ${item.name} ${item.subtitle} ${item.categoryLabel} ${item.scenario}`.toLowerCase();
-        matchedRule = (item.fullRules || item.rules).find(matches) || null;
+        const hay = item._hay || `${item.title} ${item.name} ${item.subtitle} ${item.categoryLabel} ${item.scenario}`.toLowerCase();
+        if (isRegions) {
+          if (scanRegionRules) {
+            if (item.id.includes('-IPv')) {
+              matchedRule = (item.fullRules || item.rules).find(matches) || null;
+              if (splitRegionHits) splitRegionHits.set(item.id, matchedRule);
+            } else {
+              const base = item.id.slice(0, -5);
+              const v4Key = base + '-IPv4.list';
+              const v6Key = base + '-IPv6.list';
+              if (splitRegionHits && splitRegionHits.has(v4Key) && splitRegionHits.has(v6Key)) {
+                matchedRule = splitRegionHits.get(v4Key) || splitRegionHits.get(v6Key) || null;
+              } else {
+                matchedRule = (item.fullRules || item.rules).find(matches) || null;
+              }
+            }
+          }
+        } else {
+          matchedRule = (item.fullRules || item.rules).find(matches) || null;
+        }
         if (!hay.includes(q) && !matchedRule) continue;
       }
       matched.push({ item, matchedRule });
@@ -295,7 +329,7 @@
     const byView = {};
     let totalAll = 0;
     for (const v of VIEWS) {
-      const hits = matchSingleView(itemsForView(v));
+      const hits = matchSingleView(itemsForView(v), v);
       byView[v] = hits;
       totalAll += hits.length;
     }
@@ -691,6 +725,13 @@
     $('detailDrawer').setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
 
+    if (q && !state.inFileQuery) {
+      requestAnimationFrame(() => {
+        const firstHit = $('detailLines').querySelector('.is-hit');
+        if (firstHit) firstHit.scrollIntoView({ block: 'center' });
+      });
+    }
+
     syncUrl(pushHistory);
   }
 
@@ -766,7 +807,11 @@
       || ruleId.startsWith('Specific/')
     );
     if (needsExtra && !state.extra) {
-      await ensureExtra();
+      try {
+        await ensureExtra();
+      } catch (_) {
+        showToast('扩展索引加载失败，当前仅显示基础视图');
+      }
     }
 
     renderTable({ resetPaging: true, syncHistory: false });
@@ -775,6 +820,8 @@
       const target = findItemById(ruleId);
       if (target) {
         openDetail(target, { pushHistory: false });
+      } else {
+        showToast(`未找到指定规则：${ruleId}`);
       }
     } else if (state.activeItem) {
       closeDetail({ syncHistory: false });
@@ -839,21 +886,20 @@
     });
 
     const searchInput = $('searchInput');
-    searchInput.addEventListener('input', async () => {
-      const prevEmpty = !state.query.trim();
-      state.query = searchInput.value;
+    let searchTimer = null;
+    async function runSearch() {
+      const seq = ++state.searchSeq;
       const nowEmpty = !state.query.trim();
-      $('clearSearch').hidden = !state.query;
-
       if (!nowEmpty) {
-        if (prevEmpty && !state.pinnedViewDuringSearch) {
-          if (state.view !== 'all') state.viewBeforeSearch = state.view;
+        if (!state.pinnedViewDuringSearch && state.view !== 'all') {
+          state.viewBeforeSearch = state.view;
           state.view = 'all';
           state.category = 'all';
         }
         if (!state.extra) {
           $('resultsSummary').textContent = '正在加载完整索引…';
           try { await ensureExtra(); } catch (_) { return; }
+          if (seq !== state.searchSeq) return;
         }
         renderTable({ resetPaging: true });
       } else {
@@ -863,6 +909,24 @@
           state.category = 'all';
         }
         renderTable({ resetPaging: true });
+      }
+    }
+
+    searchInput.addEventListener('input', () => {
+      state.query = searchInput.value;
+      $('clearSearch').hidden = !state.query;
+      clearTimeout(searchTimer);
+      if (!state.query.trim()) {
+        runSearch();
+      } else {
+        searchTimer = setTimeout(runSearch, 110);
+      }
+    });
+
+    searchInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        clearTimeout(searchTimer);
+        runSearch();
       }
     });
 
@@ -1005,6 +1069,9 @@
       const res = await fetch('./data/index.json');
       if (!res.ok) throw new Error('HTTP ' + res.status);
       state.primary = await res.json();
+      indexItems(state.primary.bundles);
+      indexItems(state.primary.surge);
+      indexItems(state.primary.regions);
       renderHeaderMeta(state.primary.summary);
       renderRecommended();
       await applyUrlState();
