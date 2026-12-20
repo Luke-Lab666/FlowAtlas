@@ -3,6 +3,7 @@ import argparse
 import json
 import re
 import shutil
+import subprocess
 from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import quote
@@ -13,30 +14,10 @@ import exact
 import regions
 
 REPO_BLOB = "https://github.com/Luke-Lab666/FlowAtlas/blob/main/"
+SITE_ASSETS = ("index.html", "styles.css", "app.js", "favicon.svg", "og.png")
+VERSION_RE = re.compile(r"^v\d+\.\d+\.\d+$")
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
-
-def load_stale_dns_hosts(root):
-    """Parse DNS-unresolvable official hosts directly from AUDIT-11.md."""
-    audit_path = root / "docs/audits/AUDIT-11.md"
-    if not audit_path.exists():
-        return {}
-    in_section = False
-    stale = {}
-    for line in audit_path.read_text(encoding="utf-8").splitlines():
-        if line.startswith("## "):
-            in_section = "未解析主机" in line
-            continue
-        if not in_section or not line.startswith("| "):
-            continue
-        cells = [c.strip() for c in line.strip("|").split("|")]
-        if len(cells) != 3 or cells[0] in ("主机", "---") or set(cells[0]) <= {"-", " "}:
-            continue
-        note = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", cells[2]).strip()
-        for host in re.split(r"[、,\s]+", cells[0]):
-            host = host.strip("` ")
-            if host:
-                stale[host] = f"{note}（复核时 DNS 暂未返回地址，按官方资料保留。）"
-    return stale
 REGION_NAMES = {
     "CN": "中国大陆",
     "HK": "中国香港",
@@ -65,35 +46,170 @@ DIRECT_CATEGORIES = {
 CN_DIRECT_BUNDLES = {"AI-CN", "Streaming-CN", "Game-CN", "China-Direct", "WeChat", "Alibaba"}
 
 
-def load_category_titles(root):
-    readme = (root / "README.md").read_text(encoding="utf-8")
-    return dict(re.findall(r"\[([^\]]+)\]\(Surge/(\w+)\) \|", readme))
+def load_stale_dns_hosts(root):
+    """Parse DNS-unresolvable official hosts directly from docs/audits/AUDIT-11.md."""
+    audit_path = root / "docs/audits/AUDIT-11.md"
+    if not audit_path.exists():
+        raise ValueError(f"缺少未解析主机审计文件 {audit_path}")
+    in_section = False
+    found_section = False
+    stale = {}
+    for line in audit_path.read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            in_section = "未解析主机" in line
+            if in_section:
+                found_section = True
+            continue
+        if not in_section or not line.startswith("| "):
+            continue
+        cells = [c.strip() for c in line.strip("|").split("|")]
+        if len(cells) != 3 or cells[0] in ("主机", "---") or set(cells[0]) <= {"-", " "}:
+            continue
+        note = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", cells[2]).strip()
+        if not note:
+            raise ValueError(f"AUDIT-11 未解析主机缺少依据说明: {line}")
+        for host in re.split(r"[、,\s]+", cells[0]):
+            host = host.strip("` ")
+            if host:
+                stale[host] = f"{note}（复核时 DNS 暂未返回地址，按官方资料保留。）"
+    if not found_section or not stale:
+        raise ValueError("未能从 docs/audits/AUDIT-11.md 解析出未解析主机记录")
+    return stale
+
+
+def find_latest_audit(root):
+    """Discover the newest audit document under docs/audits/ automatically."""
+    audits_dir = root / "docs/audits"
+    if not audits_dir.is_dir():
+        raise ValueError(f"缺少核验归档目录 {audits_dir}")
+    candidates = []
+    for path in sorted(audits_dir.glob("AUDIT*.md")):
+        stem = path.stem
+        if stem == "AUDIT":
+            stage = 5
+        else:
+            m = re.fullmatch(r"AUDIT-(\d+)", stem)
+            if not m:
+                raise ValueError(f"无法识别审计文件名格式 {path.name}")
+            stage = int(m.group(1))
+        candidates.append((stage, path))
+    if not candidates:
+        raise ValueError("docs/audits/ 下未找到任何 AUDIT*.md 文件")
+    _, latest = max(candidates, key=lambda item: item[0])
+    heading = None
+    for line in latest.read_text(encoding="utf-8").splitlines():
+        if line.startswith("# "):
+            heading = line[2:].strip()
+            break
+    if not heading:
+        raise ValueError(f"最新核验文件缺少一级标题 {latest.name}")
+    rel = latest.relative_to(root).as_posix()
+    return {
+        "path": rel,
+        "name": latest.name,
+        "title": heading,
+        "url": REPO_BLOB + quote(rel),
+    }
+
+
+def detect_release_meta(root, fallback_serial):
+    """Read latest semantic version tag and commit date; fail if unparseable."""
+    version = None
+    updated_date = None
+    if (root / ".git").exists():
+        try:
+            tags = subprocess.check_output(
+                ["git", "tag", "--list", "v*", "--sort=-v:refname"],
+                cwd=root,
+                stderr=subprocess.DEVNULL,
+            ).decode("utf-8").splitlines()
+            for tag in tags:
+                if VERSION_RE.fullmatch(tag.strip()):
+                    version = tag.strip()
+                    break
+        except (OSError, subprocess.CalledProcessError):
+            version = None
+        try:
+            date_out = subprocess.check_output(
+                ["git", "log", "-1", "--format=%cs"],
+                cwd=root,
+                stderr=subprocess.DEVNULL,
+            ).decode("utf-8").strip()
+            if DATE_RE.fullmatch(date_out):
+                updated_date = date_out
+        except (OSError, subprocess.CalledProcessError):
+            updated_date = None
+
+    if not version:
+        changelog = root / "CHANGELOG.md"
+        if not changelog.exists():
+            raise ValueError("缺少 CHANGELOG.md 且无 Git 版本标签，无法确定版本号")
+        m = re.search(r"^##\s+(v\d+\.\d+\.\d+)\b", changelog.read_text(encoding="utf-8"), re.M)
+        if not m:
+            raise ValueError("未能从 Git 标签或 CHANGELOG.md 解析出有效版本号（形如 v1.1.0）")
+        version = m.group(1)
+
+    if not updated_date:
+        if not re.fullmatch(r"\d{8}", str(fallback_serial)):
+            raise ValueError(f"无法确定更新日期，APNIC 快照号异常: {fallback_serial!r}")
+        s = str(fallback_serial)
+        updated_date = f"{s[:4]}-{s[4:6]}-{s[6:8]}"
+
+    if not VERSION_RE.fullmatch(version) or not DATE_RE.fullmatch(updated_date):
+        raise ValueError(f"版本号或更新日期格式异常: {version!r} / {updated_date!r}")
+    return version, updated_date
+
+
+def load_category_titles(root, required_categories):
+    readme_path = root / "README.md"
+    if not readme_path.exists():
+        raise ValueError("缺少 README.md，无法解析分类名称")
+    titles = {
+        key: title
+        for title, key in re.findall(r"\[([^\]]+)\]\(Surge/(\w+)\) \|", readme_path.read_text(encoding="utf-8"))
+    }
+    missing = set(required_categories) - set(titles)
+    if not titles or missing:
+        raise ValueError(f"README.md 分类表解析失败或缺少分类: {sorted(missing)}")
+    return titles
 
 
 def load_service_labels(root):
-    sources = (root / "SOURCES.md").read_text(encoding="utf-8")
+    sources_path = root / "SOURCES.md"
+    if not sources_path.exists():
+        raise ValueError("缺少 SOURCES.md，无法解析服务中文名称")
+    sources = sources_path.read_text(encoding="utf-8")
     labels = {}
     for label, path in re.findall(r"^\| \[([^\]]+ · [^\]]+)\]\((Surge/[^)]+\.list)\)", sources, re.M):
         labels[path] = label
+    if not labels:
+        raise ValueError("未能从 SOURCES.md 解析出服务名称映射")
     return labels
 
 
-def load_specific_meta(root):
+def load_specific_meta(root, required_paths):
+    spec_path = root / "SPECIFIC.md"
+    if not spec_path.exists():
+        raise ValueError("缺少 SPECIFIC.md，无法解析细分规则说明")
     meta = {}
-    for line in (root / "SPECIFIC.md").read_text(encoding="utf-8").splitlines():
+    for number, line in enumerate(spec_path.read_text(encoding="utf-8").splitlines(), 1):
         if not line.startswith("| ["):
             continue
         m = re.match(
             r"\| \[([^]]+)\]\((Specific/[^)]+\.list)\) \| \[([^]]+)\]\((Surge/[^)]+\.list)\)",
             line,
         )
-        if m:
-            label, spath, parent_label, parent_path = m.groups()
-            meta[spath] = {
-                "title": label,
-                "parentLabel": parent_label,
-                "parentPath": parent_path,
-            }
+        if not m:
+            raise ValueError(f"SPECIFIC.md:{number} 细分索引行解析失败: {line}")
+        label, spath, parent_label, parent_path = m.groups()
+        meta[spath] = {
+            "title": label,
+            "parentLabel": parent_label,
+            "parentPath": parent_path,
+        }
+    missing = set(required_paths) - set(meta)
+    if missing:
+        raise ValueError(f"SPECIFIC.md 缺少细分文件记录: {sorted(missing)}")
     return meta
 
 
@@ -112,6 +228,8 @@ def parse_rule_lines(text, stale_hosts):
         counts[kind] += 1
         if value in stale_hosts:
             stale.append(value)
+    if not lines:
+        raise ValueError("规则文件解析结果为空")
     return lines, dict(counts), sorted(set(stale))
 
 
@@ -125,11 +243,9 @@ def sample_input_for(lines):
             return val
         if kind == "DOMAIN-SUFFIX":
             return f"www.{val}"
-        if kind == "IP-CIDR":
+        if kind in ("IP-CIDR", "IP-CIDR6"):
             return val.split("/")[0]
-        if kind == "IP-CIDR6":
-            return val.split("/")[0]
-    return ""
+    raise ValueError("未能从规则中生成示例命中目标")
 
 
 def make_policy(view, category, name):
@@ -148,16 +264,20 @@ def build_data(root=check.ROOT):
     check.check_pending(rules, docs)
     details = check.check_specific(rules, docs)
     meta_regions = regions.check()
-    compiled_bundles, bundle_outputs = bundles.compile_bundles(rules, docs)
+    compiled_bundles, bundle_outputs = bundles.compile_bundles(rules, docs, root=root)
     exact_hosts = exact.collect(rules, docs, details)
     exact_files = exact.files(exact_hosts)
 
-    cat_titles = {key: title for title, key in re.findall(
-        r"\[([^\]]+)\]\(Surge/(\w+)\) \|", (root / "README.md").read_text(encoding="utf-8")
-    )}
+    surge_paths = sorted(p.relative_to(root).as_posix() for p in (root / "Surge").rglob("*.list"))
+    specific_paths = sorted(p.relative_to(root).as_posix() for p in (root / "Specific").rglob("*.list"))
+    surge_categories = {p.split("/")[1] for p in surge_paths}
+
+    cat_titles = load_category_titles(root, surge_categories)
     service_labels = load_service_labels(root)
-    specific_meta = load_specific_meta(root)
+    specific_meta = load_specific_meta(root, specific_paths)
     stale_hosts = load_stale_dns_hosts(root)
+    latest_audit = find_latest_audit(root)
+    version, updated_date = detect_release_meta(root, meta_regions["serial"])
 
     # 1. Bundles
     bundle_items = []
@@ -207,16 +327,12 @@ def build_data(root=check.ROOT):
         })
 
     # 2. Surge atomic files
-    surge_by_file = defaultdict(list)
-    for p in sorted((root / "Surge").rglob("*.list")):
-        rel = p.relative_to(root).as_posix()
-        surge_by_file[rel] = p.read_text(encoding="utf-8")
-
     surge_items = []
-    for rel, text in sorted(surge_by_file.items()):
+    for rel in surge_paths:
+        text = (root / rel).read_text(encoding="utf-8")
         cat = rel.split("/")[1]
         stem = Path(rel).stem
-        cat_label = cat_titles.get(cat, cat)
+        cat_label = cat_titles[cat]
         title = service_labels.get(rel, stem)
         lines, counts, stale = parse_rule_lines(text, stale_hosts)
         has_ip = bool(counts.get("IP-CIDR") or counts.get("IP-CIDR6"))
@@ -259,7 +375,9 @@ def build_data(root=check.ROOT):
     for name, info in meta_regions["files"].items():
         rel = f"Regions/APNIC/{name}"
         cc = name.split("-")[0].split(".")[0]
-        cc_label = REGION_NAMES.get(cc, cc)
+        if cc not in REGION_NAMES:
+            raise ValueError(f"未知地区代码 {cc}")
+        cc_label = REGION_NAMES[cc]
         if name.endswith("-IPv4.list"):
             proto = "IPv4"
             kind_desc = "仅 IPv4 网段（IP-CIDR）"
@@ -276,6 +394,8 @@ def build_data(root=check.ROOT):
                 "IP-CIDR6": meta_regions["files"][f"{cc}-IPv6.list"]["prefixes"],
             }
         all_lines = (root / rel).read_text(encoding="ascii").splitlines()
+        if not all_lines:
+            raise ValueError(f"地区文件为空 {rel}")
         preview = all_lines[:40]
         raw_url = check.RAW + quote(rel)
         if cc == "CN":
@@ -312,13 +432,13 @@ def build_data(root=check.ROOT):
             "matchSample": sample_input_for(preview),
         })
 
-    # 4. Exact host-only view (lazy loaded in extra.json)
+    # 4. Exact host-only view
     exact_items = []
     for surge_rel, content in sorted(exact_files.items()):
         rel = exact.target(surge_rel)
         cat = rel.split("/")[1]
         stem = Path(rel).stem
-        cat_label = cat_titles.get(cat, cat)
+        cat_label = cat_titles[cat]
         title = service_labels.get(surge_rel, stem)
         lines, counts, stale = parse_rule_lines(content, stale_hosts)
         raw_url = check.RAW + quote(rel)
@@ -344,29 +464,25 @@ def build_data(root=check.ROOT):
             "matchSample": sample_input_for(lines),
         })
 
-    # 5. Specific sub-service view (lazy loaded in extra.json)
+    # 5. Specific sub-service view
     specific_items = []
-    for p in sorted((root / "Specific").rglob("*.list")):
-        rel = p.relative_to(root).as_posix()
+    for rel in specific_paths:
         cat_raw = rel.split("/")[1]
         cat_key = cat_raw.lower()
         cat_label = SPECIFIC_GROUPS.get(cat_key, cat_raw)
         stem = Path(rel).stem
-        info = specific_meta.get(rel, {})
-        title = info.get("title", stem)
-        parent = info.get("parentPath", "")
-        parent_label = info.get("parentLabel", "")
-        lines, counts, stale = parse_rule_lines(p.read_text(encoding="utf-8"), stale_hosts)
+        info = specific_meta[rel]
+        lines, counts, stale = parse_rule_lines((root / rel).read_text(encoding="utf-8"), stale_hosts)
         raw_url = check.RAW + quote(rel)
         specific_items.append({
             "id": rel,
             "view": "specific",
             "category": cat_key,
             "categoryLabel": cat_label,
-            "title": title,
+            "title": info["title"],
             "name": stem,
             "subtitle": rel,
-            "scenario": f"从主库「{parent_label}」（{parent}）提取的单一业务精确主机。在 Surge 中须置于对应主库/聚合包之前方可单独生效。",
+            "scenario": f"从主库「{info['parentLabel']}」（{info['parentPath']}）提取的单一业务精确主机。在 Surge 中须置于对应主库/聚合包之前方可单独生效。",
             "format": "RULE-SET",
             "hasIp": False,
             "staleHosts": stale,
@@ -382,7 +498,20 @@ def build_data(root=check.ROOT):
             "matchSample": sample_input_for(lines),
         })
 
+    for label, group in (
+        ("bundles", bundle_items),
+        ("surge", surge_items),
+        ("regions", region_items),
+        ("exact", exact_items),
+        ("specific", specific_items),
+    ):
+        if not group:
+            raise ValueError(f"视图 {label} 生成结果为空")
+
     summary = {
+        "version": version,
+        "updatedDate": updated_date,
+        "latestAudit": latest_audit,
         "bundleRuleSetCount": len(bundle_items),
         "bundleDomainSetCount": sum(b["domainSetUrl"] is not None for b in bundle_items),
         "surgeFileCount": len(surge_items),
@@ -411,16 +540,20 @@ def build_data(root=check.ROOT):
 
 
 def build_site(output, root=check.ROOT):
+    site_src = root / "site"
+    missing_assets = [asset for asset in SITE_ASSETS if not (site_src / asset).is_file()]
+    if missing_assets:
+        raise ValueError(f"site/ 缺少必需资源文件: {missing_assets}")
+
+    primary, extra = build_data(root)
     out = Path(output)
     if out.exists():
         shutil.rmtree(out)
     out.mkdir(parents=True, exist_ok=True)
-    site_src = root / "site"
-    for asset in ("index.html", "styles.css", "app.js"):
+    for asset in SITE_ASSETS:
         shutil.copyfile(site_src / asset, out / asset)
     (out / ".nojekyll").write_text("", encoding="ascii")
 
-    primary, extra = build_data(root)
     data_dir = out / "data"
     data_dir.mkdir(parents=True, exist_ok=True)
     (data_dir / "index.json").write_text(
@@ -442,7 +575,8 @@ def main():
     idx_kb = (args.output / "data/index.json").stat().st_size / 1024
     ext_kb = (args.output / "data/extra.json").stat().st_size / 1024
     print(
-        f"Pages 构建完成 -> {args.output} | "
+        f"Pages 构建完成 ({summary['version']} · {summary['updatedDate']}) -> {args.output} | "
+        f"最新核验 {summary['latestAudit']['name']} | "
         f"聚合包 {summary['bundleRuleSetCount']} / 主库 {summary['surgeFileCount']} / "
         f"精确版 {summary['exactFileCount']} / 细分版 {summary['specificFileCount']} / "
         f"地区 IP {summary['regionFileCount']} | "

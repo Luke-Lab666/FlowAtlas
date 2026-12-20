@@ -1,10 +1,9 @@
-"""Tests for static GitHub Pages generator (tools/build_pages.py) and single-source integrity."""
+"""Tests for static GitHub Pages generator (tools/build_pages.py), single-source integrity, and fail-fast parsing."""
 import json
 import re
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
 
 import build_pages
 import check
@@ -18,7 +17,7 @@ class PagesTests(unittest.TestCase):
         """Ensure site/ contains zero duplicated rule bodies and stays pure template/UI code."""
         site_dir = check.ROOT / "site"
         for path in sorted(site_dir.rglob("*")):
-            if not path.is_file():
+            if not path.is_file() or path.suffix.lower() in (".png", ".ico"):
                 continue
             text = path.read_text(encoding="utf-8")
             self.assertIsNone(RULE_LITERAL_RE.search(text), f"rule literal found in {path.name}")
@@ -28,11 +27,16 @@ class PagesTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "_site"
             summary = build_pages.build_site(out)
-            for rel in (".nojekyll", "index.html", "styles.css", "app.js", "data/index.json", "data/extra.json"):
+            for rel in (".nojekyll", *build_pages.SITE_ASSETS, "data/index.json", "data/extra.json"):
                 self.assertTrue((out / rel).exists(), rel)
 
             primary = json.loads((out / "data/index.json").read_text(encoding="utf-8"))
             extra = json.loads((out / "data/extra.json").read_text(encoding="utf-8"))
+
+            self.assertRegex(summary["version"], r"^v\d+\.\d+\.\d+$")
+            self.assertRegex(summary["updatedDate"], r"^\d{4}-\d{2}-\d{2}$")
+            self.assertEqual(summary["latestAudit"]["path"], "docs/audits/AUDIT-13.md")
+            self.assertTrue(summary["latestAudit"]["url"].endswith("/docs/audits/AUDIT-13.md"))
 
             self.assertEqual(len(primary["bundles"]), summary["bundleRuleSetCount"])
             self.assertEqual(len(primary["surge"]), summary["surgeFileCount"])
@@ -40,7 +44,6 @@ class PagesTests(unittest.TestCase):
             self.assertEqual(len(extra["exact"]), summary["exactFileCount"])
             self.assertEqual(len(extra["specific"]), summary["specificFileCount"])
 
-            # Every item has title, scenario, rules, example, githubUrl, rawUrl
             all_items = (
                 primary["bundles"]
                 + primary["surge"]
@@ -56,7 +59,7 @@ class PagesTests(unittest.TestCase):
                 self.assertTrue(item["rawUrl"].startswith(check.RAW))
                 self.assertTrue(item["githubUrl"].startswith(build_pages.REPO_BLOB))
 
-            # Stale DNS annotations dynamically parsed from AUDIT-11.md
+            # Stale DNS annotations dynamically parsed from docs/audits/AUDIT-11.md
             expected_stale = build_pages.load_stale_dns_hosts(check.ROOT)
             self.assertEqual(len(expected_stale), 4)
             stale_found = {h for item in primary["surge"] for h in item["staleHosts"]}
@@ -67,23 +70,58 @@ class PagesTests(unittest.TestCase):
                 disk_lines = (check.ROOT / item["id"]).read_text(encoding="utf-8").splitlines()
                 self.assertEqual(item["rules"], disk_lines, item["id"])
 
-            # No private paths or emojis leaked into built site
-            for rel in ("index.html", "styles.css", "app.js", "data/index.json", "data/extra.json"):
+            # No private paths or emojis leaked into built text assets
+            for rel in ("index.html", "styles.css", "app.js", "favicon.svg", "data/index.json", "data/extra.json"):
                 text = (out / rel).read_text(encoding="utf-8")
                 self.assertNotIn("/Users/", text, rel)
                 self.assertIsNone(EMOJI_RE.search(text), f"emoji found in {rel}")
 
-    def test_stale_hosts_parsed_from_audit_file(self):
+    def test_fail_fast_on_missing_or_malformed_docs(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            (root / "docs/audits").mkdir(parents=True, exist_ok=True)
-            (root / "docs/audits/AUDIT-11.md").write_text(
-                "## 仍在官方资料中的未解析主机\n\n"
+            # Missing AUDIT-11.md fails fast
+            with self.assertRaises(ValueError):
+                build_pages.load_stale_dns_hosts(root)
+            # Empty docs/audits fails fast
+            with self.assertRaises(ValueError):
+                build_pages.find_latest_audit(root)
+            # Missing README fails fast
+            with self.assertRaises(ValueError):
+                build_pages.load_category_titles(root, {"AI"})
+            # Missing SOURCES fails fast
+            with self.assertRaises(ValueError):
+                build_pages.load_service_labels(root)
+            # Missing SPECIFIC fails fast
+            with self.assertRaises(ValueError):
+                build_pages.load_specific_meta(root, ["Specific/AI/OpenAIAPI.list"])
+            # Missing CHANGELOG and no git fails fast
+            with self.assertRaises(ValueError):
+                build_pages.detect_release_meta(root, "20261220")
+
+            # Valid docs parse cleanly; highest stage audit wins automatically
+            audits = root / "docs/audits"
+            audits.mkdir(parents=True)
+            (audits / "AUDIT-11.md").write_text(
+                "# 第十一阶段\n\n## 仍在官方资料中的未解析主机\n\n"
                 "| 主机 | DNS 复查 | 依据 |\n"
                 "| --- | --- | --- |\n"
                 "| a.example.com、b.example.com | 无记录 | [官方清单](https://example.com/)仍列出。 |\n",
                 encoding="utf-8",
             )
+            (audits / "AUDIT-14.md").write_text("# 第十四阶段 · 自动发现\n", encoding="utf-8")
             parsed = build_pages.load_stale_dns_hosts(root)
             self.assertEqual(set(parsed), {"a.example.com", "b.example.com"})
-            self.assertIn("官方清单仍列出", parsed["a.example.com"])
+            latest = build_pages.find_latest_audit(root)
+            self.assertEqual(latest["name"], "AUDIT-14.md")
+            self.assertEqual(latest["title"], "第十四阶段 · 自动发现")
+
+            # Malformed SPECIFIC.md row fails fast
+            (root / "SPECIFIC.md").write_text("| [Bad](Specific/Bad.list) | broken |\n", encoding="utf-8")
+            with self.assertRaises(ValueError):
+                build_pages.load_specific_meta(root, ["Specific/Bad.list"])
+
+            # Fallback version from CHANGELOG.md works; invalid serial fails fast
+            (root / "CHANGELOG.md").write_text("# 变更\n\n## v1.2.3 · 测试\n", encoding="utf-8")
+            self.assertEqual(build_pages.detect_release_meta(root, "20261220"), ("v1.2.3", "2026-12-20"))
+            with self.assertRaises(ValueError):
+                build_pages.detect_release_meta(root, "bad-serial")
