@@ -1,9 +1,0 @@
-#!name=FlowAtlas - Telegram（含官方 DC IP）
-#!desc=包含官方域名后缀与 core.telegram.org 公布的 IPv4/IPv6 网段（no-resolve）。含第一方官方服务 IP（文件内已带 no-resolve），采用 RULE-SET（默认走 Pages 镜像，内附 GitHub Raw 备选）。启用时请将 policy 改为你自己的策略组名；模块规则会排在现有规则前面。
-#!arguments=policy:DIRECT
-#!arguments-desc=policy: 替换为你的策略组名（如 PROXY、AI 或 DIRECT），默认 DIRECT 以免引用不存在的策略名报错；模块规则会排在现有规则前面。
-
-[Rule]
-# FlowAtlas IP-enabled bundle (Telegram): uses RULE-SET via Pages mirror (first-party service IP rows already include no-resolve).
-# Fallback (GitHub Raw): RULE-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Telegram.list,{{{policy}}}
-RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/RuleSet/Telegram.list,{{{policy}}}

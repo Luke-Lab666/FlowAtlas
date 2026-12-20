@@ -1,9 +1,0 @@
-#!name=FlowAtlas 细分版 - NintendoAccount
-#!desc=从 Game/Nintendo 提取的单一业务细分主机（Specific/Game/NintendoAccount.list）。模块规则天然排在主配置规则之前，启用时请将 policy 改为你自己的策略组名。
-#!arguments=policy:DIRECT
-#!arguments-desc=policy: 替换为你的策略组名（如 PROXY、AI 或 DIRECT），默认 DIRECT 以免引用不存在的策略名报错；模块规则会排在现有规则前面。
-
-[Rule]
-# FlowAtlas specific sub-service RULE-SET (Specific/Game/NintendoAccount.list) via Pages mirror; evaluated ahead of main profile rules.
-# Fallback (GitHub Raw): RULE-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Game/NintendoAccount.list,{{{policy}}}
-RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Specific/Game/NintendoAccount.list,{{{policy}}}

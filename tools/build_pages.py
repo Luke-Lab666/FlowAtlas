@@ -11,11 +11,11 @@ from urllib.parse import quote
 import bundles
 import check
 import exact
-import modules
 import regions
 
 REPO_BLOB = "https://github.com/Luke-Lab666/FlowAtlas/blob/main/"
-SITE_ASSETS = ("index.html", "styles.css", "app.js", "qr.js", "favicon.svg", "og.png")
+PAGES_LISTS_BASE = "https://luke-lab666.github.io/FlowAtlas/lists/"
+SITE_ASSETS = ("index.html", "styles.css", "app.js", "favicon.svg", "og.png")
 VERSION_RE = re.compile(r"^v\d+\.\d+\.\d+$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 RECOMMENDED_BUNDLES = (
@@ -28,6 +28,12 @@ RECOMMENDED_BUNDLES = (
     "Claude",
     "Telegram",
 )
+
+
+def pages_list_url(list_rel):
+    if not list_rel.endswith(".list"):
+        raise ValueError(f"规则文件路径必须以 .list 结尾: {list_rel}")
+    return PAGES_LISTS_BASE + quote(list_rel)
 
 REGION_NAMES = {
     "CN": "中国大陆",
@@ -269,31 +275,6 @@ def make_policy(view, category, name):
     return "PROXY"
 
 
-def attach_module_fields(item, view, source_path, module_outputs):
-    mod_rel = modules.module_rel_path(view, source_path)
-    if mod_rel not in module_outputs:
-        raise ValueError(f"缺少对应 Surge 模块 {mod_rel}")
-    mod_url = modules.pages_module_url(mod_rel)
-    item["modulePath"] = mod_rel
-    item["moduleUrl"] = mod_url
-    item["moduleRawUrl"] = modules.raw_module_url(mod_rel)
-    item["installUrl"] = modules.install_module_url(mod_url)
-    return item
-
-
-def verify_repo_modules(root, module_outputs):
-    mod_root = root / modules.MODULE_ROOT
-    if not mod_root.is_dir():
-        raise ValueError("缺少 Modules/ 目录，请执行 python3 tools/build.py --refresh")
-    disk = {p.relative_to(root).as_posix() for p in mod_root.rglob("*.sgmodule")}
-    expected = set(module_outputs.keys())
-    if disk != expected:
-        raise ValueError("Modules/ 与当前规则文件不一致，请执行 python3 tools/build.py --refresh")
-    for rel, content in module_outputs.items():
-        if (root / rel).read_text(encoding="utf-8") != content:
-            raise ValueError(f"模块内容已过期 {rel}，请执行 python3 tools/build.py --refresh")
-
-
 def build_data(root=check.ROOT):
     rules = check.load_rules()
     docs = check.check_sources(rules)
@@ -303,10 +284,6 @@ def build_data(root=check.ROOT):
     compiled_bundles, bundle_outputs = bundles.compile_bundles(rules, docs, root=root)
     exact_hosts = exact.collect(rules, docs, details)
     exact_files = exact.files(exact_hosts)
-    module_outputs = modules.compile_modules(
-        rules, meta_regions, compiled_bundles, exact_files, root=root
-    )
-    verify_repo_modules(root, module_outputs)
 
     surge_paths = sorted(p.relative_to(root).as_posix() for p in (root / "Surge").rglob("*.list"))
     specific_paths = sorted(p.relative_to(root).as_posix() for p in (root / "Specific").rglob("*.list"))
@@ -328,37 +305,39 @@ def build_data(root=check.ROOT):
         lines, counts, stale = parse_rule_lines(bundle_outputs[rs_path], stale_hosts)
         policy = make_policy("bundles", spec["group"], spec["name"])
         rs_url = check.RAW + quote(rs_path)
-        rs_mirror = modules.pages_list_url(rs_path)
+        rs_mirror = pages_list_url(rs_path)
         ds_url = (check.RAW + quote(ds_path)) if ds_path else None
-        ds_mirror = modules.pages_list_url(ds_path) if ds_path else None
+        ds_mirror = pages_list_url(ds_path) if ds_path else None
         if ds_url and ds_mirror:
             example = (
-                f"# 推荐：纯域名聚合包优先使用更省内存的 DOMAIN-SET（默认 Pages 镜像）\n"
+                f"# 推荐：纯域名聚合包使用 DOMAIN-SET（省内存，默认 Pages 镜像；策略名请改为你的策略组）\n"
                 f"DOMAIN-SET,{ds_mirror},{policy}\n"
-                f"# 备选：GitHub Raw 地址\n"
+                f"# 备选：DOMAIN-SET 的 GitHub Raw 地址\n"
                 f"DOMAIN-SET,{ds_url},{policy}\n"
-                f"# 如需 RULE-SET 格式（Pages 镜像）\n"
+                f"# 如需 RULE-SET 格式（与 DOMAIN-SET 不可混用链接）\n"
                 f"RULE-SET,{rs_mirror},{policy}"
             )
         else:
             example = (
-                f"# 含第一方官方服务 IP（文件内已附 no-resolve），请使用 RULE-SET（默认 Pages 镜像）\n"
+                f"# 含第一方官方服务 IP（文件内已附 no-resolve），仅限 RULE-SET（默认 Pages 镜像；策略名请改为你的策略组）\n"
                 f"RULE-SET,{rs_mirror},{policy}\n"
                 f"# 备选：GitHub Raw 地址\n"
                 f"RULE-SET,{rs_url},{policy}"
             )
         group_label = "生态全家桶" if spec["group"] == "ecosystem" else "策略组聚合"
-        bundle_items.append(attach_module_fields({
+        bundle_items.append({
             "id": rs_path,
             "view": "bundles",
             "category": spec["group"],
             "categoryLabel": group_label,
             "title": spec["title"],
             "name": spec["name"],
-            "subtitle": rs_path,
+            "subtitle": ds_path if ds_path else rs_path,
             "scenario": f"{spec['description']}。合并 {len(item['sources'])} 份主库文件，自动去重、吸收冗余并折叠相邻 IP 网段。",
             "shortDesc": spec["description"],
-            "format": "RULE-SET" if item["has_ip"] else "DOMAIN-SET / RULE-SET",
+            "format": "RULE-SET" if item["has_ip"] else "DOMAIN-SET",
+            "hasDomainSet": bool(ds_path and not item["has_ip"]),
+            "hasRuleSet": True,
             "hasIp": item["has_ip"],
             "staleHosts": stale,
             "count": len(lines),
@@ -373,7 +352,7 @@ def build_data(root=check.ROOT):
             "githubUrl": REPO_BLOB + quote(rs_path),
             "example": example,
             "matchSample": sample_input_for(lines),
-        }, "bundles", rs_path, module_outputs))
+        })
 
     # 2. Surge atomic files
     surge_items = []
@@ -387,7 +366,7 @@ def build_data(root=check.ROOT):
         has_ip = bool(counts.get("IP-CIDR") or counts.get("IP-CIDR6"))
         policy = make_policy("surge", cat, stem)
         raw_url = check.RAW + quote(rel)
-        mirror_url = modules.pages_list_url(rel)
+        mirror_url = pages_list_url(rel)
         parts = []
         if counts.get("DOMAIN"):
             parts.append(f"{counts['DOMAIN']} 条精确主机")
@@ -396,10 +375,10 @@ def build_data(root=check.ROOT):
         if has_ip:
             ip_total = counts.get("IP-CIDR", 0) + counts.get("IP-CIDR6", 0)
             parts.append(f"{ip_total} 条官方服务 IP（no-resolve）")
-        scenario = f"归属「{cat_label}」分类，包含{'、'.join(parts)}。适合单独挑选该服务分流，或直接订阅对应聚合包。"
+        scenario = f"归属「{cat_label}」分类，包含{'、'.join(parts)}。适合单独挑选该服务写入主配置 [Rule]，或直接订阅对应聚合包。"
         if stem == "SteamDownload":
             scenario += " Steam 下载节点动态分配，仅保留主库后缀匹配。"
-        surge_items.append(attach_module_fields({
+        surge_items.append({
             "id": rel,
             "view": "surge",
             "category": cat,
@@ -409,6 +388,8 @@ def build_data(root=check.ROOT):
             "subtitle": rel,
             "scenario": scenario,
             "format": "RULE-SET",
+            "hasDomainSet": False,
+            "hasRuleSet": True,
             "hasIp": has_ip,
             "staleHosts": stale,
             "count": len(lines),
@@ -418,13 +399,13 @@ def build_data(root=check.ROOT):
             "rawUrl": raw_url,
             "githubUrl": REPO_BLOB + quote(rel),
             "example": (
-                f"# 默认 Pages 镜像\n"
+                f"# 写入主配置 [Rule]（默认 Pages 镜像；策略名请改为你的策略组）\n"
                 f"RULE-SET,{mirror_url},{policy}\n"
                 f"# 备选：GitHub Raw 地址\n"
                 f"RULE-SET,{raw_url},{policy}"
             ),
             "matchSample": sample_input_for(lines),
-        }, "surge", rel, module_outputs))
+        })
 
     # 3. Regions APNIC
     region_items = []
@@ -454,24 +435,23 @@ def build_data(root=check.ROOT):
             raise ValueError(f"地区文件为空 {rel}")
         preview = all_lines[:40]
         raw_url = check.RAW + quote(rel)
-        mirror_url = modules.pages_list_url(rel)
+        mirror_url = pages_list_url(rel)
+        policy = make_policy("regions", cc, name[:-5])
         if cc == "CN":
             example = (
-                f"# 放于主配置 [Rule] 末尾做国内 IP 兜底直连（默认 Pages 镜像，允许本地 DNS 判定国内 IP）\n"
-                f"RULE-SET,{mirror_url},DIRECT\n"
-                f"# 如通过模块导入或不希望触发本地 DNS 解析，须追加 no-resolve\n"
-                f"RULE-SET,{mirror_url},DIRECT,no-resolve\n"
+                f"# 放于主配置 [Rule] 末尾做兜底（带 no-resolve，默认 Pages 镜像；如需对未解析域名触发本地 DNS 判定国内 IP，可去掉 ,no-resolve）\n"
+                f"RULE-SET,{mirror_url},{policy},no-resolve\n"
                 f"# 备选：GitHub Raw 地址\n"
-                f"RULE-SET,{raw_url},DIRECT"
+                f"RULE-SET,{raw_url},{policy},no-resolve"
             )
         else:
             example = (
-                f"# 境外地区 IP 推荐放于域名规则之后并追加 no-resolve（默认 Pages 镜像）\n"
-                f"RULE-SET,{mirror_url},PROXY,no-resolve\n"
+                f"# 放于主配置 [Rule] 末尾做兜底（带 no-resolve 避免对未解析域名触发本地 DNS 查询，默认 Pages 镜像）\n"
+                f"RULE-SET,{mirror_url},{policy},no-resolve\n"
                 f"# 备选：GitHub Raw 地址\n"
-                f"RULE-SET,{raw_url},PROXY,no-resolve"
+                f"RULE-SET,{raw_url},{policy},no-resolve"
             )
-        region_items.append(attach_module_fields({
+        region_items.append({
             "id": rel,
             "view": "regions",
             "category": cc,
@@ -481,9 +461,11 @@ def build_data(root=check.ROOT):
             "subtitle": rel,
             "scenario": (
                 f"APNIC 快照 {meta_regions['serial']} 登记分配给 {cc_label}（{cc}）的地址段，{kind_desc}。"
-                "仅表示登记分配地区，不代表物理机房位置。对应 .sgmodule 模块默认附带 no-resolve；如需做域名兜底直连/分流，请将 RULE-SET 写到主配置 [Rule] 末尾。"
+                "仅表示登记分配地区，不代表物理机房位置。请放于主配置 [Rule] 末尾做兜底并附带 no-resolve。"
             ),
             "format": "RULE-SET",
+            "hasDomainSet": False,
+            "hasRuleSet": True,
             "hasIp": True,
             "staleHosts": [],
             "count": info["prefixes"],
@@ -495,7 +477,7 @@ def build_data(root=check.ROOT):
             "githubUrl": REPO_BLOB + quote(rel),
             "example": example,
             "matchSample": sample_input_for(preview),
-        }, "regions", rel, module_outputs))
+        })
 
     # 4. Exact host-only view
     exact_items = []
@@ -507,9 +489,9 @@ def build_data(root=check.ROOT):
         title = service_labels.get(surge_rel, stem)
         lines, counts, stale = parse_rule_lines(content, stale_hosts)
         raw_url = check.RAW + quote(rel)
-        mirror_url = modules.pages_list_url(rel)
+        mirror_url = pages_list_url(rel)
         policy = make_policy("exact", cat, stem)
-        exact_items.append(attach_module_fields({
+        exact_items.append({
             "id": rel,
             "view": "exact",
             "category": cat,
@@ -519,6 +501,8 @@ def build_data(root=check.ROOT):
             "subtitle": rel,
             "scenario": f"「{cat_label}」严格单主机精确版（仅 DOMAIN）。不会匹配未列出的子域、托管租户站点或动态节点。",
             "format": "RULE-SET",
+            "hasDomainSet": False,
+            "hasRuleSet": True,
             "hasIp": False,
             "staleHosts": stale,
             "count": len(lines),
@@ -528,13 +512,13 @@ def build_data(root=check.ROOT):
             "rawUrl": raw_url,
             "githubUrl": REPO_BLOB + quote(rel),
             "example": (
-                f"# 默认 Pages 镜像\n"
+                f"# 写入主配置 [Rule]（默认 Pages 镜像；策略名请改为你的策略组）\n"
                 f"RULE-SET,{mirror_url},{policy}\n"
                 f"# 备选：GitHub Raw 地址\n"
                 f"RULE-SET,{raw_url},{policy}"
             ),
             "matchSample": sample_input_for(lines),
-        }, "exact", rel, module_outputs))
+        })
 
     # 5. Specific sub-service view
     specific_items = []
@@ -546,8 +530,8 @@ def build_data(root=check.ROOT):
         info = specific_meta[rel]
         lines, counts, stale = parse_rule_lines((root / rel).read_text(encoding="utf-8"), stale_hosts)
         raw_url = check.RAW + quote(rel)
-        mirror_url = modules.pages_list_url(rel)
-        specific_items.append(attach_module_fields({
+        mirror_url = pages_list_url(rel)
+        specific_items.append({
             "id": rel,
             "view": "specific",
             "category": cat_key,
@@ -557,6 +541,8 @@ def build_data(root=check.ROOT):
             "subtitle": rel,
             "scenario": f"从主库「{info['parentLabel']}」（{info['parentPath']}）提取的单一业务精确主机。在 Surge 中须置于对应主库/聚合包之前方可单独生效。",
             "format": "RULE-SET",
+            "hasDomainSet": False,
+            "hasRuleSet": True,
             "hasIp": False,
             "staleHosts": stale,
             "count": len(lines),
@@ -566,13 +552,13 @@ def build_data(root=check.ROOT):
             "rawUrl": raw_url,
             "githubUrl": REPO_BLOB + quote(rel),
             "example": (
-                f"# 须排在对应主库或聚合包之前（默认 Pages 镜像）\n"
+                f"# 须排在对应主库或聚合包之前（默认 Pages 镜像；策略名请改为你的策略组）\n"
                 f"RULE-SET,{mirror_url},PROXY\n"
                 f"# 备选：GitHub Raw 地址\n"
                 f"RULE-SET,{raw_url},PROXY"
             ),
             "matchSample": sample_input_for(lines),
-        }, "specific", rel, module_outputs))
+        })
 
     bundle_by_name = {b["name"]: b["id"] for b in bundle_items}
     missing_recommended = [name for name in RECOMMENDED_BUNDLES if name not in bundle_by_name]
@@ -626,9 +612,8 @@ def build_data(root=check.ROOT):
         "specificRuleCount": len(details),
         "regionFileCount": len(region_items),
         "apnicSerial": meta_regions["serial"],
-        "moduleCount": len(module_outputs),
         "listMirrorCount": len(list_mirrors),
-        "listMirrorBase": modules.PAGES_BASE + modules.PAGES_LISTS_PREFIX,
+        "listMirrorBase": PAGES_LISTS_BASE,
         "recommendedIds": recommended_ids,
         "staleHosts": stale_hosts,
     }
@@ -643,7 +628,7 @@ def build_data(root=check.ROOT):
         "exact": exact_items,
         "specific": specific_items,
     }
-    return primary, extra, module_outputs, list_mirrors
+    return primary, extra, list_mirrors
 
 
 def build_site(output, root=check.ROOT):
@@ -652,7 +637,7 @@ def build_site(output, root=check.ROOT):
     if missing_assets:
         raise ValueError(f"site/ 缺少必需资源文件: {missing_assets}")
 
-    primary, extra, module_outputs, list_mirrors = build_data(root)
+    primary, extra, list_mirrors = build_data(root)
     out = Path(output)
     if out.exists():
         shutil.rmtree(out)
@@ -672,13 +657,6 @@ def build_site(output, root=check.ROOT):
         encoding="utf-8",
     )
 
-    mod_prefix = f"{modules.MODULE_ROOT}/"
-    for rel, content in module_outputs.items():
-        subpath = rel[len(mod_prefix):]
-        dest = out / "modules" / subpath
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(content, encoding="utf-8")
-
     for rel, raw_bytes in list_mirrors.items():
         dest = out / "lists" / rel
         dest.parent.mkdir(parents=True, exist_ok=True)
@@ -697,7 +675,7 @@ def main():
     print(
         f"Pages 构建完成 ({summary['version']} · {summary['updatedDate']}) -> {args.output} | "
         f"最新核验 {summary['latestAudit']['name']} | "
-        f"模块 {summary['moduleCount']} / 镜像列表 {summary['listMirrorCount']} | "
+        f"镜像列表 {summary['listMirrorCount']} | "
         f"聚合包 {summary['bundleRuleSetCount']} / 主库 {summary['surgeFileCount']} / "
         f"精确版 {summary['exactFileCount']} / 细分版 {summary['specificFileCount']} / "
         f"地区 IP {summary['regionFileCount']} | "
