@@ -4,3 +4,6 @@ DOMAIN,info.support.huawei.com
 DOMAIN,support.huawei.com
 DOMAIN,www-file.huawei.com
 DOMAIN,www.huawei.com
+DOMAIN-SUFFIX,hicloud.com
+DOMAIN-SUFFIX,dbankcdn.com
+DOMAIN-SUFFIX,harmonyos.com

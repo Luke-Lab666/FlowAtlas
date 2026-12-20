@@ -1,10 +1,1 @@
-DOMAIN,kick.com
-DOMAIN,player.kick.com
-DOMAIN,www.kick.com
-DOMAIN,assets.kick.com
-DOMAIN,dev.kick.com
-DOMAIN,files.kick.com
-DOMAIN,help.kick.com
-DOMAIN,shop.kick.com
-DOMAIN,static.kick.com
-DOMAIN,streamer.kick.com
+DOMAIN-SUFFIX,kick.com

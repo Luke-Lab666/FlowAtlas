@@ -1,7 +1,3 @@
-DOMAIN,worldofwarships.com
-DOMAIN,worldofwarships.asia
-DOMAIN,worldofwarships.eu
-DOMAIN,storefront.worldofwarships.com
-DOMAIN,www.worldofwarships.asia
-DOMAIN,www.worldofwarships.com
-DOMAIN,www.worldofwarships.eu
+DOMAIN-SUFFIX,worldofwarships.asia
+DOMAIN-SUFFIX,worldofwarships.com
+DOMAIN-SUFFIX,worldofwarships.eu

@@ -306,14 +306,9 @@
 | 规则文件 | 匹配范围 | 出处 | 观察结果 |
 | --- | --- | --- | --- |
 | [Media/Abema](Surge/Media/Abema.list) | `*.abema.tv` | [abema.tv](https://abema.tv) | 官方入口 abema.tv |
-| [Media/Abema](Surge/Media/Abema.list) | `api.p-c3-e.abema-tv.com` | [abema.tv](https://abema.tv) | 资料或网页引用 api.p-c3-e.abema-tv.com |
-| [Media/Abema](Surge/Media/Abema.list) | `image.p-c2-x.abema-tv.com` | [abema.tv](https://abema.tv) | 资料或网页引用 image.p-c2-x.abema-tv.com |
-| [Media/Abema](Surge/Media/Abema.list) | `upload.abema.io` | [abema.tv](https://abema.tv/assets/compat/de85a66f1d6676b3.6143.js) | 网页客户端引用上传主机 |
 | [哔哩哔哩 · Bilibili](Surge/Media/Bilibili.list) | `*.bilibili.com` | [www.bilibili.com](https://www.bilibili.com/blackboard/aboutUs.html) | 官方入口 www.bilibili.com |
 | [Media/Bilibili](Surge/Media/Bilibili.list) | `*.bilibili.tv` | [www.bilibili.tv](https://www.bilibili.tv) | 官方入口 www.bilibili.tv |
 | [Media/Bilibili](Surge/Media/Bilibili.list) | `*.hdslb.com` | [www.bilibili.tv](https://www.bilibili.tv) | 资料或网页引用 s1.hdslb.com |
-| [Media/Bilibili](Surge/Media/Bilibili.list) | `p.bstarstatic.com` | [www.bilibili.tv](https://www.bilibili.tv) | 资料或网页引用 p.bstarstatic.com |
-| [Media/Bilibili](Surge/Media/Bilibili.list) | `pic.bstarstatic.com` | [www.bilibili.tv](https://www.bilibili.tv) | 资料或网页引用 pic.bstarstatic.com |
 | [Media/Crunchyroll](Surge/Media/Crunchyroll.list) | `*.crunchyroll.com` | [www.crunchyroll.com](https://www.crunchyroll.com) | 官方入口 www.crunchyroll.com |
 | [Media/Deezer](Surge/Media/Deezer.list) | `*.deezer.com` | [apps.apple.com](https://apps.apple.com/us/app/deezer-music-podcast-player/id292738169) | 应用商店内开发者提供的链接 |
 | [Media/Deezer](Surge/Media/Deezer.list) | `*.dzcdn.net` | [en.deezercommunity.com](https://en.deezercommunity.com/) | 资料或网页引用 cdn-files.dzcdn.net |
@@ -420,7 +415,6 @@
 | [Productivity/Notion](Surge/Productivity/Notion.list) | `*.notion.site` | [www.notion.com](https://www.notion.com/help/allowlist-ip) | 资料或网页引用 notion.site |
 | [Productivity/Notion](Surge/Productivity/Notion.list) | `*.notion.so` | [www.notion.so](https://www.notion.so) | www.notion.so → www.notion.com |
 | [Productivity/ProtonMail](Surge/Productivity/ProtonMail.list) | `mail.proton.me` | [mail.proton.me](https://mail.proton.me) | 官方入口 mail.proton.me |
-| [Productivity/ProtonMail](Surge/Productivity/ProtonMail.list) | `mail.protonmail.com` | [mail.protonmail.com](https://mail.protonmail.com) | mail.protonmail.com → mail.proton.me |
 | [Productivity/ProtonMail](Surge/Productivity/ProtonMail.list) | `*.protonmail.ch` | [proton.me](https://proton.me/support/what-is-difference-between-proton-domains) | 资料或网页引用 protonmail.ch |
 | [Productivity/Slack](Surge/Productivity/Slack.list) | `*.slack-edge.com` | [slack.com](https://slack.com) | 资料或网页引用 a.slack-edge.com |
 | [Productivity/Slack](Surge/Productivity/Slack.list) | `*.slack-files.com` | [docs.slack.dev](https://docs.slack.dev/reference/methods/files.sharedPublicURL/) | 资料或网页引用 slack-files.com |
@@ -499,8 +493,6 @@
 
 | 规则文件 | 精确主机 | 依据 | 处理说明 |
 | --- | --- | --- | --- |
-| [Media/Tidal](Surge/Media/Tidal.list) | `tidalhifi.com` | [tidalhifi.com](https://tidalhifi.com/) | 旧站跳转至 tidal.com。未确认所有子域的用途。 |
-| [Media/Bilibili](Surge/Media/Bilibili.list) | `b23.tv` | [b23.tv](https://b23.tv/.well-known/assetlinks.json) | Android 应用关联文件声明 tv.danmaku.bili。另见 [Apple 应用关联](https://b23.tv/.well-known/apple-app-site-association)。 |
 
 ## 第三阶段扩充
 
@@ -521,20 +513,12 @@
 | [China/Baidu](Surge/China/Baidu.list) | `zhidao.baidu.com` | [zhidao.baidu.com](https://zhidao.baidu.com) | 官网入口 |
 | [百度地图 · BaiduMaps](Surge/China/BaiduMaps.list) | `lbsyun.baidu.com` | [lbsyun.baidu.com](https://lbsyun.baidu.com) | 官网入口 |
 | [China/BaiduMaps](Surge/China/BaiduMaps.list) | `map.baidu.com` | [map.baidu.com](https://map.baidu.com) | 官网入口 |
-| [中国移动 · ChinaMobile](Surge/China/ChinaMobile.list) | `www.10086.cn`、`shop.10086.cn` | [www.10086.cn](https://www.10086.cn) | 官网或文档列出的主机 |
-| [中国联通 · ChinaUnicom](Surge/China/ChinaUnicom.list) | `m.10010.com` | [m.10010.com](https://m.10010.com/) | 官网入口 |
-| [China/ChinaUnicom](Surge/China/ChinaUnicom.list) | `www.10010.com`、`m.client.10010.com` | [apps.apple.com](https://apps.apple.com/cn/app/id416457422) | 开发者提供的链接 |
-| [豆瓣 · Douban](Surge/China/Douban.list) | `book.douban.com` | [book.douban.com](https://book.douban.com) | 官网入口 |
-| [China/Douban](Surge/China/Douban.list) | `movie.douban.com` | [movie.douban.com](https://movie.douban.com) | 官网入口 |
-| [China/Douban](Surge/China/Douban.list) | `music.douban.com` | [music.douban.com](https://music.douban.com) | 官网入口 |
-| [China/Douban](Surge/China/Douban.list) | `www.douban.com`、`asset.doubanio.com`、`img2.doubanio.com`、`img3.doubanio.com`、`img9.doubanio.com` | [www.douban.com](https://www.douban.com) | 官网或文档列出的主机 |
 | [华为云空间 · HuaweiCloudDrive](Surge/China/HuaweiCloudDrive.list) | `cloud.huawei.com` | [cloud.huawei.com](https://cloud.huawei.com) | 官网入口 |
 | [快手 · Kuaishou](Surge/China/Kuaishou.list) | `live.kuaishou.com` | [live.kuaishou.com](https://live.kuaishou.com) | 官网入口 |
 | [China/Kuaishou](Surge/China/Kuaishou.list) | `www.kuaishou.com` | [www.kuaishou.com](https://www.kuaishou.com) | 官网入口 |
 | [网易邮箱 · NetEaseMail](Surge/China/NetEaseMail.list) | `email.163.com` | [email.163.com](https://email.163.com) | 官网入口 |
 | [China/NetEaseMail](Surge/China/NetEaseMail.list) | `mail.126.com` | [mail.126.com](https://mail.126.com) | 官网入口 |
 | [China/NetEaseMail](Surge/China/NetEaseMail.list) | `mail.163.com` | [mail.163.com](https://mail.163.com) | 官网入口 |
-| [China/NetEaseMail](Surge/China/NetEaseMail.list) | `mail.yeah.net` | [mail.yeah.net](https://mail.yeah.net) | 官网入口 |
 | [网易新闻 · NetEaseNews](Surge/China/NetEaseNews.list) | `m.163.com`、`3g.163.com`、`channel.m.163.com` | [m.163.com](https://m.163.com/) | 官网或文档列出的主机 |
 | [腾讯 QQ · QQ](Surge/China/QQ.list) | `im.qq.com` | [im.qq.com](https://im.qq.com/index) | 官网入口 |
 | [China/QQ](Surge/China/QQ.list) | `qzone.qq.com` | [qzone.qq.com](https://qzone.qq.com) | 官网入口 |
@@ -549,8 +533,6 @@
 | [China/TencentMaps](Surge/China/TencentMaps.list) | `map.qq.com`、`apis.map.qq.com` | [map.qq.com](https://map.qq.com) | 官网或文档列出的主机 |
 | [China/TencentMaps](Surge/China/TencentMaps.list) | `mapapi.qq.com` | [lbs.qq.com](https://lbs.qq.com/webApi/javascriptGL/glGuide/glBasic) | 官网或文档列出的主机 |
 | [腾讯新闻 · TencentNews](Surge/China/TencentNews.list) | `news.qq.com` | [apps.apple.com](https://apps.apple.com/cn/app/id399363156) | 开发者提供的链接 |
-| [小米云服务 · XiaomiCloud](Surge/China/XiaomiCloud.list) | `i.mi.com` | [i.mi.com](https://i.mi.com) | 官网入口 |
-| [迅雷 · Xunlei](Surge/China/Xunlei.list) | `www.xunlei.com` | [www.xunlei.com](https://www.xunlei.com/) | 官网入口 |
 
 ### 金融与支付
 
@@ -617,94 +599,32 @@
 
 | 文件 | 精确主机 | 依据 |
 | --- | --- | --- |
-| [Game/Bungie](Surge/Game/Bungie.list) | `www.bungie.net` | [www.bungie.net](https://www.bungie.net) |
-| [Game/Faceit](Surge/Game/Faceit.list) | `www.faceit.com`、`cdn-frontend.faceit-cdn.net` | [www.faceit.com](https://www.faceit.com) |
-| [Game/FinalFantasyXIV](Surge/Game/FinalFantasyXIV.list) | `www.finalfantasyxiv.com`、`na.finalfantasyxiv.com` | [www.finalfantasyxiv.com](https://www.finalfantasyxiv.com) |
-| [Game/GeForceNow](Surge/Game/GeForceNow.list) | `play.geforcenow.com` | [play.geforcenow.com](https://play.geforcenow.com) |
 | [Game/GOG](Surge/Game/GOG.list) | `www.gog.com`、`login.gog.com`、`api.gog.com`、`images.gog.com` | [www.gog.com](https://www.gog.com) |
 | [Game/GOGDownload](Surge/Game/GOGDownload.list) | `webinstallers.gog-statics.com` | [www.gog.com](https://www.gog.com) |
 | [Game/GOGGalaxy](Surge/Game/GOGGalaxy.list) | `auth.gog.com`、`content-system.gog.com`、`gogalaxy.gog-statics.com` | [www.gog.com](https://www.gog.com/galaxy) |
-| [Game/GuildWars2](Surge/Game/GuildWars2.list) | `www.guildwars2.com` | [www.guildwars2.com](https://www.guildwars2.com) |
-| [Game/GuildWars2](Surge/Game/GuildWars2.list) | `account.arena.net` | [account.arena.net](https://account.arena.net/welcome) |
 | [王者荣耀 · HonorOfKings](Surge/Game/HonorOfKings.list) | `pvp.qq.com` | [pvp.qq.com](https://pvp.qq.com) |
-| [Game/HumbleBundle](Surge/Game/HumbleBundle.list) | `www.humblebundle.com`、`cdn.humblebundle.com` | [www.humblebundle.com](https://www.humblebundle.com) |
-| [Game/Itch](Surge/Game/Itch.list) | `itch.io`、`static.itch.io` | [itch.io](https://itch.io) |
 | [英雄联盟国服 · LoLCN](Surge/Game/LoLCN.list) | `lol.qq.com` | [lol.qq.com](https://lol.qq.com) |
 | [Game/Luna](Surge/Game/Luna.list) | `gaming.amazon.com` | [gaming.amazon.com](https://gaming.amazon.com) |
 | [Game/Luna](Surge/Game/Luna.list) | `luna.amazon.com` | [luna.amazon.com](https://luna.amazon.com) |
-| [Game/PUBG](Surge/Game/PUBG.list) | `www.pubg.com` | [www.pubg.com](https://www.pubg.com) |
 | [绝地求生国服 · PUBGCN](Surge/Game/PUBGCN.list) | `pubg.qq.com` | [pubg.qq.com](https://pubg.qq.com) |
-| [Game/Rockstar](Surge/Game/Rockstar.list) | `www.rockstargames.com` | [www.rockstargames.com](https://www.rockstargames.com) |
-| [Game/Rockstar](Surge/Game/Rockstar.list) | `socialclub.rockstargames.com` | [socialclub.rockstargames.com](https://socialclub.rockstargames.com) |
-| [Game/SquareEnix](Surge/Game/SquareEnix.list) | `www.square-enix-games.com` | [www.square-enix-games.com](https://www.square-enix-games.com) |
 | [腾讯游戏 · TencentGames](Surge/Game/TencentGames.list) | `game.qq.com` | [game.qq.com](https://game.qq.com) |
 | [无畏契约国服 · ValorantCN](Surge/Game/ValorantCN.list) | `val.qq.com` | [val.qq.com](https://val.qq.com) |
 | [Game/Warframe](Surge/Game/Warframe.list) | `www.warframe.com`、`store.warframe.com` | [www.warframe.com](https://www.warframe.com/download) |
 | [Game/WarframeDownload](Surge/Game/WarframeDownload.list) | `content.warframe.com` | [www.warframe.com](https://www.warframe.com/download) |
-| [Game/WeGame](Surge/Game/WeGame.list) | `www.wegame.com.cn` | [www.wegame.com.cn](https://www.wegame.com.cn) |
 
 ### 流媒体
 
 | 文件 | 精确主机 | 依据 |
 | --- | --- | --- |
-| [AcFun 弹幕视频网 · AcFun](Surge/Media/AcFun.list) | `www.acfun.cn`、`live.acfun.cn`、`m.acfun.cn`、`cdn.aixifan.com`、`cdnfile.aixifan.com` | [www.acfun.cn](https://www.acfun.cn) |
-| [Media/BBCiPlayer](Surge/Media/BBCiPlayer.list) | `ibl.api.bbc.co.uk`、`iplayer-web.files.bbci.co.uk` | [www.bbc.co.uk](https://www.bbc.co.uk/iplayer) |
-| [Media/BritBox](Surge/Media/BritBox.list) | `www.britbox.com` | [www.britbox.com](https://www.britbox.com) |
-| [Media/Catchplay](Surge/Media/Catchplay.list) | `www.catchplay.com` | [www.catchplay.com](https://www.catchplay.com) |
-| [央视网 · CCTV](Surge/Media/CCTV.list) | `tv.cctv.com`、`tv.cctv.cn`、`r.img.cctvpic.com` | [tv.cctv.com](https://tv.cctv.com) |
-| [Media/Channel4](Surge/Media/Channel4.list) | `www.channel4.com`、`static.c4assets.com`、`static.channel4.com` | [www.channel4.com](https://www.channel4.com) |
-| [Media/DAZN](Surge/Media/DAZN.list) | `www.dazn.com`、`cdn.dazn.com`、`static.dazndn.com` | [www.dazn.com](https://www.dazn.com) |
-| [Media/DiscoveryPlus](Surge/Media/DiscoveryPlus.list) | `www.discoveryplus.com` | [www.discoveryplus.com](https://www.discoveryplus.com) |
-| [Media/FOD](Surge/Media/FOD.list) | `fod.fujitv.co.jp` | [fod.fujitv.co.jp](https://fod.fujitv.co.jp) |
-| [Media/Hotstar](Surge/Media/Hotstar.list) | `www.hotstar.com` | [www.hotstar.com](https://www.hotstar.com) |
 | [虎牙直播 · Huya](Surge/Media/Huya.list) | `www.huya.com` | [www.huya.com](https://www.huya.com) |
 | [虎牙开播与分发 · HuyaLive](Surge/Media/HuyaLive.list) | `al.flv.huya.com`、`al.hls.huya.com`、`hs.flv.huya.com`、`hs.hls.huya.com`、`tx.flv.huya.com`、`tx.hls.huya.com` | [www.huya.com](https://www.huya.com) |
-| [Media/ITVX](Surge/Media/ITVX.list) | `www.itv.com`、`stream-starter.fastly.ottstream.itv.com` | [www.itv.com](https://www.itv.com) |
-| [Media/JioCinema](Surge/Media/JioCinema.list) | `www.jiocinema.com` | [www.jiocinema.com](https://www.jiocinema.com) |
-| [Media/LineTV](Surge/Media/LineTV.list) | `www.linetv.tw`、`web-static.linetv.tw`、`static-img.linetv.tw` | [www.linetv.tw](https://www.linetv.tw) |
-| [Media/MyTVSuper](Surge/Media/MyTVSuper.list) | `www.mytvsuper.com` | [www.mytvsuper.com](https://www.mytvsuper.com) |
-| [Media/ParamountPlus](Surge/Media/ParamountPlus.list) | `www.paramountplus.com`、`player-services.paramountplus.com` | [www.paramountplus.com](https://www.paramountplus.com) |
-| [Media/Peacock](Surge/Media/Peacock.list) | `www.peacocktv.com`、`oauth.id.peacocktv.com`、`imageservice.disco.peacocktv.com` | [www.peacocktv.com](https://www.peacocktv.com) |
-| [Media/Plex](Surge/Media/Plex.list) | `www.plex.tv`、`watch.plex.tv`、`api.plex.tv`、`images.plex.tv` | [www.plex.tv](https://www.plex.tv) |
-| [Media/Plex](Surge/Media/Plex.list) | `app.plex.tv` | [app.plex.tv](https://app.plex.tv) |
-| [Media/Pluto](Surge/Media/Pluto.list) | `pluto.tv`、`player-services.pluto.tv` | [pluto.tv](https://pluto.tv) |
-| [Media/Roku](Surge/Media/Roku.list) | `therokuchannel.roku.com`、`app.roku.com` | [therokuchannel.roku.com](https://therokuchannel.roku.com) |
-| [Media/Tubi](Surge/Media/Tubi.list) | `tubitv.com` | [tubitv.com](https://tubitv.com) |
-| [Media/Tubi](Surge/Media/Tubi.list) | `www.tubitv.com` | [www.tubitv.com](https://www.tubitv.com) |
-| [土豆视频 · Tudou](Surge/Media/Tudou.list) | `www.tudou.com` | [www.tudou.com](https://www.tudou.com) |
-| [Media/TVer](Surge/Media/TVer.list) | `tver.jp`、`s.tver.jp` | [tver.jp](https://tver.jp) |
-| [Media/UNext](Surge/Media/UNext.list) | `www.unext.jp`、`video.unext.jp`、`video-static.unext.jp`、`account.unext.jp` | [www.unext.jp](https://www.unext.jp) |
-| [Media/Viki](Surge/Media/Viki.list) | `www.viki.com` | [www.viki.com](https://www.viki.com) |
-| [Media/Viu](Surge/Media/Viu.list) | `www.viu.com` | [www.viu.com](https://www.viu.com) |
-| [Media/Wowow](Surge/Media/Wowow.list) | `www.wowow.co.jp` | [www.wowow.co.jp](https://www.wowow.co.jp) |
-| [央视频 · Yangshipin](Surge/Media/Yangshipin.list) | `www.yangshipin.cn`、`m.yangshipin.cn`、`s.yangshipin.cn` | [www.yangshipin.cn](https://www.yangshipin.cn) |
 
 ### 音乐与音频
 
 | 文件 | 精确主机 | 依据 |
 | --- | --- | --- |
 | [Music/AmazonMusic](Surge/Music/AmazonMusic.list) | `music.amazon.com` | [music.amazon.com](https://music.amazon.com) |
-| [Music/Audible](Surge/Music/Audible.list) | `www.audible.com`、`api.audible.com`、`www.audible.co.jp`、`www.audible.co.uk`、`www.audible.de` | [www.audible.com](https://www.audible.com) |
-| [Music/Audiomack](Surge/Music/Audiomack.list) | `audiomack.com` | [audiomack.com](https://audiomack.com) |
-| [Music/Bandcamp](Surge/Music/Bandcamp.list) | `bandcamp.com`、`daily.bandcamp.com`、`store.bandcamp.com`、`f4.bcbits.com`、`s4.bcbits.com` | [bandcamp.com](https://bandcamp.com) |
-| [Music/Castbox](Surge/Music/Castbox.list) | `castbox.fm` | [castbox.fm](https://castbox.fm) |
-| [Music/Genie](Surge/Music/Genie.list) | `www.genie.co.kr`、`image.genie.co.kr` | [www.genie.co.kr](https://www.genie.co.kr) |
-| [Music/IHeart](Surge/Music/IHeart.list) | `www.iheart.com`、`image.iheart.com`、`account.iheart.com` | [www.iheart.com](https://www.iheart.com) |
-| [Music/Joox](Surge/Music/Joox.list) | `www.joox.com`、`api.joox.com`、`cache.api.joox.com`、`static.joox.com`、`cdn.i-joox.com` | [www.joox.com](https://www.joox.com) |
-| [Music/Kugou](Surge/Music/Kugou.list) | `www.kugou.com`、`m.kugou.com`、`login-user.kugou.com`、`imgessl.kugou.com`、`staticssl.kugou.com` | [www.kugou.com](https://www.kugou.com) |
 | [Music/LineMusic](Surge/Music/LineMusic.list) | `music.line.me` | [music.line.me](https://music.line.me) |
-| [Music/Lizhi](Surge/Music/Lizhi.list) | `www.lizhi.fm` | [www.lizhi.fm](https://www.lizhi.fm) |
-| [Music/Melon](Surge/Music/Melon.list) | `www.melon.com`、`musicwave.melon.com`、`accounts.melon.com`、`cdnimg.melon.co.kr` | [www.melon.com](https://www.melon.com) |
-| [Music/Migu](Surge/Music/Migu.list) | `music.migu.cn` | [music.migu.cn](https://music.migu.cn) |
-| [Music/Mixcloud](Surge/Music/Mixcloud.list) | `www.mixcloud.com`、`app.mixcloud.com`、`live.mixcloud.com`、`audio-previews.mixcloud.com` | [www.mixcloud.com](https://www.mixcloud.com) |
-| [Music/Mixcloud](Surge/Music/Mixcloud.list) | `api.mixcloud.com` | [www.mixcloud.com](https://www.mixcloud.com/developers/) |
-| [Music/Pandora](Surge/Music/Pandora.list) | `www.pandora.com`、`web-cdn.pandora.com` | [www.pandora.com](https://www.pandora.com) |
-| [Music/PocketCasts](Surge/Music/PocketCasts.list) | `pocketcasts.com`、`static.pocketcasts.com` | [pocketcasts.com](https://pocketcasts.com) |
-| [Music/PocketCasts](Surge/Music/PocketCasts.list) | `play.pocketcasts.com` | [play.pocketcasts.com](https://play.pocketcasts.com/) |
-| [Music/Qobuz](Surge/Music/Qobuz.list) | `www.qobuz.com`、`play.qobuz.com`、`open.qobuz.com`、`static.qobuz.com` | [www.qobuz.com](https://www.qobuz.com) |
-| [Music/Shazam](Surge/Music/Shazam.list) | `www.shazam.com`、`assets.shazam.com` | [www.shazam.com](https://www.shazam.com) |
-| [Music/Xiaoyuzhou](Surge/Music/Xiaoyuzhou.list) | `www.xiaoyuzhoufm.com`、`static.xiaoyuzhoufm.com` | [www.xiaoyuzhoufm.com](https://www.xiaoyuzhoufm.com) |
-| [Music/Ximalaya](Surge/Music/Ximalaya.list) | `www.ximalaya.com`、`m.ximalaya.com`、`passport.ximalaya.com`、`imagev2.xmcdn.com` | [www.ximalaya.com](https://www.ximalaya.com) |
 
 ### DNS 与时间服务
 
@@ -735,7 +655,6 @@
 | [Media/YouTube](Surge/Media/YouTube.list) | `yt3.ggpht.com` | [YouTube 官方播放器](https://www.youtube-nocookie.com/s/player/32ecd6ef/player_embed_tcl.vflset/en_US/base.js) | 图片地址匹配表达式包含 yt[3-4] 与 ggpht.com 的组合，仅确认已有的 yt3 主机。 |
 | [Media/YouTube](Surge/Media/YouTube.list) | `*.googlevideo.com` | [YouTube 嵌入页](https://www.youtube-nocookie.com/embed/jNQXAC9IVRw)、[官方播放器](https://www.youtube-nocookie.com/s/player/32ecd6ef/player_embed_tcl.vflset/en_US/base.js)、[官方博客](https://blog.youtube/) | 播放器明确匹配该后缀并使用 redirector.googlevideo.com。官方博客的内容安全策略也列出通配域。 |
 | [Media/QQMusic](Surge/Media/QQMusic.list) | `qqmusic.qq.com` | [腾讯域名的公开 CNAME 记录](https://dns.google/resolve?name=qqmusic.qq.com&type=CNAME)、[QQ 音乐](https://y.qq.com/portal/player.html) | 该主机指向 common.y.qq.com。只保留这一别名，未推断其子域用途。 |
-| [Productivity/Slack](Surge/Productivity/Slack.list) | `slack-imgs.com` | [原主机](https://slack-imgs.com/?url=https%3A%2F%2Fslack.com%2Ffavicon.ico)、[对照资源](https://slack.com/favicon.ico) | Slack 图片服务与官网图标内容一致。仅保留已核实的主机。 |
 
 ## 第六阶段
 
@@ -1018,52 +937,21 @@
 
 | 规则文件 | 精确主机 | 核对链接 |
 | --- | --- | --- |
-| [糖豆人 · FallGuys](Surge/Game/FallGuys.list) | `www.fallguys.com` | [www.fallguys.com](https://www.fallguys.com/) |
-| [堡垒之夜 · Fortnite](Surge/Game/Fortnite.list) | `www.fortnite.com`、`watch.fortnite.com` | [www.fortnite.com](https://www.fortnite.com/download) |
 | [我的世界中国版 · MinecraftCN](Surge/Game/MinecraftCN.list) | `mc.163.com`、`mc.res.netease.com` | [mc.163.com](https://mc.163.com/) |
-| [osu! · Osu](Surge/Game/Osu.list) | `osu.ppy.sh` | [osu.ppy.sh](https://osu.ppy.sh/home/download) |
-| [绝地求生手游 · PUBGMobile](Surge/Game/PUBGMobile.list) | `www.pubgmobile.com` | [www.pubgmobile.com](https://www.pubgmobile.com/) |
-| [火箭联盟 · RocketLeague](Surge/Game/RocketLeague.list) | `www.rocketleague.com` | [www.rocketleague.com](https://www.rocketleague.com/) |
-| [蒸汽平台 · SteamChina](Surge/Game/SteamChina.list) | `store.steamchina.com`、`login.steamchina.com`、`api.steamchina.com`、`checkout.steamchina.com`、`my.steamchina.com` | [store.steamchina.com](https://store.steamchina.com/) |
 | [Steamworks](Surge/Game/Steamworks.list) | `partner.steam-api.com`、`partner.steamgames.com`、`partner.steampowered.com` | [partner.steamgames.com](https://partner.steamgames.com/doc/webapi_overview) |
-| [TapTap 国内 · TapTapCN](Surge/Game/TapTapCN.list) | `www.taptap.cn` | [www.taptap.cn](https://www.taptap.cn/) |
-| [TapTap](Surge/Game/TapTap.list) | `www.taptap.io`、`m.taptap.io`、`accounts.taptap.io` | [www.taptap.io](https://www.taptap.io/) |
-| [战舰世界 · WorldOfWarships](Surge/Game/WorldOfWarships.list) | `worldofwarships.com`、`worldofwarships.asia`、`worldofwarships.eu`、`storefront.worldofwarships.com` | [worldofwarships.com](https://worldofwarships.com/en/content/game/) |
 | [魔兽世界国服 · WoWCN](Surge/Game/WoWCN.list) | `wow.blizzard.cn`、`wow.res.netease.com` | [wow.blizzard.cn](https://wow.blizzard.cn/) |
-| [鸣潮 · WutheringWaves](Surge/Game/WutheringWaves.list) | `wutheringwaves.kurogames.com` | [wutheringwaves.kurogames.com](https://wutheringwaves.kurogames.com/en/) |
 
 ### 流媒体
 
 | 规则文件 | 精确主机 | 核对链接 |
 | --- | --- | --- |
-| [BIGO直播 · BigoLive](Surge/Media/BigoLive.list) | `bigo.tv`、`www.bigo.tv` | [www.bigo.tv](https://www.bigo.tv/) |
-| [Dailymotion](Surge/Media/Dailymotion.list) | `www.dailymotion.com`、`pro.dailymotion.com`、`static.neon-ssr.dailymotion.com` | [www.dailymotion.com](https://www.dailymotion.com/) |
-| [Emby](Surge/Media/Emby.list) | `emby.media` | [emby.media](https://emby.media/) |
-| [ESPN](Surge/Media/ESPN.list) | `www.espn.com`、`watch.product.api.espn.com`、`site.web.api.espn.com` | [www.espn.com](https://www.espn.com/watch/) |
-| [Vudu · FandangoAtHome](Surge/Media/FandangoAtHome.list) | `www.vudu.com`、`watch.vudu.com`、`api.vudu.com`、`apicache.vudu.com`、`images2.vudu.com` | [athome.fandango.com](https://athome.fandango.com/) |
-| [Fubo](Surge/Media/Fubo.list) | `www.fubo.tv`、`images.fubo.tv`、`imgx.fubo.tv` | [www.fubo.tv](https://www.fubo.tv/) |
-| [Jellyfin](Surge/Media/Jellyfin.list) | `jellyfin.org`、`repo.jellyfin.org` | [jellyfin.org](https://jellyfin.org/downloads/) |
-| [Kick](Surge/Media/Kick.list) | `kick.com`、`player.kick.com` | [help.kick.com](https://help.kick.com/en/articles/8010826-how-to-embed-your-kick-livestream) |
-| [Philo](Surge/Media/Philo.list) | `www.philo.com` | [www.philo.com](https://www.philo.com/) |
-| [Sling电视 · SlingTV](Surge/Media/SlingTV.list) | `www.sling.com`、`watch.sling.com`、`id.sling.com`、`webapi.p.sling.com` | [www.sling.com](https://www.sling.com/) |
-| [Streamable](Surge/Media/Streamable.list) | `streamable.com`、`statics.streamable.com`、`ui-statics-cf.streamable.com` | [streamable.com](https://streamable.com/) |
-| [儿童版 · YouTubeKids](Surge/Media/YouTubeKids.list) | `www.youtubekids.com` | [www.youtubekids.com](https://www.youtubekids.com/) |
 
 ### 社交通讯
 
 | 规则文件 | 精确主机 | 核对链接 |
 | --- | --- | --- |
-| [Element](Surge/Social/Element.list) | `element.io`、`app.element.io` | [element.io](https://element.io/download) |
-| [Jitsi会议 · JitsiMeet](Surge/Social/JitsiMeet.list) | `meet.jit.si`、`api.jitsi.net` | [meet.jit.si](https://meet.jit.si/) |
-| [Kakao](Surge/Social/Kakao.list) | `kakao.com`、`accounts.kakao.com`、`kapi.kakao.com`、`kauth.kakao.com` | [developers.kakao.com](https://developers.kakao.com/docs/latest/en/kakaologin/rest-api) |
 | [LINE](Surge/Social/LINE.list) | `line.me`、`www.line.me`、`access.line.me`、`liff.line.me`、`store.line.me` | [www.line.me](https://www.line.me/en/) |
 | [LINE](Surge/Social/LINE.list) | `*.line-scdn.net`、`*.line-apps.com` | [developers.line.biz](https://developers.line.biz/en/reference/messaging-api/) |
-| [Mastodon.social · MastodonSocial](Surge/Social/MastodonSocial.list) | `mastodon.social`、`files.mastodon.social`、`streaming.mastodon.social` | [mastodon.social](https://mastodon.social/) |
-| [Matrix](Surge/Social/Matrix.list) | `matrix.org`、`matrix.to` | [matrix.org](https://matrix.org/) |
-| [Viber](Surge/Social/Viber.list) | `www.viber.com`、`download.viber.com`、`download.cdn.viber.com` | [www.viber.com](https://www.viber.com/en/download/) |
-| [Viber](Surge/Social/Viber.list) | `chatapi.viber.com` | [developers.viber.com](https://developers.viber.com/docs/api/rest-bot-api/) |
-| [Webex](Surge/Social/Webex.list) | `www.webex.com`、`signin.webex.com`、`teams.webex.com` | [help.webex.com](https://help.webex.com/en-us/article/WBX000028782/Network-Requirements-for-Webex-Services) |
-| [Whereby](Surge/Social/Whereby.list) | `whereby.com` | [whereby.com](https://whereby.com/) |
 
 ### AI
 
@@ -1225,10 +1113,7 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Airlines/VariFlight](Surge/Airlines/VariFlight.list) | `variflight.com` | [variflight.com](https://variflight.com/) | HTTPS 301 跳转至 www.variflight.com |
 | [Apple/AppleCore](Surge/Apple/AppleCore.list) | `apple.com` | [apple.com](https://apple.com/) | HTTPS 301 跳转至 www.apple.com |
 | [China/Baidu](Surge/China/Baidu.list) | `baidu.com` | [baidu.com](https://baidu.com/) | HTTPS 301 跳转至 www.baidu.com |
-| [China/ChinaMobile](Surge/China/ChinaMobile.list) | `10086.cn` | [10086.cn](https://10086.cn/) | HTTPS 200 直达官网 |
-| [China/Douban](Surge/China/Douban.list) | `douban.com` | [douban.com](https://douban.com/) | HTTPS 301 跳转至 www.douban.com |
 | [China/Kuaishou](Surge/China/Kuaishou.list) | `kuaishou.com` | [kuaishou.com](https://kuaishou.com/) | HTTPS 301 跳转至 www.kuaishou.com |
-| [China/Xunlei](Surge/China/Xunlei.list) | `xunlei.com` | [xunlei.com](https://xunlei.com/) | HTTPS 301 跳转至 www.xunlei.com |
 | [Cloud/Aliyun](Surge/Cloud/Aliyun.list) | `aliyun.com` | [alibabacloud.com](https://alibabacloud.com/)、[aliyun.com](https://aliyun.com/) | HTTPS 301 跳转至 www.alibabacloud.com；HTTPS 301 跳转至 www.aliyun.com |
 | [Cloud/Cloudflare](Surge/Cloud/Cloudflare.list) | `cloudflare.com` | [cloudflare.com](https://cloudflare.com/) | HTTPS 301 跳转至 www.cloudflare.com |
 | [Food/Dingdong](Surge/Food/Dingdong.list) | `100.me` | [100.me](https://100.me/) | HTTPS 200 直达官网 |
@@ -1247,21 +1132,8 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Food/Subway](Surge/Food/Subway.list) | `subway.com` | [subway.com](https://subway.com/) | HTTPS 301 跳转至 www.subway.com |
 | [Food/TimHortons](Surge/Food/TimHortons.list) | `timhortons.com` | [timhortons.com](https://timhortons.com/) | HTTPS 301 跳转至 www.timhortons.com |
 | [Food/UberEats](Surge/Food/UberEats.list) | `ubereats.com` | [ubereats.com](https://ubereats.com/) | HTTPS 301 跳转至 www.ubereats.com |
-| [Game/Bungie](Surge/Game/Bungie.list) | `bungie.net` | [bungie.net](https://bungie.net/) | HTTPS 301 跳转至 www.bungie.net |
-| [Game/Faceit](Surge/Game/Faceit.list) | `faceit.com` | [faceit.com](https://faceit.com/) | HTTPS 301 跳转至 www.faceit.com |
-| [Game/FallGuys](Surge/Game/FallGuys.list) | `fallguys.com` | [fallguys.com](https://fallguys.com/) | HTTPS 301 跳转至同服务入口 |
-| [Game/Fortnite](Surge/Game/Fortnite.list) | `fortnite.com` | [fortnite.com](https://fortnite.com/) | HTTPS 301 跳转至同服务入口 |
 | [Game/GOG](Surge/Game/GOG.list) | `gog.com` | [gog.com](https://gog.com/) | HTTPS 301 跳转至 www.gog.com |
-| [Game/GuildWars2](Surge/Game/GuildWars2.list) | `guildwars2.com` | [guildwars2.com](https://guildwars2.com/) | HTTPS 302 跳转至 www.guildwars2.com |
-| [Game/HumbleBundle](Surge/Game/HumbleBundle.list) | `humblebundle.com` | [humblebundle.com](https://humblebundle.com/) | HTTPS 301 跳转至 www.humblebundle.com |
-| [Game/PUBG](Surge/Game/PUBG.list) | `pubg.com` | [pubg.com](https://pubg.com/) | HTTPS 302 跳转至同服务入口 |
-| [Game/PUBGMobile](Surge/Game/PUBGMobile.list) | `pubgmobile.com` | [pubgmobile.com](https://pubgmobile.com/) | HTTPS 301 跳转至 www.pubgmobile.com |
-| [Game/Rockstar](Surge/Game/Rockstar.list) | `rockstargames.com` | [rockstargames.com](https://rockstargames.com/) | HTTPS 301 跳转至 www.rockstargames.com |
-| [Game/SquareEnix](Surge/Game/SquareEnix.list) | `square-enix-games.com` | [square-enix-games.com](https://square-enix-games.com/) | HTTPS 301 跳转至 www.square-enix-games.com |
-| [Game/TapTap](Surge/Game/TapTap.list) | `taptap.io` | [taptap.io](https://taptap.io/) | HTTPS 301 跳转至同服务入口 |
-| [Game/TapTapCN](Surge/Game/TapTapCN.list) | `taptap.cn` | [taptap.cn](https://taptap.cn/) | HTTPS 301 跳转至 www.taptap.cn |
 | [Game/Warframe](Surge/Game/Warframe.list) | `warframe.com` | [warframe.com](https://warframe.com/) | HTTPS 302 跳转至 www.warframe.com |
-| [Game/WeGame](Surge/Game/WeGame.list) | `wegame.com.cn` | [wegame.com.cn](https://wegame.com.cn/) | HTTPS 301 跳转至 www.wegame.com.cn |
 | [Google/Search](Surge/Google/Search.list) | `google.co.jp`、`google.co.uk`、`google.com`、`google.com.hk` | [google.co.jp](https://google.co.jp/)、[google.co.uk](https://google.co.uk/)、[google.com](https://google.com/)、[google.com.hk](https://google.com.hk/) | HTTPS 301 跳转至 www.google.co.jp；HTTPS 301 跳转至 www.google.co.uk；HTTPS 301 跳转至 www.google.com；HTTPS 301 跳转至 www.google.com.hk |
 | [Logistics/CanadaPost](Surge/Logistics/CanadaPost.list) | `canadapost-postescanada.ca` | [canadapost-postescanada.ca](https://canadapost-postescanada.ca/) | HTTPS 301 跳转至 www.canadapost-postescanada.ca |
 | [Logistics/DHL](Surge/Logistics/DHL.list) | `dhl.com` | [dhl.com](https://dhl.com/) | HTTPS 301 跳转至 www.dhl.com |
@@ -1279,47 +1151,7 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Logistics/USPS](Surge/Logistics/USPS.list) | `usps.com` | [usps.com](https://usps.com/) | HTTPS 301 跳转至 www.usps.com |
 | [Logistics/Yunda](Surge/Logistics/Yunda.list) | `yundaex.com` | [yundaex.com](https://yundaex.com/) | HTTPS 302 跳转至同服务入口 |
 | [Logistics/ZTO](Surge/Logistics/ZTO.list) | `zto.com` | [zto.com](https://zto.com/) | HTTPS 301 跳转至 www.zto.com |
-| [Media/AcFun](Surge/Media/AcFun.list) | `acfun.cn` | [acfun.cn](https://acfun.cn/) | HTTPS 301 跳转至 www.acfun.cn |
-| [Media/BritBox](Surge/Media/BritBox.list) | `britbox.com` | [britbox.com](https://britbox.com/) | HTTPS 302 跳转至 www.britbox.com |
-| [Media/Catchplay](Surge/Media/Catchplay.list) | `catchplay.com` | [catchplay.com](https://catchplay.com/) | HTTPS 301 跳转至 www.catchplay.com |
-| [Media/Channel4](Surge/Media/Channel4.list) | `channel4.com` | [channel4.com](https://channel4.com/) | HTTPS 301 跳转至 www.channel4.com |
-| [Media/DAZN](Surge/Media/DAZN.list) | `dazn.com` | [dazn.com](https://dazn.com/) | HTTPS 301 跳转至 www.dazn.com |
-| [Media/Dailymotion](Surge/Media/Dailymotion.list) | `dailymotion.com` | [dailymotion.com](https://dailymotion.com/) | HTTPS 301 跳转至 www.dailymotion.com |
-| [Media/DiscoveryPlus](Surge/Media/DiscoveryPlus.list) | `discoveryplus.com` | [discoveryplus.com](https://discoveryplus.com/) | HTTPS 301 跳转至 www.discoveryplus.com |
-| [Media/ESPN](Surge/Media/ESPN.list) | `espn.com` | [espn.com](https://espn.com/) | HTTPS 301 跳转至 www.espn.com |
-| [Media/FandangoAtHome](Surge/Media/FandangoAtHome.list) | `vudu.com` | [vudu.com](https://vudu.com/) | HTTPS 301 跳转至 www.vudu.com |
-| [Media/Fubo](Surge/Media/Fubo.list) | `fubo.tv` | [fubo.tv](https://fubo.tv/) | HTTPS 301 跳转至 www.fubo.tv |
-| [Media/Hotstar](Surge/Media/Hotstar.list) | `hotstar.com` | [hotstar.com](https://hotstar.com/) | HTTPS 301 跳转至 www.hotstar.com |
 | [Media/Huya](Surge/Media/Huya.list) | `huya.com` | [huya.com](https://huya.com/) | HTTPS 302 跳转至 www.huya.com |
-| [Media/ITVX](Surge/Media/ITVX.list) | `itv.com` | [itv.com](https://itv.com/) | HTTPS 301 跳转至 www.itv.com |
-| [Media/JioCinema](Surge/Media/JioCinema.list) | `jiocinema.com` | [jiocinema.com](https://jiocinema.com/) | HTTPS 301 跳转至 www.jiocinema.com |
-| [Media/LineTV](Surge/Media/LineTV.list) | `linetv.tw` | [linetv.tw](https://linetv.tw/) | HTTPS 301 跳转至 www.linetv.tw |
-| [Media/MyTVSuper](Surge/Media/MyTVSuper.list) | `mytvsuper.com` | [mytvsuper.com](https://mytvsuper.com/) | HTTPS 301 跳转至 www.mytvsuper.com |
-| [Media/ParamountPlus](Surge/Media/ParamountPlus.list) | `paramountplus.com` | [paramountplus.com](https://paramountplus.com/) | HTTPS 301 跳转至 www.paramountplus.com |
-| [Media/Peacock](Surge/Media/Peacock.list) | `peacocktv.com` | [peacocktv.com](https://peacocktv.com/) | HTTPS 301 跳转至 www.peacocktv.com |
-| [Media/Philo](Surge/Media/Philo.list) | `philo.com` | [philo.com](https://philo.com/) | HTTPS 301 跳转至 www.philo.com |
-| [Media/Plex](Surge/Media/Plex.list) | `plex.tv` | [plex.tv](https://plex.tv/) | HTTPS 302 跳转至同服务入口 |
-| [Media/SlingTV](Surge/Media/SlingTV.list) | `sling.com` | [sling.com](https://sling.com/) | HTTPS 301 跳转至 www.sling.com |
-| [Media/Tudou](Surge/Media/Tudou.list) | `tudou.com` | [tudou.com](https://tudou.com/) | HTTPS 200 直达官网 |
-| [Media/UNext](Surge/Media/UNext.list) | `unext.jp` | [unext.jp](https://unext.jp/) | HTTPS 301 跳转至同服务入口 |
-| [Media/Viki](Surge/Media/Viki.list) | `viki.com` | [viki.com](https://viki.com/) | HTTPS 301 跳转至 www.viki.com |
-| [Media/Viu](Surge/Media/Viu.list) | `viu.com` | [viu.com](https://viu.com/) | HTTPS 301 跳转至 www.viu.com |
-| [Media/Wowow](Surge/Media/Wowow.list) | `wowow.co.jp` | [wowow.co.jp](https://wowow.co.jp/) | HTTPS 301 跳转至 www.wowow.co.jp |
-| [Media/Yangshipin](Surge/Media/Yangshipin.list) | `yangshipin.cn` | [yangshipin.cn](https://yangshipin.cn/) | HTTPS 200 直达官网 |
-| [Media/YouTubeKids](Surge/Media/YouTubeKids.list) | `youtubekids.com` | [youtubekids.com](https://youtubekids.com/) | HTTPS 301 跳转至 www.youtubekids.com |
-| [Music/Audible](Surge/Music/Audible.list) | `audible.co.jp`、`audible.co.uk`、`audible.com`、`audible.de` | [audible.co.jp](https://audible.co.jp/)、[audible.co.uk](https://audible.co.uk/)、[audible.com](https://audible.com/)、[audible.de](https://audible.de/) | HTTPS 301 跳转至 www.audible.com；HTTPS 301 跳转至同服务入口 |
-| [Music/Genie](Surge/Music/Genie.list) | `genie.co.kr` | [genie.co.kr](https://genie.co.kr/) | HTTPS 200 直达官网 |
-| [Music/IHeart](Surge/Music/IHeart.list) | `iheart.com` | [iheart.com](https://iheart.com/) | HTTPS 301 跳转至 www.iheart.com |
-| [Music/Joox](Surge/Music/Joox.list) | `joox.com` | [joox.com](https://joox.com/) | HTTPS 301 跳转至 www.joox.com |
-| [Music/Kugou](Surge/Music/Kugou.list) | `kugou.com` | [kugou.com](https://kugou.com/) | HTTPS 301 跳转至 www.kugou.com |
-| [Music/Lizhi](Surge/Music/Lizhi.list) | `lizhi.fm` | [lizhi.fm](https://lizhi.fm/) | HTTPS 301 跳转至 www.lizhi.fm |
-| [Music/Melon](Surge/Music/Melon.list) | `melon.com` | [melon.com](https://melon.com/) | HTTPS 302 跳转至 www.melon.com |
-| [Music/Mixcloud](Surge/Music/Mixcloud.list) | `mixcloud.com` | [mixcloud.com](https://mixcloud.com/) | HTTPS 301 跳转至 www.mixcloud.com |
-| [Music/Pandora](Surge/Music/Pandora.list) | `pandora.com` | [pandora.com](https://pandora.com/) | HTTPS 301 跳转至 www.pandora.com |
-| [Music/Qobuz](Surge/Music/Qobuz.list) | `qobuz.com` | [qobuz.com](https://qobuz.com/) | HTTPS 301 跳转至 www.qobuz.com |
-| [Music/Shazam](Surge/Music/Shazam.list) | `shazam.com` | [shazam.com](https://shazam.com/) | HTTPS 308 跳转至同服务入口 |
-| [Music/Xiaoyuzhou](Surge/Music/Xiaoyuzhou.list) | `xiaoyuzhoufm.com` | [xiaoyuzhoufm.com](https://xiaoyuzhoufm.com/) | HTTPS 302 跳转至 www.xiaoyuzhoufm.com |
-| [Music/Ximalaya](Surge/Music/Ximalaya.list) | `ximalaya.com` | [ximalaya.com](https://ximalaya.com/) | HTTPS 301 跳转至 www.ximalaya.com |
 | [PublicService/GovAU](Surge/PublicService/GovAU.list) | `australia.gov.au` | [australia.gov.au](https://australia.gov.au/) | HTTPS 302 跳转至 www.australia.gov.au |
 | [PublicService/GovCA](Surge/PublicService/GovCA.list) | `canada.ca` | [canada.ca](https://canada.ca/) | HTTPS 302 跳转至 www.canada.ca |
 | [PublicService/GovMO](Surge/PublicService/GovMO.list) | `gov.mo` | [gov.mo](https://gov.mo/) | HTTPS 301 跳转至 www.gov.mo |
@@ -1340,8 +1172,6 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [PublicService/WeatherChina](Surge/PublicService/WeatherChina.list) | `weather.com.cn` | [weather.com.cn](https://weather.com.cn/) | HTTPS 301 跳转至 www.weather.com.cn |
 | [Shopping/Amazon](Surge/Shopping/Amazon.list) | `amazon.com` | [amazon.ca](https://amazon.ca/)、[amazon.co.jp](https://amazon.co.jp/)、[amazon.co.uk](https://amazon.co.uk/)、[amazon.com](https://amazon.com/)、[amazon.com.au](https://amazon.com.au/)、[amazon.de](https://amazon.de/)、[amazon.es](https://amazon.es/)、[amazon.fr](https://amazon.fr/)、[amazon.in](https://amazon.in/)、[amazon.it](https://amazon.it/)、[amazon.sg](https://amazon.sg/) | HTTPS 301 跳转至 www.amazon.ca；HTTPS 301 跳转至 www.amazon.co.jp；HTTPS 301 跳转至 www.amazon.co.uk；HTTPS 301 跳转至 www.amazon.com；HTTPS 301 跳转至 www.amazon.com.au；HTTPS 301 跳转至 www.amazon.de；HTTPS 301 跳转至 www.amazon.es；HTTPS 301 跳转至 www.amazon.fr；HTTPS 301 跳转至 www.amazon.in；HTTPS 301 跳转至 www.amazon.it；HTTPS 301 跳转至同服务入口 |
 | [Shopping/Rakuten](Surge/Shopping/Rakuten.list) | `rakuten.co.jp` | [rakuten.co.jp](https://rakuten.co.jp/) | HTTPS 301 跳转至 www.rakuten.co.jp |
-| [Social/Viber](Surge/Social/Viber.list) | `viber.com` | [viber.com](https://viber.com/) | HTTPS 301 跳转至同服务入口 |
-| [Social/Webex](Surge/Social/Webex.list) | `webex.com` | [webex.com](https://webex.com/) | HTTPS 302 跳转至 www.webex.com |
 | [Transit/Avis](Surge/Transit/Avis.list) | `avis.com` | [avis.com](https://avis.com/) | HTTPS 301 跳转至 www.avis.com |
 | [Transit/Caocao](Surge/Transit/Caocao.list) | `caocao.com.cn` | [caocao.com.cn](https://caocao.com.cn/) | HTTPS 308 跳转至 www.caocao.com.cn |
 | [Transit/DeutscheBahn](Surge/Transit/DeutscheBahn.list) | `bahn.de` | [bahn.de](https://bahn.de/) | HTTPS 301 跳转至同服务入口 |
@@ -1396,23 +1226,8 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | 规则文件 | 匹配范围 | 查阅链接 | 核对方式 |
 | --- | --- | --- | --- |
 | [AI/Runway](Surge/AI/Runway.list) | `www.runwayml.com` | [www.runway.com](https://www.runway.com/)、[www.runwayml.com](https://www.runwayml.com/) | HTTPS 301 跳转至 runway.com；HTTPS 301 跳转至 runwayml.com |
-| [Game/Itch](Surge/Game/Itch.list) | `www.itch.io` | [www.itch.io](https://www.itch.io/) | HTTPS 301 跳转至 itch.io |
-| [Game/WorldOfWarships](Surge/Game/WorldOfWarships.list) | `www.worldofwarships.asia`、`www.worldofwarships.com`、`www.worldofwarships.eu` | [www.worldofwarships.asia](https://www.worldofwarships.asia/)、[www.worldofwarships.com](https://www.worldofwarships.com/)、[www.worldofwarships.eu](https://www.worldofwarships.eu/) | HTTPS 301 跳转至 worldofwarships.asia；HTTPS 301 跳转至 worldofwarships.com；HTTPS 301 跳转至 worldofwarships.eu |
-| [Media/Emby](Surge/Media/Emby.list) | `www.emby.media` | [www.emby.media](https://www.emby.media/) | HTTPS 200 直达官网 |
-| [Media/Kick](Surge/Media/Kick.list) | `www.kick.com` | [www.kick.com](https://www.kick.com/) | HTTPS 302 跳转至 kick.com |
-| [Media/Pluto](Surge/Media/Pluto.list) | `www.pluto.tv` | [www.pluto.tv](https://www.pluto.tv/) | HTTPS 301 跳转至 pluto.tv |
-| [Media/Streamable](Surge/Media/Streamable.list) | `www.streamable.com` | [www.streamable.com](https://www.streamable.com/) | HTTPS 301 跳转至 streamable.com |
-| [Media/TVer](Surge/Media/TVer.list) | `www.tver.jp` | [www.tver.jp](https://www.tver.jp/) | HTTPS 301 跳转至 tver.jp |
 | [Microsoft/Copilot](Surge/Microsoft/Copilot.list) | `www.copilot.com` | [www.copilot.com](https://www.copilot.com/) | HTTPS 302 跳转至 copilot.com |
-| [Music/Audiomack](Surge/Music/Audiomack.list) | `www.audiomack.com` | [www.audiomack.com](https://www.audiomack.com/) | HTTPS 301 跳转至 audiomack.com |
-| [Music/Bandcamp](Surge/Music/Bandcamp.list) | `www.bandcamp.com` | [www.bandcamp.com](https://www.bandcamp.com/) | HTTPS 301 跳转至 bandcamp.com |
-| [Music/Castbox](Surge/Music/Castbox.list) | `www.castbox.fm` | [www.castbox.fm](https://www.castbox.fm/) | HTTPS 200 直达官网 |
 | [Productivity/ProtonMail](Surge/Productivity/ProtonMail.list) | `www.proton.me` | [www.proton.me](https://www.proton.me/) | HTTPS 301 跳转至 proton.me |
-| [Social/Element](Surge/Social/Element.list) | `www.element.io` | [www.element.io](https://www.element.io/) | HTTPS 301 跳转至 element.io |
-| [Social/Kakao](Surge/Social/Kakao.list) | `www.kakao.com` | [www.kakao.com](https://www.kakao.com/) | HTTPS 302 跳转至 kakao.com |
-| [Social/MastodonSocial](Surge/Social/MastodonSocial.list) | `www.mastodon.social` | [www.mastodon.social](https://www.mastodon.social/) | HTTPS 308 跳转至 mastodon.social |
-| [Social/Matrix](Surge/Social/Matrix.list) | `www.matrix.org` | [www.matrix.org](https://www.matrix.org/) | HTTPS 200 直达官网 |
-| [Social/Whereby](Surge/Social/Whereby.list) | `www.whereby.com` | [www.whereby.com](https://www.whereby.com/) | HTTPS 302 跳转至 whereby.com |
 | [Transit/Bolt](Surge/Transit/Bolt.list) | `www.bolt.eu` | [www.bolt.eu](https://www.bolt.eu/) | HTTPS 301 跳转至 bolt.eu |
 | [Transit/Citymapper](Surge/Transit/Citymapper.list) | `www.citymapper.com` | [www.citymapper.com](https://www.citymapper.com/) | HTTPS 301 跳转至 citymapper.com |
 | [Google Antigravity · Antigravity](Surge/AI/Antigravity.list) | `*.antigravity.google`、`antigravity.google.com`、`aicode.googleapis.com`、`cloudcode-pa.googleapis.com`、`daily-cloudcode-pa.googleapis.com`、`businessaicode.googleapis.com`、`businessaicode.us.rep.googleapis.com`、`businessaicode.eu.rep.googleapis.com`、`businessaicode.mtls.googleapis.com`、`antigravity-hub-auto-updater-974169037036.us-central1.run.app`、`antigravity-cli-auto-updater-974169037036.us-central1.run.app` | [antigravity.google/docs/business/networking](https://antigravity.google/docs/business/networking/) | Google Antigravity 官方网络与防火墙放行清单中的专属主机（全部通过 Google DoH 核验） |
@@ -1458,7 +1273,6 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [中国电信 · ChinaTelecom](Surge/China/ChinaTelecom.list) | `*.189.cn`、`*.chinatelecom.com.cn` | [www.189.cn](https://www.189.cn/) | 中国电信官方营业厅与集团官网域（DoH 已核验） |
 | [Airlines/Peach](Surge/Airlines/Peach.list) | `flypeach.com` | [flypeach.com](https://flypeach.com/) | HTTPS 301 跳转至 www.flypeach.com（DoH 已核验） |
 | [Transit/Caocao](Surge/Transit/Caocao.list) | `caocaokeji.cn` | [caocaokeji.cn](https://caocaokeji.cn/) | HTTPS 301 跳转至 www.caocao.com.cn（DoH 已核验） |
-| [Game/RocketLeague](Surge/Game/RocketLeague.list) | `rocketleague.com` | [rocketleague.com](https://rocketleague.com/) | HTTP 301 跳转至 https://rocketleague.com/（DoH 与 TLS 已核验） |
 | [Transit/Amtrak](Surge/Transit/Amtrak.list) | `amtrak.com` | [amtrak.com](https://amtrak.com/) | HTTPS 响应指向 www.amtrak.com（DoH 与 TLS 已核验） |
 
 ## 服务覆盖复查
@@ -1515,21 +1329,13 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [百度 · Baidu](Surge/China/Baidu.list) | `passport.baidu.com` | [zhidao.baidu.com](https://zhidao.baidu.com) | 官网链接或资源引用 |
 | [百度地图 · BaiduMaps](Surge/China/BaiduMaps.list) | `mapauto.baidu.com` | [lbsyun.baidu.com](https://lbsyun.baidu.com) | 官网链接或资源引用 |
 | [百度地图 · BaiduMaps](Surge/China/BaiduMaps.list) | `lbs.baidu.com` | [lbsyun.baidu.com](https://lbsyun.baidu.com/index.php?title=jspopularGL) | 官网链接或资源引用 |
-| [豆瓣 · Douban](Surge/China/Douban.list) | `accounts.douban.com`、`help.douban.com`、`m.douban.com`、`read.douban.com`、`search.douban.com`、`site.douban.com` | [book.douban.com](https://book.douban.com) | 官网链接或资源引用 |
-| [荣耀 · Honor](Surge/China/Honor.list) | `www.honor.com` | [www.honor.com](https://www.honor.com/cn/) | 官方站点 |
-| [荣耀 · Honor](Surge/China/Honor.list) | `club.honor.com`、`developer.honor.com`、`hnid-drcn.cloud.honor.com`、`www-file.honor.com`、`yoyo.honor.com` | [www.honor.com](https://www.honor.com/cn/) | 官网链接或资源引用 |
 | [华为 · Huawei](Surge/China/Huawei.list) | `www.huawei.com` | [www.huawei.com](https://www.huawei.com/cn/) | 官方站点 |
 | [华为 · Huawei](Surge/China/Huawei.list) | `consumer.huawei.com`、`developer.huawei.com`、`info.support.huawei.com`、`support.huawei.com`、`www-file.huawei.com` | [www.huawei.com](https://www.huawei.com/cn/) | 官网链接或资源引用 |
-| [IT之家 · ITHome](Surge/China/ITHome.list) | `www.ithome.com` | [www.ithome.com](https://www.ithome.com/) | 官方站点 |
-| [IT之家 · ITHome](Surge/China/ITHome.list) | `api.ithome.com`、`auto.ithome.com`、`digi.ithome.com`、`dyn.ithome.com`、`game.ithome.com`、`hmos.ithome.com`、`img.ithome.com`、`iphone.ithome.com` | [www.ithome.com](https://www.ithome.com/) | 官网链接或资源引用 |
-| [IT之家 · ITHome](Surge/China/ITHome.list) | `it.ithome.com`、`m.ithome.com`、`mobile.ithome.com`、`soft.ithome.com`、`win11.ithome.com` | [www.ithome.com](https://www.ithome.com/) | 官网链接或资源引用 |
 | [网易账号 · NetEaseAccount](Surge/China/NetEaseAccount.list) | `dl.reg.163.com`、`q.reg.163.com`、`reg.163.com`、`urswebzj.nosdn.127.net` | [email.163.com](https://email.163.com) | 官网链接或资源引用 |
 | [网易账号 · NetEaseAccount](Surge/China/NetEaseAccount.list) | `urswebzj-v6.nosdn.127.net` | [mail.yeah.net](https://mail.yeah.net) | 官网链接或资源引用 |
-| [网易邮箱 · NetEaseMail](Surge/China/NetEaseMail.list) | `ir3.mail.163.com`、`mimg.127.net`、`passport-v6.yeah.net`、`passport.126.com`、`passport.yeah.net`、`r.mail.163.com`、`scanlogin.mail.163.com` | [email.163.com](https://email.163.com) | 官网链接或资源引用 |
-| [网易邮箱 · NetEaseMail](Surge/China/NetEaseMail.list) | `scanlogin.mail.126.com`、`scanlogin.mail.yeah.net` | [mail.126.com](https://mail.126.com) | 官网链接或资源引用 |
+| [网易邮箱 · NetEaseMail](Surge/China/NetEaseMail.list) | `ir3.mail.163.com`、`mimg.127.net`、`passport.126.com`、`r.mail.163.com`、`scanlogin.mail.163.com` | [email.163.com](https://email.163.com) | 官网链接或资源引用 |
+| [网易邮箱 · NetEaseMail](Surge/China/NetEaseMail.list) | `scanlogin.mail.126.com` | [mail.126.com](https://mail.126.com) | 官网链接或资源引用 |
 | [网易邮箱 · NetEaseMail](Surge/China/NetEaseMail.list) | `iplocator.mail.163.com` | [mail.yeah.net](https://mail.yeah.net) | 官网链接或资源引用 |
-| [OPPO手机 · OPPO](Surge/China/OPPO.list) | `www.oppo.com` | [www.oppo.com](https://www.oppo.com/cn/) | 官方站点 |
-| [OPPO手机 · OPPO](Surge/China/OPPO.list) | `chat.oppo.com`、`cloud.oppo.com`、`connect.oppo.com`、`image.oppo.com`、`support.oppo.com` | [www.oppo.com](https://www.oppo.com/cn/) | 官网链接或资源引用 |
 | [腾讯 QQ · QQ](Surge/China/QQ.list) | `aq.qq.com`、`qun.qq.com`、`qzonestyle.gtimg.cn`、`sqimg.qq.com`、`vip.qq.com`、`zc.qq.com` | [im.qq.com](https://im.qq.com/download) | 官网链接或资源引用 |
 | [腾讯 QQ · QQ](Surge/China/QQ.list) | `qq-web.cdn-go.cn`、`static-res.qq.com` | [im.qq.com](https://im.qq.com/index) | 官网链接或资源引用 |
 | [腾讯 QQ · QQ](Surge/China/QQ.list) | `staticfile.qq.com` | [im.qq.com](https://im.qq.com/pcqq/index.shtml) | 官网链接或资源引用 |
@@ -1546,11 +1352,8 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [腾讯地图 · TencentMaps](Surge/China/TencentMaps.list) | `industry.map.qq.com` | [lbs.qq.com](https://lbs.qq.com/service/webService/webServiceGuide/webServiceSearch) | 官网链接或资源引用 |
 | [腾讯地图 · TencentMaps](Surge/China/TencentMaps.list) | `5gimg.map.qq.com`、`map.wap.qq.com` | [map.qq.com](https://map.qq.com) | 官网链接或资源引用 |
 | [腾讯新闻 · TencentNews](Surge/China/TencentNews.list) | `www.qq.com` | [qq.com](https://qq.com/) | 官网链接或资源引用 |
-| [vivo手机 · Vivo](Surge/China/Vivo.list) | `www.vivo.com.cn` | [www.vivo.com.cn](https://www.vivo.com.cn/) | 官方站点 |
-| [vivo手机 · Vivo](Surge/China/Vivo.list) | `asia-exstatic-vivofs.vivo.com`、`portalstatic-cn.vivo.com`、`shop.vivo.com.cn`、`wwwresstatic.vivo.com.cn` | [www.vivo.com.cn](https://www.vivo.com.cn/) | 官网链接或资源引用 |
 | [微信读书 · WeRead](Surge/China/WeRead.list) | `weread.qq.com` | [weread.qq.com](https://weread.qq.com/) | 官方站点 |
 | [微信读书 · WeRead](Surge/China/WeRead.list) | `cdn.weread.qq.com`、`weread-1258476243.file.myqcloud.com`、`wfqqreader-1252317822.image.myqcloud.com` | [weread.qq.com](https://weread.qq.com/) | 官网链接或资源引用 |
-| [迅雷 · Xunlei](Surge/China/Xunlei.list) | `help.xunlei.com`、`i.xunlei.com`、`mobile.xunlei.com`、`open.xunlei.com`、`video.xunlei.com`、`vip.xunlei.com` | [www.xunlei.com](https://www.xunlei.com/) | 官网链接或资源引用 |
 
 ### Cloud 服务核对
 
@@ -1622,17 +1425,6 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 
 | 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
 | --- | --- | --- | --- |
-| [Game/Faceit](Surge/Game/Faceit.list) | `cms.faceit-cdn.net` | [www.faceit.com](https://www.faceit.com) | 官网链接或资源引用 |
-| [Game/FinalFantasyXIV](Surge/Game/FinalFantasyXIV.list) | `de.finalfantasyxiv.com`、`eu.finalfantasyxiv.com`、`fr.finalfantasyxiv.com`、`img.finalfantasyxiv.com`、`img2.finalfantasyxiv.com`、`jp.finalfantasyxiv.com`、`lds-img.finalfantasyxiv.com`、`starter-guide.finalfantasyxiv.com` | [na.finalfantasyxiv.com](https://na.finalfantasyxiv.com/lodestone/) | 官网链接或资源引用 |
-| [Game/FinalFantasyXIV](Surge/Game/FinalFantasyXIV.list) | `store.finalfantasyxiv.com` | [na.finalfantasyxiv.com](https://na.finalfantasyxiv.com/lodestone/) | 官网链接或资源引用 |
-| [Game/GeForceNow](Surge/Game/GeForceNow.list) | `pcs.geforcenow.com` | [play.geforcenow.com](https://play.geforcenow.com) | 官网链接或资源引用 |
-| [Game/GuildWars2](Surge/Game/GuildWars2.list) | `buy.guildwars2.com`、`help.guildwars2.com`、`leaderboards.guildwars2.com` | [www.guildwars2.com](https://www.guildwars2.com) | 官网链接或资源引用 |
-| [Game/HumbleBundle](Surge/Game/HumbleBundle.list) | `portal.humblebundle.com`、`support.humblebundle.com` | [www.humblebundle.com](https://www.humblebundle.com) | 官网链接或资源引用 |
-| [osu! · Osu](Surge/Game/Osu.list) | `assets.ppy.sh`、`m1.ppy.sh`、`m2.ppy.sh`、`osx.ppy.sh`、`status.ppy.sh` | [osu.ppy.sh](https://osu.ppy.sh/home/download) | 官网链接或资源引用 |
-| [Game/PUBG](Surge/Game/PUBG.list) | `documentation.pubg.com`、`playstationsupport.pubg.com`、`support.pubg.com`、`wstatic-prod.pubg.com`、`xboxsupport.pubg.com` | [www.pubg.com](https://www.pubg.com) | 官网链接或资源引用 |
-| [Game/SquareEnix](Surge/Game/SquareEnix.list) | `static.square-enix-games.com`、`widgets.square-enix-games.com` | [www.square-enix-games.com](https://www.square-enix-games.com) | 官网链接或资源引用 |
-| [蒸汽平台 · SteamChina](Surge/Game/SteamChina.list) | `help.steamchina.com` | [store.steamchina.com](https://store.steamchina.com/) | 官网链接或资源引用 |
-| [Game/TapTap](Surge/Game/TapTap.list) | `developer.taptap.io` | [www.taptap.io](https://www.taptap.io/) | 官网链接或资源引用 |
 
 ### Google 服务核对
 
@@ -1740,7 +1532,6 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 
 | 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
 | --- | --- | --- | --- |
-| [Knowledge/Wikimedia](Surge/Knowledge/Wikimedia.list) | `wikimediafoundation.org`、`www.wikibooks.org`、`www.wikifunctions.org`、`www.wikiquote.org`、`www.wikiversity.org`、`www.wikivoyage.org`、`www.wiktionary.org` | [www.wikipedia.org](https://www.wikipedia.org) | 官网链接或资源引用 |
 
 ### Logistics 服务核对
 
@@ -1763,32 +1554,7 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 
 | 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
 | --- | --- | --- | --- |
-| [AcFun 弹幕视频网 · AcFun](Surge/Media/AcFun.list) | `ali-imgs.acfun.cn`、`ali-safety-video.acfun.cn`、`imgs.aixifan.com`、`member.acfun.cn`、`message.acfun.cn`、`tx-free-imgs.acfun.cn`、`tx-free-imgs2.acfun.cn`、`tx-safety-video.acfun.cn` | [www.acfun.cn](https://www.acfun.cn) | 官网链接或资源引用 |
-| [Media/BritBox](Surge/Media/BritBox.list) | `help.britbox.com`、`watch.britbox.com` | [www.britbox.com](https://www.britbox.com) | 官网链接或资源引用 |
-| [央视网 · CCTV](Surge/Media/CCTV.list) | `p1.img.cctvpic.com`、`p2.img.cctvpic.com`、`p3.img.cctvpic.com`、`p4.img.cctvpic.com`、`p5.img.cctvpic.com`、`search.cctv.com`、`www.cctv.com` | [tv.cctv.com](https://tv.cctv.com) | 官网链接或资源引用 |
-| [Media/Channel4](Surge/Media/Channel4.list) | `all4nav.channel4.com`、`fonts.channel4.com` | [www.channel4.com](https://www.channel4.com) | 官网链接或资源引用 |
-| [Media/Dailymotion](Surge/Media/Dailymotion.list) | `developer.dailymotion.com` | [www.dailymotion.com](https://www.dailymotion.com/) | 官网链接或资源引用 |
-| [Media/DiscoveryPlus](Surge/Media/DiscoveryPlus.list) | `auth.discoveryplus.com`、`help.discoveryplus.com`、`lightning.discoveryplus.com` | [www.discoveryplus.com](https://www.discoveryplus.com) | 官网链接或资源引用 |
-| [抖音 · Douyin](Surge/Media/Douyin.list) | `lf-developer-cdn.open-douyin.com` | [open.douyin.com](https://open.douyin.com/) | 官网链接或资源引用 |
-| [Media/ESPN](Surge/Media/ESPN.list) | `cdn.espn.com`、`dcf.espn.com`、`fan.api.espn.com` | [www.espn.com](https://www.espn.com/watch/) | 官网链接或资源引用 |
-| [Media/FOD](Surge/Media/FOD.list) | `i.fod.fujitv.co.jp` | [fod.fujitv.co.jp](https://fod.fujitv.co.jp) | 官网链接或资源引用 |
-| [Media/Fubo](Surge/Media/Fubo.list) | `assets-imgx.fubo.tv`、`imgs.fubo.tv`、`support.fubo.tv` | [www.fubo.tv](https://www.fubo.tv/) | 官网链接或资源引用 |
-| [Media/Hotstar](Surge/Media/Hotstar.list) | `help.hotstar.com`、`secure-media.hotstar.com` | [www.hotstar.com](https://www.hotstar.com) | 官网链接或资源引用 |
-| [Media/ITVX](Surge/Media/ITVX.list) | `app.10ft.itv.com`、`assets.fe.itv.com`、`ovp.itv.com` | [www.itv.com](https://www.itv.com) | 官网链接或资源引用 |
-| [Media/Jellyfin](Surge/Media/Jellyfin.list) | `status.jellyfin.org` | [jellyfin.org](https://jellyfin.org/downloads/) | 官网链接或资源引用 |
-| [Media/Kick](Surge/Media/Kick.list) | `assets.kick.com`、`dev.kick.com`、`files.kick.com`、`help.kick.com`、`shop.kick.com`、`static.kick.com`、`streamer.kick.com` | [kick.com](https://kick.com/) | 官网链接或资源引用 |
-| [Media/LineTV](Surge/Media/LineTV.list) | `help.linetv.tw`、`img.linetv.tw`、`static.linetv.tw` | [www.linetv.tw](https://www.linetv.tw) | 官网链接或资源引用 |
-| [Media/MyTVSuper](Surge/Media/MyTVSuper.list) | `assets.mytvsuper.com` | [www.mytvsuper.com](https://www.mytvsuper.com) | 官网链接或资源引用 |
-| [Media/ParamountPlus](Surge/Media/ParamountPlus.list) | `help.paramountplus.com` | [www.paramountplus.com](https://www.paramountplus.com) | 官网链接或资源引用 |
-| [Media/Peacock](Surge/Media/Peacock.list) | `rango.id.a.peacocktv.com`、`rango.id.f.peacocktv.com`、`rango.id.peacocktv.com`、`sas.a.peacocktv.com`、`sas.f.peacocktv.com`、`sas.peacocktv.com` | [www.peacocktv.com](https://www.peacocktv.com) | 官网链接或资源引用 |
-| [Media/Philo](Surge/Media/Philo.list) | `help.philo.com`、`kenny-s.cdn-cf.philo.com`、`prod-s.cdn-cf.philo.com`、`static-us-east-2-fastly-a.www.philo.com` | [www.philo.com](https://www.philo.com/) | 官网链接或资源引用 |
-| [Media/Pluto](Surge/Media/Pluto.list) | `support.pluto.tv` | [pluto.tv](https://pluto.tv) | 官网链接或资源引用 |
 | [腾讯视频 · TencentVideo](Surge/Media/TencentVideo.list) | `film.qq.com`、`puui.qpic.cn`、`tv.puui.qpic.cn`、`vfiles.gtimg.cn`、`vm.gtimg.cn`、`vmmp.qpic.cn` | [v.qq.com](https://v.qq.com/channel/movie) | 官网链接或资源引用 |
-| [Media/Tubi](Surge/Media/Tubi.list) | `canvas-bridge.tubitv.com`、`canvas-bridge02.tubitv.com`、`canvas.tubitv.com`、`mcdn.tubitv.com`、`md0.tubitv.com` | [tubitv.com](https://tubitv.com) | 官网链接或资源引用 |
-| [Media/UNext](Surge/Media/UNext.list) | `sidecar.unext.jp` | [video.unext.jp](https://video.unext.jp) | 官网链接或资源引用 |
-| [Media/Viki](Surge/Media/Viki.list) | `clsp.viki.com`、`support.viki.com` | [www.viki.com](https://www.viki.com) | 官网链接或资源引用 |
-| [Media/Wowow](Surge/Media/Wowow.list) | `my.wowow.co.jp`、`support.wowow.co.jp`、`wod.wowow.co.jp` | [www.wowow.co.jp](https://www.wowow.co.jp) | 官网链接或资源引用 |
-| [央视频 · Yangshipin](Surge/Media/Yangshipin.list) | `sapi.yangshipin.cn` | [www.yangshipin.cn](https://www.yangshipin.cn) | 官网链接或资源引用 |
 | [Media/YouTube](Surge/Media/YouTube.list) | `youtubeanalytics.googleapis.com`、`youtubereporting.googleapis.com` | [www.googleapis.com](https://www.googleapis.com/discovery/v1/apis) | 官方网络清单或接口文档 |
 
 ### Microsoft 服务核对
@@ -1833,18 +1599,6 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 
 | 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
 | --- | --- | --- | --- |
-| [Music/Audible](Surge/Music/Audible.list) | `help.audible.com` | [www.audible.com](https://www.audible.com) | 官网链接或资源引用 |
-| [Music/Audiomack](Surge/Music/Audiomack.list) | `api.audiomack.com`、`i.audiomack.com` | [audiomack.com](https://audiomack.com) | 官网链接或资源引用 |
-| [Music/Castbox](Surge/Music/Castbox.list) | `helpcenter.castbox.fm`、`s3.castbox.fm` | [castbox.fm](https://castbox.fm) | 官网链接或资源引用 |
-| [Music/Genie](Surge/Music/Genie.list) | `member.genie.co.kr`、`pay.genie.co.kr` | [www.genie.co.kr](https://www.genie.co.kr) | 官网链接或资源引用 |
-| [Music/IHeart](Surge/Music/IHeart.list) | `i.iheart.com` | [www.iheart.com](https://www.iheart.com) | 官网链接或资源引用 |
-| [Music/Kugou](Surge/Music/Kugou.list) | `download.kugou.com`、`m3ws.kugou.com` | [www.kugou.com](https://www.kugou.com) | 官网链接或资源引用 |
-| [Music/Melon](Surge/Music/Melon.list) | `info.melon.com`、`static.melon.co.kr`、`ticket.melon.com` | [www.melon.com](https://www.melon.com) | 官网链接或资源引用 |
-| [Music/Mixcloud](Surge/Music/Mixcloud.list) | `thumbnailer.mixcloud.com`、`waveform.mixcloud.com` | [www.mixcloud.com](https://www.mixcloud.com) | 官网链接或资源引用 |
-| [Music/Mixcloud](Surge/Music/Mixcloud.list) | `help.mixcloud.com` | [www.mixcloud.com](https://www.mixcloud.com/developers/) | 官网链接或资源引用 |
-| [Music/PocketCasts](Surge/Music/PocketCasts.list) | `support.pocketcasts.com` | [pocketcasts.com](https://pocketcasts.com) | 官网链接或资源引用 |
-| [Music/Qobuz](Surge/Music/Qobuz.list) | `help.qobuz.com` | [www.qobuz.com](https://www.qobuz.com) | 官网链接或资源引用 |
-| [Music/Ximalaya](Surge/Music/Ximalaya.list) | `fdfs.xmcdn.com`、`s1.xmcdn.com` | [www.ximalaya.com](https://www.ximalaya.com) | 官网链接或资源引用 |
 
 ### Network 服务核对
 
@@ -1889,13 +1643,6 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 
 | 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
 | --- | --- | --- | --- |
-| [Social/Element](Surge/Social/Element.list) | `customer.element.io`、`docs.element.io`、`packages.element.io`、`static.element.io`、`status.element.io` | [element.io](https://element.io/download) | 官网链接或资源引用 |
-| [Social/Kakao](Surge/Social/Kakao.list) | `developers.kakao.com` | [developers.kakao.com](https://developers.kakao.com/docs/latest/en/kakaologin/rest-api) | 官方开发或帮助站点 |
-| [Social/Matrix](Surge/Social/Matrix.list) | `spec.matrix.org`、`status.matrix.org` | [matrix.org](https://matrix.org/) | 官网链接或资源引用 |
-| [Social/Viber](Surge/Social/Viber.list) | `developers.viber.com` | [developers.viber.com](https://developers.viber.com/docs/api/rest-bot-api/) | 官方开发或帮助站点 |
-| [Social/Viber](Surge/Social/Viber.list) | `help.viber.com`、`support.viber.com`、`www.forbusiness.viber.com` | [www.viber.com](https://www.viber.com/en/download/) | 官网链接或资源引用 |
-| [Social/Webex](Surge/Social/Webex.list) | `help.webex.com` | [help.webex.com](https://help.webex.com/en-us/article/WBX000028782/Network-Requirements-for-Webex-Services) | 官方开发或帮助站点 |
-| [Social/Whereby](Surge/Social/Whereby.list) | `docs.whereby.com` | [whereby.com](https://whereby.com/) | 官网链接或资源引用 |
 
 ### SpeedTest 服务核对
 
@@ -2175,3 +1922,116 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [SpeedTest/SpeedOfMe](Surge/SpeedTest/SpeedOfMe.list) | `*.speedof.me` | [speedof.me](https://speedof.me/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
 | [SpeedTest/SpeedtestCN](Surge/SpeedTest/SpeedtestCN.list) | `*.speedtest.cn` | [speedtest.cn](https://speedtest.cn/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
 | [SpeedTest/TestMy](Surge/SpeedTest/TestMy.list) | `*.testmy.net` | [testmy.net](https://testmy.net/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+
+## v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库）
+
+将流媒体、音乐、游戏、社交与国内硬件/内容平台的单品牌独占主域统一升级为完整后缀，并补齐经 Google DoH 与权威 NS 核验的静态 CDN 及辅助域。
+
+| 规则文件 | 匹配范围 | 核对依据 | 说明 |
+| --- | --- | --- | --- |
+| [中国移动 · ChinaMobile](Surge/China/ChinaMobile.list) | `*.10086.cn` | [10086.cn](https://10086.cn/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [中国联通 · ChinaUnicom](Surge/China/ChinaUnicom.list) | `*.10010.com` | [10010.com](https://10010.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [豆瓣 · Douban](Surge/China/Douban.list) | `*.douban.com`、`*.doubanio.com` | [douban.com](https://douban.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [荣耀 · Honor](Surge/China/Honor.list) | `*.honor.com` | [honor.com](https://honor.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [China/Huawei](Surge/China/Huawei.list) | `*.hicloud.com`、`*.dbankcdn.com`、`*.harmonyos.com` | [consumer.huawei.com](https://consumer.huawei.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [IT之家 · ITHome](Surge/China/ITHome.list) | `*.ithome.com` | [ithome.com](https://ithome.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [China/NetEaseMail](Surge/China/NetEaseMail.list) | `*.yeah.net` | [yeah.net](https://yeah.net/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [OPPO手机 · OPPO](Surge/China/OPPO.list) | `*.oppo.com`、`*.oppomobile.com`、`*.heytap.com`、`*.heytapimage.com`、`*.heytapdl.com`、`*.coloros.com` | [oppo.com](https://oppo.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [vivo手机 · Vivo](Surge/China/Vivo.list) | `*.vivo.com`、`*.vivo.com.cn`、`*.vivoglobal.com` | [vivo.com](https://vivo.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [小米云服务 · XiaomiCloud](Surge/China/XiaomiCloud.list) | `*.mi.com`、`*.xiaomi.com`、`*.xiaomi.net`、`*.mi-img.com`、`*.miui.com`、`*.miwifi.com` | [mi.com](https://mi.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [迅雷 · Xunlei](Surge/China/Xunlei.list) | `*.xunlei.com`、`*.sandai.net`、`*.xycdn.com` | [xunlei.com](https://xunlei.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Game/Bungie](Surge/Game/Bungie.list) | `*.bungie.net` | [bungie.net](https://bungie.net/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Game/Faceit](Surge/Game/Faceit.list) | `*.faceit-cdn.net`、`*.faceit.com` | [faceit-cdn.net](https://faceit-cdn.net/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [糖豆人 · FallGuys](Surge/Game/FallGuys.list) | `*.fallguys.com` | [fallguys.com](https://fallguys.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Game/FinalFantasyXIV](Surge/Game/FinalFantasyXIV.list) | `*.finalfantasyxiv.com` | [finalfantasyxiv.com](https://finalfantasyxiv.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [堡垒之夜 · Fortnite](Surge/Game/Fortnite.list) | `*.fortnite.com` | [fortnite.com](https://fortnite.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Game/GeForceNow](Surge/Game/GeForceNow.list) | `*.geforcenow.com` | [geforcenow.com](https://geforcenow.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Game/GuildWars2](Surge/Game/GuildWars2.list) | `*.guildwars2.com`、`*.arena.net` | [guildwars2.com](https://guildwars2.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Game/HumbleBundle](Surge/Game/HumbleBundle.list) | `*.humblebundle.com` | [humblebundle.com](https://humblebundle.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Game/Itch](Surge/Game/Itch.list) | `*.itch.io` | [itch.io](https://itch.io/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [osu! · Osu](Surge/Game/Osu.list) | `*.ppy.sh` | [ppy.sh](https://ppy.sh/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Game/PUBG](Surge/Game/PUBG.list) | `*.pubg.com` | [pubg.com](https://pubg.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [绝地求生手游 · PUBGMobile](Surge/Game/PUBGMobile.list) | `*.pubgmobile.com` | [pubgmobile.com](https://pubgmobile.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [火箭联盟 · RocketLeague](Surge/Game/RocketLeague.list) | `*.rocketleague.com` | [rocketleague.com](https://rocketleague.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Game/Rockstar](Surge/Game/Rockstar.list) | `*.rockstargames.com`、`*.rsg.sc` | [rockstargames.com](https://rockstargames.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Game/SquareEnix](Surge/Game/SquareEnix.list) | `*.square-enix-games.com`、`*.square-enix.com` | [square-enix-games.com](https://square-enix-games.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [蒸汽平台 · SteamChina](Surge/Game/SteamChina.list) | `*.steamchina.com` | [steamchina.com](https://steamchina.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Game/TapTap](Surge/Game/TapTap.list) | `*.taptap.io` | [taptap.io](https://taptap.io/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [TapTap 国内 · TapTapCN](Surge/Game/TapTapCN.list) | `*.taptap.cn` | [taptap.cn](https://taptap.cn/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Game/WeGame](Surge/Game/WeGame.list) | `*.wegame.com.cn`、`*.wegame.com` | [wegame.com.cn](https://wegame.com.cn/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [战舰世界 · WorldOfWarships](Surge/Game/WorldOfWarships.list) | `*.worldofwarships.asia`、`*.worldofwarships.com`、`*.worldofwarships.eu` | [worldofwarships.asia](https://worldofwarships.asia/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [鸣潮 · WutheringWaves](Surge/Game/WutheringWaves.list) | `*.kurogames.com` | [wutheringwaves.kurogames.com](https://wutheringwaves.kurogames.com/) | 库洛游戏鸣潮官方主域（DoH 核验） |
+| [Knowledge/Wikimedia](Surge/Knowledge/Wikimedia.list) | `*.wikibooks.org`、`*.wikifunctions.org`、`*.wikimediafoundation.org`、`*.wikiquote.org`、`*.wikiversity.org`、`*.wikivoyage.org`、`*.wiktionary.org` | [wikibooks.org](https://wikibooks.org/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Media/Abema](Surge/Media/Abema.list) | `*.abema-tv.com`、`*.abema.io`、`*.ameba.jp` | [abema-tv.com](https://abema-tv.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [AcFun 弹幕视频网 · AcFun](Surge/Media/AcFun.list) | `*.acfun.cn`、`*.aixifan.com` | [acfun.cn](https://acfun.cn/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Media/BBCiPlayer](Surge/Media/BBCiPlayer.list) | `*.bbc.co.uk`、`*.bbci.co.uk`、`*.bbc.com`、`*.bbc.net.uk` | [bbc.co.uk](https://bbc.co.uk/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [BIGO直播 · BigoLive](Surge/Media/BigoLive.list) | `*.bigo.tv` | [bigo.tv](https://bigo.tv/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/Bilibili](Surge/Media/Bilibili.list) | `*.b23.tv`、`*.bstarstatic.com` | [b23.tv](https://b23.tv/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Media/BritBox](Surge/Media/BritBox.list) | `*.britbox.com` | [britbox.com](https://britbox.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [央视网 · CCTV](Surge/Media/CCTV.list) | `*.cctv.cn`、`*.cctv.com`、`*.cctvpic.com` | [cctv.cn](https://cctv.cn/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Media/Catchplay](Surge/Media/Catchplay.list) | `*.catchplay.com` | [catchplay.com](https://catchplay.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/Channel4](Surge/Media/Channel4.list) | `*.channel4.com`、`*.c4assets.com` | [channel4.com](https://channel4.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Media/Crunchyroll](Surge/Media/Crunchyroll.list) | `*.vrv.co` | [www.crunchyroll.com](https://www.crunchyroll.com/) | Crunchyroll 关联视频分发域（DoH 核验） |
+| [Media/DAZN](Surge/Media/DAZN.list) | `*.dazn.com`、`*.dazndn.com` | [dazn.com](https://dazn.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Media/Dailymotion](Surge/Media/Dailymotion.list) | `*.dailymotion.com`、`*.dmcdn.net`、`*.dai.ly` | [dailymotion.com](https://dailymotion.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Media/DiscoveryPlus](Surge/Media/DiscoveryPlus.list) | `*.discoveryplus.com` | [discoveryplus.com](https://discoveryplus.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/Douyin](Surge/Media/Douyin.list) | `*.open-douyin.com` | [open-douyin.com](https://open-douyin.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/ESPN](Surge/Media/ESPN.list) | `*.espn.com`、`*.espncdn.com`、`*.espn.net` | [espn.com](https://espn.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Media/Emby](Surge/Media/Emby.list) | `*.emby.media` | [emby.media](https://emby.media/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/FOD](Surge/Media/FOD.list) | `*.fujitv.co.jp` | [fujitv.co.jp](https://fujitv.co.jp/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Vudu · FandangoAtHome](Surge/Media/FandangoAtHome.list) | `*.vudu.com` | [vudu.com](https://vudu.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/Fubo](Surge/Media/Fubo.list) | `*.fubo.tv` | [fubo.tv](https://fubo.tv/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/Hotstar](Surge/Media/Hotstar.list) | `*.hotstar.com` | [hotstar.com](https://hotstar.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/ITVX](Surge/Media/ITVX.list) | `*.itv.com` | [itv.com](https://itv.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/Jellyfin](Surge/Media/Jellyfin.list) | `*.jellyfin.org` | [jellyfin.org](https://jellyfin.org/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/JioCinema](Surge/Media/JioCinema.list) | `*.jiocinema.com` | [jiocinema.com](https://jiocinema.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/Kick](Surge/Media/Kick.list) | `*.kick.com` | [kick.com](https://kick.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/LineTV](Surge/Media/LineTV.list) | `*.linetv.tw` | [linetv.tw](https://linetv.tw/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/MyTVSuper](Surge/Media/MyTVSuper.list) | `*.mytvsuper.com` | [mytvsuper.com](https://mytvsuper.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/ParamountPlus](Surge/Media/ParamountPlus.list) | `*.paramountplus.com`、`*.cbsivideo.com`、`*.cbsaavideo.com`、`*.pplusstatic.com` | [paramountplus.com](https://paramountplus.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Media/Peacock](Surge/Media/Peacock.list) | `*.peacocktv.com` | [peacocktv.com](https://peacocktv.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/Philo](Surge/Media/Philo.list) | `*.philo.com` | [philo.com](https://philo.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/Plex](Surge/Media/Plex.list) | `*.plex.tv`、`*.plex.direct` | [plex.tv](https://plex.tv/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Media/Pluto](Surge/Media/Pluto.list) | `*.pluto.tv` | [pluto.tv](https://pluto.tv/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/Roku](Surge/Media/Roku.list) | `*.roku.com` | [roku.com](https://roku.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Sling电视 · SlingTV](Surge/Media/SlingTV.list) | `*.sling.com` | [sling.com](https://sling.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/Streamable](Surge/Media/Streamable.list) | `*.streamable.com` | [streamable.com](https://streamable.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/TVer](Surge/Media/TVer.list) | `*.tver.jp` | [tver.jp](https://tver.jp/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/Tidal](Surge/Media/Tidal.list) | `*.tidalhifi.com` | [tidalhifi.com](https://tidalhifi.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/Tubi](Surge/Media/Tubi.list) | `*.tubitv.com` | [tubitv.com](https://tubitv.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [土豆视频 · Tudou](Surge/Media/Tudou.list) | `*.tudou.com` | [tudou.com](https://tudou.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/UNext](Surge/Media/UNext.list) | `*.unext.jp` | [unext.jp](https://unext.jp/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/Viki](Surge/Media/Viki.list) | `*.viki.com` | [viki.com](https://viki.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Media/Vimeo](Surge/Media/Vimeo.list) | `*.vimeo.com`、`*.vimeocdn.com`、`*.vhx.tv` | [vimeo.com](https://vimeo.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Media/Viu](Surge/Media/Viu.list) | `*.viu.com`、`*.viu.tv` | [viu.com](https://viu.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Media/Wowow](Surge/Media/Wowow.list) | `*.wowow.co.jp` | [wowow.co.jp](https://wowow.co.jp/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [央视频 · Yangshipin](Surge/Media/Yangshipin.list) | `*.yangshipin.cn` | [yangshipin.cn](https://yangshipin.cn/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [儿童版 · YouTubeKids](Surge/Media/YouTubeKids.list) | `*.youtubekids.com` | [youtubekids.com](https://youtubekids.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Music/Audible](Surge/Music/Audible.list) | `*.audible.co.jp`、`*.audible.co.uk`、`*.audible.com`、`*.audible.de` | [audible.co.jp](https://audible.co.jp/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Music/Audiomack](Surge/Music/Audiomack.list) | `*.audiomack.com` | [audiomack.com](https://audiomack.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Music/Bandcamp](Surge/Music/Bandcamp.list) | `*.bandcamp.com`、`*.bcbits.com` | [bandcamp.com](https://bandcamp.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Music/Castbox](Surge/Music/Castbox.list) | `*.castbox.fm` | [castbox.fm](https://castbox.fm/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Music/Genie](Surge/Music/Genie.list) | `*.genie.co.kr` | [genie.co.kr](https://genie.co.kr/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Music/IHeart](Surge/Music/IHeart.list) | `*.iheart.com` | [iheart.com](https://iheart.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Music/Joox](Surge/Music/Joox.list) | `*.i-joox.com`、`*.joox.com` | [i-joox.com](https://i-joox.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Music/Kugou](Surge/Music/Kugou.list) | `*.kugou.com`、`*.kgimg.com` | [kugou.com](https://kugou.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Music/Lizhi](Surge/Music/Lizhi.list) | `*.lizhi.fm` | [lizhi.fm](https://lizhi.fm/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Music/Melon](Surge/Music/Melon.list) | `*.melon.co.kr`、`*.melon.com` | [melon.co.kr](https://melon.co.kr/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Music/Migu](Surge/Music/Migu.list) | `*.migu.cn`、`*.cmvideo.cn` | [migu.cn](https://migu.cn/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Music/Mixcloud](Surge/Music/Mixcloud.list) | `*.mixcloud.com` | [mixcloud.com](https://mixcloud.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Music/Pandora](Surge/Music/Pandora.list) | `*.pandora.com` | [pandora.com](https://pandora.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Music/PocketCasts](Surge/Music/PocketCasts.list) | `*.pocketcasts.com` | [pocketcasts.com](https://pocketcasts.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Music/Qobuz](Surge/Music/Qobuz.list) | `*.qobuz.com` | [qobuz.com](https://qobuz.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Music/Shazam](Surge/Music/Shazam.list) | `*.shazam.com` | [shazam.com](https://shazam.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Music/Xiaoyuzhou](Surge/Music/Xiaoyuzhou.list) | `*.xiaoyuzhoufm.com` | [xiaoyuzhoufm.com](https://xiaoyuzhoufm.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Music/Ximalaya](Surge/Music/Ximalaya.list) | `*.ximalaya.com`、`*.xmcdn.com` | [ximalaya.com](https://ximalaya.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Productivity/ProtonMail](Surge/Productivity/ProtonMail.list) | `*.protonmail.com`、`*.pm.me`、`*.protonstatus.com` | [protonmail.com](https://protonmail.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Productivity/Slack](Surge/Productivity/Slack.list) | `*.slack-imgs.com` | [slack-imgs.com](https://slack-imgs.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Social/Element](Surge/Social/Element.list) | `*.element.io` | [element.io](https://element.io/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Jitsi会议 · JitsiMeet](Surge/Social/JitsiMeet.list) | `*.jit.si`、`*.jitsi.net` | [jit.si](https://jit.si/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Social/Kakao](Surge/Social/Kakao.list) | `*.kakao.com`、`*.kakaocdn.net`、`*.kakaocorp.com`、`*.daum.net`、`*.daumcdn.net` | [kakao.com](https://kakao.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Mastodon.social · MastodonSocial](Surge/Social/MastodonSocial.list) | `*.mastodon.social` | [mastodon.social](https://mastodon.social/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Social/Matrix](Surge/Social/Matrix.list) | `*.matrix.org`、`*.matrix.to` | [matrix.org](https://matrix.org/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Social/Viber](Surge/Social/Viber.list) | `*.viber.com`、`*.viber.me` | [viber.com](https://viber.com/) | 单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验） |
+| [Social/Webex](Surge/Social/Webex.list) | `*.webex.com` | [webex.com](https://webex.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |
+| [Social/Whereby](Surge/Social/Whereby.list) | `*.whereby.com` | [whereby.com](https://whereby.com/) | 单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验） |

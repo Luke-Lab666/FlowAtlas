@@ -1,10 +1,3 @@
-DOMAIN,tv.cctv.com
-DOMAIN,tv.cctv.cn
-DOMAIN,r.img.cctvpic.com
-DOMAIN,p1.img.cctvpic.com
-DOMAIN,p2.img.cctvpic.com
-DOMAIN,p3.img.cctvpic.com
-DOMAIN,p4.img.cctvpic.com
-DOMAIN,p5.img.cctvpic.com
-DOMAIN,search.cctv.com
-DOMAIN,www.cctv.com
+DOMAIN-SUFFIX,cctv.cn
+DOMAIN-SUFFIX,cctv.com
+DOMAIN-SUFFIX,cctvpic.com

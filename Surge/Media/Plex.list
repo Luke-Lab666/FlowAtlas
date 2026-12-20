@@ -1,6 +1,2 @@
-DOMAIN,www.plex.tv
-DOMAIN,watch.plex.tv
-DOMAIN,api.plex.tv
-DOMAIN,images.plex.tv
-DOMAIN,app.plex.tv
-DOMAIN,plex.tv
+DOMAIN-SUFFIX,plex.tv
+DOMAIN-SUFFIX,plex.direct

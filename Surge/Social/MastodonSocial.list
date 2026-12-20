@@ -1,4 +1,1 @@
-DOMAIN,mastodon.social
-DOMAIN,files.mastodon.social
-DOMAIN,streaming.mastodon.social
-DOMAIN,www.mastodon.social
+DOMAIN-SUFFIX,mastodon.social

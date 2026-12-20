@@ -1,15 +1,2 @@
-DOMAIN,www.douban.com
-DOMAIN,movie.douban.com
-DOMAIN,book.douban.com
-DOMAIN,music.douban.com
-DOMAIN,asset.doubanio.com
-DOMAIN,img2.doubanio.com
-DOMAIN,img3.doubanio.com
-DOMAIN,img9.doubanio.com
-DOMAIN,douban.com
-DOMAIN,accounts.douban.com
-DOMAIN,help.douban.com
-DOMAIN,m.douban.com
-DOMAIN,read.douban.com
-DOMAIN,search.douban.com
-DOMAIN,site.douban.com
+DOMAIN-SUFFIX,douban.com
+DOMAIN-SUFFIX,doubanio.com

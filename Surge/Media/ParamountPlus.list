@@ -1,4 +1,4 @@
-DOMAIN,www.paramountplus.com
-DOMAIN,player-services.paramountplus.com
-DOMAIN,paramountplus.com
-DOMAIN,help.paramountplus.com
+DOMAIN-SUFFIX,paramountplus.com
+DOMAIN-SUFFIX,cbsivideo.com
+DOMAIN-SUFFIX,cbsaavideo.com
+DOMAIN-SUFFIX,pplusstatic.com

@@ -1,7 +1,1 @@
-DOMAIN,www.fubo.tv
-DOMAIN,images.fubo.tv
-DOMAIN,imgx.fubo.tv
-DOMAIN,fubo.tv
-DOMAIN,assets-imgx.fubo.tv
-DOMAIN,imgs.fubo.tv
-DOMAIN,support.fubo.tv
+DOMAIN-SUFFIX,fubo.tv

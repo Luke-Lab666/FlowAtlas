@@ -1,5 +1,2 @@
-DOMAIN,matrix.org
-DOMAIN,matrix.to
-DOMAIN,www.matrix.org
-DOMAIN,spec.matrix.org
-DOMAIN,status.matrix.org
+DOMAIN-SUFFIX,matrix.org
+DOMAIN-SUFFIX,matrix.to

@@ -1,6 +1,8 @@
 DOMAIN,proton.me
 DOMAIN,account.proton.me
 DOMAIN,mail.proton.me
-DOMAIN,mail.protonmail.com
 DOMAIN-SUFFIX,protonmail.ch
 DOMAIN,www.proton.me
+DOMAIN-SUFFIX,protonmail.com
+DOMAIN-SUFFIX,pm.me
+DOMAIN-SUFFIX,protonstatus.com

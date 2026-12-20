@@ -1,6 +1,2 @@
-DOMAIN,www.channel4.com
-DOMAIN,static.c4assets.com
-DOMAIN,static.channel4.com
-DOMAIN,channel4.com
-DOMAIN,all4nav.channel4.com
-DOMAIN,fonts.channel4.com
+DOMAIN-SUFFIX,channel4.com
+DOMAIN-SUFFIX,c4assets.com

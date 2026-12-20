@@ -1,6 +1,6 @@
-DOMAIN,chat.oppo.com
-DOMAIN,cloud.oppo.com
-DOMAIN,connect.oppo.com
-DOMAIN,image.oppo.com
-DOMAIN,support.oppo.com
-DOMAIN,www.oppo.com
+DOMAIN-SUFFIX,oppo.com
+DOMAIN-SUFFIX,oppomobile.com
+DOMAIN-SUFFIX,heytap.com
+DOMAIN-SUFFIX,heytapimage.com
+DOMAIN-SUFFIX,heytapdl.com
+DOMAIN-SUFFIX,coloros.com

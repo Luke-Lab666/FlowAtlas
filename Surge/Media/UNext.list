@@ -1,6 +1,1 @@
-DOMAIN,www.unext.jp
-DOMAIN,video.unext.jp
-DOMAIN,video-static.unext.jp
-DOMAIN,account.unext.jp
-DOMAIN,unext.jp
-DOMAIN,sidecar.unext.jp
+DOMAIN-SUFFIX,unext.jp

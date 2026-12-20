@@ -1,14 +1,1 @@
-DOMAIN,api.ithome.com
-DOMAIN,auto.ithome.com
-DOMAIN,digi.ithome.com
-DOMAIN,dyn.ithome.com
-DOMAIN,game.ithome.com
-DOMAIN,hmos.ithome.com
-DOMAIN,img.ithome.com
-DOMAIN,iphone.ithome.com
-DOMAIN,it.ithome.com
-DOMAIN,m.ithome.com
-DOMAIN,mobile.ithome.com
-DOMAIN,soft.ithome.com
-DOMAIN,win11.ithome.com
-DOMAIN,www.ithome.com
+DOMAIN-SUFFIX,ithome.com

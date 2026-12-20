@@ -1,6 +1,1 @@
-DOMAIN,www.philo.com
-DOMAIN,philo.com
-DOMAIN,help.philo.com
-DOMAIN,kenny-s.cdn-cf.philo.com
-DOMAIN,prod-s.cdn-cf.philo.com
-DOMAIN,static-us-east-2-fastly-a.www.philo.com
+DOMAIN-SUFFIX,philo.com

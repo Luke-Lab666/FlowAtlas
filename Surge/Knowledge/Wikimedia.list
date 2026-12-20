@@ -1,10 +1,10 @@
 DOMAIN-SUFFIX,wikimedia.org
 DOMAIN-SUFFIX,wikidata.org
 DOMAIN-SUFFIX,mediawiki.org
-DOMAIN,wikimediafoundation.org
-DOMAIN,www.wikibooks.org
-DOMAIN,www.wikifunctions.org
-DOMAIN,www.wikiquote.org
-DOMAIN,www.wikiversity.org
-DOMAIN,www.wikivoyage.org
-DOMAIN,www.wiktionary.org
+DOMAIN-SUFFIX,wikibooks.org
+DOMAIN-SUFFIX,wikifunctions.org
+DOMAIN-SUFFIX,wikimediafoundation.org
+DOMAIN-SUFFIX,wikiquote.org
+DOMAIN-SUFFIX,wikiversity.org
+DOMAIN-SUFFIX,wikivoyage.org
+DOMAIN-SUFFIX,wiktionary.org

@@ -1,8 +1,2 @@
-DOMAIN,www.kugou.com
-DOMAIN,m.kugou.com
-DOMAIN,login-user.kugou.com
-DOMAIN,imgessl.kugou.com
-DOMAIN,staticssl.kugou.com
-DOMAIN,kugou.com
-DOMAIN,download.kugou.com
-DOMAIN,m3ws.kugou.com
+DOMAIN-SUFFIX,kugou.com
+DOMAIN-SUFFIX,kgimg.com

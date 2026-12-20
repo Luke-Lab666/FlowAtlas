@@ -1,10 +1,4 @@
-DOMAIN,www.audible.com
-DOMAIN,api.audible.com
-DOMAIN,www.audible.co.jp
-DOMAIN,www.audible.co.uk
-DOMAIN,www.audible.de
-DOMAIN,audible.co.jp
-DOMAIN,audible.co.uk
-DOMAIN,audible.com
-DOMAIN,audible.de
-DOMAIN,help.audible.com
+DOMAIN-SUFFIX,audible.co.jp
+DOMAIN-SUFFIX,audible.co.uk
+DOMAIN-SUFFIX,audible.com
+DOMAIN-SUFFIX,audible.de

@@ -1,15 +1,13 @@
 # FlowAtlas Bundle: Productivity-Global (RULE-SET)
-# Rules: 57 (DOMAIN: 12, DOMAIN-SUFFIX: 45)
+# Rules: 59 (DOMAIN: 10, DOMAIN-SUFFIX: 49)
 # Sources: 15 files
 DOMAIN,account.proton.me
 DOMAIN,calendar.proton.me
 DOMAIN,drive.proton.me
 DOMAIN,mail.proton.me
-DOMAIN,mail.protonmail.com
 DOMAIN,meet.proton.me
 DOMAIN,pass.proton.me
 DOMAIN,proton.me
-DOMAIN,slack-imgs.com
 DOMAIN,status.proton.me
 DOMAIN,wallet.proton.me
 DOMAIN,www.proton.me
@@ -41,10 +39,14 @@ DOMAIN-SUFFIX,notion.com
 DOMAIN-SUFFIX,notion.site
 DOMAIN-SUFFIX,notion.so
 DOMAIN-SUFFIX,obsidian.md
+DOMAIN-SUFFIX,pm.me
 DOMAIN-SUFFIX,protonmail.ch
+DOMAIN-SUFFIX,protonmail.com
+DOMAIN-SUFFIX,protonstatus.com
 DOMAIN-SUFFIX,slack-core.com
 DOMAIN-SUFFIX,slack-edge.com
 DOMAIN-SUFFIX,slack-files.com
+DOMAIN-SUFFIX,slack-imgs.com
 DOMAIN-SUFFIX,slack-msgs.com
 DOMAIN-SUFFIX,slack-redir.net
 DOMAIN-SUFFIX,slack.com

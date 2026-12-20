@@ -1,6 +1,5 @@
 DOMAIN-SUFFIX,slack.com
 DOMAIN-SUFFIX,slack-edge.com
-DOMAIN,slack-imgs.com
 DOMAIN-SUFFIX,slack-files.com
 DOMAIN-SUFFIX,slackb.com
 DOMAIN-SUFFIX,slack-redir.net
@@ -8,3 +7,4 @@ DOMAIN-SUFFIX,slack-core.com
 DOMAIN-SUFFIX,slack-msgs.com
 DOMAIN-SUFFIX,slackhq.com
 DOMAIN-SUFFIX,slackstatus.com
+DOMAIN-SUFFIX,slack-imgs.com

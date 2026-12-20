@@ -1,4 +1,4 @@
 DOMAIN-SUFFIX,abema.tv
-DOMAIN,upload.abema.io
-DOMAIN,image.p-c2-x.abema-tv.com
-DOMAIN,api.p-c3-e.abema-tv.com
+DOMAIN-SUFFIX,abema-tv.com
+DOMAIN-SUFFIX,abema.io
+DOMAIN-SUFFIX,ameba.jp

@@ -1,4 +1,2 @@
-DOMAIN,www.dazn.com
-DOMAIN,cdn.dazn.com
-DOMAIN,static.dazndn.com
-DOMAIN,dazn.com
+DOMAIN-SUFFIX,dazn.com
+DOMAIN-SUFFIX,dazndn.com

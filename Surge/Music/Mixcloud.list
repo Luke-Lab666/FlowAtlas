@@ -1,9 +1,1 @@
-DOMAIN,www.mixcloud.com
-DOMAIN,app.mixcloud.com
-DOMAIN,live.mixcloud.com
-DOMAIN,audio-previews.mixcloud.com
-DOMAIN,api.mixcloud.com
-DOMAIN,mixcloud.com
-DOMAIN,help.mixcloud.com
-DOMAIN,thumbnailer.mixcloud.com
-DOMAIN,waveform.mixcloud.com
+DOMAIN-SUFFIX,mixcloud.com

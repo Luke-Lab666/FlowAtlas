@@ -1,6 +1,5 @@
-DOMAIN,kakao.com
-DOMAIN,accounts.kakao.com
-DOMAIN,kapi.kakao.com
-DOMAIN,kauth.kakao.com
-DOMAIN,www.kakao.com
-DOMAIN,developers.kakao.com
+DOMAIN-SUFFIX,kakao.com
+DOMAIN-SUFFIX,kakaocdn.net
+DOMAIN-SUFFIX,kakaocorp.com
+DOMAIN-SUFFIX,daum.net
+DOMAIN-SUFFIX,daumcdn.net

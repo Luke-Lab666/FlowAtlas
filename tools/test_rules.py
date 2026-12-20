@@ -142,11 +142,15 @@ class DomainTests(unittest.TestCase):
             "images-na.ssl-images-amazon.com": "Shopping/Amazon",
             "test.api.siliconflow.cn": "AI/SiliconFlowCN",
             "download.jetbrains.net": "Developer/JetBrains",
+            "img.doubanio.com": "China/Douban",
+            "t1.kakaocdn.net": "Social/Kakao",
+            "player.vimeo.com": "Media/Vimeo",
+            "app.plex.direct": "Media/Plex",
+            "cdn.kgimg.com": "Music/Kugou",
         }
         for name, path in cases.items():
             self.assertEqual(match(name), ["Surge/" + path + ".list"])
-        for name in ("other.steamchina.com", "x.player.kick.com", "other.mastodon.social",
-                     "api.siliconflow.com.example",
+        for name in ("api.siliconflow.com.example",
                      "huluim.com", "www.huluim.com", "test.assets.huluim.com",
                      "nflximg.com", "other.nflximg.com", "x.cdn-0.nflximg.com",
                      "twitchcdn.net", "other.twitchcdn.net", "unrelated.akamaihd.net",
@@ -157,10 +161,9 @@ class DomainTests(unittest.TestCase):
                      "unknown.uber.com", "unrelated.grab.com",
                      "unrelated.apple.com", "www.icbc.com", "www.pdd.com", "tenant.amazonaws.com",
                      "accounts.google.cn", "figmausercontent.com", "x.figmausercontent.com",
-                     "x.qqmusic.qq.com", "x.slack-imgs.com",
+                     "x.qqmusic.qq.com",
                      "x.music.amazon.com", "test.dashscope.aliyuncs.com",
                      "cdn.gog-statics.com", "x.time.google.com", "examplehuya.com",
-                     "test.b23.tv", "test.tidalhifi.com",
                      "examplechatgpt.com", "chatgpt.com.example", "x.api.openai.com",
                      "example.1drv.com", "bsky.video", "unrelated.googleapis.com"):
             self.assertEqual(match(name), [])

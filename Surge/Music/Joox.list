@@ -1,6 +1,2 @@
-DOMAIN,www.joox.com
-DOMAIN,api.joox.com
-DOMAIN,cache.api.joox.com
-DOMAIN,static.joox.com
-DOMAIN,cdn.i-joox.com
-DOMAIN,joox.com
+DOMAIN-SUFFIX,i-joox.com
+DOMAIN-SUFFIX,joox.com
