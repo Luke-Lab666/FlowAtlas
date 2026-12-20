@@ -60,7 +60,7 @@ RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Regions/APNIC/CN.list,<�
 
 ## 主库服务分类
 
-**730 份文件 · 2579 条规则**　[主库原文链接](CATALOG.md) · [来源依据](SOURCES.md) · [第十三阶段核验](docs/audits/AUDIT-13.md) · [完整仓库 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
+**730 份文件 · 2584 条规则**　[主库原文链接](CATALOG.md) · [来源依据](SOURCES.md) · [第十三阶段核验](docs/audits/AUDIT-13.md) · [完整仓库 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
 
 | 分类 | 文件 | 规则 | 代表服务 |
 | --- | ---: | ---: | --- |
@@ -72,17 +72,17 @@ RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Regions/APNIC/CN.list,<�
 | [音乐与音频](Surge/Music) | 20 | 76 | [酷狗](Surge/Music/Kugou.list)、[喜马拉雅](Surge/Music/Ximalaya.list)、[Bandcamp](Surge/Music/Bandcamp.list) |
 | [社交](Surge/Social) | 27 | 117 | [Discord](Surge/Social/Discord.list)、[Telegram](Surge/Social/Telegram.list)、[WeChat](Surge/Social/WeChat.list) |
 | [开发](Surge/Developer) | 30 | 223 | [GitHub](Surge/Developer/GitHub.list)、[Docker](Surge/Developer/Docker.list)、[PyPI](Surge/Developer/PyPI.list) |
-| [游戏](Surge/Game) | 54 | 142 | [Steam 商店](Surge/Game/SteamStore.list)、[HoYoverse](Surge/Game/HoYoverse.list)、[米哈游国服](Surge/Game/MiHoYo.list) |
+| [游戏](Surge/Game) | 54 | 143 | [Steam 商店](Surge/Game/SteamStore.list)、[HoYoverse](Surge/Game/HoYoverse.list)、[米哈游国服](Surge/Game/MiHoYo.list) |
 | [办公](Surge/Productivity) | 21 | 50 | [Notion](Surge/Productivity/Notion.list)、[Slack](Surge/Productivity/Slack.list)、[Figma](Surge/Productivity/Figma.list) |
 | [知识与教育](Surge/Knowledge) | 8 | 11 | [Wikipedia](Surge/Knowledge/Wikipedia.list)、[arXiv](Surge/Knowledge/Arxiv.list)、[Coursera](Surge/Knowledge/Coursera.list) |
 | [国内服务](Surge/China) | 29 | 100 | [Baidu](Surge/China/Baidu.list)、[铁路 12306](Surge/China/ChinaRail.list)、[高德地图](Surge/China/AMap.list) |
 | [金融与支付](Surge/Finance) | 27 | 106 | [Alipay](Surge/Finance/Alipay.list)、[WeChatPay](Surge/Finance/WeChatPay.list)、[Stripe](Surge/Finance/Stripe.list) |
 | [购物](Surge/Shopping) | 24 | 126 | [Taobao](Surge/Shopping/Taobao.list)、[JD](Surge/Shopping/JD.list)、[Amazon](Surge/Shopping/Amazon.list) |
-| [云计算](Surge/Cloud) | 22 | 100 | [Aliyun](Surge/Cloud/Aliyun.list)、[AWS](Surge/Cloud/AWS.list)、[Cloudflare](Surge/Cloud/Cloudflare.list) |
+| [云计算](Surge/Cloud) | 22 | 101 | [Aliyun](Surge/Cloud/Aliyun.list)、[AWS](Surge/Cloud/AWS.list)、[Cloudflare](Surge/Cloud/Cloudflare.list) |
 | [网络测速](Surge/SpeedTest) | 12 | 36 | [Ookla](Surge/SpeedTest/Ookla.list)、[Cloudflare](Surge/SpeedTest/Cloudflare.list)、[Fast](Surge/SpeedTest/Fast.list) |
 | [DNS 与时间服务](Surge/Network) | 13 | 54 | [AliDNS](Surge/Network/AliDNS.list)、[Cloudflare DNS](Surge/Network/CloudflareDNS.list)、[Google DNS](Surge/Network/GoogleDNS.list) |
-| [公共交通与用车](Surge/Transit) | 50 | 150 | [港铁](Surge/Transit/MTR.list)、[货拉拉](Surge/Transit/Huolala.list)、[Uber](Surge/Transit/Uber.list) |
-| [航空与航班](Surge/Airlines) | 35 | 113 | [中国国航](Surge/Airlines/AirChina.list)、[东方航空](Surge/Airlines/ChinaEastern.list)、[国泰航空](Surge/Airlines/Cathay.list) |
+| [公共交通与用车](Surge/Transit) | 50 | 152 | [港铁](Surge/Transit/MTR.list)、[货拉拉](Surge/Transit/Huolala.list)、[Uber](Surge/Transit/Uber.list) |
+| [航空与航班](Surge/Airlines) | 35 | 114 | [中国国航](Surge/Airlines/AirChina.list)、[东方航空](Surge/Airlines/ChinaEastern.list)、[国泰航空](Surge/Airlines/Cathay.list) |
 | [旅行与住宿](Surge/Travel) | 27 | 109 | [去哪儿](Surge/Travel/Qunar.list)、[飞猪](Surge/Travel/Fliggy.list)、[Booking.com](Surge/Travel/Booking.list) |
 | [餐饮与外卖](Surge/Food) | 25 | 69 | [盒马](Surge/Food/Hema.list)、[Uber Eats](Surge/Food/UberEats.list)、[DoorDash](Surge/Food/DoorDash.list) |
 | [快递与物流](Surge/Logistics) | 29 | 85 | [中通快递](Surge/Logistics/ZTO.list)、[京东物流](Surge/Logistics/JDL.list)、[DHL](Surge/Logistics/DHL.list) |
@@ -100,7 +100,7 @@ RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Regions/APNIC/CN.list,<�
 
 ## 精确主机版与可选细分版
 
-- **精确主机版（[EXACT.md](EXACT.md)）**：精确版共 729 份文件、2945 个主机，仅使用 `DOMAIN`（与主库分开统计）。合并各服务已补证精确规则、细分主机和 [补充主机表](tools/exact_hosts.csv)，未列出的子域或托管租户不会命中（[Steam 下载](Surge/Game/SteamDownload.list)为动态节点，仅保留主库后缀版；详见 [第十阶段复核](docs/audits/AUDIT-10.md)）。
+- **精确主机版（[EXACT.md](EXACT.md)）**：精确版共 729 份文件、2950 个主机，仅使用 `DOMAIN`（与主库分开统计）。合并各服务已补证精确规则、细分主机和 [补充主机表](tools/exact_hosts.csv)，未列出的子域或托管租户不会命中（[Steam 下载](Surge/Game/SteamDownload.list)为动态节点，仅保留主库后缀版；详见 [第十阶段复核](docs/audits/AUDIT-10.md)）。
 - **可选细分版（[SPECIFIC.md](SPECIFIC.md)）**：细分目录共 355 份文件、505 条精确规则，独立提取自已补证主库的单一业务主机（如登录、下载、推流、API），独立打包且不计入主库总数。使用时需排在对应原文件之前。
 
 <details>
@@ -150,7 +150,7 @@ RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Regions/APNIC/CN.list,<�
 - **匹配规则**：`DOMAIN` 仅匹配精确主机；`DOMAIN-SUFFIX` 匹配根域及全部层级子域。`hf.space`、`bitbucket.io`、`notion.site`、`oraclecloud.com`、`atlassian.net` 等后缀会覆盖客户与租户自建站点，严格需求请改用 [精确版](EXACT.md)。
 - **官方服务 IP**：主库中的 [Apple Push (APNs)](Surge/Apple/Push.list)、[Telegram](Surge/Social/Telegram.list) 与四大公共 DNS（[AliDNS](Surge/Network/AliDNS.list)、[Cloudflare](Surge/Network/CloudflareDNS.list)、[Google](Surge/Network/GoogleDNS.list)、[Quad9](Surge/Network/Quad9.list)）均含第一方官方 IP 网段且统一自带 `no-resolve`。
 - **生态拆分说明**：多业务共享域独立归档（例如 `disney-plus.net` 归入 [DisneyShared](Surge/Media/DisneyShared.list)，由 [Disney](Bundles/RuleSet/Disney.list) 与 [Hulu](Bundles/RuleSet/Hulu.list) 共同引用；ChatGPT / Auth / API 合并于 [OpenAI](Bundles/RuleSet/OpenAI.list)）。国内/海外双域服务已拆分为独立文件，避免误入 `*-Global` 聚合包。
-- **零第三方溯源**：主库当前 2579 条规则有[来源记录](SOURCES.md)（0 条待补证），历次调整与历史审计归档见 [REVIEW.md](REVIEW.md) 与 [docs/audits/](docs/audits/)。[v1.0.0 起已通过 Surge 官方解析器语法检查](docs/audits/AUDIT-12.md)，另有 4 个官方清单仍在列但复核时暂未解析的主机按实标注保留（[AUDIT-11](docs/audits/AUDIT-11.md)）。
+- **零第三方溯源**：主库当前 2584 条规则有[来源记录](SOURCES.md)（0 条待补证），历次调整与历史审计归档见 [REVIEW.md](REVIEW.md) 与 [docs/audits/](docs/audits/)。[v1.0.0 起已通过 Surge 官方解析器语法检查](docs/audits/AUDIT-12.md)，另有 4 个官方清单仍在列但复核时暂未解析的主机按实标注保留（[AUDIT-11](docs/audits/AUDIT-11.md)）。
 
 ### 本地工具（仅依赖 Python 标准库）
 

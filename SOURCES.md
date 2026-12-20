@@ -1822,3 +1822,8 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [NextDNS](Surge/Network/NextDNS.list) | `*.nextdns.io` | [nextdns.io](https://nextdns.io/) | NextDNS 官方 DoH/DoT 与控制台域（DoH 已核验） |
 | [AdGuard DNS · AdGuardDNS](Surge/Network/AdGuardDNS.list) | `*.adguard-dns.com`、`*.adguard-dns.io` | [adguard-dns.io](https://adguard-dns.io/en/public-dns.html) | AdGuard 公共 DNS 官方 DoH/DoT 域（DoH 已核验） |
 | [中国电信 · ChinaTelecom](Surge/China/ChinaTelecom.list) | `*.189.cn`、`*.chinatelecom.com.cn` | [www.189.cn](https://www.189.cn/) | 中国电信官方营业厅与集团官网域（DoH 已核验） |
+| [Cloud/Linode](Surge/Cloud/Linode.list) | `linode.com` | [linode.com](https://linode.com/) | HTTPS 301 跳转至 www.linode.com（DoH 已核验） |
+| [Airlines/Peach](Surge/Airlines/Peach.list) | `flypeach.com` | [flypeach.com](https://flypeach.com/) | HTTPS 301 跳转至 www.flypeach.com（DoH 已核验） |
+| [Transit/Caocao](Surge/Transit/Caocao.list) | `caocaokeji.cn` | [caocaokeji.cn](https://caocaokeji.cn/) | HTTPS 301 跳转至 www.caocao.com.cn（DoH 已核验） |
+| [Game/RocketLeague](Surge/Game/RocketLeague.list) | `rocketleague.com` | [rocketleague.com](https://rocketleague.com/) | HTTP 301 跳转至 https://rocketleague.com/（DoH 与 TLS 已核验） |
+| [Transit/Amtrak](Surge/Transit/Amtrak.list) | `amtrak.com` | [amtrak.com](https://amtrak.com/) | HTTPS 响应指向 www.amtrak.com（DoH 与 TLS 已核验） |

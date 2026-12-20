@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Cloud-Global (RULE-SET)
-# Rules: 57 (DOMAIN: 55, DOMAIN-SUFFIX: 2)
+# Rules: 58 (DOMAIN: 56, DOMAIN-SUFFIX: 2)
 # Sources: 14 files
 DOMAIN,accounts.hetzner.com
 DOMAIN,api.cloudflare.com
@@ -36,6 +36,7 @@ DOMAIN,fly.io
 DOMAIN,heroku.com
 DOMAIN,hetzner.com
 DOMAIN,iam.amazonaws.com
+DOMAIN,linode.com
 DOMAIN,netlify.com
 DOMAIN,ovhcloud.com
 DOMAIN,railway.com

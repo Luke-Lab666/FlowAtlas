@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: China-Direct (RULE-SET)
-# Rules: 649 (DOMAIN: 594, DOMAIN-SUFFIX: 55)
+# Rules: 650 (DOMAIN: 595, DOMAIN-SUFFIX: 55)
 # Sources: 193 files
 DOMAIN,100.me
 DOMAIN,10086.cn
@@ -64,6 +64,7 @@ DOMAIN,bus.ctrip.com
 DOMAIN,bus.ly.com
 DOMAIN,cainiao.com
 DOMAIN,caocao.com.cn
+DOMAIN,caocaokeji.cn
 DOMAIN,car.ctrip.com
 DOMAIN,cards.starbucks.com.cn
 DOMAIN,cars.zuchecdn.com

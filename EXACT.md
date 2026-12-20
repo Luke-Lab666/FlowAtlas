@@ -1,6 +1,6 @@
 # 精确主机目录
 
-共 729 份文件、2945 个主机，仅使用 `DOMAIN`。文件名指向精确版，原文链接指向 main 分支的纯文本文件。服务名称沿用[主库目录](CATALOG.md)。
+共 729 份文件、2950 个主机，仅使用 `DOMAIN`。文件名指向精确版，原文链接指向 main 分支的纯文本文件。服务名称沿用[主库目录](CATALOG.md)。
 
 主机来自[已补证的主库精确规则](SOURCES.md)、[细分目录](SPECIFIC.md)和[补充主机表](tools/exact_hosts.csv)。同一主机只列一次。未列出的子域、租户站点或动态下载节点不会命中。[覆盖范围与核对记录](docs/audits/AUDIT-10.md)
 
@@ -401,7 +401,7 @@
 | [绝地求生手游 · PUBGMobile](Exact/Game/PUBGMobile.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/PUBGMobile.list) |
 | [RiotGames](Exact/Game/RiotGames.list) | 11 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/RiotGames.list) |
 | [Roblox](Exact/Game/Roblox.list) | 9 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/Roblox.list) |
-| [火箭联盟 · RocketLeague](Exact/Game/RocketLeague.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/RocketLeague.list) |
+| [火箭联盟 · RocketLeague](Exact/Game/RocketLeague.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/RocketLeague.list) |
 | [Rockstar](Exact/Game/Rockstar.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/Rockstar.list) |
 | [SquareEnix](Exact/Game/SquareEnix.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/SquareEnix.list) |
 | [崩坏：星穹铁道国际服 · StarRail](Exact/Game/StarRail.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Game/StarRail.list) |
@@ -572,7 +572,7 @@
 | [Heroku](Exact/Cloud/Heroku.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Cloud/Heroku.list) |
 | [Hetzner](Exact/Cloud/Hetzner.list) | 6 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Cloud/Hetzner.list) |
 | [华为云 · HuaweiCloud](Exact/Cloud/HuaweiCloud.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Cloud/HuaweiCloud.list) |
-| [Linode](Exact/Cloud/Linode.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Cloud/Linode.list) |
+| [Linode](Exact/Cloud/Linode.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Cloud/Linode.list) |
 | [Netlify](Exact/Cloud/Netlify.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Cloud/Netlify.list) |
 | [OracleCloud](Exact/Cloud/OracleCloud.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Cloud/OracleCloud.list) |
 | [OVH](Exact/Cloud/OVH.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Cloud/OVH.list) |
@@ -624,14 +624,14 @@
 
 | 公共交通与用车 | 主机数 | 纯文本 |
 | --- | ---: | --- |
-| [美铁 · Amtrak](Exact/Transit/Amtrak.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/Amtrak.list) |
+| [美铁 · Amtrak](Exact/Transit/Amtrak.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/Amtrak.list) |
 | [安飞士 · Avis](Exact/Transit/Avis.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/Avis.list) |
 | [湾区捷运 · BART](Exact/Transit/BART.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/BART.list) |
 | [北京公交 · BeijingBus](Exact/Transit/BeijingBus.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/BeijingBus.list) |
 | [北京市交通委 · BeijingTransport](Exact/Transit/BeijingTransport.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/BeijingTransport.list) |
 | [京港地铁 · BJMTR](Exact/Transit/BJMTR.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/BJMTR.list) |
 | [Bolt](Exact/Transit/Bolt.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/Bolt.list) |
-| [曹操出行 · Caocao](Exact/Transit/Caocao.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/Caocao.list) |
+| [曹操出行 · Caocao](Exact/Transit/Caocao.list) | 6 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/Caocao.list) |
 | [Citymapper](Exact/Transit/Citymapper.list) | 2 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/Citymapper.list) |
 | [德铁 · DeutscheBahn](Exact/Transit/DeutscheBahn.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/DeutscheBahn.list) |
 | [一嗨租车 · EHi](Exact/Transit/EHi.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Transit/EHi.list) |
@@ -700,7 +700,7 @@
 | [香港航空 · HongKongAirlines](Exact/Airlines/HongKongAirlines.list) | 1 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Airlines/HongKongAirlines.list) |
 | [日本航空 · JAL](Exact/Airlines/JAL.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Airlines/JAL.list) |
 | [汉莎航空 · Lufthansa](Exact/Airlines/Lufthansa.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Airlines/Lufthansa.list) |
-| [乐桃航空 · Peach](Exact/Airlines/Peach.list) | 4 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Airlines/Peach.list) |
+| [乐桃航空 · Peach](Exact/Airlines/Peach.list) | 5 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Airlines/Peach.list) |
 | [瑞安航空 · Ryanair](Exact/Airlines/Ryanair.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Airlines/Ryanair.list) |
 | [酷航 · Scoot](Exact/Airlines/Scoot.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Airlines/Scoot.list) |
 | [深圳航空 · ShenzhenAir](Exact/Airlines/ShenzhenAir.list) | 3 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Exact/Airlines/ShenzhenAir.list) |

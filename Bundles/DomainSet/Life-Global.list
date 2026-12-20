@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Life-Global (DOMAIN-SET)
-# Rules: 413 (DOMAIN: 413)
+# Rules: 415 (DOMAIN: 415)
 # Sources: 135 files
 111.nhs.uk
 17track.net
@@ -14,6 +14,7 @@ aircanada.com
 airnewzealand.com
 airport-express-ticket.mtr.com.hk
 all.accor.com
+amtrak.com
 ana.co.jp
 api-portal.tfl.gov.uk
 api-web.traveloka.com
@@ -107,6 +108,7 @@ flights.cathaypacific.com
 flights.china-airlines.com
 flights.evaair.com
 flights.zipair.net
+flypeach.com
 flyscoot.com
 food.bolt.eu
 food.grab.com

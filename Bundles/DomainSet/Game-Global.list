@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Game-Global (DOMAIN-SET)
-# Rules: 117 (DOMAIN: 89, DOMAIN-SUFFIX: 28)
+# Rules: 118 (DOMAIN: 90, DOMAIN-SUFFIX: 28)
 # Sources: 43 files
 account.arena.net
 accounts.taptap.io
@@ -47,6 +47,7 @@ partner.steampowered.com
 play.geforcenow.com
 pubg.com
 pubgmobile.com
+rocketleague.com
 rockstargames.com
 shared.fastly.steamstatic.com
 socialclub.rockstargames.com
