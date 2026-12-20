@@ -126,4 +126,13 @@ assert(!ruleMatcher('240e:4000::20')(ipv6));
 assert(!ruleMatcher('240e::20')(ipv4));
 assert(ruleMatcher('1.1.1.1')('IP-CIDR,1.1.1.1/32,no-resolve'));
 assert(!ruleMatcher('1.1.1.1')('IP-CIDR,11.1.1.1/32'));
+// Subdomain-to-DOMAIN-SUFFIX and URL / port / trailing-dot normalization
+assert(ruleMatcher('m.youtube.com')('DOMAIN-SUFFIX,youtube.com'));
+assert(ruleMatcher('12-courier.push.apple.com')('DOMAIN-SUFFIX,push.apple.com'));
+assert(ruleMatcher('https://m.youtube.com/watch?v=1')('DOMAIN-SUFFIX,youtube.com'));
+assert(ruleMatcher('M.YOUTUBE.COM.')('DOMAIN-SUFFIX,youtube.com'));
+assert(!ruleMatcher('notyoutube.com')('DOMAIN-SUFFIX,youtube.com'));
+assert(ruleMatcher('149.154.167.50:443')('IP-CIDR,149.154.160.0/20,no-resolve'));
+assert(ruleMatcher('[240e:3fff::20]:443')(ipv6));
+assert.equal(ruleMatcher.normalize('https://API.OpenAI.com:443/v1/models'), 'api.openai.com');
 """], check=True)

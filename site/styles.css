@@ -80,6 +80,15 @@ input {
   color: inherit;
 }
 
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.search-box input:focus-visible {
+  outline: 0;
+}
+
 code {
   font-family: var(--font-mono);
 }
@@ -1574,6 +1583,11 @@ code {
   .drawer-body {
     padding-left: 16px;
     padding-right: 16px;
+  }
+
+  .drawer-actions-bar {
+    max-height: 36vh;
+    overflow-y: auto;
   }
 
   .inline-search,

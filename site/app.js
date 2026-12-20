@@ -31,6 +31,7 @@
     renderedCount: PAGE_SIZE,
     currentVisible: [],
     activeItem: null,
+    lastFocusedEl: null,
     inFileQuery: '',
     filteredLines: [],
     searchSeq: 0,
@@ -286,18 +287,19 @@
   }
 
   function matchSingleView(rawItems, viewName) {
-    const q = state.query.trim().toLowerCase();
-    const matches = ruleMatcher(q);
+    const rawQ = state.query.trim().toLowerCase();
+    const normQ = ruleMatcher.normalize ? ruleMatcher.normalize(rawQ) : rawQ;
+    const matches = ruleMatcher(rawQ);
     const isRegions = viewName === 'regions';
-    const scanRegionRules = !isRegions || !q || canMatchRegionRule(q);
-    const splitRegionHits = isRegions && q && scanRegionRules ? new Map() : null;
+    const scanRegionRules = !isRegions || !normQ || canMatchRegionRule(normQ);
+    const splitRegionHits = isRegions && normQ && scanRegionRules ? new Map() : null;
     const matched = [];
     for (const item of rawItems) {
       if (state.filter === 'ip' && !item.hasIp) continue;
       if (state.filter === 'stale' && (!item.staleHosts || item.staleHosts.length === 0)) continue;
 
       let matchedRule = null;
-      if (q) {
+      if (rawQ) {
         const hay = item._hay || `${item.title} ${item.name} ${item.subtitle} ${item.categoryLabel} ${item.scenario}`.toLowerCase();
         if (isRegions) {
           if (scanRegionRules) {
@@ -318,7 +320,8 @@
         } else {
           matchedRule = (item.fullRules || item.rules).find(matches) || null;
         }
-        if (!hay.includes(q) && !matchedRule) continue;
+        const hayHit = hay.includes(rawQ) || (normQ && normQ !== rawQ && hay.includes(normQ));
+        if (!hayHit && !matchedRule) continue;
       }
       matched.push({ item, matchedRule });
     }
@@ -627,6 +630,9 @@
   }
 
   function openDetail(item, { pushHistory = true } = {}) {
+    if (!state.activeItem && document.activeElement instanceof HTMLElement) {
+      state.lastFocusedEl = document.activeElement;
+    }
     state.activeItem = item;
     const q = state.query.trim().toLowerCase();
     state.inFileQuery = q && item.truncated && item.fullRules?.some(ruleMatcher(q)) ? q : '';
@@ -648,17 +654,16 @@
       actionButtons.push(
         `<button type="button" class="btn btn-primary btn-sm" id="copyDsBtn">复制 DOMAIN-SET 地址</button>`,
         `<button type="button" class="btn btn-sm" id="copyRsBtn">复制 RULE-SET 地址</button>`,
-        `<a class="btn btn-sm" href="${escapeHtml(item.domainSetMirrorUrl)}" target="_blank" rel="noopener">DOMAIN-SET 镜像</a>`,
-        `<a class="btn btn-sm" href="${escapeHtml(item.mirrorUrl)}" target="_blank" rel="noopener">RULE-SET 镜像</a>`,
-        `<a class="btn btn-sm" href="${escapeHtml(item.domainSetUrl)}" target="_blank" rel="noopener">DOMAIN-SET Raw</a>`,
-        `<a class="btn btn-sm" href="${escapeHtml(item.rawUrl)}" target="_blank" rel="noopener">RULE-SET Raw</a>`,
+        `<button type="button" class="btn btn-sm" id="copyRawDsBtn">复制 Raw 备选</button>`,
+        `<a class="btn btn-sm" href="${escapeHtml(item.domainSetMirrorUrl)}" target="_blank" rel="noopener">DOMAIN-SET 原文</a>`,
+        `<a class="btn btn-sm" href="${escapeHtml(item.mirrorUrl)}" target="_blank" rel="noopener">RULE-SET 原文</a>`,
         `<button type="button" class="btn btn-sm" id="copyShareLinkBtn">分享链接</button>`,
         `<a class="btn btn-sm" href="${escapeHtml(item.githubUrl)}" target="_blank" rel="noopener">GitHub</a>`,
       );
     } else {
       actionButtons.push(
         `<button type="button" class="btn btn-primary btn-sm" id="copyRsBtn">复制 RULE-SET 地址</button>`,
-        `<button type="button" class="btn btn-sm" id="copyRawRsBtn">复制 GitHub Raw 备选</button>`,
+        `<button type="button" class="btn btn-sm" id="copyRawRsBtn">复制 Raw 备选</button>`,
         `<a class="btn btn-sm" href="${escapeHtml(item.mirrorUrl)}" target="_blank" rel="noopener">镜像原文</a>`,
         `<a class="btn btn-sm" href="${escapeHtml(item.rawUrl)}" target="_blank" rel="noopener">GitHub Raw</a>`,
         `<button type="button" class="btn btn-sm" id="copyShareLinkBtn">分享链接</button>`,
@@ -668,11 +673,14 @@
     $('detailActions').innerHTML = actionButtons.join('');
 
     $('drawerUsageNote').textContent = item.hasDomainSet
-      ? '复制按钮只复制对应格式的 URL。下方正文按 RULE-SET 格式展示。'
+      ? '复制按钮只复制对应格式的 URL（完整镜像与 GitHub Raw 地址见下方清单）。正文按 RULE-SET 格式展示。'
       : '此文件使用 RULE-SET 格式。复制按钮只复制订阅 URL。';
 
     if ($('copyDsBtn')) {
       $('copyDsBtn').addEventListener('click', () => copyDomainSet(item, false));
+    }
+    if ($('copyRawDsBtn')) {
+      $('copyRawDsBtn').addEventListener('click', () => copyDomainSet(item, true));
     }
     $('copyRsBtn').addEventListener('click', () => copyRuleSet(item, false));
     if ($('copyRawRsBtn')) {
@@ -732,6 +740,7 @@
       });
     }
 
+    $('closeDrawer').focus({ preventScroll: true });
     syncUrl(pushHistory);
   }
 
@@ -741,6 +750,10 @@
     $('detailDrawer').classList.remove('is-open');
     $('detailDrawer').setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
+    if (state.lastFocusedEl && state.lastFocusedEl.isConnected) {
+      state.lastFocusedEl.focus({ preventScroll: true });
+    }
+    state.lastFocusedEl = null;
     if (syncHistory) syncUrl(false);
   }
 
