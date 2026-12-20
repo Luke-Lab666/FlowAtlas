@@ -29,6 +29,11 @@ Surge/Apple/Business.list,business.apple.com,https://business.apple.com/
 Surge/Apple/Developer.list,developer.apple.com,https://developer.apple.com
 Surge/Apple/Education.list,school.apple.com,https://school.apple.com/
 Surge/Apple/Education.list,ws.school.apple.com,https://school.apple.com/
+Surge/Apple/Push.list,api.development.push.apple.com,https://developer.apple.com/documentation/usernotifications/sending-notification-requests-to-apns
+Surge/Apple/Push.list,courier.push.apple.com,https://support.apple.com/en-us/101555
+Surge/Apple/Push.list,init-p01st.push.apple.com,https://support.apple.com/en-us/101555
+Surge/Apple/Push.list,init-s01st.push.apple.com,https://support.apple.com/en-us/101555
+Surge/Apple/Push.list,init.push.apple.com,https://support.apple.com/en-us/101555
 Surge/Apple/Search.list,api.smoot.apple.com,https://dns.google/resolve?name=api.smoot.apple.com&type=A
 Surge/Apple/StoreAssets.list,is1-ssl.mzstatic.com,https://apps.apple.com/us/
 Surge/Apple/iCloud.list,cdn.apple-livephotoskit.com,https://cdn.apple-livephotoskit.com/lpk/1/livephotoskit.js

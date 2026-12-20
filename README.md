@@ -36,7 +36,7 @@ Pages 镜像和 GitHub Raw 原文随 main 更新。固定版本可将 Raw 链接
 
 ## 聚合规则包
 
-[聚合规则目录与原文链接](BUNDLES.md)由 [tools/bundles.json](tools/bundles.json) 从主库已补证规则自动编译，自动去重、吸收冗余主机并稳定排序。聚合包共 32 份 `RULE-SET`、29 份纯域名 `DOMAIN-SET`。
+[聚合规则目录与原文链接](BUNDLES.md)由 [tools/bundles.json](tools/bundles.json) 从主库已补证规则自动编译，自动去重、吸收冗余主机并稳定排序。聚合包共 32 份 `RULE-SET`、28 份纯域名 `DOMAIN-SET`。
 
 - **生态全家桶**：[OpenAI](Bundles/RuleSet/OpenAI.list)（合入 ChatGPT + Auth + API + 官网）、[Claude](Bundles/RuleSet/Claude.list)、[Gemini](Bundles/RuleSet/Gemini.list)、[Apple](Bundles/RuleSet/Apple.list)、[Google](Bundles/RuleSet/Google.list)、[Microsoft](Bundles/RuleSet/Microsoft.list)、[GitHub](Bundles/RuleSet/GitHub.list)、[Steam](Bundles/RuleSet/Steam.list)、[Telegram](Bundles/RuleSet/Telegram.list)、[Disney](Bundles/RuleSet/Disney.list)、[Hulu](Bundles/RuleSet/Hulu.list)、[YouTube](Bundles/RuleSet/YouTube.list)、[WeChat](Bundles/RuleSet/WeChat.list)、[Alibaba](Bundles/RuleSet/Alibaba.list)。
 - **业务聚合**：[AI-Global](Bundles/RuleSet/AI-Global.list)、[AI-CN](Bundles/RuleSet/AI-CN.list)、[Streaming-Global](Bundles/RuleSet/Streaming-Global.list)、[Streaming-CN](Bundles/RuleSet/Streaming-CN.list)、[Social-Global](Bundles/RuleSet/Social-Global.list)、[Developer](Bundles/RuleSet/Developer.list)、[Game-Global](Bundles/RuleSet/Game-Global.list)、[Game-CN](Bundles/RuleSet/Game-CN.list)、[Cloud-Global](Bundles/RuleSet/Cloud-Global.list)、[Productivity-Global](Bundles/RuleSet/Productivity-Global.list)、[Knowledge](Bundles/RuleSet/Knowledge.list)、[Finance-Global](Bundles/RuleSet/Finance-Global.list)、[Shopping-Global](Bundles/RuleSet/Shopping-Global.list)、[SpeedTest](Bundles/RuleSet/SpeedTest.list)、[Life-Global](Bundles/RuleSet/Life-Global.list)、[China-Direct](Bundles/RuleSet/China-Direct.list)、[Network-DNS](Bundles/RuleSet/Network-DNS.list)（主库全部 683 份服务文件实现 100% 聚合覆盖）。
@@ -47,12 +47,12 @@ Pages 镜像和 GitHub Raw 原文随 main 更新。固定版本可将 Raw 链接
 
 ## 域名规则
 
-**683 份文件 · 2472 条规则**　[主库原文链接](CATALOG.md) · [第十三阶段核验](docs/audits/AUDIT-13.md) · [域名依据](SOURCES.md) · [完整仓库 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
+**683 份文件 · 2483 条规则**　[主库原文链接](CATALOG.md) · [第十三阶段核验](docs/audits/AUDIT-13.md) · [域名依据](SOURCES.md) · [完整仓库 ZIP](https://github.com/Luke-Lab666/FlowAtlas/archive/refs/heads/main.zip)
 
 | 分类 | 文件 | 规则 | 示例 |
 | --- | ---: | ---: | --- |
 | [AI](Surge/AI) | 72 | 245 | [ChatGPT](Surge/AI/ChatGPT.list)、[Claude](Surge/AI/Claude.list)、[GitHub Copilot](Surge/AI/GitHubCopilot.list) |
-| [Apple](Surge/Apple) | 35 | 120 | [Apple Intelligence](Surge/Apple/AppleIntelligence.list)、[Siri](Surge/Apple/Siri.list)、[系统更新](Surge/Apple/SoftwareUpdate.list) |
+| [Apple](Surge/Apple) | 35 | 131 | [Apple Intelligence](Surge/Apple/AppleIntelligence.list)、[Siri](Surge/Apple/Siri.list)、[系统更新](Surge/Apple/SoftwareUpdate.list) |
 | [Google](Surge/Google) | 24 | 81 | [Drive](Surge/Google/Drive.list)、[Meet](Surge/Google/Meet.list)、[FCM](Surge/Google/FCM.list) |
 | [Microsoft](Surge/Microsoft) | 22 | 100 | [OneDrive](Surge/Microsoft/OneDrive.list)、[Teams](Surge/Microsoft/Teams.list)、[SharePoint](Surge/Microsoft/SharePoint.list) |
 | [流媒体](Surge/Media) | 68 | 215 | [YouTube](Surge/Media/YouTube.list)、[Netflix](Surge/Media/Netflix.list) |
@@ -81,7 +81,7 @@ Pages 镜像和 GitHub Raw 原文随 main 更新。固定版本可将 Raw 链接
 
 ## 精确主机规则
 
-[精确版目录与原文链接](EXACT.md)按服务列出已核对的具体主机。精确版共 682 份文件、2749 个主机，只含 `DOMAIN`，与主库分开统计。每份文件合并该服务的已补证精确规则、细分主机和[补充主机](tools/exact_hosts.csv)，并按字典序稳定排序。
+[精确版目录与原文链接](EXACT.md)按服务列出已核对的具体主机。精确版共 682 份文件、2755 个主机，只含 `DOMAIN`，与主库分开统计。每份文件合并该服务的已补证精确规则、细分主机和[补充主机](tools/exact_hosts.csv)，并按字典序稳定排序。
 
 例如 [Notion 精确版](Exact/Productivity/Notion.list)包含 www.notion.so 和 api.notion.com，未列出的 notion.site 站点不会命中。[Steam 下载](Surge/Game/SteamDownload.list)使用动态节点，仅保留主库后缀版。[第十阶段复核](docs/audits/AUDIT-10.md)
 
@@ -141,7 +141,7 @@ Surge 按顺序匹配。若原文件排在对应细分文件之前，原文件�
 
 ## 来源与验证
 
-首版依据模型已有知识整理，后续按服务商官方资料逐条核对。未导入或转换第三方分流规则库。主库当前 2472 条规则有[来源记录](SOURCES.md)，包括官方文档、官方 CIDR 清单、服务入口、HTTPS 跳转实测、页面引用、资源对照及公开 DNS 别名。[待补证记录](REVIEW.md#待补证)保留历次复核结论。来源能说明主机与服务有关，不能证明后缀下所有子域都属于同一业务。[v1.0.0 已通过 Surge 官方解析器语法检查](docs/audits/AUDIT-12.md)，第十三阶段实测与聚合扩展见[核验记录](docs/audits/AUDIT-13.md)，尚未在 Surge 真机逐项验证。
+首版依据模型已有知识整理，后续按服务商官方资料逐条核对。未导入或转换第三方分流规则库。主库当前 2483 条规则有[来源记录](SOURCES.md)，包括官方文档、官方 CIDR 清单、服务入口、HTTPS 跳转实测、页面引用、资源对照及公开 DNS 别名。[待补证记录](REVIEW.md#待补证)保留历次复核结论。来源能说明主机与服务有关，不能证明后缀下所有子域都属于同一业务。[v1.0.0 已通过 Surge 官方解析器语法检查](docs/audits/AUDIT-12.md)，第十三阶段实测与聚合扩展见[核验记录](docs/audits/AUDIT-13.md)，尚未在 Surge 真机逐项验证。
 
 [第十一阶段](docs/audits/AUDIT-11.md)移出了 8 条缺少业务依据的规则。4 个有官方依据的主机仍未取得地址，保留在主库和精确版。旧版本改动见[变更记录](CHANGELOG.md)。
 

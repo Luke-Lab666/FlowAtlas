@@ -16,6 +16,10 @@ class ServiceIPTests(unittest.TestCase):
         rules = check.load_rules()
         self.assertEqual(list(audit.matches_ip("149.154.167.50", rules)), ["Surge/Social/Telegram.list"])
         self.assertEqual(list(audit.matches_ip("2001:b28:f23d::1", rules)), ["Surge/Social/Telegram.list"])
+        self.assertEqual(list(audit.matches_ip("17.57.144.27", rules)), ["Surge/Apple/Push.list"])
+        self.assertEqual(list(audit.matches_ip("17.188.143.157", rules)), ["Surge/Apple/Push.list"])
+        self.assertEqual(list(audit.matches_ip("2620:149:a44::1", rules)), ["Surge/Apple/Push.list"])
+        self.assertEqual(list(audit.matches_ip("2403:300:a42::1", rules)), ["Surge/Apple/Push.list"])
         self.assertEqual(list(audit.matches_ip("1.1.1.1", rules)), ["Surge/Network/CloudflareDNS.list"])
         self.assertEqual(list(audit.matches_ip("8.8.8.8", rules)), ["Surge/Network/GoogleDNS.list"])
         self.assertEqual(list(audit.matches_ip("223.5.5.5", rules)), ["Surge/Network/AliDNS.list"])
@@ -38,6 +42,9 @@ class ServiceIPTests(unittest.TestCase):
             ("ai.google.dev", "Surge/AI/Gemini.list"),
             ("account.proton.me", "Surge/Productivity/ProtonMail.list"),
             ("one.one.one.one", "Surge/Network/CloudflareDNS.list"),
+            ("init-p01md.apple.com", "Surge/Apple/Push.list"),
+            ("1.courier-push-apple.com.akadns.net", "Surge/Apple/Push.list"),
+            ("api-vs.push-apple.com.akadns.net", "Surge/Apple/Push.list"),
         ):
             self.assertEqual(list(audit.matches(host, rules)), [expected], host)
 

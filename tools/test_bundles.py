@@ -118,11 +118,19 @@ class BundleTests(unittest.TestCase):
         self.assertIn(".auth.openai.com", ds_lines)
         self.assertIn(".chatgpt.com", ds_lines)
 
-        # Telegram, Social-Global, Network-DNS contain IP rules and must be RULE-SET only.
-        for name in ("Telegram", "Social-Global", "Network-DNS"):
+        # Apple, Telegram, Social-Global, Network-DNS contain IP rules and must be RULE-SET only.
+        for name in ("Apple", "Telegram", "Social-Global", "Network-DNS"):
             self.assertTrue(by_name[name]["has_ip"], name)
             self.assertIsNone(by_name[name]["domainset"], name)
             self.assertNotIn(f"Bundles/DomainSet/{name}.list", outputs)
+
+        # Apple bundle includes official APNs domains, CNAME targets, and official IPv4/IPv6 ranges.
+        apple_lines = outputs[by_name["Apple"]["ruleset"]].splitlines()
+        self.assertIn("DOMAIN,init-p01md.apple.com", apple_lines)
+        self.assertIn("DOMAIN-SUFFIX,courier-push-apple.com.akadns.net", apple_lines)
+        self.assertIn("DOMAIN-SUFFIX,push-apple.com.akadns.net", apple_lines)
+        self.assertIn("IP-CIDR,17.57.144.0/22,no-resolve", apple_lines)
+        self.assertIn("IP-CIDR6,2620:149:a44::/48,no-resolve", apple_lines)
 
         # Disney merges DisneyPlus + DisneyPlayback + DisneyShared.
         disney_lines = outputs[by_name["Disney"]["ruleset"]].splitlines()
@@ -212,7 +220,7 @@ class BundleTests(unittest.TestCase):
         ds_dir = check.ROOT / "Bundles/DomainSet"
         rs_dir = check.ROOT / "Bundles/RuleSet"
         ds_files = sorted(ds_dir.glob("*.list"))
-        self.assertEqual(len(ds_files), 29)
+        self.assertEqual(len(ds_files), 28)
 
         total_lines_checked = 0
         total_probes_checked = 0

@@ -1,9 +1,9 @@
 # 聚合规则目录
 
-由 [聚合清单](tools/bundles.json) 从已补证主库自动编译，包含 **32 份 `RULE-SET`** 与 **29 份纯域名 `DOMAIN-SET`**。同一聚合包内自动去重、吸收被后缀覆盖的冗余主机并按类型稳定排序。
+由 [聚合清单](tools/bundles.json) 从已补证主库自动编译，包含 **32 份 `RULE-SET`** 与 **28 份纯域名 `DOMAIN-SET`**。同一聚合包内自动去重、吸收被后缀覆盖的冗余主机并按类型稳定排序。
 
 - 纯域名聚合包同时提供 `RULE-SET` 与更省内存的 Surge 原生 `DOMAIN-SET`（精确域写 `host`，后缀写 `.suffix`）。
-- 包含官方服务 IP 的聚合包（如 `Telegram`、`Social-Global`、`Network-DNS`）仅提供 `RULE-SET`，并统一在 IP 行附加 `no-resolve`，避免误用 `DOMAIN-SET` 导致丢规则或触发多余 DNS 解析。
+- 包含官方服务 IP 的聚合包（如 `Apple`、`Telegram`、`Social-Global`、`Network-DNS`）仅提供 `RULE-SET`，并统一在 IP 行附加 `no-resolve`，避免误用 `DOMAIN-SET` 导致丢规则或触发多余 DNS 解析。
 
 [生态全家桶](#生态全家桶) · [业务聚合](#业务聚合)
 
@@ -16,7 +16,7 @@
 | **OpenAI 全家桶**（合并 ChatGPT、认证登录、开放 API 与官网） | 4 | 18 | 纯域名 | [OpenAI](Bundles/RuleSet/OpenAI.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/OpenAI.list) | [OpenAI](Bundles/DomainSet/OpenAI.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/OpenAI.list) |
 | **Claude 与 Anthropic 全家桶**（合并 Claude 客户端、Anthropic 官网与开发者控制台及 API） | 3 | 18 | 纯域名 | [Claude](Bundles/RuleSet/Claude.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Claude.list) | [Claude](Bundles/DomainSet/Claude.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Claude.list) |
 | **Google Gemini 与 AI 生态**（合并 Gemini、AI Studio、Gemini Enterprise、DeepMind、NotebookLM 与 Google Labs） | 5 | 11 | 纯域名 | [Gemini](Bundles/RuleSet/Gemini.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Gemini.list) | [Gemini](Bundles/DomainSet/Gemini.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Gemini.list) |
-| **Apple 全服务**（合并全部 Apple 系统、iCloud、App Store、音乐、地图、推送、更新与官网商城） | 36 | 124 | 纯域名 | [Apple](Bundles/RuleSet/Apple.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Apple.list) | [Apple](Bundles/DomainSet/Apple.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Apple.list) |
+| **Apple 全服务（含 APNs 官方 IP）**（合并全部 Apple 系统、iCloud、App Store、音乐、地图、推送（含 APNs 官方 IPv4/IPv6 网段）、更新与官网商城） | 36 | 135 | 含 IP | [Apple](Bundles/RuleSet/Apple.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Apple.list) | 含 IP，请用 RULE-SET |
 | **Google 核心服务**（合并搜索、账号、Drive、Gmail、Meet、FCM、Play、云平台及 Firebase 等（不含 YouTube 与 AI）） | 26 | 84 | 纯域名 | [Google](Bundles/RuleSet/Google.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Google.list) | [Google](Bundles/DomainSet/Google.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Google.list) |
 | **Microsoft 全服务**（合并 Microsoft 365、OneDrive、Outlook、Teams、Azure、Edge、Windows 更新与 VS Code） | 24 | 106 | 纯域名 | [Microsoft](Bundles/RuleSet/Microsoft.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Microsoft.list) | [Microsoft](Bundles/DomainSet/Microsoft.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Microsoft.list) |
 | **GitHub 完整开发与 Actions**（合并 GitHub 主站、资源托管、Actions 调度与 140 个存储节点、构建证明） | 4 | 167 | 纯域名 | [GitHub](Bundles/RuleSet/GitHub.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/GitHub.list) | [GitHub](Bundles/DomainSet/GitHub.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/GitHub.list) |

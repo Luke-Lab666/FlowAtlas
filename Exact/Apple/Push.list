@@ -1,2 +1,8 @@
+DOMAIN,api.development.push.apple.com
 DOMAIN,api.push.apple.com
 DOMAIN,api.sandbox.push.apple.com
+DOMAIN,courier.push.apple.com
+DOMAIN,init-p01md.apple.com
+DOMAIN,init-p01st.push.apple.com
+DOMAIN,init-s01st.push.apple.com
+DOMAIN,init.push.apple.com

@@ -201,7 +201,7 @@ def catalog(compiled):
         "同一聚合包内自动去重、吸收被后缀覆盖的冗余主机并按类型稳定排序。",
         "",
         "- 纯域名聚合包同时提供 `RULE-SET` 与更省内存的 Surge 原生 `DOMAIN-SET`（精确域写 `host`，后缀写 `.suffix`）。",
-        "- 包含官方服务 IP 的聚合包（如 `Telegram`、`Social-Global`、`Network-DNS`）仅提供 `RULE-SET`，并统一在 IP 行附加 `no-resolve`，避免误用 `DOMAIN-SET` 导致丢规则或触发多余 DNS 解析。",
+        "- 包含官方服务 IP 的聚合包（如 `Apple`、`Telegram`、`Social-Global`、`Network-DNS`）仅提供 `RULE-SET`，并统一在 IP 行附加 `no-resolve`，避免误用 `DOMAIN-SET` 导致丢规则或触发多余 DNS 解析。",
         "",
         " · ".join(f"[{title}](#{title})" for _, title, _ in GROUPS),
     ]

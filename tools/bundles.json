@@ -38,8 +38,8 @@
   {
     "name": "Apple",
     "group": "ecosystem",
-    "title": "Apple 全服务",
-    "description": "合并全部 Apple 系统、iCloud、App Store、音乐、地图、推送、更新与官网商城",
+    "title": "Apple 全服务（含 APNs 官方 IP）",
+    "description": "合并全部 Apple 系统、iCloud、App Store、音乐、地图、推送（含 APNs 官方 IPv4/IPv6 网段）、更新与官网商城",
     "includes": [
       "Surge/Apple/*",
       "Surge/Shopping/AppleStore.list"
