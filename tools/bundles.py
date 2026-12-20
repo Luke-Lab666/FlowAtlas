@@ -9,6 +9,9 @@ from urllib.parse import quote
 import check
 
 NAME_PATTERN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9-]*$")
+LABEL_RE = re.compile(r"^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$")
+DOMAIN_SET_KINDS = frozenset({"DOMAIN", "DOMAIN-SUFFIX"})
+RULE_SET_ONLY_KINDS = frozenset({"DOMAIN-KEYWORD", "DOMAIN-WILDCARD", "IP-CIDR", "IP-CIDR6"})
 GROUPS = (
     ("ecosystem", "生态全家桶", "按同一厂商或产品生态合并入口、认证、API 与资源主机，降低拆单订阅导致的风控或漏匹配。"),
     ("policy", "策略组聚合", "按典型 Surge 策略组场景组合多个服务，适合以 5~15 条规则快速搭建完整分流。"),
@@ -103,7 +106,30 @@ def render_ruleset(name, ordered, source_count):
     return "\n".join(header + body) + "\n"
 
 
+def is_valid_domainset_line(line):
+    """Return True iff line is a valid Surge DOMAIN-SET pure domain or .suffix entry."""
+    if not line or line != line.strip() or "," in line or line.startswith(".."):
+        return False
+    host = line[1:] if line.startswith(".") else line
+    if len(host) > 253 or "." not in host:
+        return False
+    labels = host.split(".")
+    if any(not LABEL_RE.fullmatch(lbl) for lbl in labels):
+        return False
+    if labels[-1].isdigit():
+        return False
+    return True
+
+
+def can_generate_domainset(ordered):
+    """Only pure DOMAIN / DOMAIN-SUFFIX rule sets may generate DOMAIN-SET files."""
+    return bool(ordered) and all(kind in DOMAIN_SET_KINDS for kind, _ in ordered)
+
+
 def render_domainset(name, ordered, source_count):
+    if not can_generate_domainset(ordered):
+        bad = sorted({kind for kind, _ in ordered if kind not in DOMAIN_SET_KINDS})
+        raise ValueError(f"包含非纯域名规则类型，禁止生成 DOMAIN-SET ({name}): {bad}")
     counts = Counter(kind for kind, _ in ordered)
     parts = [f"{k}: {counts[k]}" for k in ("DOMAIN", "DOMAIN-SUFFIX") if counts[k]]
     header = [
@@ -111,7 +137,12 @@ def render_domainset(name, ordered, source_count):
         f"# Rules: {len(ordered)} ({', '.join(parts)})",
         f"# Sources: {source_count} {'file' if source_count == 1 else 'files'}",
     ]
-    body = [value if kind == "DOMAIN" else f".{value}" for kind, value in ordered]
+    body = []
+    for kind, value in ordered:
+        line = value if kind == "DOMAIN" else f".{value}"
+        if not is_valid_domainset_line(line):
+            raise ValueError(f"非法的 DOMAIN-SET 行 ({name}): {line!r}")
+        body.append(line)
     return "\n".join(header + body) + "\n"
 
 
@@ -132,7 +163,7 @@ def compile_bundles(rules, documented, *, root=None):
         rs_path = f"Bundles/RuleSet/{spec['name']}.list"
         outputs[rs_path] = render_ruleset(spec["name"], ordered, len(sources))
         ds_path = None
-        if not has_ip:
+        if can_generate_domainset(ordered):
             ds_path = f"Bundles/DomainSet/{spec['name']}.list"
             outputs[ds_path] = render_domainset(spec["name"], ordered, len(sources))
         results.append({

@@ -156,6 +156,119 @@ class BundleTests(unittest.TestCase):
         covered = {path for item in compiled for path in item["sources"]}
         self.assertEqual(all_files - covered, set())
 
+    def test_domainset_line_by_line_validity_and_match_equivalence(self):
+        """Every DOMAIN-SET file must have valid pure-domain lines and match the exact same host scope as RULE-SET."""
+        # 1. Negative checks on non-domain-set rule kinds & malformed lines
+        for bad_kind, val in (
+            ("DOMAIN-KEYWORD", "openai"),
+            ("DOMAIN-WILDCARD", "*.openai.com"),
+            ("IP-CIDR", "1.1.1.1/32"),
+            ("IP-CIDR6", "2606:4700:4700::1111/128"),
+        ):
+            entries = [("DOMAIN", "example.com"), (bad_kind, val)]
+            self.assertFalse(bundles.can_generate_domainset(entries), bad_kind)
+            with self.assertRaises(ValueError):
+                bundles.render_domainset("BadBundle", entries, 1)
+
+        for invalid_line in (
+            "",
+            "DOMAIN,example.com",
+            "DOMAIN-SUFFIX,example.com",
+            "DOMAIN-KEYWORD,openai",
+            "DOMAIN-WILDCARD,*.openai.com",
+            "*.example.com",
+            "..example.com",
+            "example.com.",
+            "Example.com",
+            "1.1.1.1",
+            "149.154.160.0/20",
+            "2001:b28:f23c::/47",
+            "localhost",
+            "-bad.example.com",
+            "bad-.example.com",
+            "has space.example.com",
+        ):
+            self.assertFalse(bundles.is_valid_domainset_line(invalid_line), f"should reject {invalid_line!r}")
+
+        for valid_line in ("x.com", ".t.me", "api.openai.com", ".disney-plus.net", "12306.cn", ".360buyimg.com"):
+            self.assertTrue(bundles.is_valid_domainset_line(valid_line), f"should accept {valid_line!r}")
+
+        # 2. Verify every generated DOMAIN-SET file on disk line-by-line & probe matching equivalence
+        def match_domainset(host, ds_exact, ds_suffixes):
+            if host in ds_exact:
+                return True
+            parts = host.split(".")
+            return any(".".join(parts[i:]) in ds_suffixes for i in range(len(parts)))
+
+        def match_ruleset(host, rs_rules):
+            parts = host.split(".")
+            for kind, val in rs_rules:
+                if kind == "DOMAIN" and host == val:
+                    return True
+                if kind == "DOMAIN-SUFFIX" and (host == val or host.endswith("." + val)):
+                    return True
+            return False
+
+        ds_dir = check.ROOT / "Bundles/DomainSet"
+        rs_dir = check.ROOT / "Bundles/RuleSet"
+        ds_files = sorted(ds_dir.glob("*.list"))
+        self.assertEqual(len(ds_files), 29)
+
+        total_lines_checked = 0
+        total_probes_checked = 0
+        for ds_path in ds_files:
+            rs_path = rs_dir / ds_path.name
+            self.assertTrue(rs_path.is_file(), f"missing paired RuleSet for {ds_path.name}")
+            self.assertNotEqual(ds_path.resolve(), rs_path.resolve())
+            self.assertNotEqual(ds_path.read_bytes(), rs_path.read_bytes())
+
+            ds_lines = [
+                l for l in ds_path.read_text(encoding="ascii").splitlines()
+                if l and not l.startswith("#")
+            ]
+            rs_lines = [
+                l for l in rs_path.read_text(encoding="ascii").splitlines()
+                if l and not l.startswith("#")
+            ]
+            self.assertEqual(len(ds_lines), len(rs_lines), ds_path.name)
+
+            # Line-by-line pure domain validation + 1:1 conversion parity
+            expected_ds = []
+            rs_rules = []
+            for rs_line in rs_lines:
+                parts = rs_line.split(",")
+                self.assertEqual(len(parts), 2, f"{rs_path.name} non-domain rule: {rs_line}")
+                kind, val = parts
+                self.assertIn(kind, bundles.DOMAIN_SET_KINDS, f"{rs_path.name} invalid kind for DOMAIN-SET: {kind}")
+                rs_rules.append((kind, val))
+                expected_ds.append(val if kind == "DOMAIN" else f".{val}")
+
+            for ds_line in ds_lines:
+                self.assertTrue(bundles.is_valid_domainset_line(ds_line), f"{ds_path.name} invalid line: {ds_line!r}")
+                total_lines_checked += 1
+            self.assertEqual(ds_lines, expected_ds, f"{ds_path.name} conversion mismatch vs {rs_path.name}")
+
+            # Independent matching-scope equivalence across positive & negative boundary probes
+            ds_exact = {l for l in ds_lines if not l.startswith(".")}
+            ds_suffixes = {l[1:] for l in ds_lines if l.startswith(".")}
+            probes = {"unrelated.example.invalid"}
+            for kind, val in rs_rules:
+                probes.add(val)
+                probes.add(f"sub.{val}")
+                probes.add(f"a.b.{val}")
+                probes.add(f"not-{val}")
+                probes.add(f"evil{val}")
+            for probe in probes:
+                self.assertEqual(
+                    match_domainset(probe, ds_exact, ds_suffixes),
+                    match_ruleset(probe, rs_rules),
+                    f"{ds_path.name} match mismatch on probe {probe}",
+                )
+                total_probes_checked += 1
+
+        self.assertGreater(total_lines_checked, 2000)
+        self.assertGreater(total_probes_checked, 10000)
+
     def test_bundles_catalog_matches_files(self):
         text = (check.ROOT / "BUNDLES.md").read_text(encoding="utf-8")
         urls = re.findall(r"\[原文\]\(" + re.escape(check.RAW) + r"([^)]+)\)", text)
