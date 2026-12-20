@@ -4,5 +4,6 @@
 #!arguments-desc=policy: 替换为你的策略组名（如 PROXY、AI 或 DIRECT），默认 DIRECT 以免引用不存在的策略名报错；模块规则会排在现有规则前面。
 
 [Rule]
-# FlowAtlas atomic RULE-SET (Surge/Finance/CITIC.list).
-RULE-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Finance/CITIC.list,{{{policy}}}
+# FlowAtlas atomic RULE-SET (Surge/Finance/CITIC.list) via Pages mirror.
+# Fallback (GitHub Raw): RULE-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Finance/CITIC.list,{{{policy}}}
+RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Surge/Finance/CITIC.list,{{{policy}}}

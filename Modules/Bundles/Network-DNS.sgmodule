@@ -1,8 +1,9 @@
 #!name=FlowAtlas - 公共 DNS 与时间服务
-#!desc=合并全部 DNS 与 NTP 服务（含官方公开 DNS IP，no-resolve）。含第一方官方服务 IP（文件内已带 no-resolve），采用 RULE-SET。启用时请将 policy 改为你自己的策略组名；模块规则会排在现有规则前面。
+#!desc=合并全部 DNS 与 NTP 服务（含官方公开 DNS IP，no-resolve）。含第一方官方服务 IP（文件内已带 no-resolve），采用 RULE-SET（默认走 Pages 镜像，内附 GitHub Raw 备选）。启用时请将 policy 改为你自己的策略组名；模块规则会排在现有规则前面。
 #!arguments=policy:DIRECT
 #!arguments-desc=policy: 替换为你的策略组名（如 PROXY、AI 或 DIRECT），默认 DIRECT 以免引用不存在的策略名报错；模块规则会排在现有规则前面。
 
 [Rule]
-# FlowAtlas IP-enabled bundle (Network-DNS): uses RULE-SET (first-party service IP rows already include no-resolve).
-RULE-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Network-DNS.list,{{{policy}}}
+# FlowAtlas IP-enabled bundle (Network-DNS): uses RULE-SET via Pages mirror (first-party service IP rows already include no-resolve).
+# Fallback (GitHub Raw): RULE-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Network-DNS.list,{{{policy}}}
+RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/RuleSet/Network-DNS.list,{{{policy}}}

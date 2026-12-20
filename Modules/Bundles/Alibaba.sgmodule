@@ -1,8 +1,9 @@
 #!name=FlowAtlas - 阿里系国内服务
-#!desc=合并淘宝、天猫、1688、闲鱼、支付宝、阿里云、钉钉、高德、饿了么、盒马、飞猪、菜鸟、优酷与公共 CDN。纯域名聚合包，采用 Surge 原生 DOMAIN-SET。启用时请将 policy 改为你自己的策略组名；模块规则会排在现有规则前面。
+#!desc=合并淘宝、天猫、1688、闲鱼、支付宝、阿里云、钉钉、高德、饿了么、盒马、飞猪、菜鸟、优酷与公共 CDN。纯域名聚合包，采用 Surge 原生 DOMAIN-SET（默认走 Pages 镜像，内附 GitHub Raw 备选）。启用时请将 policy 改为你自己的策略组名；模块规则会排在现有规则前面。
 #!arguments=policy:DIRECT
 #!arguments-desc=policy: 替换为你的策略组名（如 PROXY、AI 或 DIRECT），默认 DIRECT 以免引用不存在的策略名报错；模块规则会排在现有规则前面。
 
 [Rule]
-# FlowAtlas pure-domain bundle (Alibaba): uses Surge native DOMAIN-SET; rules are inserted before existing rules.
-DOMAIN-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Alibaba.list,{{{policy}}}
+# FlowAtlas pure-domain bundle (Alibaba): uses Surge native DOMAIN-SET via Pages mirror (GitHub Raw fallback below).
+# Fallback (GitHub Raw): DOMAIN-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Alibaba.list,{{{policy}}}
+DOMAIN-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/DomainSet/Alibaba.list,{{{policy}}}

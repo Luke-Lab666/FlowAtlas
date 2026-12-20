@@ -10,8 +10,12 @@ import exact
 import modules
 import regions
 
-RULE_LINE_RE = re.compile(
-    r"^(DOMAIN-SET|RULE-SET),(https://raw\.githubusercontent\.com/Luke-Lab666/FlowAtlas/main/[^\s,]+\.list),(\{\{\{policy\}\}\})(,no-resolve)?$"
+MIRROR_PREFIX = modules.PAGES_BASE + modules.PAGES_LISTS_PREFIX
+MIRROR_RULE_RE = re.compile(
+    r"^(DOMAIN-SET|RULE-SET),(" + re.escape(MIRROR_PREFIX) + r"[^\s,]+\.list),(\{\{\{policy\}\}\})(,no-resolve)?$"
+)
+RAW_FALLBACK_RE = re.compile(
+    r"^# Fallback \(GitHub Raw\): (DOMAIN-SET|RULE-SET),(" + re.escape(check.RAW) + r"[^\s,]+\.list),(\{\{\{policy\}\}\})(,no-resolve)?$"
 )
 
 
@@ -68,21 +72,32 @@ class ModulesTests(unittest.TestCase):
             self.assertIn("[Rule]", lines, f"{rel} missing [Rule]")
 
             rule_idx = lines.index("[Rule]")
-            rule_lines = [l for l in lines[rule_idx + 1:] if l and not l.startswith("#")]
-            self.assertEqual(len(rule_lines), 1, f"{rel} should contain exactly one rule line")
+            after_rule = lines[rule_idx + 1:]
+            rule_lines = [l for l in after_rule if l and not l.startswith("#")]
+            fallback_lines = [l for l in after_rule if l.startswith("# Fallback (GitHub Raw): ")]
+            self.assertEqual(len(rule_lines), 1, f"{rel} should contain exactly one active rule line")
+            self.assertEqual(len(fallback_lines), 1, f"{rel} should contain exactly one GitHub Raw fallback comment")
             rule_line = rule_lines[0]
+            fallback_line = fallback_lines[0]
 
             # Never hardcode PROXY or non-parameterized policy
             self.assertNotIn(",PROXY", rule_line, f"{rel} must not hardcode PROXY")
-            match = RULE_LINE_RE.fullmatch(rule_line)
-            self.assertIsNotNone(match, f"{rel} invalid rule line: {rule_line}")
-            kind, ref_url, placeholder, no_resolve = match.groups()
+            match = MIRROR_RULE_RE.fullmatch(rule_line)
+            self.assertIsNotNone(match, f"{rel} invalid active mirror rule line: {rule_line}")
+            kind, mirror_url, placeholder, no_resolve = match.groups()
             self.assertEqual(placeholder, "{{{policy}}}")
 
-            # Verify referenced raw URL maps to an existing .list file in the repository
-            self.assertTrue(ref_url.startswith(check.RAW))
-            target_rel = unquote(ref_url[len(check.RAW):])
-            self.assertEqual(ref_url, check.RAW + quote(target_rel), f"{rel} raw URL encoding mismatch")
+            fb_match = RAW_FALLBACK_RE.fullmatch(fallback_line)
+            self.assertIsNotNone(fb_match, f"{rel} invalid GitHub Raw fallback line: {fallback_line}")
+            fb_kind, raw_url, fb_placeholder, fb_no_resolve = fb_match.groups()
+            self.assertEqual((fb_kind, fb_placeholder, fb_no_resolve), (kind, placeholder, no_resolve))
+
+            # Verify both mirror and raw URLs map to the exact same existing .list file in the repository
+            target_rel = unquote(mirror_url[len(MIRROR_PREFIX):])
+            raw_target_rel = unquote(raw_url[len(check.RAW):])
+            self.assertEqual(target_rel, raw_target_rel, f"{rel} mirror/raw target mismatch")
+            self.assertEqual(mirror_url, MIRROR_PREFIX + quote(target_rel), f"{rel} mirror URL encoding mismatch")
+            self.assertEqual(raw_url, check.RAW + quote(target_rel), f"{rel} raw URL encoding mismatch")
             self.assertTrue((check.ROOT / target_rel).is_file(), f"{rel} points to missing file {target_rel}")
 
             # Verify DOMAIN-SET vs RULE-SET & Region no-resolve semantics
@@ -96,12 +111,11 @@ class ModulesTests(unittest.TestCase):
                     self.assertTrue(target_rel.startswith("Bundles/DomainSet/"))
                 self.assertIsNone(no_resolve)
             elif rel.startswith("Modules/Regions/APNIC/"):
+                # ALL region modules (including CN*) MUST default to no-resolve because modules prepend before [Rule]
                 self.assertEqual(kind, "RULE-SET")
+                self.assertEqual(no_resolve, ",no-resolve", f"{rel} must append no-resolve")
                 self.assertIn("no-resolve", meta["desc"])
-                if Path(rel).stem.startswith("CN"):
-                    self.assertIsNone(no_resolve)
-                else:
-                    self.assertEqual(no_resolve, ",no-resolve")
+                self.assertIn("[Rule] 末尾", meta["desc"])
             else:
                 self.assertEqual(kind, "RULE-SET")
                 self.assertIsNone(no_resolve)

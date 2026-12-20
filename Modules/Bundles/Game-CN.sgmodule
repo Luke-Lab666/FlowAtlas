@@ -1,8 +1,9 @@
 #!name=FlowAtlas - 国内游戏平台
-#!desc=蒸汽平台、WeGame、王者荣耀、国服英雄联盟/无畏契约/魔兽/我的世界与腾讯游戏。纯域名聚合包，采用 Surge 原生 DOMAIN-SET。启用时请将 policy 改为你自己的策略组名；模块规则会排在现有规则前面。
+#!desc=蒸汽平台、WeGame、王者荣耀、国服英雄联盟/无畏契约/魔兽/我的世界与腾讯游戏。纯域名聚合包，采用 Surge 原生 DOMAIN-SET（默认走 Pages 镜像，内附 GitHub Raw 备选）。启用时请将 policy 改为你自己的策略组名；模块规则会排在现有规则前面。
 #!arguments=policy:DIRECT
 #!arguments-desc=policy: 替换为你的策略组名（如 PROXY、AI 或 DIRECT），默认 DIRECT 以免引用不存在的策略名报错；模块规则会排在现有规则前面。
 
 [Rule]
-# FlowAtlas pure-domain bundle (Game-CN): uses Surge native DOMAIN-SET; rules are inserted before existing rules.
-DOMAIN-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Game-CN.list,{{{policy}}}
+# FlowAtlas pure-domain bundle (Game-CN): uses Surge native DOMAIN-SET via Pages mirror (GitHub Raw fallback below).
+# Fallback (GitHub Raw): DOMAIN-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Game-CN.list,{{{policy}}}
+DOMAIN-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/DomainSet/Game-CN.list,{{{policy}}}

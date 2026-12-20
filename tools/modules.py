@@ -8,6 +8,7 @@ import check
 PAGES_BASE = "https://luke-lab666.github.io/FlowAtlas/"
 MODULE_ROOT = "Modules"
 PAGES_MODULES_PREFIX = "modules/"
+PAGES_LISTS_PREFIX = "lists/"
 
 REGION_NAMES = {
     "CN": "中国大陆",
@@ -27,7 +28,7 @@ DEFAULT_ARGUMENTS_DESC = (
 )
 REGION_ARGUMENTS_DESC = (
     "policy: 替换为你的策略组名（如 DIRECT 或 PROXY），默认 DIRECT；"
-    "模块规则会排在现有规则前面，地区 IP 请注意 no-resolve 对本地 DNS 解析的影响。"
+    "模块规则会排在现有规则前面，因此默认附带 no-resolve；如需域名兜底直连/分流，请将 RULE-SET 写到主配置 [Rule] 末尾。"
 )
 
 
@@ -56,6 +57,12 @@ def pages_module_url(module_rel):
         raise ValueError(f"模块路径必须以 {prefix} 开头: {module_rel}")
     subpath = module_rel[len(prefix):]
     return PAGES_BASE + PAGES_MODULES_PREFIX + quote(subpath)
+
+
+def pages_list_url(list_rel):
+    if not list_rel.endswith(".list"):
+        raise ValueError(f"规则文件路径必须以 .list 结尾: {list_rel}")
+    return PAGES_BASE + PAGES_LISTS_PREFIX + quote(list_rel)
 
 
 def raw_module_url(module_rel):
@@ -108,7 +115,7 @@ def load_specific_meta(root, required_paths):
     return meta
 
 
-def render_module(name, desc, rule_line, *, comment, arguments_desc=DEFAULT_ARGUMENTS_DESC):
+def render_module(name, desc, rule_line, fallback_line, *, comment, arguments_desc=DEFAULT_ARGUMENTS_DESC):
     lines = [
         f"#!name={_single_line(name)}",
         f"#!desc={_single_line(desc)}",
@@ -117,9 +124,20 @@ def render_module(name, desc, rule_line, *, comment, arguments_desc=DEFAULT_ARGU
         "",
         "[Rule]",
         f"# {_single_line(comment)}",
+        f"# Fallback (GitHub Raw): {fallback_line}",
         rule_line,
     ]
     return "\n".join(lines) + "\n"
+
+
+def _format_rule_pair(kind, list_rel, *, no_resolve=False):
+    suffix = ",no-resolve" if no_resolve else ""
+    mirror_url = pages_list_url(list_rel)
+    raw_url = check.RAW + quote(list_rel)
+    return (
+        f"{kind},{mirror_url},{{{{{{policy}}}}}}{suffix}",
+        f"{kind},{raw_url},{{{{{{policy}}}}}}{suffix}",
+    )
 
 
 def compile_modules(rules, meta_regions, compiled_bundles, exact_files, *, root=check.ROOT):
@@ -140,21 +158,19 @@ def compile_modules(rules, meta_regions, compiled_bundles, exact_files, *, root=
         ds_path = item["domainset"]
         mod_rel = module_rel_path("bundles", rs_path)
         if ds_path and not item["has_ip"]:
-            target_url = check.RAW + quote(ds_path)
-            rule_line = f"DOMAIN-SET,{target_url},{{{{{{policy}}}}}}"
+            rule_line, fallback_line = _format_rule_pair("DOMAIN-SET", ds_path)
             comment = (
                 f"FlowAtlas pure-domain bundle ({spec['name']}): "
-                "uses Surge native DOMAIN-SET; rules are inserted before existing rules."
+                "uses Surge native DOMAIN-SET via Pages mirror (GitHub Raw fallback below)."
             )
-            fmt_note = "纯域名聚合包，采用 Surge 原生 DOMAIN-SET。"
+            fmt_note = "纯域名聚合包，采用 Surge 原生 DOMAIN-SET（默认走 Pages 镜像，内附 GitHub Raw 备选）。"
         else:
-            target_url = check.RAW + quote(rs_path)
-            rule_line = f"RULE-SET,{target_url},{{{{{{policy}}}}}}"
+            rule_line, fallback_line = _format_rule_pair("RULE-SET", rs_path)
             comment = (
                 f"FlowAtlas IP-enabled bundle ({spec['name']}): "
-                "uses RULE-SET (first-party service IP rows already include no-resolve)."
+                "uses RULE-SET via Pages mirror (first-party service IP rows already include no-resolve)."
             )
-            fmt_note = "含第一方官方服务 IP（文件内已带 no-resolve），采用 RULE-SET。"
+            fmt_note = "含第一方官方服务 IP（文件内已带 no-resolve），采用 RULE-SET（默认走 Pages 镜像，内附 GitHub Raw 备选）。"
         desc = (
             f"{spec['description']}。{fmt_note}"
             "启用时请将 policy 改为你自己的策略组名；模块规则会排在现有规则前面。"
@@ -163,6 +179,7 @@ def compile_modules(rules, meta_regions, compiled_bundles, exact_files, *, root=
             f"FlowAtlas - {spec['title']}",
             desc,
             rule_line,
+            fallback_line,
             comment=comment,
         )
 
@@ -171,11 +188,11 @@ def compile_modules(rules, meta_regions, compiled_bundles, exact_files, *, root=
         stem = Path(rel).stem
         title = service_labels.get(rel, stem)
         mod_rel = module_rel_path("surge", rel)
-        target_url = check.RAW + quote(rel)
+        rule_line, fallback_line = _format_rule_pair("RULE-SET", rel)
         has_ip = rel in ip_files
         ip_note = "含第一方官方服务 IP（文件内已带 no-resolve）。" if has_ip else ""
         comment = (
-            f"FlowAtlas atomic RULE-SET ({rel})"
+            f"FlowAtlas atomic RULE-SET ({rel}) via Pages mirror"
             + (" with first-party no-resolve service IPs." if has_ip else ".")
         )
         desc = (
@@ -185,7 +202,8 @@ def compile_modules(rules, meta_regions, compiled_bundles, exact_files, *, root=
         outputs[mod_rel] = render_module(
             f"FlowAtlas - {title}",
             desc,
-            f"RULE-SET,{target_url},{{{{{{policy}}}}}}",
+            rule_line,
+            fallback_line,
             comment=comment,
         )
 
@@ -195,7 +213,7 @@ def compile_modules(rules, meta_regions, compiled_bundles, exact_files, *, root=
         stem = Path(rel).stem
         title = service_labels.get(surge_rel, stem)
         mod_rel = module_rel_path("exact", rel)
-        target_url = check.RAW + quote(rel)
+        rule_line, fallback_line = _format_rule_pair("RULE-SET", rel)
         desc = (
             f"严格单主机精确版（仅 DOMAIN，{rel}）。"
             "启用时请将 policy 改为你自己的策略组名；模块规则会排在现有规则前面。"
@@ -203,15 +221,16 @@ def compile_modules(rules, meta_regions, compiled_bundles, exact_files, *, root=
         outputs[mod_rel] = render_module(
             f"FlowAtlas 精确版 - {title}",
             desc,
-            f"RULE-SET,{target_url},{{{{{{policy}}}}}}",
-            comment=f"FlowAtlas exact host-only RULE-SET ({rel}).",
+            rule_line,
+            fallback_line,
+            comment=f"FlowAtlas exact host-only RULE-SET ({rel}) via Pages mirror.",
         )
 
     # 4. Specific sub-service files (DOMAIN-only RULE-SET format)
     for rel in specific_paths:
         info = specific_meta[rel]
         mod_rel = module_rel_path("specific", rel)
-        target_url = check.RAW + quote(rel)
+        rule_line, fallback_line = _format_rule_pair("RULE-SET", rel)
         desc = (
             f"从 {info['parentLabel']} 提取的单一业务细分主机（{rel}）。"
             "模块规则天然排在主配置规则之前，启用时请将 policy 改为你自己的策略组名。"
@@ -219,11 +238,12 @@ def compile_modules(rules, meta_regions, compiled_bundles, exact_files, *, root=
         outputs[mod_rel] = render_module(
             f"FlowAtlas 细分版 - {info['title']}",
             desc,
-            f"RULE-SET,{target_url},{{{{{{policy}}}}}}",
-            comment=f"FlowAtlas specific sub-service RULE-SET ({rel}); evaluated ahead of main profile rules.",
+            rule_line,
+            fallback_line,
+            comment=f"FlowAtlas specific sub-service RULE-SET ({rel}) via Pages mirror; evaluated ahead of main profile rules.",
         )
 
-    # 5. Regions APNIC IP files (with explicit no-resolve semantics & documentation)
+    # 5. Regions APNIC IP files: ALL region modules default to no-resolve because modules prepend before main profile rules
     for name in meta_regions["files"]:
         rel = f"Regions/APNIC/{name}"
         cc = name.split("-")[0].split(".")[0]
@@ -237,32 +257,32 @@ def compile_modules(rules, meta_regions, compiled_bundles, exact_files, *, root=
         else:
             proto = "IPv4+IPv6 合并版"
         mod_rel = module_rel_path("regions", rel)
-        target_url = check.RAW + quote(rel)
+        rule_line, fallback_line = _format_rule_pair("RULE-SET", rel, no_resolve=True)
         if cc == "CN":
-            rule_line = f"RULE-SET,{target_url},{{{{{{policy}}}}}}"
             comment = (
-                f"APNIC {cc} IP RULE-SET ({rel}): omits no-resolve by default so local DNS can resolve domestic hosts; "
-                "append ,no-resolve if you do not want local DNS resolution. Note: module rules run before main profile rules."
+                f"APNIC {cc} IP RULE-SET ({rel}) via Pages mirror: appends no-resolve by default because module rules "
+                "run before main profile rules; for domain fallback direct routing, place RULE-SET without no-resolve at the end of [Rule] in your main profile."
             )
             desc = (
                 f"APNIC 登记{cc_label}（{cc}）{proto}网段。"
-                "默认不加 no-resolve 以便本地 DNS 命中国内 IP 直连（如不想触发本地 DNS 可手动追加 no-resolve）；"
-                "注意模块规则会排在主配置规则之前，建议仅按需启用并在启用时设置 policy。"
+                "因模块规则会排在主配置规则之前，默认附带 no-resolve 避免提前触发本地 DNS 解析；"
+                "如需做域名兜底直连，请将不带 no-resolve 的 RULE-SET 写到主配置 [Rule] 末尾。启用时请将 policy 改为你的策略组名。"
             )
         else:
-            rule_line = f"RULE-SET,{target_url},{{{{{{policy}}}}}},no-resolve"
             comment = (
-                f"APNIC {cc} IP RULE-SET ({rel}): appends no-resolve to avoid triggering local DNS lookups "
-                "for unresolved domains. Note: module rules run before main profile rules."
+                f"APNIC {cc} IP RULE-SET ({rel}) via Pages mirror: appends no-resolve to avoid triggering local DNS lookups "
+                "ahead of main profile domain rules; place RULE-SET at the end of [Rule] in your main profile if used as fallback."
             )
             desc = (
-                f"APNIC 登记{cc_label}（{cc}）{proto}网段，已附带 no-resolve 避免对未解析域名触发本地 DNS 查询。"
-                "注意模块规则会排在主配置规则之前，启用时请将 policy 改为你自己的策略组名。"
+                f"APNIC 登记{cc_label}（{cc}）{proto}网段。"
+                "因模块规则会排在主配置规则之前，默认附带 no-resolve 避免对未解析域名触发本地 DNS 查询；"
+                "如需做域名兜底分流，请将 RULE-SET 写到主配置 [Rule] 末尾。启用时请将 policy 改为你自己的策略组名。"
             )
         outputs[mod_rel] = render_module(
             f"FlowAtlas 地区 IP - {cc_label} {proto}",
             desc,
             rule_line,
+            fallback_line,
             comment=comment,
             arguments_desc=REGION_ARGUMENTS_DESC,
         )
