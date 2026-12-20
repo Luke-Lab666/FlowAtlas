@@ -1,0 +1,8 @@
+#!name=FlowAtlas 地区 IP - 中国大陆 IPv4+IPv6 合并版
+#!desc=APNIC 登记中国大陆（CN）IPv4+IPv6 合并版网段。默认不加 no-resolve 以便本地 DNS 命中国内 IP 直连（如不想触发本地 DNS 可手动追加 no-resolve）；注意模块规则会排在主配置规则之前，建议仅按需启用并在启用时设置 policy。
+#!arguments=policy:DIRECT
+#!arguments-desc=policy: 替换为你的策略组名（如 DIRECT 或 PROXY），默认 DIRECT；模块规则会排在现有规则前面，地区 IP 请注意 no-resolve 对本地 DNS 解析的影响。
+
+[Rule]
+# APNIC CN IP RULE-SET (Regions/APNIC/CN.list): omits no-resolve by default so local DNS can resolve domestic hosts; append ,no-resolve if you do not want local DNS resolution. Note: module rules run before main profile rules.
+RULE-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/CN.list,{{{policy}}}

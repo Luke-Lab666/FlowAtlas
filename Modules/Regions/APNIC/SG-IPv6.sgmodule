@@ -1,0 +1,8 @@
+#!name=FlowAtlas 地区 IP - 新加坡 IPv6
+#!desc=APNIC 登记新加坡（SG）IPv6网段，已附带 no-resolve 避免对未解析域名触发本地 DNS 查询。注意模块规则会排在主配置规则之前，启用时请将 policy 改为你自己的策略组名。
+#!arguments=policy:DIRECT
+#!arguments-desc=policy: 替换为你的策略组名（如 DIRECT 或 PROXY），默认 DIRECT；模块规则会排在现有规则前面，地区 IP 请注意 no-resolve 对本地 DNS 解析的影响。
+
+[Rule]
+# APNIC SG IP RULE-SET (Regions/APNIC/SG-IPv6.list): appends no-resolve to avoid triggering local DNS lookups for unresolved domains. Note: module rules run before main profile rules.
+RULE-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/SG-IPv6.list,{{{policy}}},no-resolve

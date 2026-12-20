@@ -19,6 +19,7 @@
 | [Exact/](Exact/) · [目录](EXACT.md) | 严格单主机版（仅 `DOMAIN`，自动派生） | 不希望通配后缀误伤同域其他业务时使用 |
 | [Specific/](Specific/) · [目录](SPECIFIC.md) | 业务细分主机（登录、下载、推流、API 等，仅 `DOMAIN`） | 置于主库/聚合包之前，为单一子功能单独指派策略 |
 | [Regions/](Regions/) · [说明](Regions/README.md) | APNIC 8 地区 IPv4 / IPv6 与合并版 `CC.list` | 放在域名规则之后，按登记地区做直连或分流兜底 |
+| [Modules/](Modules/) | 自动编译的 Surge `.sgmodule` 一键导入模块（随 Pages 同步发布） | 在线一键导入或扫码导入 Surge，启用时将 `policy` 改为你的策略组名 |
 | [site/](site/) · [tools/](tools/) | GitHub Pages 前端源码与全标准库校验/构建/抓包回放脚本 | 本地校验、刷新索引、构建 Pages 与回放 Surge 日志 |
 | 核验与溯源文档 | [SOURCES.md](SOURCES.md)、[REVIEW.md](REVIEW.md)、[MAINTENANCE.md](MAINTENANCE.md)、[CHANGELOG.md](CHANGELOG.md) 及 [docs/audits/](docs/audits/) 历史核验归档、[LICENSE](LICENSE) | 查阅每条规则的第一方出处、过时/未解析标注与历史审计 |
 

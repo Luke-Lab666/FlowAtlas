@@ -11,6 +11,7 @@ import bundles
 import check
 from check import RAW, ROOT, load_rules, load_samples, check_sources, check_pending, check_specific
 import exact
+import modules
 import regions
 import verify_links
 
@@ -231,8 +232,16 @@ def main():
     stale_bundles = (set(bundle_root.rglob("*.list")) if bundle_root.exists() else set()) - generated_bundles.keys()
     if stale_bundles:
         raise ValueError(f"请核对不再生成的聚合文件 {sorted(stale_bundles)}")
+    module_outputs = modules.compile_modules(rules, meta, compiled_bundles, exact_files, root=ROOT)
+    print(f"Surge 模块 {len(module_outputs)} 份（自动从规则源文件编译）")
+    generated_modules = {ROOT / rel: content for rel, content in module_outputs.items()}
+    module_root = ROOT / modules.MODULE_ROOT
+    stale_modules = (set(module_root.rglob("*.sgmodule")) if module_root.exists() else set()) - generated_modules.keys()
+    if stale_modules:
+        raise ValueError(f"请核对不再生成的模块文件 {sorted(stale_modules)}")
     outputs.update(generated_exact)
     outputs.update(generated_bundles)
+    outputs.update(generated_modules)
     for path, content in outputs.items():
         if not path.exists() or path.read_text(encoding="utf-8") != content:
             if not args.refresh:

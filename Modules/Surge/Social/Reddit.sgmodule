@@ -1,0 +1,8 @@
+#!name=FlowAtlas - Reddit
+#!desc=主库单服务规则（Surge/Social/Reddit.list）。启用时请将 policy 改为你自己的策略组名；模块规则会排在现有规则前面。
+#!arguments=policy:DIRECT
+#!arguments-desc=policy: 替换为你的策略组名（如 PROXY、AI 或 DIRECT），默认 DIRECT 以免引用不存在的策略名报错；模块规则会排在现有规则前面。
+
+[Rule]
+# FlowAtlas atomic RULE-SET (Surge/Social/Reddit.list).
+RULE-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Reddit.list,{{{policy}}}
