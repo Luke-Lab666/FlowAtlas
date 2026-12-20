@@ -2,3 +2,4 @@ DOMAIN,pay.google.com
 DOMAIN,wallet.google.com
 DOMAIN,payments.google.com
 DOMAIN,walletobjects.googleapis.com
+DOMAIN-SUFFIX,pay.google

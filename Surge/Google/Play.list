@@ -10,3 +10,5 @@ DOMAIN,playgrouping.googleapis.com
 DOMAIN,playintegrity.googleapis.com
 DOMAIN,play.app.goo.gl
 DOMAIN,playatoms-pa.googleapis.com
+DOMAIN-SUFFIX,play.google
+DOMAIN-SUFFIX,googleplay.com

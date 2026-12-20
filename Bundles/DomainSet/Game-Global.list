@@ -1,45 +1,18 @@
 # FlowAtlas Bundle: Game-Global (DOMAIN-SET)
-# Rules: 254 (DOMAIN: 43, DOMAIN-SUFFIX: 211)
+# Rules: 231 (DOMAIN: 16, DOMAIN-SUFFIX: 215)
 # Sources: 40 files
 api.gog.com
-api.steampowered.com
 auth.gog.com
-avatars.akamai.steamstatic.com
-avatars.fastly.steamstatic.com
-avatars.steamstatic.com
-cdn.akamai.steamstatic.com
-cdn.fastly.steamstatic.com
-checkout.steampowered.com
-clan.akamai.steamstatic.com
-clan.fastly.steamstatic.com
-clientconfig.akamai.steamstatic.com
-community.akamai.steamstatic.com
-community.fastly.steamstatic.com
-community.steamstatic.com
 content-system.gog.com
 content.warframe.com
 gaming.amazon.com
 gog.com
 gogalaxy.gog-statics.com
-help.steampowered.com
 images.gog.com
 login.gog.com
-login.steampowered.com
 luna.amazon.com
-media.steampowered.com
-partner.steam-api.com
-partner.steamgames.com
-partner.steampowered.com
-shared.akamai.steamstatic.com
-shared.fastly.steamstatic.com
 steamcdn-a.akamaihd.net
-store.akamai.steamstatic.com
-store.fastly.steamstatic.com
-store.steampowered.com
-store.steamstatic.com
 store.warframe.com
-video.akamai.steamstatic.com
-video.fastly.steamstatic.com
 warframe.com
 webinstallers.gog-statics.com
 www.gog.com
@@ -210,13 +183,17 @@ www.warframe.com
 .starcraft.com
 .starcraft2.com
 .starrails.com
+.steam-api.com
 .steam-chat.com
 .steam.tv
 .steambeta.net
 .steamcommunity.com
 .steamcontent.com
 .steamdeck.com
+.steamgames.com
+.steampowered.com
 .steamserver.net
+.steamstatic.com
 .steamusercontent.com
 .take2games.com
 .taptap.io

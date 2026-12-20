@@ -33,3 +33,9 @@ DOMAIN,docs.cloud.google.com
 DOMAIN,docs.cloud.google.cn
 DOMAIN-SUFFIX,cloud.google
 DOMAIN-SUFFIX,googlecloud.com
+DOMAIN-SUFFIX,apigee.com
+DOMAIN-SUFFIX,apigee.net
+DOMAIN-SUFFIX,dialogflow.com
+DOMAIN-SUFFIX,looker.com
+DOMAIN-SUFFIX,mandiant.com
+DOMAIN-SUFFIX,chronicle.security

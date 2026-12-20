@@ -1,7 +1,10 @@
 """Tests for declarative Surge RULE-SET and DOMAIN-SET bundle generation."""
 import ipaddress as ip
+import json
 import re
+import tempfile
 import unittest
+from pathlib import Path
 from urllib.parse import unquote
 
 import bundles
@@ -124,17 +127,15 @@ class BundleTests(unittest.TestCase):
         compiled, outputs = bundles.compile_bundles(rules, docs)
         by_name = {item["spec"]["name"]: item for item in compiled}
 
-        # OpenAI merges ChatGPT + Auth + API + OpenAI and is pure domain.
+        # OpenAI merges ChatGPT + Auth + API + OpenAI, promotes openai.com, and is pure domain.
         openai = by_name["OpenAI"]
         self.assertFalse(openai["has_ip"])
         self.assertIsNotNone(openai["domainset"])
         rs_lines = outputs[openai["ruleset"]].splitlines()
         ds_lines = outputs[openai["domainset"]].splitlines()
-        self.assertIn("DOMAIN,api.openai.com", rs_lines)
-        self.assertIn("DOMAIN-SUFFIX,auth.openai.com", rs_lines)
+        self.assertIn("DOMAIN-SUFFIX,openai.com", rs_lines)
         self.assertIn("DOMAIN-SUFFIX,chatgpt.com", rs_lines)
-        self.assertIn("api.openai.com", ds_lines)
-        self.assertIn(".auth.openai.com", ds_lines)
+        self.assertIn(".openai.com", ds_lines)
         self.assertIn(".chatgpt.com", ds_lines)
 
         # Apple, Telegram, Social-Global, Network-DNS contain IP rules and must be RULE-SET only.
@@ -143,13 +144,50 @@ class BundleTests(unittest.TestCase):
             self.assertIsNone(by_name[name]["domainset"], name)
             self.assertNotIn(f"Bundles/DomainSet/{name}.list", outputs)
 
-        # Apple bundle includes official APNs domains, CNAME targets, and official IPv4/IPv6 ranges.
+        # Apple bundle promotes apple.com/cdn-apple.com and keeps APNs CNAME targets and official IPv4/IPv6 ranges.
         apple_lines = outputs[by_name["Apple"]["ruleset"]].splitlines()
-        self.assertIn("DOMAIN,init-p01md.apple.com", apple_lines)
+        self.assertIn("DOMAIN-SUFFIX,apple.com", apple_lines)
+        self.assertIn("DOMAIN-SUFFIX,cdn-apple.com", apple_lines)
         self.assertIn("DOMAIN-SUFFIX,courier-push-apple.com.akadns.net", apple_lines)
         self.assertIn("DOMAIN-SUFFIX,push-apple.com.akadns.net", apple_lines)
         self.assertIn("IP-CIDR,17.57.144.0/22,no-resolve", apple_lines)
         self.assertIn("IP-CIDR6,2620:149:a44::/48,no-resolve", apple_lines)
+
+        # Google and Microsoft promote first-party split roots while keeping pure DOMAIN-SET and multi-tenant safety.
+        google_rs = outputs[by_name["Google"]["ruleset"]].splitlines()
+        for suf in ("google.com", "googleapis.com", "gstatic.com", "ggpht.com", "googleusercontent.com", "goo.gl", "google.cl", "widevine.com"):
+            self.assertIn(f"DOMAIN-SUFFIX,{suf}", google_rs)
+        self.assertIsNotNone(by_name["Google"]["domainset"])
+        self.assertNotIn("DOMAIN-SUFFIX,google.cn", google_rs)
+
+        ms_rs = outputs[by_name["Microsoft"]["ruleset"]].splitlines()
+        for suf in ("microsoft.com", "live.com", "office.com", "windows.com", "cloud.microsoft"):
+            self.assertIn(f"DOMAIN-SUFFIX,{suf}", ms_rs)
+        self.assertNotIn("DOMAIN-SUFFIX,windows.net", ms_rs)
+        self.assertNotIn("DOMAIN-SUFFIX,trafficmanager.net", ms_rs)
+        self.assertIsNotNone(by_name["Microsoft"]["domainset"])
+
+        # Promote guardrails: reject forbidden multi-tenant roots and undocumented suffixes.
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "tools").mkdir()
+            (root / "tools/bundles.json").write_text(json.dumps([{
+                "name": "Bad", "group": "ecosystem", "title": "Bad", "description": "Bad",
+                "includes": ["Surge/A.list"], "promote_suffixes": ["windows.net"],
+            }]), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                bundles.load_manifest(root=root)
+
+            (root / "tools/bundles.json").write_text(json.dumps([{
+                "name": "Undoc", "group": "ecosystem", "title": "Undoc", "description": "Undoc",
+                "includes": ["Surge/A.list"], "promote_suffixes": ["other.example"],
+            }]), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                bundles.compile_bundles(
+                    {"a.test.example": ("DOMAIN", "Surge/A.list")},
+                    {"a.test.example"},
+                    root=root,
+                )
 
         # Disney merges DisneyPlus + DisneyPlayback + DisneyShared.
         disney_lines = outputs[by_name["Disney"]["ruleset"]].splitlines()
@@ -175,11 +213,11 @@ class BundleTests(unittest.TestCase):
         self.assertIn("DOMAIN-SUFFIX,taobao.com", cn_lines)
         self.assertIn("DOMAIN-SUFFIX,alipay.com", cn_lines)
 
-        # Claude bundle includes Claude Code and SSO domains.
+        # Claude bundle promotes claude.com and anthropic.com (covering code/sso/platform.claude.com).
         claude_lines = outputs[by_name["Claude"]["ruleset"]].splitlines()
-        self.assertIn("DOMAIN,code.claude.com", claude_lines)
-        self.assertIn("DOMAIN,sso.claude.com", claude_lines)
-        self.assertIn("DOMAIN,platform.claude.com", claude_lines)
+        self.assertIn("DOMAIN-SUFFIX,claude.com", claude_lines)
+        self.assertIn("DOMAIN-SUFFIX,anthropic.com", claude_lines)
+        self.assertIn("DOMAIN-SUFFIX,claude.ai", claude_lines)
 
         # Every atomic Surge rule file must be covered by at least one bundle.
         all_files = {path for _, path in rules.values()}

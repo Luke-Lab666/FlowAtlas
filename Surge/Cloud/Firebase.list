@@ -13,3 +13,4 @@ DOMAIN,firebaserules.googleapis.com
 DOMAIN,firebasestorage.googleapis.com
 DOMAIN,identitytoolkit.googleapis.com
 DOMAIN,status.firebase.google.com
+DOMAIN-SUFFIX,firebase.com

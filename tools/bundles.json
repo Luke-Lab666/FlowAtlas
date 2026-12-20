@@ -9,6 +9,9 @@
       "Surge/AI/OpenAI.list",
       "Surge/AI/OpenAI-API.list",
       "Surge/AI/OpenAI-Auth.list"
+    ],
+    "promote_suffixes": [
+      "openai.com"
     ]
   },
   {
@@ -20,6 +23,10 @@
       "Surge/AI/Claude.list",
       "Surge/AI/Anthropic.list",
       "Surge/AI/Anthropic-API.list"
+    ],
+    "promote_suffixes": [
+      "anthropic.com",
+      "claude.com"
     ]
   },
   {
@@ -40,32 +47,58 @@
     "name": "Apple",
     "group": "ecosystem",
     "title": "Apple 全服务（含 APNs 官方 IP）",
-    "description": "合并全部 Apple 系统、iCloud、App Store、音乐、地图、推送（含 APNs 官方 IPv4/IPv6 网段）、更新与官网商城",
+    "description": "合并全部 Apple 系统、iCloud、App Store、音乐、地图、推送（含 APNs 官方 IPv4/IPv6 网段）、更新与官网商城，并自动升格 apple.com / cdn-apple.com 根后缀",
     "includes": [
       "Surge/Apple/*",
       "Surge/Shopping/AppleStore.list"
+    ],
+    "promote_suffixes": [
+      "apple.com",
+      "cdn-apple.com"
     ]
   },
   {
     "name": "Google",
     "group": "ecosystem",
     "title": "Google 核心服务",
-    "description": "合并搜索、账号、地图、Android、Chrome、Workspace、Play、云平台、Firebase 与共享服务等，不含 YouTube 与独立 AI 规则",
+    "description": "合并全球 186 个地区站与全部 Google 核心服务，并自动升格 google.com / googleapis.com / gstatic.com / ggpht.com / googleusercontent.com / goo.gl 等第一方根后缀（不含广告域；YouTube 与 Gemini 若需单独策略请排在前面）",
     "includes": [
       "Surge/Google/*",
       "Surge/Cloud/Firebase.list",
       "Surge/Developer/GoogleMaven.list"
+    ],
+    "promote_suffixes": [
+      "google.com",
+      "googleapis.com",
+      "gstatic.com",
+      "ggpht.com",
+      "googleusercontent.com",
+      "goo.gl",
+      "google.com.hk",
+      "googledrive.com"
     ]
   },
   {
     "name": "Microsoft",
     "group": "ecosystem",
     "title": "Microsoft 全服务",
-    "description": "合并 Microsoft 365、OneDrive、Outlook、Teams、Azure、Edge、应用商店、Defender、Windows 更新与 VS Code",
+    "description": "合并 Microsoft 365、OneDrive、Outlook、Teams、Azure、Bing、Edge、Store、Windows 更新与 VS Code，并自动升格 microsoft.com / live.com / office.com / windows.com 等第一方根后缀（保持多租户 windows.net 精确边界）",
     "includes": [
       "Surge/Microsoft/*",
       "Surge/Developer/VSCode.list",
       "Surge/Network/WindowsTime.list"
+    ],
+    "promote_suffixes": [
+      "microsoft.com",
+      "live.com",
+      "live.net",
+      "bing.com",
+      "office.com",
+      "office365.com",
+      "windows.com",
+      "skype.com",
+      "cloud.microsoft",
+      "azure.com"
     ]
   },
   {
@@ -78,6 +111,10 @@
       "Surge/Developer/GitHubActionsCompute.list",
       "Surge/Developer/GitHubActionsStorage.list",
       "Surge/Developer/GitHubAttestations.list"
+    ],
+    "promote_suffixes": [
+      "githubapp.com",
+      "githubusercontent.com"
     ]
   },
   {
@@ -91,6 +128,12 @@
       "Surge/Game/SteamShared.list",
       "Surge/Game/SteamDownload.list",
       "Surge/Game/Steamworks.list"
+    ],
+    "promote_suffixes": [
+      "steampowered.com",
+      "steamstatic.com",
+      "steamgames.com",
+      "steam-api.com"
     ]
   },
   {
@@ -200,6 +243,11 @@
       "Surge/AI/Wenxin.list",
       "Surge/AI/Yuanbao.list",
       "Surge/AI/Zhipu.list"
+    ],
+    "promote_suffixes": [
+      "openai.com",
+      "anthropic.com",
+      "claude.com"
     ]
   },
   {
@@ -236,6 +284,11 @@
     "description": "合并 Surge/AI 分类下全部 AI 服务规则",
     "includes": [
       "Surge/AI/*"
+    ],
+    "promote_suffixes": [
+      "openai.com",
+      "anthropic.com",
+      "claude.com"
     ]
   },
   {
@@ -323,6 +376,10 @@
     ],
     "excludes": [
       "Surge/Developer/Gitee.list"
+    ],
+    "promote_suffixes": [
+      "githubapp.com",
+      "githubusercontent.com"
     ]
   },
   {
@@ -345,6 +402,12 @@
       "Surge/Game/ValorantCN.list",
       "Surge/Game/WeGame.list",
       "Surge/Game/WoWCN.list"
+    ],
+    "promote_suffixes": [
+      "steampowered.com",
+      "steamstatic.com",
+      "steamgames.com",
+      "steam-api.com"
     ]
   },
   {

@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Gemini (DOMAIN-SET)
-# Rules: 22 (DOMAIN: 19, DOMAIN-SUFFIX: 3)
+# Rules: 23 (DOMAIN: 19, DOMAIN-SUFFIX: 4)
 # Sources: 6 files
 ai.google.dev
 aicode.googleapis.com
@@ -21,5 +21,6 @@ jules.google.com
 notebook.google.com
 notebooklm.google.com
 .antigravity.google
+.deepmind.com
 .deepmind.google
 .labs.google

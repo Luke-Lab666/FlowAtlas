@@ -7,3 +7,7 @@ DOMAIN,keep.googleapis.com
 DOMAIN,knowledge.workspace.google.com
 DOMAIN,tasks.googleapis.com
 DOMAIN,workspace.google.com
+DOMAIN-SUFFIX,workspace.google
+DOMAIN-SUFFIX,googleworkspace.com
+DOMAIN-SUFFIX,gsuite.com
+DOMAIN-SUFFIX,googleapps.com

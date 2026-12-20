@@ -17,3 +17,7 @@ DOMAIN-SUFFIX,web.dev
 DOMAIN-SUFFIX,material.io
 DOMAIN-SUFFIX,bazel.build
 DOMAIN-SUFFIX,protobuf.dev
+DOMAIN-SUFFIX,developers.google
+DOMAIN-SUFFIX,v8.dev
+DOMAIN-SUFFIX,polymer-project.org
+DOMAIN-SUFFIX,lit.dev

@@ -1,16 +1,13 @@
 # FlowAtlas Bundle: Developer (DOMAIN-SET)
-# Rules: 345 (DOMAIN: 203, DOMAIN-SUFFIX: 142)
+# Rules: 325 (DOMAIN: 182, DOMAIN-SUFFIX: 143)
 # Sources: 47 files
 archive.ubuntu.com
 assets.ubuntu.com
-avatars.githubusercontent.com
 bugs.python.org
-camo.githubusercontent.com
 cdimage.ubuntu.com
 changelogs.ubuntu.com
 cloud-images.ubuntu.com
 cn.ubuntu.com
-desktop.githubusercontent.com
 developer.nvidia.cn
 devguide.python.org
 discourse.ubuntu.com
@@ -19,31 +16,17 @@ docker-pinata-support.s3.amazonaws.com
 docs.python.org
 documentation.ubuntu.com
 esm.ubuntu.com
-fulcio.githubapp.com
-github-cloud.githubusercontent.com
 github-cloud.s3.amazonaws.com
-github-registry-files.githubusercontent.com
-github-releases.githubusercontent.com
-hosted-compute-request-orchestrator-gccus02-01.githubapp.com
-hosted-compute-request-orchestrator-gccus02-02.githubapp.com
-hosted-compute-request-orchestrator-prod-eus-01.githubapp.com
-hosted-compute-request-orchestrator-prod-eus-02.githubapp.com
-hosted-compute-request-orchestrator-prod-iad-01.githubapp.com
-hosted-compute-request-orchestrator-prod-iad-02.githubapp.com
 maven.google.com
 mavenregistryv2prod.blob.core.windows.net
-media.githubusercontent.com
 motd.ubuntu.com
 npmregistryv2prod.blob.core.windows.net
 nugetregistryv2prod.blob.core.windows.net
-objects-origin.githubusercontent.com
-objects.githubusercontent.com
 old-releases.ubuntu.com
 packages.ubuntu.com
 packaging.python.org
 peps.python.org
 ports.ubuntu.com
-private-user-images.githubusercontent.com
 productionresultssa0.blob.core.windows.net
 productionresultssa1.blob.core.windows.net
 productionresultssa10.blob.core.windows.net
@@ -186,16 +169,12 @@ productionresultssa8.blob.core.windows.net
 productionresultssa9.blob.core.windows.net
 pypi.python.org
 python.org
-raw.githubusercontent.com
-release-assets.githubusercontent.com
 releases.ubuntu.com
 repo.maven.apache.org
 rubygemsregistryv2prod.blob.core.windows.net
 security.ubuntu.com
 status.python.org
-timestamp.githubapp.com
 ubuntu.com
-user-images.githubusercontent.com
 vscode-sync-insiders.trafficmanager.net
 vscode-sync.trafficmanager.net
 vscode.blob.core.windows.net
@@ -204,7 +183,6 @@ wiki.python.org
 wiki.ubuntu.com
 www.python.org
 www.ubuntu.com
-.actions.githubusercontent.com
 .allizom.org
 .askubuntu.com
 .astral.sh
@@ -244,10 +222,12 @@ www.ubuntu.com
 .github.community
 .github.dev
 .github.new
+.githubapp.com
 .githubassets.com
 .githubnext.com
 .githubstatus.com
 .githubuniverse.com
+.githubusercontent.com
 .gitlab-static.net
 .gitlab.com
 .gitlab.net

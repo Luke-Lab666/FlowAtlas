@@ -1,24 +1,10 @@
 # FlowAtlas Bundle: Claude (DOMAIN-SET)
-# Rules: 21 (DOMAIN: 16, DOMAIN-SUFFIX: 5)
+# Rules: 7 (DOMAIN-SUFFIX: 7)
 # Sources: 3 files
-academy.claude.com
-anthropic.com
-api.anthropic.com
-assets-proxy.anthropic.com
-claude.com
-code.claude.com
-console.anthropic.com
-docs.anthropic.com
-mcp-proxy.anthropic.com
-platform.claude.com
-sso.claude.com
-status.anthropic.com
-support.claude.com
-trust.anthropic.com
-www.anthropic.com
-www.claude.com
 .anthropic.ai
+.anthropic.com
 .clau.de
 .claude.ai
+.claude.com
 .claudemcpcontent.com
 .claudeusercontent.com

@@ -13,6 +13,13 @@ NAME_PATTERN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9-]*$")
 LABEL_RE = re.compile(r"^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$")
 DOMAIN_SET_KINDS = frozenset({"DOMAIN", "DOMAIN-SUFFIX"})
 RULE_SET_ONLY_KINDS = frozenset({"DOMAIN-KEYWORD", "DOMAIN-WILDCARD", "IP-CIDR", "IP-CIDR6"})
+FORBIDDEN_PROMOTE_ROOTS = frozenset({
+    "amazonaws.com", "aliyuncs.com", "myqcloud.com", "windows.net",
+    "trafficmanager.net", "blob.core.windows.net", "cloudfront.net",
+    "akamaiedge.net", "akamaihd.net", "fastly.net", "azureedge.net",
+    "azurewebsites.net", "github.io", "pages.dev", "workers.dev",
+    "vercel.app", "netlify.app", "herokuapp.com", "gov.cn",
+})
 GROUPS = (
     ("ecosystem", "生态全家桶", "按同一厂商或产品生态合并入口、认证、API 与资源主机。"),
     ("policy", "业务聚合", "按业务类别组合多个服务。China-Direct 沿用历史文件名，不指定连接策略。"),
@@ -34,6 +41,14 @@ def load_manifest(root=None):
             raise ValueError(f"聚合包分组非法 {name} {item.get('group')!r}")
         if not item.get("includes") or not item.get("title") or not item.get("description"):
             raise ValueError(f"聚合包缺少必要字段 {name}")
+        promoted = item.get("promote_suffixes", [])
+        if not isinstance(promoted, list) or any(
+            not isinstance(suf, str)
+            or not check.RULE.fullmatch(f"DOMAIN-SUFFIX,{suf}")
+            or suf in FORBIDDEN_PROMOTE_ROOTS
+            for suf in promoted
+        ):
+            raise ValueError(f"聚合包 promote_suffixes 非法或触及多租户根域 {name} {promoted!r}")
         seen.add(name)
     return specs
 
@@ -159,6 +174,13 @@ def compile_bundles(rules, documented, *, root=None):
     for spec in specs:
         sources = resolve_files(spec, available)
         entries = [item for path in sources for item in by_file[path]]
+        for suf in spec.get("promote_suffixes", []):
+            if not any(
+                kind in check.DOMAIN_KINDS and (val == suf or val.endswith("." + suf))
+                for kind, val in entries
+            ):
+                raise ValueError(f"聚合包 {spec['name']} 声明升格的根域 {suf} 在其来源主库中无依据")
+            entries.append(("DOMAIN-SUFFIX", suf))
         ordered = deduplicate_and_sort(entries)
         has_ip = any(kind in check.IP_KINDS for kind, _ in ordered)
         rs_path = f"Bundles/RuleSet/{spec['name']}.list"
@@ -201,6 +223,7 @@ def catalog(compiled):
         "同一聚合包内自动去重、吸收被后缀覆盖的冗余主机并按类型稳定排序。",
         "",
         "- 纯域名聚合包同时提供 `RULE-SET` 与更省内存的 Surge 原生 `DOMAIN-SET`（精确域写 `host`，后缀写 `.suffix`）。",
+        "- 生态全家桶（如 `Google`、`Apple`、`Microsoft`、`OpenAI`、`Claude`、`Steam`、`GitHub`）在编译时会将拆散在多个主库文件中的自有第一方根域自动升格为完整 `DOMAIN-SUFFIX`（严格排除多租户公共云域），避免遗漏子域；如需把 `YouTube`、`Gemini` 等拆出单独策略，在 Surge `[Rule]` 中排在 `Google` 之前即可。",
         "- 包含官方服务 IP 的聚合包（如 `Apple`、`Telegram`、`Social-Global`、`Network-DNS`）仅提供 `RULE-SET`，并统一在 IP 行附加 `no-resolve`，避免误用 `DOMAIN-SET` 导致丢规则或触发多余 DNS 解析。",
         "",
         " · ".join(f"[{title}](#{title})" for _, title, _ in GROUPS),
