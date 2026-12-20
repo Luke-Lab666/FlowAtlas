@@ -7,3 +7,7 @@ DOMAIN,osxapps.itunes.apple.com
 DOMAIN,se.itunes.apple.com
 DOMAIN,su.itunes.apple.com
 DOMAIN-SUFFIX,apps-marketplace.apple.com
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN,testflight.apple.com
+DOMAIN,ppq.apple.com
+DOMAIN-SUFFIX,appattest.apple.com

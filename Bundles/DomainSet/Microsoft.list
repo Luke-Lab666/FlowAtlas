@@ -1,6 +1,6 @@
 # FlowAtlas Bundle: Microsoft (DOMAIN-SET)
-# Rules: 190 (DOMAIN: 164, DOMAIN-SUFFIX: 26)
-# Sources: 31 files
+# Rules: 193 (DOMAIN: 164, DOMAIN-SUFFIX: 29)
+# Sources: 20 files
 account.activedirectory.windowsazure.com
 account.live.com
 account.microsoft.com
@@ -170,8 +170,11 @@ www.vscode.dev
 .delivery.mp.microsoft.com
 .files.1drv.com
 .flow.microsoft.com
+.microsoftedge.com
+.microsoftedgeinsider.com
 .msauth.net
 .msauthimages.net
+.msedge.net
 .msftauth.net
 .msftauthimages.net
 .msftidentity.com

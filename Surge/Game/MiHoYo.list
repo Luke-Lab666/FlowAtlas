@@ -1,8 +1,5 @@
-DOMAIN,www.mihoyo.com
-DOMAIN,webstatic.mihoyo.com
-DOMAIN,www.miyoushe.com
-DOMAIN,mihoyo.com
-DOMAIN,miyoushe.com
-DOMAIN,ys.mihoyo.com
-DOMAIN,sr.mihoyo.com
-DOMAIN,fastcdn.mihoyo.com
+DOMAIN-SUFFIX,mihoyo.com
+DOMAIN-SUFFIX,miyoushe.com
+DOMAIN-SUFFIX,yuanshen.com
+DOMAIN-SUFFIX,bh3.com
+DOMAIN-SUFFIX,bhsr.com

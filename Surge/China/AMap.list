@@ -1,10 +1,4 @@
-DOMAIN,www.amap.com
-DOMAIN,uri.amap.com
-DOMAIN,lbs.amap.com
-DOMAIN,ditu.amap.com
-DOMAIN,webapi.amap.com
-DOMAIN,restapi.amap.com
-DOMAIN,amap.com
-DOMAIN,a.amap.com
-DOMAIN,console.amap.com
-DOMAIN,id.amap.com
+DOMAIN-SUFFIX,amap.com
+DOMAIN-SUFFIX,autonavi.com
+DOMAIN-SUFFIX,amapauto.com
+DOMAIN-SUFFIX,gaode.com

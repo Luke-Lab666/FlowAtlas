@@ -1,6 +1,6 @@
 # FlowAtlas Bundle: Microsoft (RULE-SET)
-# Rules: 190 (DOMAIN: 164, DOMAIN-SUFFIX: 26)
-# Sources: 31 files
+# Rules: 193 (DOMAIN: 164, DOMAIN-SUFFIX: 29)
+# Sources: 20 files
 DOMAIN,account.activedirectory.windowsazure.com
 DOMAIN,account.live.com
 DOMAIN,account.microsoft.com
@@ -170,8 +170,11 @@ DOMAIN-SUFFIX,auth.microsoft.com
 DOMAIN-SUFFIX,delivery.mp.microsoft.com
 DOMAIN-SUFFIX,files.1drv.com
 DOMAIN-SUFFIX,flow.microsoft.com
+DOMAIN-SUFFIX,microsoftedge.com
+DOMAIN-SUFFIX,microsoftedgeinsider.com
 DOMAIN-SUFFIX,msauth.net
 DOMAIN-SUFFIX,msauthimages.net
+DOMAIN-SUFFIX,msedge.net
 DOMAIN-SUFFIX,msftauth.net
 DOMAIN-SUFFIX,msftauthimages.net
 DOMAIN-SUFFIX,msftidentity.com

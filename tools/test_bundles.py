@@ -155,7 +155,8 @@ class BundleTests(unittest.TestCase):
         disney_lines = outputs[by_name["Disney"]["ruleset"]].splitlines()
         self.assertIn("DOMAIN-SUFFIX,disneyplus.com", disney_lines)
         self.assertIn("DOMAIN-SUFFIX,disney-plus.net", disney_lines)
-        self.assertIn("DOMAIN,disney.api.edge.bamgrid.com", disney_lines)
+        self.assertIn("DOMAIN-SUFFIX,bamgrid.com", disney_lines)
+        self.assertIn("DOMAIN-SUFFIX,dssott.com", disney_lines)
 
         # AI-Global and AI-CN should be disjoint.
         ai_global = set(by_name["AI-Global"]["sources"])
@@ -164,13 +165,15 @@ class BundleTests(unittest.TestCase):
         self.assertIn("Surge/AI/ChatGPT.list", ai_global)
         self.assertIn("Surge/AI/DeepSeek.list", ai_cn)
 
-        # China-Direct includes key domestic categories and newly verified bare apexes / CDNs.
+        # China-Direct includes key domestic categories and full first-party suffixes / CDNs.
         cn_lines = outputs[by_name["China-Direct"]["ruleset"]].splitlines()
-        self.assertIn("DOMAIN,12306.cn", cn_lines)
-        self.assertIn("DOMAIN,jd.com", cn_lines)
+        self.assertIn("DOMAIN-SUFFIX,12306.cn", cn_lines)
+        self.assertIn("DOMAIN-SUFFIX,jd.com", cn_lines)
         self.assertIn("DOMAIN-SUFFIX,360buyimg.com", cn_lines)
         self.assertIn("DOMAIN-SUFFIX,alicdn.com", cn_lines)
         self.assertIn("DOMAIN-SUFFIX,meituan.net", cn_lines)
+        self.assertIn("DOMAIN-SUFFIX,taobao.com", cn_lines)
+        self.assertIn("DOMAIN-SUFFIX,alipay.com", cn_lines)
 
         # Claude bundle includes Claude Code and SSO domains.
         claude_lines = outputs[by_name["Claude"]["ruleset"]].splitlines()

@@ -4,3 +4,9 @@ DOMAIN,idmsa.apple.com
 DOMAIN,appleid.cdn-apple.com
 DOMAIN,gsa.apple.com
 DOMAIN,iforgot.apple.com
+DOMAIN,smp-device-content.apple.com
+DOMAIN,idv.cdn-apple.com
+DOMAIN,idv-prod1.apple.com
+DOMAIN,pos-device.apple.com
+DOMAIN,card.apple.com
+DOMAIN,wallet.apple.com

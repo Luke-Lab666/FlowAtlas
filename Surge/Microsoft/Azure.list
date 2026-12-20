@@ -13,3 +13,6 @@ DOMAIN,functions.azure.com
 DOMAIN,main.prod.marketplacedataprovider.azure.com
 DOMAIN,shell.azure.com
 DOMAIN,ux.console.azure.com
+DOMAIN,graph.microsoft.com
+DOMAIN,graph.windows.net
+DOMAIN,visualstudio.microsoft.com

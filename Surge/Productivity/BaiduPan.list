@@ -1,6 +1,6 @@
-DOMAIN,pan.baidu.com
-DOMAIN,yun.baidu.com
-DOMAIN,d.pcs.baidu.com
-DOMAIN,c.pcs.baidu.com
-DOMAIN,pcs.baidu.com
 DOMAIN,pcsdata.baidu.com
+DOMAIN-SUFFIX,pan.baidu.com
+DOMAIN-SUFFIX,yun.baidu.com
+DOMAIN-SUFFIX,pcs.baidu.com
+DOMAIN-SUFFIX,baidupcs.com
+DOMAIN-SUFFIX,eyun.baidu.com

@@ -7,7 +7,6 @@ from pathlib import Path
 
 import bundles
 import check
-import exact
 
 
 def matches(host, rules):
@@ -84,27 +83,20 @@ def review():
     docs = check.check_sources(main)
     check.check_pending(main, docs)
     details = check.check_specific(main, docs)
-    strict = check.load_rules("Exact")
-    generated = exact.collect(main, docs, details)
-    if set(generated) != set(strict):
-        raise ValueError("精确版存在缺失或多余主机")
-    for host, owner in generated.items():
-        if strict[host] != ("DOMAIN", exact.target(owner)) or list(matches(host, main)) != [owner]:
-            raise ValueError(f"精确版归属不一致 {host}")
     verify_bundles(main, docs)
     counts = {name: verify_boundaries(rules) for name, rules in
-              (("主库", main), ("细分", details), ("精确版", strict))}
+              (("主库", main), ("细分", details))}
     rows = []
     domain_keys = {k for k, (kind, _) in main.items() if kind in check.DOMAIN_KINDS}
-    for host in sorted(domain_keys | strict.keys() | details.keys()):
+    detail_domains = {k for k, (kind, _) in details.items() if kind in check.DOMAIN_KINDS}
+    for host in sorted(domain_keys | detail_domains):
         owners = list(matches(host, main))
         if len(owners) != 1:
             raise ValueError(f"主库归属异常 {host} {owners}")
         owner = owners[0]
         pattern = main[host][0] if host in main else "子域"
         status = "待补证" if host in main and host not in docs else "有出处"
-        rows.append((host, pattern, owner, details.get(host, ("", ""))[1],
-                     strict.get(host, ("", ""))[1], status))
+        rows.append((host, pattern, owner, details.get(host, ("", ""))[1], status))
     return counts, rows
 
 
@@ -118,7 +110,7 @@ def main():
     if args.csv:
         with args.csv.open("w", newline="", encoding="utf-8-sig") as stream:
             writer = csv.writer(stream)
-            writer.writerow(["域名", "主库匹配类型", "主库文件", "细分文件", "精确版文件", "来源状态"])
+            writer.writerow(["域名", "主库匹配类型", "主库文件", "细分文件", "来源状态"])
             writer.writerows(rows)
 
 

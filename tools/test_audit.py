@@ -12,10 +12,8 @@ class AuditTests(unittest.TestCase):
         counts, rows = audit.review()
         self.assertTrue(all(counts.values()))
         self.assertEqual(len(rows), len({row[0] for row in rows}))
-        for host, kind, main, specific, strict, status in rows:
+        for host, kind, main, specific, status in rows:
             self.assertEqual(status, "有出处", host)
-            if kind == "DOMAIN" or specific:
-                self.assertEqual(strict, main.replace("Surge/", "Exact/", 1), host)
 
     def test_archive_and_unrelated_hosts(self):
         rules = check.load_rules()
@@ -32,10 +30,10 @@ class AuditTests(unittest.TestCase):
             ("productionresultssa0.blob.core.windows.net", "Developer/GitHubActionsStorage"),
             ("productionresultssa199.blob.core.windows.net", "Developer/GitHubActionsStorage"),
             ("github-cloud.githubusercontent.com", "Developer/GitHub"),
-            ("pos-device.apple.com", "Apple/TapToPay"),
-            ("humb.apple.com", "Apple/SharedServices"),
-            ("gs.apple.com", "Apple/SharedServices"),
-            ("itunes.apple.com", "Apple/SharedServices"),
+            ("pos-device.apple.com", "Apple/AppleAccount"),
+            ("humb.apple.com", "Apple/AppleCore"),
+            ("gs.apple.com", "Apple/AppleCore"),
+            ("itunes.apple.com", "Apple/AppleCore"),
             ("audio-ssl.itunes.apple.com", "Apple/AppleMusic"),
             ("chat.googleapis.com", "Google/Chat"),
             ("pay.weixin.qq.com", "Social/WeChat"),
@@ -48,7 +46,7 @@ class AuditTests(unittest.TestCase):
         for host, path in (("pay.weixin.qq.com", "Social/WeChatPay"),
                            ("work.weixin.qq.com", "Social/WeChatWork"),
                            ("api.github.com", "Developer/GitHubAPI"),
-                           ("codeload.github.com", "Developer/GitHubCodeDownload")):
+                           ("codeload.github.com", "Developer/GitHubDownloads")):
             self.assertEqual(list(audit.matches(host, details)), [f"Specific/{path}.list"])
 
     def test_proof_scope(self):

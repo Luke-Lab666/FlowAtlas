@@ -1,10 +1,6 @@
-DOMAIN,www.taobao.com
-DOMAIN,m.taobao.com
-DOMAIN,item.taobao.com
-DOMAIN,cart.taobao.com
-DOMAIN,s.taobao.com
-DOMAIN,favorite.taobao.com
-DOMAIN,pc.taobao.com
-DOMAIN,pcdetail.taobao.com
-DOMAIN,market.m.taobao.com
-DOMAIN,taobao.com
+DOMAIN-SUFFIX,taobao.com
+DOMAIN-SUFFIX,taobaocdn.com
+DOMAIN-SUFFIX,tbcdn.cn
+DOMAIN-SUFFIX,tb.cn
+DOMAIN-SUFFIX,taopiaopiao.com
+DOMAIN-SUFFIX,etao.com

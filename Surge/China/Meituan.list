@@ -1,6 +1,6 @@
-DOMAIN,www.meituan.com
-DOMAIN,waimai.meituan.com
-DOMAIN,i.meituan.com
 DOMAIN-SUFFIX,meituan.net
-DOMAIN,meituan.com
-DOMAIN,appsec-mobile.meituan.com
+DOMAIN-SUFFIX,meituan.com
+DOMAIN-SUFFIX,meituan.cn
+DOMAIN-SUFFIX,sankuai.com
+DOMAIN-SUFFIX,maoyan.com
+DOMAIN-SUFFIX,mtyun.com

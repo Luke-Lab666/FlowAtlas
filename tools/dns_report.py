@@ -12,7 +12,6 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
 import check
-import exact
 from check import load_rules, check_sources, check_specific, load_samples
 
 DOH_ENDPOINTS = {
@@ -89,13 +88,12 @@ def lookup(item):
 
 
 def query_rules(rules):
-    """Query shared exact hosts once and keep the base file in the report."""
+    """Query shared domain rules once and keep the base file in the report."""
     documented = check_sources(rules)
     details = check_specific(rules, documented)
-    hosts = exact.collect(rules, documented, details)
     domain_base = {h: v for h, v in rules.items() if v[0] in check.DOMAIN_KINDS}
-    extra = {h: ("DOMAIN", exact.target(path)) for h, path in hosts.items()}
-    return extra | details | domain_base
+    domain_details = {h: v for h, v in details.items() if v[0] in check.DOMAIN_KINDS}
+    return domain_details | domain_base
 
 
 def observe(rules, samples, *, doh=None, timeout=8):

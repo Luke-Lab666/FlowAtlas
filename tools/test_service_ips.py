@@ -25,13 +25,16 @@ class ServiceIPTests(unittest.TestCase):
         self.assertEqual(list(audit.matches_ip("8.8.8.8", rules)), ["Surge/Network/GoogleDNS.list"])
         self.assertEqual(list(audit.matches_ip("223.5.5.5", rules)), ["Surge/Network/AliDNS.list"])
         self.assertEqual(list(audit.matches_ip("9.9.9.9", rules)), ["Surge/Network/Quad9.list"])
+        self.assertEqual(list(audit.matches_ip("94.140.14.14", rules)), ["Surge/Network/AdGuardDNS.list"])
+        self.assertEqual(list(audit.matches_ip("2a10:50c0::ad1:ff", rules)), ["Surge/Network/AdGuardDNS.list"])
+        self.assertEqual(list(audit.matches_ip("2001:4860:4860::6464", rules)), ["Surge/Network/GoogleDNS.list"])
         self.assertEqual(list(audit.matches_ip("192.0.2.1", rules)), [])
 
     def test_bare_apex_and_gap_additions(self):
         rules = check.load_rules()
         for host, expected in (
             ("google.com", "Surge/Google/Search.list"),
-            ("apple.com", "Surge/Apple/AppleWeb.list"),
+            ("apple.com", "Surge/Apple/AppleCore.list"),
             ("amazon.com", "Surge/Shopping/Amazon.list"),
             ("baidu.com", "Surge/China/Baidu.list"),
             ("jd.com", "Surge/Shopping/JD.list"),

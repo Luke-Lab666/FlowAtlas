@@ -1,9 +1,14 @@
 # FlowAtlas Bundle: Disney (DOMAIN-SET)
-# Rules: 6 (DOMAIN: 4, DOMAIN-SUFFIX: 2)
+# Rules: 11 (DOMAIN: 1, DOMAIN-SUFFIX: 10)
 # Sources: 3 files
-disney.api.edge.bamgrid.com
-disney.content.edge.bamgrid.com
-disney.images.edge.bamgrid.com
-vod-bgc-na-east-1.media.dssott.com
+cdn.registerdisney.go.com
+.bamgrid.com
 .disney-plus.net
+.disney.com
+.disney.io
 .disneyplus.com
+.disneystreaming.com
+.dssedge.com
+.dssott.com
+.starott.com
+.starplus.com

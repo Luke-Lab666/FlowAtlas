@@ -17,7 +17,7 @@
 
 [Package release draft](https://github.com/Luke-Lab666/FlowAtlas/actions/workflows/draft.yml) 是独立的手动工作流。先建立空的发布草稿，使用形如 `v1.1.0` 的标签，将目标设为 main 当前提交的完整 SHA。再从 main 手动运行，填入草稿的数字 ID。可以用 `gh api repos/Luke-Lab666/FlowAtlas/releases --jq '.[] | select(.draft) | [.id,.tag_name,.target_commitish]'` 核对。
 
-该任务需要仓库内容写入权限，只有上传步骤显式使用临时令牌。任务重新运行测试、边界审计和构建，核对草稿状态、目标提交和附件数量后，上传下列六个规则包及 `SHA256SUMS`（共 7 个附件）。不会覆盖已有附件或发布草稿。发布前核对附件摘要与目标提交，并确认在线检查结果。
+该任务需要仓库内容写入权限，只有上传步骤显式使用临时令牌。任务重新运行测试、边界审计和构建，核对草稿状态、目标提交和附件数量后，上传下列五个规则包及 `SHA256SUMS`（共 6 个附件）。不会覆盖已有附件或发布草稿。发布前核对附件摘要与目标提交，并确认在线检查结果。
 
 ### GitHub Pages 站点构建
 
@@ -48,15 +48,14 @@ python3 tools/audit.py --csv dist/coverage.csv
 | Surge-Rules.zip | 主库原子规则（域名与带 `no-resolve` 的第一方服务 IP） |
 | Surge-Bundles.zip | [聚合版 RULE-SET](BUNDLES.md)（生态全家桶与业务聚合） |
 | Surge-DomainSet.zip | [聚合版 DOMAIN-SET](BUNDLES.md)（纯域名聚合包的 Surge 原生高效格式） |
-| Surge-Exact.zip | [精确版](EXACT.md)，按服务汇总已核对的具体主机，全部使用 `DOMAIN` |
-| Surge-Specific.zip | 可选的精确主机规则，独立于上述规则包 |
+| Surge-Specific.zip | 可选业务细分规则，独立于上述规则包 |
 | Surge-APNIC.zip | 分地区、分地址族及 v4+v6 合并版 IP 规则 |
 
-覆盖表按域名列出主库、细分与精确版文件。细分或精确版列为空表示该版本没有单列这个主机。每个域名只计一次。边界测试、服务 IP 边界测试、聚合包一致性与归属检查由单元测试同时执行，报告不访问网络。
+覆盖表按域名列出主库与细分文件。细分列为空表示该版本没有单列这个主机。每个域名只计一次。边界测试、服务 IP 边界测试、聚合包一致性与归属检查由单元测试同时执行，报告不访问网络。
 
-修改主库时同步维护[来源索引](SOURCES.md)。核对链接放在对应表格行内，或放在该表所属的二级标题中（`###` 子标题沿用所属 `##` 来源）。新增规则应有可核对的第一方依据。仍待核实的候选可在[复核记录](REVIEW.md#待补证)保留说明，避免进入发布文件。运行 `python3 tools/build.py --refresh` 同步更新 `README.md`、[规则文件目录](CATALOG.md)、[精确主机目录](EXACT.md)、[聚合规则目录](BUNDLES.md)、`Exact/` 与 `Bundles/`。新增分类时先在 README 增加分类示例行。若来源表使用“服务名 · 文件名”作为链接文字，文件目录会沿用这个名称。文件名省略 .list，同一文件在各行使用相同名称。
+修改主库时同步维护[来源索引](SOURCES.md)。核对链接放在对应表格行内，或放在该表所属的二级标题中（`###` 子标题沿用所属 `##` 来源）。新增规则应有可核对的第一方依据。仍待核实的候选可在[复核记录](REVIEW.md#待补证)保留说明，避免进入发布文件。运行 `python3 tools/build.py --refresh` 同步更新 `README.md`、[规则文件目录](CATALOG.md)、[聚合规则目录](BUNDLES.md) 与 `Bundles/`。新增分类时先在 README 增加分类示例行。若来源表使用“服务名 · 文件名”作为链接文字，文件目录会沿用这个名称。文件名省略 .list，同一文件在各行使用相同名称。
 
-新增细分文件时，同步更新 [细分目录](SPECIFIC.md)。每份文件在表中占一行，依次填写细分文件、主库原文件、按文件顺序列出的主机、官方依据和原文链接。每个主机必须是原文件中有来源记录的后缀下的具体子域，或该文件已在来源索引中登记的精确主机。禁止复制整份原文件、跨文件归类、重复收录同一细分主机、附加策略字段或写入后缀规则。资料内容和主机用途需要人工核对。
+新增细分文件时，同步更新 [细分目录](SPECIFIC.md)。每份文件在表中占一行，依次填写细分模块、所属主库原文件、按文件顺序列出的规则范围（支持精确主机、`*.后缀` 与服务 IP 网段）、官方依据和原文链接。每条规则必须被原文件中已补证的规则覆盖。禁止复制整份原文件、跨文件归类、重复收录同一细分规则或附加策略字段。资料内容和模块边界需要人工核对。
 
 ### 聚合规则包维护
 
@@ -67,13 +66,7 @@ python3 tools/audit.py --csv dist/coverage.csv
 - 包含服务 IP 规则的聚合包（如 `Apple`、`Telegram`、`Social-Global`、`Network-DNS`）仅生成 `Bundles/RuleSet/<Name>.list`，避免在 Surge 中误用 `DOMAIN-SET` 导致丢失 IP 规则。
 - 直接编辑 `Bundles/` 下的文件会在下次 `--refresh` 时被覆盖；调整聚合范围请修改 `tools/bundles.json`。
 
-### 精确版维护
-
-精确版沿用主库相对路径，单独放在 `Exact` 目录。生成器先收录主库已补证的精确主机，再合并细分主机和[补充主机表](tools/exact_hosts.csv)，并按字典序稳定排序。不自动把后缀转换成根域，不收录 IP 规则，不生成空文件。
-
-新增补充主机时填写主库文件路径、主机和 HTTPS 核对链接。主机必须落在该文件已有来源的后缀下，可以是根域本身。重复、未补证、跨文件或没有出处的输入会导致构建失败。如果主机已移到主库精确规则或细分目录，请移除对应的补充行。
-
-运行 `python3 tools/build.py --refresh --output dist` 更新精确版、聚合版、目录与规则包。直接编辑 `Exact/` 下的文件会在下次生成时被覆盖。遇到不再生成的旧文件时，工具会提示核对，避免旧内容继续留在目录中。运行不带 `--refresh` 的构建命令可检查生成结果是否一致。
+运行 `python3 tools/build.py --refresh --output dist` 更新聚合版、目录与规则包。运行不带 `--refresh` 的构建命令可检查生成结果是否一致。
 
 ## 在线复核
 
@@ -138,10 +131,6 @@ python3 tools/surge_trace.py /path/to/recent.json --top 30 --csv dist/missed.csv
 
 | 输入 | 预期匹配 | 真机结果 |
 | --- | --- | --- |
-| api.hf.space（仅精确版） | Exact/AI/HuggingFace.list | 未测 |
-| tenant.hf.space（仅精确版） | 不命中 Hugging Face | 未测 |
-| www.notion.so（仅精确版） | Exact/Productivity/Notion.list | 未测 |
-| tenant.notion.site（仅精确版） | 不命中 Notion | 未测 |
 | cdn-0.nflximg.com | Media/Netflix.list | 未测 |
 | other.nflximg.com | 不命中 Netflix | 未测 |
 | assets.huluim.com | Media/Hulu.list | 未测 |
@@ -152,13 +141,13 @@ python3 tools/surge_trace.py /path/to/recent.json --top 30 --csv dist/missed.csv
 | ws.chatgpt.com | AI/ChatGPT.list | 未测 |
 | examplechatgpt.com | 不命中 ChatGPT | 未测 |
 | prod-static.disney-plus.net | Media/DisneyShared.list | 未测 |
-| gamejoin.roblox.com（细分在前） | Specific/Game/RobloxJoin.list | 未测 |
+| gamejoin.roblox.com（细分在前） | Specific/Game/RobloxGameplay.list | 未测 |
 | gamejoin.roblox.com（原文件在前） | Surge/Game/Roblox.list | 未测 |
 | www.roblox.com（细分在前） | Surge/Game/Roblox.list | 未测 |
-| osrecovery.apple.com（细分在前） | Specific/Apple/SystemRecovery.list | 未测 |
+| osrecovery.apple.com（细分在前） | Specific/Apple/UpdateCatalog.list | 未测 |
 | drive.usercontent.google.com（细分在前） | Specific/Google/DriveDownload.list | 未测 |
 | drive.usercontent.google.com（原文件在前） | Surge/Google/Drive.list | 未测 |
-| drive-data-export.usercontent.google.com（细分在前） | Specific/Google/DriveExport.list | 未测 |
+| drive-data-export.usercontent.google.com（细分在前） | Specific/Google/DriveDownload.list | 未测 |
 | msedge.b.dl.delivery.mp.microsoft.com（细分在前） | Specific/Microsoft/EdgeDelivery.list | 未测 |
 | music.amazon.com | Music/AmazonMusic.list | 未测 |
 | 1.0.1.1 | Regions/APNIC/CN.list | 未测 |

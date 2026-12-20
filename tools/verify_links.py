@@ -16,7 +16,6 @@ from check import ROOT, RAW
 
 CATALOGS = {
     "CATALOG.md": ("Surge", "Regions"),
-    "EXACT.md": ("Exact",),
     "SPECIFIC.md": ("Specific",),
     "BUNDLES.md": ("Bundles/RuleSet", "Bundles/DomainSet"),
 }

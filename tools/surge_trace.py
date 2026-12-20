@@ -211,7 +211,7 @@ def analyze(records, rules, *, include_regions=True, region_root=regions.ROOT):
 def main():
     parser = argparse.ArgumentParser(description="Replay local Surge request logs against FlowAtlas rules.")
     parser.add_argument("log", type=Path, help="Exported Surge log file (JSON / JSONL / CSV / TXT)")
-    parser.add_argument("--folder", default="Surge", choices=("Surge", "Exact", "Specific"),
+    parser.add_argument("--folder", default="Surge", choices=("Surge", "Specific"),
                         help="Rule view to evaluate (default: Surge)")
     parser.add_argument("--no-regions", action="store_true", help="Do not match IP literals against Regions/APNIC")
     parser.add_argument("--top", type=int, default=30, help="Number of top missed hosts / hit files to display")

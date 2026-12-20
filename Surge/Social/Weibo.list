@@ -1,3 +1,7 @@
 DOMAIN-SUFFIX,weibo.com
 DOMAIN-SUFFIX,weibo.cn
-DOMAIN,js.t.sinajs.cn
+DOMAIN-SUFFIX,sinaimg.cn
+DOMAIN-SUFFIX,sinajs.cn
+DOMAIN-SUFFIX,weibocdn.com
+DOMAIN-SUFFIX,t.cn
+DOMAIN-SUFFIX,sina.cn

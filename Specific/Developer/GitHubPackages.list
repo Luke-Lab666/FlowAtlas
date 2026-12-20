@@ -1,4 +1,7 @@
-DOMAIN,maven.pkg.github.com
-DOMAIN,npm.pkg.github.com
-DOMAIN,nuget.pkg.github.com
-DOMAIN,rubygems.pkg.github.com
+DOMAIN-SUFFIX,ghcr.io
+DOMAIN-SUFFIX,pkg.github.com
+DOMAIN,github-registry-files.githubusercontent.com
+DOMAIN,mavenregistryv2prod.blob.core.windows.net
+DOMAIN,npmregistryv2prod.blob.core.windows.net
+DOMAIN,nugetregistryv2prod.blob.core.windows.net
+DOMAIN,rubygemsregistryv2prod.blob.core.windows.net

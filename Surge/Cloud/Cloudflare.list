@@ -3,3 +3,8 @@ DOMAIN,dash.cloudflare.com
 DOMAIN,developers.cloudflare.com
 DOMAIN,api.cloudflare.com
 DOMAIN,cloudflare.com
+DOMAIN-SUFFIX,cloudflare.net
+DOMAIN-SUFFIX,cloudflareclient.com
+DOMAIN-SUFFIX,cloudflarestatus.com
+DOMAIN-SUFFIX,cloudflareaccess.com
+DOMAIN-SUFFIX,warp.plus

@@ -3,3 +3,7 @@ DOMAIN,oauth2.googleapis.com
 DOMAIN,myaccount.google.com
 DOMAIN,myactivity.google.com
 DOMAIN,people.googleapis.com
+DOMAIN,takeout.google.com
+DOMAIN,admin.google.com
+DOMAIN,admin.googleapis.com
+DOMAIN,vault.googleapis.com

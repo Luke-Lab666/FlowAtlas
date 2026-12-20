@@ -1,6 +1,6 @@
 # FlowAtlas Bundle: Google (RULE-SET)
 # Rules: 309 (DOMAIN: 302, DOMAIN-SUFFIX: 7)
-# Sources: 32 files
+# Sources: 24 files
 DOMAIN,accounts.google.com
 DOMAIN,addressvalidation.googleapis.com
 DOMAIN,admin.google.com

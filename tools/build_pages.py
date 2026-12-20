@@ -12,7 +12,6 @@ from urllib.parse import quote, unquote
 
 import bundles
 import check
-import exact
 import regions
 
 REPO_BLOB = "https://github.com/Luke-Lab666/FlowAtlas/blob/main/"
@@ -48,17 +47,15 @@ REGION_NAMES = {
     "AU": "澳大利亚",
 }
 SPECIFIC_GROUPS = {
-    "game": "游戏细分",
-    "media": "流媒体细分",
-    "developer": "开发细分",
-    "social": "社交通讯细分",
-    "ai": "AI 细分",
-    "music": "音乐与音频细分",
-    "life": "生活服务细分",
-    "cloud": "云服务细分",
     "apple": "Apple 细分",
     "google": "Google 细分",
     "microsoft": "Microsoft 细分",
+    "cloud": "云服务细分",
+    "developer": "开发细分",
+    "ai": "AI 细分",
+    "media": "流媒体与音乐细分",
+    "game": "游戏细分",
+    "social": "社交通讯细分",
 }
 def load_stale_dns_hosts(root):
     """Parse DNS-unresolvable official hosts directly from docs/audits/AUDIT-11.md."""
@@ -337,8 +334,6 @@ def build_data(root=check.ROOT):
     details = check.check_specific(rules, docs, root=root)
     meta_regions = regions.check(root / "Regions/APNIC")
     compiled_bundles, bundle_outputs = bundles.compile_bundles(rules, docs, root=root)
-    exact_hosts = exact.collect(rules, docs, details, root=root)
-    exact_files = exact.files(exact_hosts)
 
     surge_paths = sorted(p.relative_to(root).as_posix() for p in (root / "Surge").rglob("*.list"))
     specific_paths = sorted(p.relative_to(root).as_posix() for p in (root / "Specific").rglob("*.list"))
@@ -506,42 +501,7 @@ def build_data(root=check.ROOT):
             "matchSample": sample_input_for(preview),
         })
 
-    # 4. Exact host-only view
-    exact_items = []
-    for surge_rel, content in sorted(exact_files.items()):
-        rel = exact.target(surge_rel)
-        cat = rel.split("/")[1]
-        stem = Path(rel).stem
-        cat_label = cat_titles[cat]
-        title = service_labels.get(surge_rel, stem)
-        lines, counts, stale = parse_rule_lines(content, stale_hosts)
-        raw_url = check.RAW + quote(rel)
-        mirror_url = pages_list_url(rel)
-        exact_items.append({
-            "id": rel,
-            "view": "exact",
-            "category": cat,
-            "categoryLabel": cat_label,
-            "title": title,
-            "name": stem,
-            "subtitle": rel,
-            "scenario": f"「{cat_label}」严格单主机精确版（仅 DOMAIN）。不会匹配未列出的子域、托管租户站点或动态节点。",
-            "format": "RULE-SET",
-            "hasDomainSet": False,
-            "hasRuleSet": True,
-            "hasIp": False,
-            "staleHosts": stale,
-            "count": len(lines),
-            "breakdown": counts,
-            "rules": lines,
-            "mirrorUrl": mirror_url,
-            "rawUrl": raw_url,
-            "githubUrl": REPO_BLOB + quote(rel),
-            "example": addresses(mirror_url, raw_url),
-            "matchSample": sample_input_for(lines),
-        })
-
-    # 5. Specific sub-service view
+    # 4. Specific sub-service view
     specific_items = []
     for rel in specific_paths:
         cat_raw = rel.split("/")[1]
@@ -550,6 +510,7 @@ def build_data(root=check.ROOT):
         stem = Path(rel).stem
         info = specific_meta[rel]
         lines, counts, stale = parse_rule_lines((root / rel).read_text(encoding="utf-8"), stale_hosts)
+        has_ip = bool(counts.get("IP-CIDR") or counts.get("IP-CIDR6"))
         raw_url = check.RAW + quote(rel)
         mirror_url = pages_list_url(rel)
         specific_items.append({
@@ -560,11 +521,11 @@ def build_data(root=check.ROOT):
             "title": info["title"],
             "name": stem,
             "subtitle": rel,
-            "scenario": f"从主库「{info['parentLabel']}」（{info['parentPath']}）提取的单一业务精确主机。与原文件有交集，Surge 按顺序取首个匹配。",
+            "scenario": f"从主库「{info['parentLabel']}」（{info['parentPath']}）拆出的独立功能模块。与原文件有交集，使用时排在主库或聚合包之前。",
             "format": "RULE-SET",
             "hasDomainSet": False,
             "hasRuleSet": True,
-            "hasIp": False,
+            "hasIp": has_ip,
             "staleHosts": stale,
             "count": len(lines),
             "breakdown": counts,
@@ -586,7 +547,6 @@ def build_data(root=check.ROOT):
         ("bundles", bundle_items),
         ("surge", surge_items),
         ("regions", region_items),
-        ("exact", exact_items),
         ("specific", specific_items),
     ):
         if not group:
@@ -601,19 +561,13 @@ def build_data(root=check.ROOT):
         list_mirrors[rel] = content.encode("utf-8")
     for rel in surge_paths:
         list_mirrors[rel] = (root / rel).read_bytes()
-    for surge_rel, content in sorted(exact_files.items()):
-        rel = exact.target(surge_rel)
-        disk_path = root / rel
-        if not disk_path.is_file() or disk_path.read_text(encoding="utf-8") != content:
-            raise ValueError(f"精确文件缺失或过期 {rel}，请执行 python3 tools/build.py --refresh")
-        list_mirrors[rel] = content.encode("utf-8")
     for rel in specific_paths:
         list_mirrors[rel] = (root / rel).read_bytes()
     for name in meta_regions["files"]:
         rel = f"Regions/APNIC/{name}"
         list_mirrors[rel] = (root / rel).read_bytes()
 
-    all_items = bundle_items + surge_items + region_items + exact_items + specific_items
+    all_items = bundle_items + surge_items + region_items + specific_items
     for item in bundle_items + surge_items:
         shared = [suffix for suffix in ("hf.space", "bitbucket.io", "notion.site", "oraclecloud.com", "atlassian.net")
                   if f"DOMAIN-SUFFIX,{suffix}" in item["rules"]]
@@ -632,8 +586,6 @@ def build_data(root=check.ROOT):
         "surgeFileCount": len(surge_items),
         "surgeRuleCount": len(rules),
         "serviceIpCount": sum(kind in check.IP_KINDS for kind, _ in rules.values()),
-        "exactFileCount": len(exact_items),
-        "exactHostCount": len(exact_hosts),
         "specificFileCount": len(specific_items),
         "specificRuleCount": len(details),
         "regionFileCount": len(region_items),
@@ -651,7 +603,6 @@ def build_data(root=check.ROOT):
         "regions": region_items,
     }
     extra = {
-        "exact": exact_items,
         "specific": specific_items,
         "networks": network_index,
     }
@@ -754,7 +705,7 @@ def main():
         f"最新核验 {summary['latestAudit']['name']} | "
         f"镜像列表 {summary['listMirrorCount']} | "
         f"聚合包 {summary['bundleRuleSetCount']} / 主库 {summary['surgeFileCount']} / "
-        f"精确版 {summary['exactFileCount']} / 细分版 {summary['specificFileCount']} / "
+        f"细分 {summary['specificFileCount']} / "
         f"地区 IP {summary['regionFileCount']} | "
         f"index.json {idx_kb:.1f} KiB, extra.json {ext_kb:.1f} KiB"
     )

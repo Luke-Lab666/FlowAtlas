@@ -165,3 +165,10 @@ DOMAIN,sts.us-east-1.amazonaws.com
 DOMAIN,sts.us-east-2.amazonaws.com
 DOMAIN,sts.us-west-1.amazonaws.com
 DOMAIN,sts.us-west-2.amazonaws.com
+DOMAIN-SUFFIX,awsstatic.com
+DOMAIN-SUFFIX,aws.dev
+DOMAIN-SUFFIX,awsapps.com
+DOMAIN,portal.aws.amazon.com
+DOMAIN,health.aws.amazon.com
+DOMAIN,status.aws.amazon.com
+DOMAIN,s3.amazonaws.com

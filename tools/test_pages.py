@@ -14,8 +14,12 @@ RULE_LITERAL_RE = re.compile(r"\b(?:DOMAIN|DOMAIN-SUFFIX|IP-CIDR|IP-CIDR6),[a-z0
 
 
 class PagesTests(unittest.TestCase):
-    def test_no_sgmodule_files_exist_in_repo(self):
+    def test_no_legacy_modules_or_exact_exist_in_repo(self):
         self.assertFalse((check.ROOT / "Modules").exists(), "Modules/ directory should be completely removed")
+        self.assertFalse((check.ROOT / "Exact").exists(), "Exact/ directory should be completely removed")
+        self.assertFalse((check.ROOT / "EXACT.md").exists())
+        self.assertFalse((check.ROOT / "tools/exact.py").exists())
+        self.assertFalse((check.ROOT / "tools/exact_hosts.csv").exists())
         self.assertEqual(list(check.ROOT.rglob("*.sgmodule")), [])
         self.assertFalse((check.ROOT / "tools/modules.py").exists())
         self.assertFalse((check.ROOT / "tools/test_modules.py").exists())
@@ -56,17 +60,17 @@ class PagesTests(unittest.TestCase):
             self.assertEqual(len(primary["bundles"]), summary["bundleRuleSetCount"])
             self.assertEqual(len(primary["surge"]), summary["surgeFileCount"])
             self.assertEqual(len(primary["regions"]), summary["regionFileCount"])
-            self.assertEqual(len(extra["exact"]), summary["exactFileCount"])
+            self.assertNotIn("exact", extra)
+            self.assertNotIn("exactFileCount", summary)
             self.assertEqual(len(extra["specific"]), summary["specificFileCount"])
 
             all_items = (
                 primary["bundles"]
                 + primary["surge"]
                 + primary["regions"]
-                + extra["exact"]
                 + extra["specific"]
             )
-            self.assertGreater(len(all_items), 1700)
+            self.assertGreater(len(all_items), 700)
             bundle_ids = {b["id"] for b in primary["bundles"]}
             self.assertEqual(len(summary["recommendedIds"]), len(build_pages.RECOMMENDED_BUNDLES))
             for rid in summary["recommendedIds"]:
@@ -161,7 +165,7 @@ class PagesTests(unittest.TestCase):
                     self.assertTrue(active_example_lines[0].startswith("DOMAIN-SET,"), item["id"])
                     self.assertTrue(any(ex.startswith("RULE-SET,") for ex in active_example_lines), item["id"])
                 else:
-                    # Surge / Exact / Specific files use DOMAIN,/DOMAIN-SUFFIX, rule-set syntax
+                    # Surge / Specific files use RULE-SET syntax
                     self.assertEqual(item["format"], "RULE-SET", item["id"])
                     self.assertFalse(item["hasDomainSet"], item["id"])
                     for ex in active_example_lines:

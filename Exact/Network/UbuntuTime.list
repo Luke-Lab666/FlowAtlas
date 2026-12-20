@@ -1,7 +1,0 @@
-DOMAIN,1.ntp.ubuntu.com
-DOMAIN,2.ntp.ubuntu.com
-DOMAIN,3.ntp.ubuntu.com
-DOMAIN,4.ntp.ubuntu.com
-DOMAIN,ipv6.ntp.ubuntu.com
-DOMAIN,ntp-bootstrap.ubuntu.com
-DOMAIN,ntp.ubuntu.com

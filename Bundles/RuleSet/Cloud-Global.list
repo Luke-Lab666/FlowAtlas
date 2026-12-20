@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Cloud-Global (RULE-SET)
-# Rules: 252 (DOMAIN: 250, DOMAIN-SUFFIX: 2)
+# Rules: 264 (DOMAIN: 254, DOMAIN-SUFFIX: 10)
 # Sources: 14 files
 DOMAIN,accounts.hetzner.com
 DOMAIN,api-docs.render.com
@@ -138,6 +138,7 @@ DOMAIN,ec2.us-west-1.amazonaws.com
 DOMAIN,ec2.us-west-2.amazonaws.com
 DOMAIN,elements.heroku.com
 DOMAIN,fly.io
+DOMAIN,health.aws.amazon.com
 DOMAIN,help.heroku.com
 DOMAIN,heroku.com
 DOMAIN,hetzner.com
@@ -150,10 +151,12 @@ DOMAIN,marketplace.digitalocean.com
 DOMAIN,netlify.com
 DOMAIN,open-api.netlify.com
 DOMAIN,ovhcloud.com
+DOMAIN,portal.aws.amazon.com
 DOMAIN,railway.com
 DOMAIN,render.com
 DOMAIN,robot.hetzner.com
 DOMAIN,s3.af-south-1.amazonaws.com
+DOMAIN,s3.amazonaws.com
 DOMAIN,s3.ap-east-1.amazonaws.com
 DOMAIN,s3.ap-east-2.amazonaws.com
 DOMAIN,s3.ap-northeast-1.amazonaws.com
@@ -190,6 +193,7 @@ DOMAIN,s3.us-west-1.amazonaws.com
 DOMAIN,s3.us-west-2.amazonaws.com
 DOMAIN,signin.aws.amazon.com
 DOMAIN,signup.heroku.com
+DOMAIN,status.aws.amazon.com
 DOMAIN,status.digitalocean.com
 DOMAIN,status.heroku.com
 DOMAIN,status.hetzner.com
@@ -251,5 +255,13 @@ DOMAIN,www.render.com
 DOMAIN,www.supabase.com
 DOMAIN,www.vercel.com
 DOMAIN,www0.assets.heroku.com
+DOMAIN-SUFFIX,aws.dev
+DOMAIN-SUFFIX,awsapps.com
+DOMAIN-SUFFIX,awsstatic.com
+DOMAIN-SUFFIX,cloudflare.net
+DOMAIN-SUFFIX,cloudflareaccess.com
+DOMAIN-SUFFIX,cloudflareclient.com
+DOMAIN-SUFFIX,cloudflarestatus.com
 DOMAIN-SUFFIX,console.aws.amazon.com
 DOMAIN-SUFFIX,oraclecloud.com
+DOMAIN-SUFFIX,warp.plus

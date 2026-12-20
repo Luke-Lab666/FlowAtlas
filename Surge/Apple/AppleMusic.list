@@ -1,3 +1,6 @@
 DOMAIN,music.apple.com
 DOMAIN,api.music.apple.com
 DOMAIN,audio-ssl.itunes.apple.com
+DOMAIN,podcasts.apple.com
+DOMAIN,podcastsconnect.apple.com
+DOMAIN,amp-api.podcasts.apple.com

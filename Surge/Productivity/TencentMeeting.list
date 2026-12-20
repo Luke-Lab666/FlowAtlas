@@ -1,3 +1,4 @@
-DOMAIN,meeting.tencent.com
-DOMAIN,voovmeeting.com
-DOMAIN,www.voovmeeting.com
+DOMAIN-SUFFIX,meeting.tencent.com
+DOMAIN-SUFFIX,voovmeeting.com
+DOMAIN-SUFFIX,meeting.qq.com
+DOMAIN-SUFFIX,wemeet.qq.com

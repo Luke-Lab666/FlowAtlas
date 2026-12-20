@@ -7,3 +7,6 @@ DOMAIN,slides.googleapis.com
 DOMAIN,forms.gle
 DOMAIN-SUFFIX,docs.google.com
 DOMAIN,forms.googleapis.com
+DOMAIN,script.google.com
+DOMAIN,script.googleapis.com
+DOMAIN-SUFFIX,sites.google.com

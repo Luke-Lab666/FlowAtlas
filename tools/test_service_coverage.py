@@ -9,7 +9,6 @@ class ServiceCoverageTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.main = check.load_rules()
-        cls.exact = check.load_rules("Exact")
         cls.specific = check.load_rules("Specific")
 
     def test_service_entry_points(self):
@@ -47,7 +46,6 @@ class ServiceCoverageTests(unittest.TestCase):
         ):
             with self.subTest(host=host):
                 self.assertEqual(list(audit.matches(host, self.main)), [f"Surge/{service}.list"])
-                self.assertEqual(self.exact.get(host), ("DOMAIN", f"Exact/{service}.list"))
 
     def test_cloud_endpoint_groups(self):
         # Include previously documented endpoints when expanding a regional set.
@@ -71,20 +69,18 @@ class ServiceCoverageTests(unittest.TestCase):
     def test_shared_infrastructure_does_not_capture_other_tenants(self):
         for host in ("tenant.s3.eu-west-1.amazonaws.com", "tenant.oss-cn-shanghai.aliyuncs.com",
                      "unlisted.googleapis.com", "tenant.storage.googleapis.com", "other.qq.com",
-                     "tenant.file.myqcloud.com", "unlisted.trafficmanager.net", "other.bdimg.com"):
+                     "tenant.file.myqcloud.com", "unlisted.trafficmanager.net"):
             with self.subTest(host=host):
                 self.assertEqual(list(audit.matches(host, self.main)), [])
-                self.assertNotIn(host, self.exact)
 
     def test_update_roles_and_dynamic_hosts(self):
         for host, target in (
             ("msedge.f.dl.delivery.mp.microsoft.com", "Microsoft/EdgeDelivery"),
-            ("msedgeextensions.f.dl.delivery.mp.microsoft.com", "Microsoft/EdgeExtensions"),
+            ("msedgeextensions.f.dl.delivery.mp.microsoft.com", "Microsoft/EdgeDelivery"),
             ("ota.googlezip.net", "Google/AndroidOTA"),
             ("mask.icloud.com", "Apple/PrivateRelay"),
         ):
-            self.assertEqual(self.specific.get(host), ("DOMAIN", f"Specific/{target}.list"))
+            self.assertEqual(list(audit.matches(host, self.specific)), [f"Specific/{target}.list"])
         for host, service in (("sample.apps-marketplace.apple.com", "AppStore"),
                               ("sample.gc.apple.com", "iCloud")):
             self.assertEqual(list(audit.matches(host, self.main)), [f"Surge/Apple/{service}.list"])
-            self.assertNotIn(host, self.exact)

@@ -70,9 +70,11 @@ class MatchingTests(unittest.TestCase):
         base = check.load_rules()
         details = check.load_rules('Specific')
         for host, specific, main in (
-            ('GAMEJOIN.roblox.com.', 'Game/RobloxJoin', 'Game/Roblox'),
+            ('GAMEJOIN.roblox.com.', 'Game/RobloxGameplay', 'Game/Roblox'),
             ('drive.usercontent.google.com', 'Google/DriveDownload', 'Google/Drive'),
-            ('osrecovery.apple.com', 'Apple/SystemRecovery', 'Apple/SoftwareUpdate'),
+            ('osrecovery.apple.com', 'Apple/UpdateCatalog', 'Apple/SoftwareUpdate'),
+            ('rr1---sn-example.googlevideo.com', 'Media/YouTubeVideoCDN', 'Media/YouTube'),
+            ('msedge.b.dl.delivery.mp.microsoft.com', 'Microsoft/EdgeDelivery', 'Microsoft/WindowsUpdate'),
         ):
             for order, expected in (((details, base), f'Specific/{specific}.list'),
                                     ((base, details), f'Surge/{main}.list')):

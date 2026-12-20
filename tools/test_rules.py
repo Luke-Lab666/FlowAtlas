@@ -8,10 +8,10 @@ from unittest.mock import patch
 from urllib.parse import unquote
 from zipfile import ZipFile
 
+import audit
 import build
 import check
 import dns_report
-import exact
 import regions
 import verify_assets
 
@@ -82,9 +82,9 @@ class DomainTests(unittest.TestCase):
             "gjzwfw.www.gov.cn": "PublicService/GovernmentServices",
             "www.sf-express.com": "China/SFExpress",
             "hk.sf-express.com": "Logistics/SFHK",
-            "www.apple.com": "Apple/AppleWeb",
+            "www.apple.com": "Apple/AppleCore",
             "developers.google.cn": "Google/Developers",
-            "m365.cloud.microsoft": "Microsoft/Microsoft365Portal",
+            "m365.cloud.microsoft": "Microsoft/Office",
             "www.amazon.com": "Shopping/Amazon",
             "music.amazon.com": "Music/AmazonMusic",
             "play.qobuz.com": "Music/Qobuz",
@@ -123,6 +123,19 @@ class DomainTests(unittest.TestCase):
             "slack-imgs.com": "Productivity/Slack",
             "accounts.google.com": "Google/Accounts",
             "www.figma.com": "Productivity/Figma",
+            "api.twttr.com": "Social/X",
+            "cdn.pscp.tv": "Social/X",
+            "www.tweetdeck.com": "Social/X",
+            "a1.qlogo.cn": "China/QQ",
+            "ptlogin2.qq.com": "China/QQ",
+            "ecs.console.aliyun.com": "Cloud/Aliyun",
+            "otn.12306.cn": "China/ChinaRail",
+            "order.jd.com": "Shopping/JD",
+            "img.alicdn.com": "China/AlibabaCDN",
+            "aiv-cdn.net": "Media/PrimeVideo",
+            "www.hbo.com": "Media/HBO",
+            "store.nintendo.eu": "Game/Nintendo",
+            "play.origin.com": "Game/EA",
         }
         for name, path in cases.items():
             self.assertEqual(match(name), ["Surge/" + path + ".list"])
@@ -135,7 +148,7 @@ class DomainTests(unittest.TestCase):
                      "other.cloud.microsoft", "tenant.developers.google.cn",
                      "www.hema.com", "x.hotel.fliggy.com", "x.api.jdl.com",
                      "other.gov.cn", "other.www.gov.cn", "www.gov.cn.example",
-                     "unknown.uber.com", "unrelated.grab.com", "x.12306.cn",
+                     "unknown.uber.com", "unrelated.grab.com",
                      "unrelated.apple.com", "www.icbc.com", "www.pdd.com", "tenant.amazonaws.com",
                      "accounts.google.cn", "figmausercontent.com", "x.figmausercontent.com",
                      "x.qqmusic.qq.com", "x.slack-imgs.com",
@@ -171,33 +184,34 @@ class DomainTests(unittest.TestCase):
     def test_specific_hosts(self):
         rules = check.load_rules()
         details = check.check_specific(rules, check.check_sources(rules))
-        for host, target in (("gamejoin.roblox.com", "Game/RobloxJoin"),
-                             ("sessiondirectory.xboxlive.com", "Game/XboxSessions"),
-                             ("accounts.spotify.com", "Music/SpotifyAuth"),
-                             ("api.deepseek.com", "AI/DeepSeekAPI"),
-                             ("usher.ttvnw.net", "Media/TwitchPlayback")):
-            self.assertEqual(details[host], ("DOMAIN", f"Specific/{target}.list"))
+        for host, kind, target in (
+            ("gamejoin.roblox.com", "DOMAIN", "Game/RobloxGameplay"),
+            ("xboxlive.com", "DOMAIN-SUFFIX", "Game/XboxLive"),
+            ("accounts.spotify.com", "DOMAIN", "Media/SpotifyAuth"),
+            ("api.deepseek.com", "DOMAIN", "AI/DeepSeekAPI"),
+            ("ttvnw.net", "DOMAIN-SUFFIX", "Media/TwitchPlayback"),
+            ("googlevideo.com", "DOMAIN-SUFFIX", "Media/YouTubeVideoCDN"),
+            ("bilivideo.com", "DOMAIN-SUFFIX", "Media/BilibiliCDN"),
+        ):
+            self.assertEqual(details[host], (kind, f"Specific/{target}.list"))
         self.assertNotIn("www.roblox.com", details)
 
     def test_service_boundaries(self):
         rules = check.load_rules()
         details = check.check_specific(rules, check.check_sources(rules))
-        for host, target in (
-            ("piston-meta.mojang.com", "Game/MinecraftVersion"),
-            ("piston-data.mojang.com", "Game/MinecraftData"),
-            ("voice.roblox.com", "Game/RobloxVoice"),
-            ("gateway.discord.gg", "Social/DiscordGateway"),
-            ("latency.discord.media", "Social/DiscordVoiceLatency"),
-            ("sfu.voip.signal.org", "Social/SignalSFU"),
-            ("a.upload.youtube.com", "Media/YouTubeUpload"),
-            ("al.hls.huya.com", "Media/HuyaHLS"),
-            ("al.flv.huya.com", "Media/HuyaFLV"),
-            ("api.openai.com", "AI/OpenAIAPI"),
-            ("platform.openai.com", "AI/OpenAIPlatform"),
-            ("api.siliconflow.cn", "AI/SiliconFlowAPI"),
-            ("api.siliconflow.com", "AI/SiliconFlowGlobalAPI"),
+        for host, kind, target in (
+            ("piston-meta.mojang.com", "DOMAIN", "Game/MinecraftDownload"),
+            ("piston-data.mojang.com", "DOMAIN", "Game/MinecraftDownload"),
+            ("voice.roblox.com", "DOMAIN", "Game/RobloxGameplay"),
+            ("gateway.discord.gg", "DOMAIN", "Social/DiscordVoice"),
+            ("discord.media", "DOMAIN-SUFFIX", "Social/DiscordVoice"),
+            ("a.upload.youtube.com", "DOMAIN", "Media/YouTubeUpload"),
+            ("api.openai.com", "DOMAIN", "AI/OpenAIAPI"),
+            ("platform.openai.com", "DOMAIN", "AI/OpenAIPlatform"),
+            ("api.anthropic.com", "DOMAIN", "AI/ClaudeAPI"),
+            ("cdn-lfs.hf.co", "DOMAIN", "AI/HuggingFaceCDN"),
         ):
-            self.assertEqual(details[host], ("DOMAIN", f"Specific/{target}.list"))
+            self.assertEqual(details[host], (kind, f"Specific/{target}.list"))
             self.assertNotIn("other." + host, details)
 
     def test_specific_index_validation(self):
@@ -213,6 +227,13 @@ class DomainTests(unittest.TestCase):
             item.write_text(f"DOMAIN,{host}\n")
             index.write_text(row)
             self.assertIn(host, check.check_specific(rules, {"example.org"}))
+            # Sub-suffix narrowing a parent suffix is valid when indexed with *.prefix
+            item.write_text(f"DOMAIN-SUFFIX,{host}\n")
+            index.write_text(row.replace(f"`{host}`", f"`*.{host}`"))
+            self.assertEqual(check.check_specific(rules, {"example.org"})[host], ("DOMAIN-SUFFIX", "Specific/Test.list"))
+            # Reset to DOMAIN for negative checks
+            item.write_text(f"DOMAIN,{host}\n")
+            index.write_text(row)
             with self.assertRaises(ValueError):
                 check.check_specific(rules, set())
             for invalid in ("", row + "\n" + row, row.replace("Base.list", "Other.list"),
@@ -221,10 +242,14 @@ class DomainTests(unittest.TestCase):
                 index.write_text(invalid)
                 with self.assertRaises(ValueError):
                     check.check_specific(rules, {"example.org"})
-            for kind, name in (("DOMAIN-SUFFIX", host), ("DOMAIN", "example.org"),
-                               ("DOMAIN", "play.badexample.org")):
+            for kind, name, tok in (
+                ("DOMAIN-SUFFIX", "example.org", "*.example.org"),
+                ("DOMAIN", "example.org", "example.org"),
+                ("DOMAIN", "play.badexample.org", "play.badexample.org"),
+                ("DOMAIN-SUFFIX", "badexample.org", "*.badexample.org"),
+            ):
                 item.write_text(f"{kind},{name}\n")
-                index.write_text(row.replace(host, name))
+                index.write_text(row.replace(f"`{host}`", f"`{tok}`"))
                 with self.assertRaises(ValueError):
                     check.check_specific(rules, {"example.org"})
 
@@ -255,22 +280,23 @@ class DomainTests(unittest.TestCase):
         rules = check.load_rules()
         details = check.check_specific(rules, check.check_sources(rules))
         queries = dns_report.query_rules(rules)
-        hosts = exact.collect(rules, check.check_sources(rules), details)
         domain_rules = {k for k, (kind, _) in rules.items() if kind in check.DOMAIN_KINDS}
-        self.assertEqual(queries.keys(), domain_rules | details.keys() | hosts.keys())
+        detail_domains = {k for k, (kind, _) in details.items() if kind in check.DOMAIN_KINDS}
+        self.assertEqual(queries.keys(), domain_rules | detail_domains)
         self.assertEqual(queries["api.github.com"], ("DOMAIN", "Specific/Developer/GitHubAPI.list"))
-        self.assertEqual(queries["cli.github.com"], ("DOMAIN", "Exact/Developer/GitHub.list"))
         self.assertEqual(queries["github.com"], rules["github.com"])
-        for host in rules.keys() & details.keys():
+        for host in rules.keys() & detail_domains:
             self.assertEqual(queries[host], rules[host])
-        for host, name in (("osrecovery.apple.com", "Apple/SystemRecovery"),
-                           ("drive.usercontent.google.com", "Google/DriveDownload"),
-                           ("drive-data-export.usercontent.google.com", "Google/DriveExport"),
-                           ("passwordreset.microsoftonline.com", "Microsoft/PasswordReset"),
-                           ("msedge.b.dl.delivery.mp.microsoft.com", "Microsoft/EdgeDelivery"),
-                           ("api.push.apple.com", "Apple/APNsProduction")):
-            self.assertEqual(details[host], ("DOMAIN", f"Specific/{name}.list"))
-        self.assertEqual(queries["api.push.apple.com"], details["api.push.apple.com"])
+        for host, kind, name in (
+            ("osrecovery.apple.com", "DOMAIN", "Apple/UpdateCatalog"),
+            ("drive.usercontent.google.com", "DOMAIN", "Google/DriveDownload"),
+            ("drive-data-export.usercontent.google.com", "DOMAIN", "Google/DriveDownload"),
+            ("passwordreset.microsoftonline.com", "DOMAIN", "Microsoft/EntraSignIn"),
+            ("delivery.mp.microsoft.com", "DOMAIN-SUFFIX", "Microsoft/EdgeDelivery"),
+            ("push.apple.com", "DOMAIN-SUFFIX", "Apple/APNsPush"),
+        ):
+            self.assertEqual(details[host], (kind, f"Specific/{name}.list"))
+        self.assertEqual(queries["push.apple.com"], rules["push.apple.com"])
         self.assertNotIn("drive.googleapis.com", details)
 
     def test_no_address_does_not_mean_dead_suffix(self):
@@ -316,21 +342,19 @@ class DomainTests(unittest.TestCase):
     def test_daily_services(self):
         rules = check.load_rules()
         sources = check.check_sources(rules)
-        details = check.check_specific(rules, sources)
         categories = {"Transit", "Airlines", "Travel", "Food", "Logistics", "PublicService"}
         for host, (kind, name) in rules.items():
             if name.split("/")[1] in categories:
                 self.assertEqual(kind, "DOMAIN")
                 self.assertIn(host, sources)
-        for host, part, parent in (
-            ("kyfw.12306.cn", "RailBooking", "China/ChinaRail"),
-            ("hotels.ctrip.com", "CtripHotels", "China/Ctrip"),
-            ("waimai.meituan.com", "MeituanDelivery", "China/Meituan"),
-            ("trackings.post.japanpost.jp", "JapanPostTracking", "Logistics/JapanPost"),
-            ("login.gjzwfw.gov.cn", "GovLogin", "PublicService/GovernmentServices"),
+        for host, parent in (
+            ("kyfw.12306.cn", "China/ChinaRail"),
+            ("hotels.ctrip.com", "China/Ctrip"),
+            ("waimai.meituan.com", "China/Meituan"),
+            ("trackings.post.japanpost.jp", "Logistics/JapanPost"),
+            ("login.gjzwfw.gov.cn", "PublicService/GovernmentServices"),
         ):
-            self.assertEqual(details[host], ("DOMAIN", f"Specific/Life/{part}.list"))
-            self.assertEqual(rules[host], ("DOMAIN", f"Surge/{parent}.list"))
+            self.assertEqual(list(audit.matches(host, rules)), [f"Surge/{parent}.list"])
         catalog = (check.ROOT / "CATALOG.md").read_text(encoding="utf-8")
         self.assertIn("[京东物流 · JDL](Surge/Logistics/JDL.list)", catalog)
 
@@ -348,56 +372,6 @@ class DomainTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 build.refresh(readme.replace(row, replacement), rules, docs, meta, details)
 
-    def test_exact_services(self):
-        rules = check.load_rules()
-        docs = check.check_sources(rules)
-        details = check.check_specific(rules, docs)
-        hosts = exact.collect(rules, docs, details)
-        actual = check.load_rules("Exact")
-        self.assertEqual(actual, {h: ("DOMAIN", exact.target(path)) for h, path in hosts.items()})
-        self.assertTrue(details.keys() <= hosts.keys())
-        self.assertTrue({h for h in docs if rules[h][0] == "DOMAIN"} <= hosts.keys())
-        self.assertFalse((rules.keys() - docs) & hosts.keys())
-        for h, path in (("www.notion.so", "Productivity/Notion"),
-                        ("github.com", "Developer/GitHub"), ("api.github.com", "Developer/GitHub"),
-                        ("ws.chatgpt.com", "AI/ChatGPT"), ("api.openai.com", "AI/OpenAI-API"),
-                        ("api.hf.space", "AI/HuggingFace"), ("api.bitbucket.org", "Developer/Bitbucket")):
-            self.assertEqual(actual[h], ("DOMAIN", "Exact/" + path + ".list"))
-        for h in ("tenant.notion.site", "tenant.hf.space", "tenant.canva.site", "other.github.com",
-                  "tenant.bitbucket.io", "other.api.openai.com", "cache.example.steamcontent.com"):
-            self.assertNotIn(h, actual)
-        self.assertIn("bilivideo.cn", docs)
-        self.assertNotIn("bilivideo.cn", actual)
-
-    def test_exact_supplement_validation(self):
-        with tempfile.TemporaryDirectory() as tmp, patch.object(check, "ROOT", Path(tmp)):
-            path = Path(tmp) / "tools/exact_hosts.csv"
-            path.parent.mkdir()
-            header = "file,host,reference\n"
-            row = "Surge/A.list,web.example.org,https://example.org/\n"
-            rules = {"example.org": ("DOMAIN-SUFFIX", "Surge/A.list"),
-                     "cdn.example.net": ("DOMAIN", "Surge/B.list")}
-            path.write_text(header + row)
-            docs = set(rules)
-            self.assertEqual(exact.collect(rules, docs, {})["web.example.org"], "Surge/A.list")
-            with self.assertRaises(ValueError):
-                exact.collect(rules, {"cdn.example.net"}, {})
-            with self.assertRaises(ValueError):
-                exact.collect(rules, docs, {"web.example.org": ("DOMAIN", "Specific/A.list")})
-            for bad in (row + row, row.replace("A.list", "B.list"), row.replace("web.", "bad"),
-                        row.replace("web.", "*."), row.replace("https:", "http:"),
-                        row.replace("https://example.org/", ""), row.replace("web.example.org", "cdn.example.net"),
-                        "Surge/B.list,x.cdn.example.net,https://example.net/\n"):
-                path.write_text(header + bad)
-                with self.assertRaises(ValueError):
-                    exact.collect(rules, docs, {})
-
-    def test_exact_catalog(self):
-        text = (check.ROOT / "EXACT.md").read_text(encoding="utf-8")
-        urls = re.findall(r"\[原文\]\(" + re.escape(check.RAW) + r"([^)]+)\)", text)
-        files = [p.relative_to(check.ROOT).as_posix() for p in (check.ROOT / "Exact").rglob("*.list")]
-        self.assertCountEqual([unquote(url) for url in urls], files)
-
     def test_catalog_links(self):
         text = (check.ROOT / "CATALOG.md").read_text(encoding="utf-8")
         urls = re.findall(r"\[原文\]\(https://raw\.githubusercontent\.com/Luke-Lab666/FlowAtlas/main/([^)]+)\)", text)
@@ -413,12 +387,8 @@ class DomainTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             dest = Path(tmp)
             details = check.check_specific(rules, docs)
-            files = exact.files(exact.collect(rules, docs, details))
-            build.export(dest, rules, docs, details, files)
-            with ZipFile(dest / "Surge-Exact.zip") as z:
-                self.assertCountEqual(z.namelist(), [exact.target(n) for n in files])
-                for path in z.namelist():
-                    self.assertEqual(z.read(path), (check.ROOT / path).read_bytes())
+            build.export(dest, rules, docs, details)
+            self.assertFalse((dest / "Surge-Exact.zip").exists())
             for name, hosts in (("Rules", set(rules)), ("Specific", set(details))):
                 with ZipFile(dest / f"Surge-{name}.zip") as z:
                     actual = {line.split(",")[1] for p in z.namelist()

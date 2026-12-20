@@ -1,4 +1,3 @@
-DOMAIN,www.ele.me
-DOMAIN,h5.ele.me
-DOMAIN,taobaoshangou.ele.me
-DOMAIN,ele.me
+DOMAIN-SUFFIX,ele.me
+DOMAIN-SUFFIX,elemecdn.com
+DOMAIN-SUFFIX,elenet.me

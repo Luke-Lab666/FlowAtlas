@@ -1,4 +1,5 @@
-DOMAIN,mobile.yangkeduo.com
-DOMAIN,www.pinduoduo.com
-DOMAIN,pinduoduo.com
-DOMAIN,t13img.yangkeduo.com
+DOMAIN-SUFFIX,pinduoduo.com
+DOMAIN-SUFFIX,yangkeduo.com
+DOMAIN-SUFFIX,pddpic.com
+DOMAIN-SUFFIX,pinduoduo.net
+DOMAIN-SUFFIX,pddugc.com

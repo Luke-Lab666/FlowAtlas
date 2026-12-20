@@ -1,7 +1,9 @@
-DOMAIN,www.snapchat.com
-DOMAIN,accounts.snapchat.com
-DOMAIN,static.snapchat.com
-DOMAIN,web.snapchat.com
-DOMAIN,snapchat.com
-DOMAIN,help.snapchat.com
-DOMAIN,link.snapchat.com
+DOMAIN-SUFFIX,snapchat.com
+DOMAIN-SUFFIX,sc-cdn.net
+DOMAIN-SUFFIX,snap.com
+DOMAIN-SUFFIX,snapkit.com
+DOMAIN-SUFFIX,snap-dev.net
+DOMAIN-SUFFIX,sc-static.net
+DOMAIN-SUFFIX,sc-gw.com
+DOMAIN-SUFFIX,sc-jpl.com
+DOMAIN-SUFFIX,sc-prod.net

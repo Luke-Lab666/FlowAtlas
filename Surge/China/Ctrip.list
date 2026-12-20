@@ -1,10 +1,5 @@
-DOMAIN,www.ctrip.com
-DOMAIN,hotels.ctrip.com
-DOMAIN,m.ctrip.com
-DOMAIN,flights.ctrip.com
-DOMAIN,trains.ctrip.com
-DOMAIN,bus.ctrip.com
-DOMAIN,car.ctrip.com
-DOMAIN,my.ctrip.com
-DOMAIN,ctrip.com
-DOMAIN,pages.ctrip.com
+DOMAIN-SUFFIX,ctrip.com
+DOMAIN-SUFFIX,c-ctrip.com
+DOMAIN-SUFFIX,ctrip.cn
+DOMAIN-SUFFIX,ctripbuy.hk
+DOMAIN-SUFFIX,ctripins.com

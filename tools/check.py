@@ -34,7 +34,7 @@ def load_rules(folder="Surge", *, root=None):
     base = ROOT if root is None else root
     rules = {}
     ip_entries = []
-    allow_ip = folder == "Surge"
+    allow_ip = folder in ("Surge", "Specific")
     for path in sorted((base / folder).rglob("*.list")):
         name = path.relative_to(base).as_posix()
         lines = path.read_text(encoding="utf-8").splitlines()
@@ -79,18 +79,18 @@ def load_rules(folder="Surge", *, root=None):
 
 
 def check_specific(rules, documented, *, root=None):
-    """A detail must narrow one base file without copying pending hosts."""
+    """A detail module must cleanly narrow one documented base file without copying pending rules."""
     base = ROOT if root is None else root
     details = load_rules("Specific", root=base)
     by_parent = defaultdict(set)
-    for host, (kind, name) in rules.items():
-        if kind in DOMAIN_KINDS:
-            by_parent[name].add(host)
+    parent_nets = defaultdict(list)
+    for key, (kind, name) in rules.items():
+        by_parent[name].add(key)
+        if kind in IP_KINDS and key in documented:
+            parent_nets[name].append(ip.ip_network(key, strict=True))
     by_file = defaultdict(list)
-    for host, (kind, name) in details.items():
-        if kind != "DOMAIN":
-            raise ValueError(f"{name} 只允许精确匹配 {host}")
-        by_file[name].append(host)
+    for key, (kind, name) in details.items():
+        by_file[name].append((kind, key))
 
     for line in (base / "SPECIFIC.md").read_text(encoding="utf-8").splitlines():
         if not line.startswith("| ["):
@@ -99,24 +99,55 @@ def check_specific(rules, documented, *, root=None):
         if len(paths) != 2:
             raise ValueError(f"细分索引路径错误 {line}")
         name, parent = paths
-        hosts = by_file.pop(name, None)
-        if not hosts or hosts != re.findall(r"`([^`]+)`", line):
+        entries = by_file.pop(name, None)
+        if not entries:
+            raise ValueError(f"细分索引指向不存在的文件 {name}")
+        parsed = []
+        for token in re.findall(r"`([^`]+)`", line):
+            if "/" in token:
+                try:
+                    net = ip.ip_network(token, strict=True)
+                except ValueError as exc:
+                    raise ValueError(f"细分索引 CIDR 格式错误 {name} {token}") from exc
+                parsed.append(("IP-CIDR" if net.version == 4 else "IP-CIDR6", str(net)))
+            elif token.startswith("*."):
+                parsed.append(("DOMAIN-SUFFIX", token[2:]))
+            else:
+                parsed.append(("DOMAIN", token))
+        if entries != parsed:
             raise ValueError(f"细分索引与规则不一致 {name}")
         if not line.endswith(f"| [原文]({RAW}{name}) |") or not re.search(
                 r"\]\(https://[^)]+\).+\[原文\]", line):
             raise ValueError(f"细分索引缺少依据或原文链接错误 {name}")
-        if parent not in by_parent or by_parent[parent].issubset(hosts):
+        entry_keys = {key for _, key in entries}
+        if parent not in by_parent or by_parent[parent].issubset(entry_keys):
             raise ValueError(f"{name} 未细分有效的原文件 {parent}")
-        for host in hosts:
-            if host in rules:
-                if rules[host] != ("DOMAIN", parent) or host not in documented:
-                    raise ValueError(f"{name} 的 {host} 必须是 {parent} 中有依据的精确主机")
+        for kind, key in entries:
+            if kind in IP_KINDS:
+                if key in documented and rules.get(key) == (kind, parent):
+                    continue
+                net = ip.ip_network(key, strict=True)
+                if not any(net.version == pnet.version and net.subnet_of(pnet) for pnet in parent_nets[parent]):
+                    raise ValueError(f"{parent} 缺少覆盖 {name} 中 {key} 的已补证网段")
                 continue
-            parts = host.split(".")
+            if kind == "DOMAIN":
+                if key in rules:
+                    if rules[key] != ("DOMAIN", parent) or key not in documented:
+                        raise ValueError(f"{name} 的 {key} 必须是 {parent} 中有依据的精确主机")
+                    continue
+                parts = key.split(".")
+                suffixes = (".".join(parts[i:]) for i in range(1, len(parts)))
+                if not any(suffix in documented and rules.get(suffix) == ("DOMAIN-SUFFIX", parent)
+                           for suffix in suffixes):
+                    raise ValueError(f"{parent} 缺少覆盖 {name} 中 {key} 的已补证后缀")
+                continue
+            if key in documented and rules.get(key) == ("DOMAIN-SUFFIX", parent):
+                continue
+            parts = key.split(".")
             suffixes = (".".join(parts[i:]) for i in range(1, len(parts)))
             if not any(suffix in documented and rules.get(suffix) == ("DOMAIN-SUFFIX", parent)
                        for suffix in suffixes):
-                raise ValueError(f"{parent} 缺少覆盖 {name} 中 {host} 的已补证后缀")
+                raise ValueError(f"{parent} 缺少覆盖 {name} 中 {key} 的已补证后缀")
     if by_file:
         raise ValueError(f"缺少细分索引 {sorted(by_file)}")
     return details

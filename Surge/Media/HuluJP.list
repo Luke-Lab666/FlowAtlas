@@ -1,4 +1,5 @@
-DOMAIN,www.hulu.jp
-DOMAIN,images.prod.hjholdings.tv
-DOMAIN,hulu.jp
-DOMAIN,help.hulu.jp
+DOMAIN-SUFFIX,hulu.jp
+DOMAIN-SUFFIX,hjholdings.tv
+DOMAIN-SUFFIX,hjholdings.jp
+DOMAIN-SUFFIX,happyon.jp
+DOMAIN-SUFFIX,streaks.jp

@@ -1,8 +1,9 @@
 # FlowAtlas Bundle: Apple (RULE-SET)
-# Rules: 168 (DOMAIN: 136, DOMAIN-SUFFIX: 23, IP-CIDR: 5, IP-CIDR6: 4)
-# Sources: 40 files
+# Rules: 172 (DOMAIN: 140, DOMAIN-SUFFIX: 23, IP-CIDR: 5, IP-CIDR6: 4)
+# Sources: 15 files
 DOMAIN,account.apple.com
 DOMAIN,albert.apple.com
+DOMAIN,amp-api.podcasts.apple.com
 DOMAIN,api-business.apple.com
 DOMAIN,api-school.apple.com
 DOMAIN,api.edu.apple.com
@@ -61,6 +62,7 @@ DOMAIN,gsa.apple.com
 DOMAIN,gsra.apple.com
 DOMAIN,guzzoni.apple.com
 DOMAIN,help.apple.com
+DOMAIN,hls-amt.itunes.apple.com
 DOMAIN,humb.apple.com
 DOMAIN,icons.axm-usercontent-apple.com
 DOMAIN,identity.apple.com
@@ -84,6 +86,7 @@ DOMAIN,mdmenrollment.apple.com
 DOMAIN,mesu.apple.com
 DOMAIN,mfi.apple.com
 DOMAIN,music.apple.com
+DOMAIN,np-edge.itunes.apple.com
 DOMAIN,ocsp.apple.com
 DOMAIN,ocsp2.apple.com
 DOMAIN,opensource.apple.com
@@ -91,6 +94,7 @@ DOMAIN,oscdn.apple.com
 DOMAIN,osrecovery.apple.com
 DOMAIN,osxapps.itunes.apple.com
 DOMAIN,pg-bootstrap.itunes.apple.com
+DOMAIN,play-edge.itunes.apple.com
 DOMAIN,play.itunes.apple.com
 DOMAIN,playground-assets-cdn.apple.com
 DOMAIN,playground-cdn.apple.com

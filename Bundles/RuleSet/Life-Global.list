@@ -1,6 +1,6 @@
 # FlowAtlas Bundle: Life-Global (RULE-SET)
-# Rules: 477 (DOMAIN: 477)
-# Sources: 135 files
+# Rules: 476 (DOMAIN: 476)
+# Sources: 134 files
 DOMAIN,111.nhs.uk
 DOMAIN,17track.net
 DOMAIN,a0.muscache.com
@@ -113,7 +113,6 @@ DOMAIN,epost.go.kr
 DOMAIN,eservice.evaair.com
 DOMAIN,eservices.healthhub.sg
 DOMAIN,expedia.com
-DOMAIN,express.cainiao.com
 DOMAIN,ezpost.post.gov.tw
 DOMAIN,fahrplan.oebb.at
 DOMAIN,fedex.com

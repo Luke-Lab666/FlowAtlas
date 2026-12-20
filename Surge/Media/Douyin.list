@@ -2,6 +2,13 @@ DOMAIN-SUFFIX,douyin.com
 DOMAIN-SUFFIX,douyincdn.com
 DOMAIN-SUFFIX,douyinvod.com
 DOMAIN,lf-developer-cdn.open-douyin.com
-DOMAIN,lf-fe-creator.douyinstatic.com
-DOMAIN,sf1-cdn-tos.douyinstatic.com
-DOMAIN,sf3-cdn-tos.douyinstatic.com
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,douyinstatic.com
+DOMAIN-SUFFIX,douyinliving.com
+DOMAIN-SUFFIX,douyinact.com
+DOMAIN-SUFFIX,amemv.com
+DOMAIN-SUFFIX,iesdouyin.com
+DOMAIN-SUFFIX,ixigua.com
+DOMAIN-SUFFIX,ixiguavideo.com
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,zjcdn.com

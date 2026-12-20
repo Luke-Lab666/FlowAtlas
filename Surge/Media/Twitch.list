@@ -2,3 +2,7 @@ DOMAIN-SUFFIX,twitch.tv
 DOMAIN-SUFFIX,ttvnw.net
 DOMAIN-SUFFIX,jtvnw.net
 DOMAIN,jtvnw.twitchcdn.net
+DOMAIN-SUFFIX,twitch.com
+DOMAIN-SUFFIX,twitchsvc.net
+DOMAIN-SUFFIX,ext-twitch.tv
+DOMAIN-SUFFIX,live-video.net

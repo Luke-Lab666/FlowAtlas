@@ -3,3 +3,6 @@ DOMAIN,config.edge.skype.com
 DOMAIN,edgepasskeysenclave.microsoft.com
 DOMAIN,edgeservices.bing.com
 DOMAIN,msedge.api.cdp.microsoft.com
+DOMAIN-SUFFIX,msedge.net
+DOMAIN-SUFFIX,microsoftedge.com
+DOMAIN-SUFFIX,microsoftedgeinsider.com

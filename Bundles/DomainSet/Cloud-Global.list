@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Cloud-Global (DOMAIN-SET)
-# Rules: 252 (DOMAIN: 250, DOMAIN-SUFFIX: 2)
+# Rules: 264 (DOMAIN: 254, DOMAIN-SUFFIX: 10)
 # Sources: 14 files
 accounts.hetzner.com
 api-docs.render.com
@@ -138,6 +138,7 @@ ec2.us-west-1.amazonaws.com
 ec2.us-west-2.amazonaws.com
 elements.heroku.com
 fly.io
+health.aws.amazon.com
 help.heroku.com
 heroku.com
 hetzner.com
@@ -150,10 +151,12 @@ marketplace.digitalocean.com
 netlify.com
 open-api.netlify.com
 ovhcloud.com
+portal.aws.amazon.com
 railway.com
 render.com
 robot.hetzner.com
 s3.af-south-1.amazonaws.com
+s3.amazonaws.com
 s3.ap-east-1.amazonaws.com
 s3.ap-east-2.amazonaws.com
 s3.ap-northeast-1.amazonaws.com
@@ -190,6 +193,7 @@ s3.us-west-1.amazonaws.com
 s3.us-west-2.amazonaws.com
 signin.aws.amazon.com
 signup.heroku.com
+status.aws.amazon.com
 status.digitalocean.com
 status.heroku.com
 status.hetzner.com
@@ -251,5 +255,13 @@ www.render.com
 www.supabase.com
 www.vercel.com
 www0.assets.heroku.com
+.aws.dev
+.awsapps.com
+.awsstatic.com
+.cloudflare.net
+.cloudflareaccess.com
+.cloudflareclient.com
+.cloudflarestatus.com
 .console.aws.amazon.com
 .oraclecloud.com
+.warp.plus

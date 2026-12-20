@@ -1,20 +1,18 @@
 (() => {
   const PAGE_SIZE = 50;
-  const VIEWS = ['bundles', 'surge', 'exact', 'specific', 'regions'];
+  const VIEWS = ['bundles', 'surge', 'specific', 'regions'];
   const VIEW_LABELS = {
     all: '全库结果',
     bundles: '聚合包',
     surge: '主库服务',
-    exact: '精确版',
-    specific: '细分版',
+    specific: '业务细分',
     regions: '地区 IP',
   };
   const VIEW_NOTES = {
-    all: '正在跨全部五个视图搜索（结果已标注来源视图与类型）。点击上方任意视图标签可收窄范围。',
+    all: '正在跨全部四个视图搜索（结果已标注来源视图与类型）。点击上方任意视图标签可收窄范围。',
     bundles: '聚合包从主库已补证规则自动编译、去重并折叠相邻 IP。纯域名包有两种格式，含服务 IP 的包仅有 RULE-SET。',
-    surge: '主库按 23 个业务场景划分原子规则，全部为 RULE-SET 格式，包含精确主机、域名后缀与带 no-resolve 的第一方官方服务 IP。',
-    exact: '精确版仅保留明确核对的单个主机（RULE-SET 格式），不匹配未列出的子域或动态节点。',
-    specific: '细分版提取自已补证主库的单一业务主机（RULE-SET 格式），与原文件有交集。',
+    surge: '主库按 23 个业务场景收录各应用与网站的完整第一方域名及官方服务 IP（全部为 RULE-SET 格式）。',
+    specific: '业务细分按需拆出下载、API、登录、推送、音视频等独立模块（RULE-SET 格式），与主库有交集，使用时排在对应主库/聚合包之前。',
     regions: 'APNIC 地区分配网段（RULE-SET 格式）。支持按完整网段或 IP 地址查找，结果表示登记地区。',
   };
 
@@ -179,7 +177,6 @@
             ];
             if (item.fullRules.length !== item.count) throw new Error('地区索引与目录版本不一致');
           }
-          indexItems(data.exact);
           indexItems(data.specific);
           state.extra = data;
           return data;
@@ -197,13 +194,11 @@
     if (view === 'bundles') return state.primary.bundles;
     if (view === 'surge') return state.primary.surge;
     if (view === 'regions') return state.primary.regions;
-    if (view === 'exact') return state.extra ? state.extra.exact : [];
     if (view === 'specific') return state.extra ? state.extra.specific : [];
     if (view === 'all') {
       return [
         ...state.primary.bundles,
         ...state.primary.surge,
-        ...(state.extra ? state.extra.exact : []),
         ...(state.extra ? state.extra.specific : []),
         ...state.primary.regions,
       ];
@@ -348,7 +343,6 @@
     const baseCounts = {
       bundles: summary.bundleRuleSetCount,
       surge: summary.surgeFileCount,
-      exact: summary.exactFileCount,
       specific: summary.specificFileCount,
       regions: summary.regionFileCount,
     };
@@ -363,7 +357,7 @@
       if (v === 'all') {
         countEl.textContent = totalAll;
       } else if (hasQuery || state.filter !== 'all') {
-        if ((v === 'exact' || v === 'specific') && !state.extra) {
+        if (v === 'specific' && !state.extra) {
           countEl.textContent = '…';
         } else {
           countEl.textContent = byView[v].length;
@@ -767,7 +761,7 @@
         state.viewBeforeSearch = view;
       }
     }
-    if ((view === 'all' || view === 'exact' || view === 'specific' || view === 'regions') && !state.extra) {
+    if ((view === 'all' || view === 'specific' || view === 'regions') && !state.extra) {
       $('resultsSummary').textContent = '正在加载扩展规则索引…';
       try {
         await ensureExtra();
@@ -811,12 +805,10 @@
 
     const needsExtra = (
       state.view === 'all'
-      || state.view === 'exact'
       || state.view === 'specific'
       || state.view === 'regions'
       || ruleId.startsWith('Regions/')
       || Boolean(q)
-      || ruleId.startsWith('Exact/')
       || ruleId.startsWith('Specific/')
     );
     if (needsExtra && !state.extra) {
