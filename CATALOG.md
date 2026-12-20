@@ -172,74 +172,74 @@
 
 | 流媒体 | 规则 | 待补证 | 文件 |
 | --- | ---: | ---: | --- |
-| [Abema](Surge/Media/Abema.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Abema.list) |
+| [Abema](Surge/Media/Abema.list) | 7 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Abema.list) |
 | [AcFun 弹幕视频网 · AcFun](Surge/Media/AcFun.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/AcFun.list) |
-| [BBCiPlayer](Surge/Media/BBCiPlayer.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/BBCiPlayer.list) |
+| [BBCiPlayer](Surge/Media/BBCiPlayer.list) | 7 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/BBCiPlayer.list) |
 | [BIGO直播 · BigoLive](Surge/Media/BigoLive.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/BigoLive.list) |
-| [哔哩哔哩 · Bilibili](Surge/Media/Bilibili.list) | 14 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Bilibili.list) |
-| [BritBox](Surge/Media/BritBox.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/BritBox.list) |
+| [哔哩哔哩 · Bilibili](Surge/Media/Bilibili.list) | 21 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Bilibili.list) |
+| [BritBox](Surge/Media/BritBox.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/BritBox.list) |
 | [Catchplay](Surge/Media/Catchplay.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Catchplay.list) |
-| [央视网 · CCTV](Surge/Media/CCTV.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/CCTV.list) |
+| [央视网 · CCTV](Surge/Media/CCTV.list) | 7 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/CCTV.list) |
 | [Channel4](Surge/Media/Channel4.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Channel4.list) |
-| [Crunchyroll](Surge/Media/Crunchyroll.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Crunchyroll.list) |
+| [Crunchyroll](Surge/Media/Crunchyroll.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Crunchyroll.list) |
 | [Dailymotion](Surge/Media/Dailymotion.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Dailymotion.list) |
-| [DAZN](Surge/Media/DAZN.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/DAZN.list) |
+| [DAZN](Surge/Media/DAZN.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/DAZN.list) |
 | [Deezer](Surge/Media/Deezer.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Deezer.list) |
-| [DiscoveryPlus](Surge/Media/DiscoveryPlus.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/DiscoveryPlus.list) |
+| [DiscoveryPlus](Surge/Media/DiscoveryPlus.list) | 6 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/DiscoveryPlus.list) |
 | [DisneyPlayback](Surge/Media/DisneyPlayback.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/DisneyPlayback.list) |
-| [迪士尼+ · DisneyPlus](Surge/Media/DisneyPlus.list) | 8 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/DisneyPlus.list) |
+| [迪士尼+ · DisneyPlus](Surge/Media/DisneyPlus.list) | 13 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/DisneyPlus.list) |
 | [DisneyShared](Surge/Media/DisneyShared.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/DisneyShared.list) |
-| [抖音 · Douyin](Surge/Media/Douyin.list) | 14 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Douyin.list) |
+| [抖音 · Douyin](Surge/Media/Douyin.list) | 20 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Douyin.list) |
 | [斗鱼直播 · Douyu](Surge/Media/Douyu.list) | 6 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Douyu.list) |
-| [Emby](Surge/Media/Emby.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Emby.list) |
+| [Emby](Surge/Media/Emby.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Emby.list) |
 | [ESPN](Surge/Media/ESPN.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/ESPN.list) |
 | [Vudu · FandangoAtHome](Surge/Media/FandangoAtHome.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/FandangoAtHome.list) |
 | [FOD](Surge/Media/FOD.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/FOD.list) |
 | [Fubo](Surge/Media/Fubo.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Fubo.list) |
-| [HBO](Surge/Media/HBO.list) | 12 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/HBO.list) |
-| [Hotstar](Surge/Media/Hotstar.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Hotstar.list) |
-| [Hulu](Surge/Media/Hulu.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Hulu.list) |
+| [HBO](Surge/Media/HBO.list) | 16 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/HBO.list) |
+| [Hotstar](Surge/Media/Hotstar.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Hotstar.list) |
+| [Hulu](Surge/Media/Hulu.list) | 10 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Hulu.list) |
 | [HuluJP](Surge/Media/HuluJP.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/HuluJP.list) |
-| [虎牙直播 · Huya](Surge/Media/Huya.list) | 8 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Huya.list) |
+| [虎牙直播 · Huya](Surge/Media/Huya.list) | 14 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Huya.list) |
 | [虎牙开播与分发 · HuyaLive](Surge/Media/HuyaLive.list) | 6 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/HuyaLive.list) |
-| [爱奇艺 · IQIYI](Surge/Media/IQIYI.list) | 11 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/IQIYI.list) |
-| [ITVX](Surge/Media/ITVX.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/ITVX.list) |
+| [爱奇艺 · IQIYI](Surge/Media/IQIYI.list) | 16 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/IQIYI.list) |
+| [ITVX](Surge/Media/ITVX.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/ITVX.list) |
 | [Jellyfin](Surge/Media/Jellyfin.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Jellyfin.list) |
 | [JioCinema](Surge/Media/JioCinema.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/JioCinema.list) |
 | [Kick](Surge/Media/Kick.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Kick.list) |
-| [LineTV](Surge/Media/LineTV.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/LineTV.list) |
-| [芒果 TV · MangoTV](Surge/Media/MangoTV.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/MangoTV.list) |
-| [MyTVSuper](Surge/Media/MyTVSuper.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/MyTVSuper.list) |
+| [LineTV](Surge/Media/LineTV.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/LineTV.list) |
+| [芒果 TV · MangoTV](Surge/Media/MangoTV.list) | 6 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/MangoTV.list) |
+| [MyTVSuper](Surge/Media/MyTVSuper.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/MyTVSuper.list) |
 | [网易云音乐 · NetEaseMusic](Surge/Media/NetEaseMusic.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/NetEaseMusic.list) |
-| [网飞 · Netflix](Surge/Media/Netflix.list) | 14 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Netflix.list) |
-| [Niconico](Surge/Media/Niconico.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Niconico.list) |
-| [ParamountPlus](Surge/Media/ParamountPlus.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/ParamountPlus.list) |
-| [Peacock](Surge/Media/Peacock.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Peacock.list) |
+| [网飞 · Netflix](Surge/Media/Netflix.list) | 15 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Netflix.list) |
+| [Niconico](Surge/Media/Niconico.list) | 8 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Niconico.list) |
+| [ParamountPlus](Surge/Media/ParamountPlus.list) | 11 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/ParamountPlus.list) |
+| [Peacock](Surge/Media/Peacock.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Peacock.list) |
 | [Philo](Surge/Media/Philo.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Philo.list) |
-| [Plex](Surge/Media/Plex.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Plex.list) |
-| [Pluto](Surge/Media/Pluto.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Pluto.list) |
+| [Plex](Surge/Media/Plex.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Plex.list) |
+| [Pluto](Surge/Media/Pluto.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Pluto.list) |
 | [PrimeVideo](Surge/Media/PrimeVideo.list) | 12 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/PrimeVideo.list) |
-| [QQ 音乐 · QQMusic](Surge/Media/QQMusic.list) | 6 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/QQMusic.list) |
-| [Roku](Surge/Media/Roku.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Roku.list) |
-| [Sling电视 · SlingTV](Surge/Media/SlingTV.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/SlingTV.list) |
+| [QQ 音乐 · QQMusic](Surge/Media/QQMusic.list) | 12 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/QQMusic.list) |
+| [Roku](Surge/Media/Roku.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Roku.list) |
+| [Sling电视 · SlingTV](Surge/Media/SlingTV.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/SlingTV.list) |
 | [SoundCloud](Surge/Media/SoundCloud.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/SoundCloud.list) |
-| [Spotify](Surge/Media/Spotify.list) | 14 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Spotify.list) |
+| [Spotify](Surge/Media/Spotify.list) | 15 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Spotify.list) |
 | [Streamable](Surge/Media/Streamable.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Streamable.list) |
-| [腾讯视频 · TencentVideo](Surge/Media/TencentVideo.list) | 8 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/TencentVideo.list) |
+| [腾讯视频 · TencentVideo](Surge/Media/TencentVideo.list) | 9 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/TencentVideo.list) |
 | [Tidal](Surge/Media/Tidal.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Tidal.list) |
-| [TikTok](Surge/Media/TikTok.list) | 20 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/TikTok.list) |
-| [Tubi](Surge/Media/Tubi.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Tubi.list) |
+| [TikTok](Surge/Media/TikTok.list) | 32 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/TikTok.list) |
+| [Tubi](Surge/Media/Tubi.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Tubi.list) |
 | [土豆视频 · Tudou](Surge/Media/Tudou.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Tudou.list) |
-| [TVer](Surge/Media/TVer.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/TVer.list) |
-| [Twitch](Surge/Media/Twitch.list) | 8 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Twitch.list) |
-| [UNext](Surge/Media/UNext.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/UNext.list) |
-| [Viki](Surge/Media/Viki.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Viki.list) |
-| [Vimeo](Surge/Media/Vimeo.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Vimeo.list) |
+| [TVer](Surge/Media/TVer.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/TVer.list) |
+| [Twitch](Surge/Media/Twitch.list) | 10 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Twitch.list) |
+| [UNext](Surge/Media/UNext.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/UNext.list) |
+| [Viki](Surge/Media/Viki.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Viki.list) |
+| [Vimeo](Surge/Media/Vimeo.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Vimeo.list) |
 | [Viu](Surge/Media/Viu.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Viu.list) |
 | [Wowow](Surge/Media/Wowow.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Wowow.list) |
-| [央视频 · Yangshipin](Surge/Media/Yangshipin.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Yangshipin.list) |
-| [优酷 · Youku](Surge/Media/Youku.list) | 6 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Youku.list) |
-| [YouTube](Surge/Media/YouTube.list) | 17 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/YouTube.list) |
+| [央视频 · Yangshipin](Surge/Media/Yangshipin.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Yangshipin.list) |
+| [优酷 · Youku](Surge/Media/Youku.list) | 9 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/Youku.list) |
+| [YouTube](Surge/Media/YouTube.list) | 22 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/YouTube.list) |
 | [儿童版 · YouTubeKids](Surge/Media/YouTubeKids.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Media/YouTubeKids.list) |
 
 ## Music
@@ -247,57 +247,57 @@
 | 音乐与音频 | 规则 | 待补证 | 文件 |
 | --- | ---: | ---: | --- |
 | [AmazonMusic](Surge/Music/AmazonMusic.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/AmazonMusic.list) |
-| [Audible](Surge/Music/Audible.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Audible.list) |
+| [Audible](Surge/Music/Audible.list) | 10 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Audible.list) |
 | [Audiomack](Surge/Music/Audiomack.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Audiomack.list) |
 | [Bandcamp](Surge/Music/Bandcamp.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Bandcamp.list) |
 | [Castbox](Surge/Music/Castbox.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Castbox.list) |
-| [Genie](Surge/Music/Genie.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Genie.list) |
-| [IHeart](Surge/Music/IHeart.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/IHeart.list) |
+| [Genie](Surge/Music/Genie.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Genie.list) |
+| [IHeart](Surge/Music/IHeart.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/IHeart.list) |
 | [Joox](Surge/Music/Joox.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Joox.list) |
-| [Kugou](Surge/Music/Kugou.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Kugou.list) |
+| [Kugou](Surge/Music/Kugou.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Kugou.list) |
 | [LineMusic](Surge/Music/LineMusic.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/LineMusic.list) |
-| [Lizhi](Surge/Music/Lizhi.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Lizhi.list) |
+| [Lizhi](Surge/Music/Lizhi.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Lizhi.list) |
 | [Melon](Surge/Music/Melon.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Melon.list) |
-| [Migu](Surge/Music/Migu.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Migu.list) |
+| [Migu](Surge/Music/Migu.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Migu.list) |
 | [Mixcloud](Surge/Music/Mixcloud.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Mixcloud.list) |
-| [Pandora](Surge/Music/Pandora.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Pandora.list) |
-| [PocketCasts](Surge/Music/PocketCasts.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/PocketCasts.list) |
+| [Pandora](Surge/Music/Pandora.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Pandora.list) |
+| [PocketCasts](Surge/Music/PocketCasts.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/PocketCasts.list) |
 | [Qobuz](Surge/Music/Qobuz.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Qobuz.list) |
-| [Shazam](Surge/Music/Shazam.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Shazam.list) |
-| [Xiaoyuzhou](Surge/Music/Xiaoyuzhou.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Xiaoyuzhou.list) |
-| [Ximalaya](Surge/Music/Ximalaya.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Ximalaya.list) |
+| [Shazam](Surge/Music/Shazam.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Shazam.list) |
+| [Xiaoyuzhou](Surge/Music/Xiaoyuzhou.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Xiaoyuzhou.list) |
+| [Ximalaya](Surge/Music/Ximalaya.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Music/Ximalaya.list) |
 
 ## Social
 
 | 社交 | 规则 | 待补证 | 文件 |
 | --- | ---: | ---: | --- |
-| [Bluesky](Surge/Social/Bluesky.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Bluesky.list) |
-| [Discord](Surge/Social/Discord.list) | 17 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Discord.list) |
+| [Bluesky](Surge/Social/Bluesky.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Bluesky.list) |
+| [Discord](Surge/Social/Discord.list) | 19 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Discord.list) |
 | [Element](Surge/Social/Element.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Element.list) |
-| [Facebook](Surge/Social/Facebook.list) | 15 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Facebook.list) |
+| [Facebook](Surge/Social/Facebook.list) | 18 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Facebook.list) |
 | [Instagram](Surge/Social/Instagram.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Instagram.list) |
 | [Jitsi会议 · JitsiMeet](Surge/Social/JitsiMeet.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/JitsiMeet.list) |
-| [Kakao](Surge/Social/Kakao.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Kakao.list) |
-| [LINE](Surge/Social/LINE.list) | 12 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/LINE.list) |
-| [LinkedIn](Surge/Social/LinkedIn.list) | 4 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/LinkedIn.list) |
+| [Kakao](Surge/Social/Kakao.list) | 12 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Kakao.list) |
+| [LINE](Surge/Social/LINE.list) | 15 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/LINE.list) |
+| [LinkedIn](Surge/Social/LinkedIn.list) | 7 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/LinkedIn.list) |
 | [Mastodon.social · MastodonSocial](Surge/Social/MastodonSocial.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/MastodonSocial.list) |
 | [Matrix](Surge/Social/Matrix.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Matrix.list) |
 | [Messenger](Surge/Social/Messenger.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Messenger.list) |
-| [Pinterest](Surge/Social/Pinterest.list) | 11 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Pinterest.list) |
-| [Reddit](Surge/Social/Reddit.list) | 9 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Reddit.list) |
-| [Signal](Surge/Social/Signal.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Signal.list) |
-| [Snapchat](Surge/Social/Snapchat.list) | 9 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Snapchat.list) |
-| [Telegram](Surge/Social/Telegram.list) | 30 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Telegram.list) |
+| [Pinterest](Surge/Social/Pinterest.list) | 24 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Pinterest.list) |
+| [Reddit](Surge/Social/Reddit.list) | 13 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Reddit.list) |
+| [Signal](Surge/Social/Signal.list) | 7 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Signal.list) |
+| [Snapchat](Surge/Social/Snapchat.list) | 16 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Snapchat.list) |
+| [Telegram](Surge/Social/Telegram.list) | 31 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Telegram.list) |
 | [Threads](Surge/Social/Threads.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Threads.list) |
 | [Viber](Surge/Social/Viber.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Viber.list) |
 | [Webex](Surge/Social/Webex.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Webex.list) |
-| [微信 · WeChat](Surge/Social/WeChat.list) | 8 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/WeChat.list) |
-| [微博 · Weibo](Surge/Social/Weibo.list) | 7 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Weibo.list) |
-| [WhatsApp](Surge/Social/WhatsApp.list) | 6 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/WhatsApp.list) |
+| [微信 · WeChat](Surge/Social/WeChat.list) | 10 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/WeChat.list) |
+| [微博 · Weibo](Surge/Social/Weibo.list) | 11 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Weibo.list) |
+| [WhatsApp](Surge/Social/WhatsApp.list) | 8 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/WhatsApp.list) |
 | [Whereby](Surge/Social/Whereby.list) | 1 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Whereby.list) |
-| [X](Surge/Social/X.list) | 15 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/X.list) |
-| [小红书 · Xiaohongshu](Surge/Social/Xiaohongshu.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Xiaohongshu.list) |
-| [知乎 · Zhihu](Surge/Social/Zhihu.list) | 2 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Zhihu.list) |
+| [X](Surge/Social/X.list) | 20 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/X.list) |
+| [小红书 · Xiaohongshu](Surge/Social/Xiaohongshu.list) | 7 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Xiaohongshu.list) |
+| [知乎 · Zhihu](Surge/Social/Zhihu.list) | 3 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Social/Zhihu.list) |
 
 ## Developer
 

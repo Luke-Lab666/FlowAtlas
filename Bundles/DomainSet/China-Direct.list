@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: China-Direct (DOMAIN-SET)
-# Rules: 657 (DOMAIN: 241, DOMAIN-SUFFIX: 416)
+# Rules: 716 (DOMAIN: 247, DOMAIN-SUFFIX: 469)
 # Sources: 202 files
 12366.chinatax.gov.cn
 3g.163.com
@@ -37,6 +37,7 @@ developer.aliyun.com
 developer.baidu.com
 developer.huawei.com
 dl.reg.163.com
+dl.stream.qqmusic.qq.com
 dldir1.qq.com
 docs.qq.com
 down.qq.com
@@ -79,6 +80,7 @@ info.support.huawei.com
 inv-veri.chinatax.gov.cn
 iplocator.mail.163.com
 ir3.mail.163.com
+isure.stream.qqmusic.qq.com
 js.aq.qq.com
 jtw.beijing.gov.cn
 jtw.sh.gov.cn
@@ -114,6 +116,7 @@ mbd.baidu.com
 mc.163.com
 mc.res.netease.com
 mimg.127.net
+mmbiz.qpic.cn
 mobile.qq.com
 mobile.sina.com.cn
 my.qzone.qq.com
@@ -214,6 +217,7 @@ vip.stock.finance.sina.com.cn
 vm.gtimg.cn
 vmmp.qpic.cn
 wanwang.aliyun.com
+weixin110.qq.com
 wemap.qq.com
 wenku.baidu.com
 wenxin.baidu.com
@@ -222,6 +226,7 @@ weread.qq.com
 wfqqreader-1252317822.image.myqcloud.com
 wow.blizzard.cn
 wow.res.netease.com
+ws.stream.qqmusic.qq.com
 www-file.huawei.com
 www.aliyun.com
 www.baidu.com
@@ -236,6 +241,7 @@ www.sf-express.com
 www.sina.com.cn
 www.tencent.com
 xui.ptlogin2.qq.com
+y.gtimg.cn
 yiyan.baidu.com
 yuanbao.tencent.com
 zc.qq.com
@@ -259,6 +265,7 @@ zwdt.sh.gov.cn
 .51ping.com
 .71.am
 .71edge.com
+.71edge.net
 .95306.cn
 .95598.cn
 .abchina.com
@@ -269,6 +276,7 @@ zwdt.sh.gov.cn
 .airbnb.cn
 .airchina.com.cn
 .aixifan.com
+.alibaba-dme.com
 .alibabacloud.com
 .alicdn.com
 .alipan.com
@@ -301,10 +309,17 @@ zwdt.sh.gov.cn
 .bh3.com
 .bhsr.com
 .bigmodel.cn
+.bili22.cn
+.bili2233.cn
+.bili23.cn
+.bili33.cn
 .biliapi.com
 .biliapi.net
+.bilibili.cn
 .bilibili.com
 .bilibili.tv
+.bilicomic.com
+.bilicomics.com
 .biligame.com
 .biligame.net
 .bilivideo.cn
@@ -315,6 +330,9 @@ zwdt.sh.gov.cn
 .bthhotels.com
 .bytedance.com
 .bytedance.net
+.bytedns.net
+.bytednsdoc.com
+.bytegecko.com
 .bytegoofy.com
 .byteimg.com
 .bytescm.com
@@ -329,6 +347,7 @@ zwdt.sh.gov.cn
 .ccb.com.cn
 .cctv.cn
 .cctv.com
+.cctv.com.cn
 .cctvpic.com
 .ceair.com
 .ch.com
@@ -344,6 +363,9 @@ zwdt.sh.gov.cn
 .cmbc.com.cn
 .cmbchina.com
 .cmvideo.cn
+.cnr.cn
+.cntv.cn
+.cntv.com.cn
 .coloros.com
 .console.aliyun.com
 .coze.cn
@@ -385,6 +407,7 @@ zwdt.sh.gov.cn
 .douyuscdn.com
 .douyutv.com
 .dpfile.com
+.duowan.com
 .edgesrv.com
 .ele.me
 .elemecdn.com
@@ -393,6 +416,7 @@ zwdt.sh.gov.cn
 .etao.com
 .eyun.baidu.com
 .familymart.com.cn
+.fanxing.com
 .feishu.cn
 .feishu.net
 .feishuapp.cn
@@ -404,6 +428,8 @@ zwdt.sh.gov.cn
 .gdzwfw.gov.cn
 .gifshow.com
 .gitee.com
+.gitv.cn
+.gitv.tv
 .gjzwfw.gov.cn
 .goofish.com
 .gtimg.com
@@ -418,6 +444,7 @@ zwdt.sh.gov.cn
 .heytapimage.com
 .heytea.com
 .hicloud.com
+.hifuntv.com
 .hilton.com.cn
 .hitv.com
 .hnair.com
@@ -425,20 +452,30 @@ zwdt.sh.gov.cn
 .hotels.cn
 .huaweicloud.com
 .huazhu.com
+.hujing-dme.com
+.hunantv.com
 .huolala.cn
+.huoshan.com
+.huoshanzhibo.com
+.huya.info
 .huyagame.cn
+.huyakeji.com
+.huyalive.com
 .hworld.com
 .hzmetro.com
 .icbc.com.cn
 .idqqimg.com
 .iesdouyin.com
+.imgo.tv
 .iq.com
 .iqiyi.com
 .iqiyiedge.com
+.iqiyiedge.net
 .iqiyipic.com
 .ithome.com
 .ixigua.com
 .ixiguavideo.com
+.iytcdn.com
 .jcloudcs.com
 .jd.com
 .jd.hk
@@ -457,17 +494,22 @@ zwdt.sh.gov.cn
 .kgimg.com
 .kimi.ai
 .kimi.com
+.koowo.com
+.krcom.cn
 .ksapisrv.com
 .ksyun.com
 .kuaidi100.com
 .kuaishou.cn
 .kugou.com
+.kugou.net
 .kumiao.com
+.kuwo.cn
 .kwaicdn.com
 .kwimgs.com
 .laiwang.com
 .lf127.net
 .lizhi.fm
+.lizhifm.com
 .lkcoffee.com
 .ly.com
 .mafengwo.cn
@@ -479,10 +521,13 @@ zwdt.sh.gov.cn
 .meituan.cn
 .meituan.com
 .meituan.net
+.mgtv.cn
 .mgtv.com
 .mi-img.com
 .mi.com
 .migu.cn
+.migucloud.com
+.miguvideo.com
 .mihoyo.com
 .minimax.cn
 .minimaxi.com
@@ -555,6 +600,7 @@ zwdt.sh.gov.cn
 .steamchina.com
 .stepfun.com
 .sto.cn
+.suike.cn
 .suning.com
 .t.cn
 .taobao.com
@@ -605,6 +651,9 @@ zwdt.sh.gov.cn
 .volccdn.com
 .volcengine.com
 .voovmeeting.com
+.vqq.com
+.wbimg.cn
+.wcdn.cn
 .weather.com.cn
 .wechat.com
 .wechatpay.cn
@@ -612,6 +661,7 @@ zwdt.sh.gov.cn
 .wegame.com.cn
 .weibo.cn
 .weibo.com
+.weibo.com.cn
 .weibocdn.com
 .weixin.com
 .weixin.qq.com
@@ -622,23 +672,28 @@ zwdt.sh.gov.cn
 .wx.qq.com
 .wxapp.tc.qq.com
 .xfyun.cn
+.xhs.cn
 .xhscdn.com
 .xhscdn.net
 .xhslink.com
 .xiamenair.com
 .xiaohongshu.cn
 .xiaohongshu.com
+.xiaohongshu.net
 .xiaojukeji.com
 .xiaomi.com
 .xiaomi.net
 .xiaoyuzhoufm.com
 .ximalaya.com
+.ximalayaos.com
 .xmcdn.com
 .xunlei.com
 .xycdn.com
+.xyzcdn.net
 .y.qq.com
 .yangkeduo.com
 .yangshipin.cn
+.yangshipin.com
 .yeah.net
 .ykimg.com
 .youku.com
@@ -650,10 +705,14 @@ zwdt.sh.gov.cn
 .yundaex.com
 .yuque.com
 .yximgs.com
+.yy.com
+.yystatic.com
 .z.ai
+.zhihu.cn
 .zhihu.com
 .zhimg.com
 .zijieapi.com
+.zjbyte.com
 .zjcdn.com
 .zto.com
 .zuche.com

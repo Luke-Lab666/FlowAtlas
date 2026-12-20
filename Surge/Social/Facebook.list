@@ -13,3 +13,6 @@ DOMAIN-SUFFIX,workplace.com
 DOMAIN,meta.com
 DOMAIN,www.meta.com
 DOMAIN,auth.meta.com
+DOMAIN-SUFFIX,fb.audio
+DOMAIN-SUFFIX,fburl.com
+DOMAIN-SUFFIX,accountkit.com

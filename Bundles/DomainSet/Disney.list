@@ -1,14 +1,19 @@
 # FlowAtlas Bundle: Disney (DOMAIN-SET)
-# Rules: 11 (DOMAIN: 1, DOMAIN-SUFFIX: 10)
+# Rules: 16 (DOMAIN-SUFFIX: 16)
 # Sources: 3 files
-cdn.registerdisney.go.com
 .bamgrid.com
 .disney-plus.net
+.disney.asia
+.disney.co.jp
+.disney.co.uk
 .disney.com
 .disney.io
+.disney.my
+.disney.sg
 .disneyplus.com
 .disneystreaming.com
 .dssedge.com
 .dssott.com
+.go.com
 .starott.com
 .starplus.com

@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Telegram (RULE-SET)
-# Rules: 27 (DOMAIN-SUFFIX: 16, IP-CIDR: 7, IP-CIDR6: 4)
+# Rules: 28 (DOMAIN-SUFFIX: 17, IP-CIDR: 7, IP-CIDR6: 4)
 # Sources: 1 file
 DOMAIN-SUFFIX,cdn-telegram.org
 DOMAIN-SUFFIX,comments.app
@@ -7,6 +7,7 @@ DOMAIN-SUFFIX,contest.com
 DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,graph.org
 DOMAIN-SUFFIX,legra.ph
+DOMAIN-SUFFIX,stel.com
 DOMAIN-SUFFIX,t.me
 DOMAIN-SUFFIX,tdesktop.com
 DOMAIN-SUFFIX,telegra.ph

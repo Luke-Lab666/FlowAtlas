@@ -1,6 +1,7 @@
 # FlowAtlas Bundle: YouTube (RULE-SET)
-# Rules: 18 (DOMAIN: 7, DOMAIN-SUFFIX: 11)
+# Rules: 23 (DOMAIN: 9, DOMAIN-SUFFIX: 14)
 # Sources: 2 files
+DOMAIN,jnn-pa.googleapis.com
 DOMAIN,youtube.googleapis.com
 DOMAIN,youtubeanalytics.googleapis.com
 DOMAIN,youtubei.googleapis.com
@@ -8,14 +9,18 @@ DOMAIN,youtubereporting.googleapis.com
 DOMAIN,yt3.ggpht.com
 DOMAIN,yt3.googleusercontent.com
 DOMAIN,yt4.ggpht.com
+DOMAIN,yt4.googleusercontent.com
 DOMAIN-SUFFIX,googlevideo.com
+DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,youtube.com
 DOMAIN-SUFFIX,youtubeeducation.com
+DOMAIN-SUFFIX,youtubefanfest.com
 DOMAIN-SUFFIX,youtubegaming.com
 DOMAIN-SUFFIX,youtubego.com
 DOMAIN-SUFFIX,youtubekids.com
+DOMAIN-SUFFIX,youtubemobilesupport.com
 DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,ytimg.com

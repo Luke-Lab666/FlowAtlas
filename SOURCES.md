@@ -1276,7 +1276,7 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Media/Twitch](Surge/Media/Twitch.list) | `*.twitch.com`、`*.twitchsvc.net`、`*.ext-twitch.tv`、`*.live-video.net` | [www.twitch.tv](https://www.twitch.tv/) | Twitch 官方域名、扩展、后台服务与 IVS 直播流域（DoH 核验） |
 | [Media/TikTok](Surge/Media/TikTok.list) | `*.tiktokv.us`、`*.tiktokv.eu`、`*.tiktokcdn-eu.com`、`*.tiktokw.us`、`*.tiktokw.eu`、`*.tik-tokapi.com`、`*.ttwstatic.com`、`*.musical.ly`、`*.ibytedtos.com`、`*.ibyteimg.com`、`*.ipstatp.com`、`*.byteoversea.com`、`*.muscdn.com`、`*.sgpstatp.com`、`*.sgsnssdk.com`、`*.isnssdk.com` | [www.tiktok.com](https://www.tiktok.com/) | TikTok 海外版多区域 API、视频流 CDN、静态资源与 Musical.ly 历史域（DoH 核验） |
 | [Media/PrimeVideo](Surge/Media/PrimeVideo.list) | `*.aiv-cdn.net`、`*.aiv-delivery.net`、`*.pv-cdn.net`、`*.amazonvideo.com`、`atv-ps.amazon.com`、`atv-ps-eu.amazon.com`、`atv-ps-fe.amazon.com`、`atv-ext.amazon.com`、`atv-ext-eu.amazon.com`、`atv-ext-fe.amazon.com`、`avodmp4s3ww-a.akamaihd.net` | [www.primevideo.com](https://www.primevideo.com/) | Amazon Prime Video 视频流 CDN、分发节点与多区播放接口（DoH 核验） |
-| [Media/DisneyPlus](Surge/Media/DisneyPlus.list) | `*.disney.com`、`*.disney.io`、`*.disneystreaming.com`、`*.dssedge.com`、`*.starott.com`、`*.starplus.com`、`cdn.registerdisney.go.com` | [www.disneyplus.com](https://www.disneyplus.com/) | Disney+ 官方域名、流媒体边缘节点、Star+ 与账号注册 CDN（NS1 p09.nsone.net / DoH 核验） |
+| [Media/DisneyPlus](Surge/Media/DisneyPlus.list) | `*.disney.com`、`*.disney.io`、`*.disneystreaming.com`、`*.dssedge.com`、`*.starott.com`、`*.starplus.com` | [www.disneyplus.com](https://www.disneyplus.com/) | Disney+ 官方域名、流媒体边缘节点、Star+ 与账号注册 CDN（NS1 p09.nsone.net / DoH 核验） |
 | [Media/DisneyPlayback](Surge/Media/DisneyPlayback.list) | `*.bamgrid.com`、`*.dssott.com` | [www.disneyplus.com](https://www.disneyplus.com/) | Disney Streaming 统一播放鉴权与媒体分发域（bamgrid / dssott，DoH 核验） |
 | [Media/HBO](Surge/Media/HBO.list) | `*.hbo.com`、`*.hbogo.com`、`*.hbonow.com`、`*.hbogoasia.com`、`*.hbogoasia.hk`、`*.hbomaxcdn.com`、`*.maxgo.com`、`*.discomax.com`、`*.cinemax.com`、`*.wbd.com` | [www.max.com](https://www.max.com/) | HBO / Max 全球及亚洲版主域、视频 CDN、Cinemax 与华纳兄弟探索集团域（DoH 核验） |
 | [Media/Hulu](Surge/Media/Hulu.list) | `*.hulu.tv`、`*.hulustream.com` | [www.hulu.com](https://www.hulu.com/) | Hulu 美区视频流分发与短域（DoH 核验） |
@@ -1829,3 +1829,79 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Windows 系统服务 · Windows](Surge/Microsoft/Windows.list) | `*.msftconnecttest.com`、`*.msftncsi.com`、`*.wns.windows.com`、`*.activity.windows.com`、`*.gfx.ms` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7) | Windows 联网检测（NCSI）、推送（WNS）与资源域补全（DoH / azure-dns 核验） |
 | [微软共享服务 · SharedServices](Surge/Microsoft/SharedServices.list) | `*.aka.ms`、`*.aspnetcdn.com`、`*.s-microsoft.com`、`*.getmicrosoftkey.com`、`*.microsoft.com.cn`、`*.msidentity.com` | [www.microsoft.com](https://www.microsoft.com/) | Microsoft 官方短链 aka.ms、静态资源与基础域升级补全（DoH / azure-dns 核验） |
 | [Microsoft/Azure](Surge/Microsoft/Azure.list) | `*.azure.net`、`*.azure-apim.net`、`*.azure.cn`、`portal.cloudappsecurity.com`、`*.informationprotection.azure.com` | [azure.microsoft.com](https://azure.microsoft.com/) | Azure 官方服务域与 M365 安全控制台补全（保留多租户边界，DoH / azure-dns 核验） |
+
+## 第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music）
+
+基于 TLS SAN、CSP 响应头、权威 NS 集群与活区 DoH 独立核验，补齐社交、流媒体与音乐三大类 67 份服务遗漏的第一方域名与 CDN，剔除停放页、死域与第三方域。
+
+| 规则文件 | 匹配范围 | 官方依据 | 核对内容 |
+| --- | --- | --- | --- |
+| [Social/X](Surge/Social/X.list) | `*.twittercommunity.com`、`*.twitpic.com`、`*.twitterflightschool.com`、`*.xadsacademy.com`、`*.twtrdns.net` | [x.com](https://x.com/) | X / Twitter 开发者社区、历史图床、广告学院及权威 DNS 域补全（DoH / HTTP 跳转 / NS 核验） |
+| [LINE](Surge/Social/LINE.list) | `*.line-beta.me`、`*.gcld-line.com`、`*.line-objects-dev.com` | [line.me](https://line.me/) | LINE 第一方测试与云对象域补全（linecorp.com / naver.jp NS，DoH 核验） |
+| [Social/Discord](Surge/Social/Discord.list) | `*.discord-activities.com`、`*.watchanimeattheoffice.com` | [discord.com](https://discord.com/) | Discord 官方 Activities 与同 NS 集群第一方域补全（sima/gabe.ns.cloudflare.com，DoH 核验） |
+| [Social/Facebook](Surge/Social/Facebook.list) | `*.fb.audio`、`*.fburl.com`、`*.accountkit.com` | [www.facebook.com](https://www.facebook.com/) | Meta / Facebook 音频、短链与认证域补全（*.ns.facebook.com，DoH 核验） |
+| [Social/WhatsApp](Surge/Social/WhatsApp.list) | `*.whatsapp.cc`、`*.whatsapp.info` | [www.whatsapp.com](https://www.whatsapp.com/) | WhatsApp 官方附属域补全（*.ns.facebook.com / MarkMonitor，DoH 核验） |
+| [Social/Reddit](Surge/Social/Reddit.list) | `*.redditmail.com`、`*.reddithelp.com`、`*.redditforbusiness.com`、`*.redditspace.com` | [www.reddit.com](https://www.reddit.com/) | Reddit 官方帮助、商业、邮件与活动域补全（DoH 核验） |
+| [Social/Snapchat](Surge/Social/Snapchat.list) | `*.bitmoji.com`、`*.lensstudio.com`、`*.snapar.com`、`*.sc-corp.net`、`*.spectacles.com`、`*.feelinsonice.com`、`*.snapmap.com` | [www.snapchat.com](https://www.snapchat.com/) | Snapchat TLS SAN 与 CSP 实测发现的 Bitmoji / Lens Studio / Snap AR / Snap Map 域补全（DoH 核验） |
+| [Social/LinkedIn](Surge/Social/LinkedIn.list) | `*.lynda.com`、`*.slidesharecdn.com`、`*.linkedin.at` | [www.linkedin.com](https://www.linkedin.com/) | LinkedIn CSP 实测关联域（Lynda / SlideShare CDN / 地区域）补全（DoH / azure-dns 核验） |
+| [Social/Pinterest](Surge/Social/Pinterest.list) | `*.pinterest.at`、`*.pinterest.be`、`*.pinterest.cl`、`*.pinterest.co.kr`、`*.pinterest.com.mx`、`*.pinterest.dk`、`*.pinterest.ie`、`*.pinterest.nz`、`*.pinterest.ph`、`*.pinterest.pt`、`*.pinterest.se`、`*.pinterest.ch`、`*.pinterest.nl` | [www.pinterest.com](https://www.pinterest.com/) | Pinterest TLS SAN 实测各地区第一方 ccTLD 补全（ns*.pinterest.com，DoH 核验） |
+| [Social/Bluesky](Surge/Social/Bluesky.list) | `*.atproto.com` | [bsky.app](https://bsky.app/) | Bluesky 官方 AT Protocol 协议域补全（bsky.app 页面引用，DoH 核验） |
+| [Social/Signal](Surge/Social/Signal.list) | `*.signalfoundation.org`、`*.signalusers.org` | [signal.org](https://signal.org/) | Signal 基金会与官方支持/用户域补全（同 Cloudflare NS，DoH 核验） |
+| [Social/Telegram](Surge/Social/Telegram.list) | `*.stel.com` | [telegram.org](https://telegram.org/) | Telegram 官方静态与安全登录域 stel.com 补全（同 googledomains NS，DoH 核验） |
+| [微信 · WeChat](Surge/Social/WeChat.list) | `weixin110.qq.com`、`mmbiz.qpic.cn` | [weixin.qq.com](https://weixin.qq.com/) | 微信安全中心（weixin110.qq.com）与公众号图片 CDN（mmbiz.qpic.cn）补全（DoH 核验） |
+| [微博 · Weibo](Surge/Social/Weibo.list) | `*.krcom.cn`、`*.wbimg.cn`、`*.wcdn.cn`、`*.weibo.com.cn` | [weibo.com](https://weibo.com/) | 微博 TLS SAN 实测发现的图片/视频 CDN 与备用域补全（ns*.sina.com.cn，DoH 核验） |
+| [小红书 · Xiaohongshu](Surge/Social/Xiaohongshu.list) | `*.xhs.cn`、`*.xiaohongshu.net` | [www.xiaohongshu.com](https://www.xiaohongshu.com/) | 小红书短域与备用域补全（DoH 核验） |
+| [知乎 · Zhihu](Surge/Social/Zhihu.list) | `*.zhihu.cn` | [www.zhihu.com](https://www.zhihu.com/) | 知乎国内短域 zhihu.cn 补全（DoH 核验） |
+| [Social/Kakao](Surge/Social/Kakao.list) | `*.kakaobank.com`、`*.kakaopay.com`、`*.kakaogames.com`、`*.kakaotalk.com`、`*.kakao.co.kr`、`*.tistory.com`、`*.brunch.co.kr` | [www.kakao.com](https://www.kakao.com/) | Kakao 生态（KakaoTalk / Bank / Pay / Games / Daum Tistory & Brunch）第一方域补全（ns*.kakao.com / daum.net，DoH 核验） |
+| [Media/TikTok](Surge/Media/TikTok.list) | `*.bytedapm.com`、`*.byteicdn.com`、`*.byteintl.com`、`*.byteintl.net`、`*.byteintlapi.com`、`*.byteintlstatic.com`、`*.bytehwm-row.com`、`*.ttlivecdn.com`、`*.ttoverseaus.net`、`*.byteoversea.net`、`*.tiktokglobalshop.com`、`*.tiktokshop.com` | [www.tiktok.com](https://www.tiktok.com/) | TikTok 页面 CSP 实测发现的海外字节 CDN / API / 直播与 TikTok Shop 第一方域补全（同 Akamai NS 集群，DoH 核验） |
+| [Media/YouTube](Surge/Media/YouTube.list) | `yt4.googleusercontent.com`、`*.withyoutube.com`、`*.youtubefanfest.com`、`*.youtubemobilesupport.com`、`jnn-pa.googleapis.com` | [www.youtube.com](https://www.youtube.com/) | YouTube 官方附属域、头像资源主机及播放反爬校验接口补全（ns*.google.com，DoH 核验） |
+| [网飞 · Netflix](Surge/Media/Netflix.list) | `*.netflix.com.sg` | [www.netflix.com](https://www.netflix.com/) | Netflix 新加坡区域域补全（ns.netflix.net，DoH 核验） |
+| [迪士尼+ · DisneyPlus](Surge/Media/DisneyPlus.list) | `*.disney.co.uk`、`*.disney.co.jp`、`*.disney.asia`、`*.disney.my`、`*.disney.sg`、`*.go.com` | [www.disneyplus.com](https://www.disneyplus.com/) | Disney 官方地区域与集团主域 go.com 补全（twdcns.com / disneyinternational.net，DoH 核验） |
+| [Media/HBO](Surge/Media/HBO.list) | `*.warnermediacdn.com`、`*.warnerbros.com`、`*.wb.com`、`*.hbomax.eu` | [www.max.com](https://www.max.com/) | Max / HBO 页面实测 WarnerMedia CDN 与华纳官方域补全（DoH / NS 核验） |
+| [Media/Hulu](Surge/Media/Hulu.list) | `*.huluqa.com`、`*.huluaction.com`、`*.huluapp.com`、`*.hulugo.com`、`*.myhulu.com` | [www.hulu.com](https://www.hulu.com/) | Hulu 官方应用与跳转域补全（cscdns / akam.net，DoH 核验） |
+| [Media/Spotify](Surge/Media/Spotify.list) | `*.spotifynewsroom.jp` | [open.spotify.com](https://open.spotify.com/) | Spotify 日本官方新闻中心域补全（nsone 同集群，DoH 核验） |
+| [Media/Twitch](Surge/Media/Twitch.list) | `*.twitchcon.com`、`*.twitch.a2z.com` | [www.twitch.tv](https://www.twitch.tv/) | TwitchCon 与 Amazon/Twitch 内部服务后缀补全（DoH 核验） |
+| [Media/DAZN](Surge/Media/DAZN.list) | `*.indazn.com`、`*.indaznlab.com` | [www.dazn.com](https://www.dazn.com/) | DAZN 页面实测发现的播放与 API 域 indazn.com 补全（DoH 核验） |
+| [Media/Crunchyroll](Surge/Media/Crunchyroll.list) | `*.funimation.com`、`*.funimationsvc.com`、`*.crunchyrollsvc.com` | [www.crunchyroll.com](https://www.crunchyroll.com/) | Crunchyroll 服务端点与合并的 Funimation 官方域补全（DoH 核验） |
+| [Media/ParamountPlus](Surge/Media/ParamountPlus.list) | `*.cbsi.com`、`*.cbsnews.com`、`*.cbs.com`、`*.paramount.com`、`*.paramount.tech`、`*.viacom.com`、`*.viacomcbs.com` | [www.paramountplus.com](https://www.paramountplus.com/) | Paramount+ / CBS / Viacom 官方同 NS 集群域补全（p09.nsone.net，DoH 核验） |
+| [Media/Peacock](Surge/Media/Peacock.list) | `*.nbcuni.com`、`*.nbcuniversal.com`、`*.nbc.com` | [www.peacocktv.com](https://www.peacocktv.com/) | Peacock / NBCUniversal 官方主域补全（页面实测引用，DoH 核验） |
+| [Media/Abema](Surge/Media/Abema.list) | `*.amebame.com`、`*.ameblo.jp`、`abematv.akamaized.net` | [abema.tv](https://abema.tv/) | Abema / CyberAgent Ameba 官方域与 Akamai 播放主机补全（DoH 核验） |
+| [Media/Niconico](Surge/Media/Niconico.list) | `*.nicoseiga.jp`、`*.nicomanga.jp`、`*.dmc.nico`、`*.nico.ms`、`*.nicodic.jp`、`*.dwango.co.jp` | [www.nicovideo.jp](https://www.nicovideo.jp/) | Niconico / Dwango 视频流（dmc.nico）、短链（nico.ms）及静画/漫画域补全（DoH 核验） |
+| [Media/TVer](Surge/Media/TVer.list) | `*.tver.co.jp`、`*.screens-lab.jp` | [tver.jp](https://tver.jp/) | TVer 株式会社与官方媒体域补全（DoH 核验） |
+| [Media/UNext](Surge/Media/UNext.list) | `*.nxtv.jp` | [video.unext.jp](https://video.unext.jp/) | U-NEXT 媒体流与认证域 nxtv.jp 补全（ns*.unext.jp，DoH 核验） |
+| [Media/MyTVSuper](Surge/Media/MyTVSuper.list) | `*.tvb.com`、`*.tvbanywhere.com`、`*.tvbusa.com`、`*.bigbigchannel.com.hk` | [www.mytvsuper.com](https://www.mytvsuper.com/) | TVB / myTV SUPER 官方域补全（DoH 核验） |
+| [Media/LineTV](Surge/Media/LineTV.list) | `*.chocotv.com.tw` | [www.linetv.tw](https://www.linetv.tw/) | LINE TV 台湾运营方巧克科技原服务域补全（DoH 核验） |
+| [哔哩哔哩 · Bilibili](Surge/Media/Bilibili.list) | `*.bilibili.cn`、`*.bili22.cn`、`*.bili23.cn`、`*.bili33.cn`、`*.bili2233.cn`、`*.bilicomic.com`、`*.bilicomics.com` | [www.bilibili.com](https://www.bilibili.com/) | B站 TLS SAN 实测 bilibili.cn 及官方短域/漫画域补全（DoH 核验） |
+| [抖音 · Douyin](Surge/Media/Douyin.list) | `*.bytedns.net`、`*.bytednsdoc.com`、`*.bytegecko.com`、`*.zjbyte.com`、`*.huoshan.com`、`*.huoshanzhibo.com` | [www.douyin.com](https://www.douyin.com/) | 抖音 / 火山版与字节国内静态/资源域补全（vip*.alidns.com，DoH 核验） |
+| [爱奇艺 · IQIYI](Surge/Media/IQIYI.list) | `*.71edge.net`、`*.iqiyiedge.net`、`*.suike.cn`、`*.gitv.cn`、`*.gitv.tv` | [www.iqiyi.com](https://www.iqiyi.com/) | 爱奇艺边缘 CDN、随刻及银河奇异果（GITV）官方域补全（DoH 核验） |
+| [芒果 TV · MangoTV](Surge/Media/MangoTV.list) | `*.hunantv.com`、`*.imgo.tv`、`*.hifuntv.com`、`*.mgtv.cn` | [www.mgtv.com](https://www.mgtv.com/) | 芒果 TV TLS SAN 实测发现的湖南卫视/快乐阳光/IMGO 官方域补全（DoH 核验） |
+| [虎牙直播 · Huya](Surge/Media/Huya.list) | `*.huya.info`、`*.huyakeji.com`、`*.duowan.com`、`*.yy.com`、`*.yystatic.com`、`*.huyalive.com` | [www.huya.com](https://www.huya.com/) | 虎牙 TLS SAN / CSP 实测发现的虎牙与 YY/多玩国内关联域补全（DoH 核验） |
+| [优酷 · Youku](Surge/Media/Youku.list) | `*.alibaba-dme.com`、`*.hujing-dme.com`、`*.iytcdn.com` | [www.youku.com](https://www.youku.com/) | 优酷 TLS SAN 实测发现的阿里大文娱/虎鲸文娱与播放 CDN 域补全（alibabadns，DoH 核验） |
+| [腾讯视频 · TencentVideo](Surge/Media/TencentVideo.list) | `*.vqq.com` | [v.qq.com](https://v.qq.com/) | 腾讯视频短域 vqq.com 补全（DoH 核验） |
+| [QQ 音乐 · QQMusic](Surge/Media/QQMusic.list) | `*.kuwo.cn`、`*.koowo.com`、`y.gtimg.cn`、`dl.stream.qqmusic.qq.com`、`ws.stream.qqmusic.qq.com`、`isure.stream.qqmusic.qq.com` | [y.qq.com](https://y.qq.com/) | QQ 音乐音频流主机、静态资源与同属腾讯音乐（TME）的酷我音乐域补全（DoH 核验） |
+| [央视网 · CCTV](Surge/Media/CCTV.list) | `*.cntv.cn`、`*.cntv.com.cn`、`*.cnr.cn`、`*.cctv.com.cn` | [www.cctv.com](https://www.cctv.com/) | 央视网 / CNTV / 央广网官方域补全（DoH 核验） |
+| [央视频 · Yangshipin](Surge/Media/Yangshipin.list) | `*.yangshipin.com` | [www.yangshipin.cn](https://www.yangshipin.cn/) | 央视频 .com 官方域补全（DoH 核验） |
+| [Media/Vimeo](Surge/Media/Vimeo.list) | `*.livestream.com`、`*.vimeopro.com` | [vimeo.com](https://vimeo.com/) | Vimeo 旗下 Livestream 与 Vimeo Pro 域补全（DoH 核验） |
+| [Media/Plex](Surge/Media/Plex.list) | `*.plexapp.com`、`*.plex.bz`、`*.plex.services` | [www.plex.tv](https://www.plex.tv/) | Plex 官方服务端点与元数据域补全（DoH 核验） |
+| [Media/BBCiPlayer](Surge/Media/BBCiPlayer.list) | `*.bbc.in`、`*.bbcverticals.com`、`*.bidi.net.uk` | [www.bbc.co.uk/iplayer](https://www.bbc.co.uk/iplayer) | BBC 短链与 BBC iPlayer 媒体流基础设施域补全（bbcdns.net，DoH 核验） |
+| [Media/Hotstar](Surge/Media/Hotstar.list) | `*.hotstarext.com`、`*.hotstar-cdn.net`、`*.hotstar-labs.com` | [www.hotstar.com](https://www.hotstar.com/) | Hotstar 媒体 CDN 与扩展接口域补全（DoH 核验） |
+| [Media/ITVX](Surge/Media/ITVX.list) | `*.itvstatic.com` | [www.itv.com](https://www.itv.com/) | ITVX 静态资源域补全（DoH 核验） |
+| [Media/Roku](Surge/Media/Roku.list) | `*.rokutime.com`、`*.ravm.tv` | [www.roku.com](https://www.roku.com/) | Roku 官方服务域补全（DoH 核验） |
+| [Media/Tubi](Surge/Media/Tubi.list) | `*.tubi.io`、`*.tubi.video` | [tubitv.com](https://tubitv.com/) | Tubi 视频与 API 域补全（DoH 核验） |
+| [Sling电视 · SlingTV](Surge/Media/SlingTV.list) | `*.movetv.com`、`*.dishworld.com` | [www.sling.com](https://www.sling.com/) | Sling TV 底层流媒体平台 MoveTV / DishWorld 域补全（DoH 核验） |
+| [Media/Pluto](Surge/Media/Pluto.list) | `*.plutotv.net` | [pluto.tv](https://pluto.tv/) | Pluto TV 媒体与配置域补全（viacomtech.net，DoH 核验） |
+| [Media/BritBox](Surge/Media/BritBox.list) | `*.britbox.co.uk` | [www.britbox.com](https://www.britbox.com/) | BritBox 英国官方域补全（DoH 核验） |
+| [Media/DiscoveryPlus](Surge/Media/DiscoveryPlus.list) | `*.discoveryplus.co.uk`、`*.discoveryplus.in`、`*.discovery.com`、`*.disco-api.com`、`*.dnitv.com` | [www.discoveryplus.com](https://www.discoveryplus.com/) | Discovery+ 区域域与播放接口 disco-api.com / dnitv.com 补全（DoH 核验） |
+| [Media/Viki](Surge/Media/Viki.list) | `*.viki.io`、`*.soompi.com`、`*.soompi.io` | [www.viki.com](https://www.viki.com/) | Rakuten Viki 与旗下 Soompi 官方域补全（DoH 核验） |
+| [Media/Emby](Surge/Media/Emby.list) | `*.mb3admin.com`、`*.embydata.com` | [emby.media](https://emby.media/) | Emby Premiere 授权验证（mb3admin.com）与数据域补全（同 Cloudflare NS，DoH 核验） |
+| [Music/Kugou](Surge/Music/Kugou.list) | `*.kugou.net`、`*.fanxing.com` | [www.kugou.com](https://www.kugou.com/) | 酷狗音乐与繁星直播第一方域补全（*.kugou.net NS，DoH 核验） |
+| [Music/Ximalaya](Surge/Music/Ximalaya.list) | `*.ximalayaos.com` | [www.ximalaya.com](https://www.ximalaya.com/) | 喜马拉雅官方生态域补全（页面实测引用，DoH 核验） |
+| [Music/Migu](Surge/Music/Migu.list) | `*.miguvideo.com`、`*.migucloud.com` | [www.migu.cn](https://www.migu.cn/) | 咪咕视频与咪咕云官方域补全（DoH 核验） |
+| [Music/Genie](Surge/Music/Genie.list) | `*.ktmusic.co.kr` | [www.genie.co.kr](https://www.genie.co.kr/) | Genie Music 运营方 KT Music 官方域补全（DoH 核验） |
+| [Music/Pandora](Surge/Music/Pandora.list) | `*.p-cdn.us`、`*.p-cdn.com` | [www.pandora.com](https://www.pandora.com/) | Pandora 官方音频与静态资源 CDN 补全（ns*.p-cdn.us/com，DoH 核验） |
+| [Music/IHeart](Surge/Music/IHeart.list) | `*.iheartradio.com`、`*.iheartmedia.com`、`*.ihrhls.com` | [www.iheart.com](https://www.iheart.com/) | iHeartRadio 官方主域与 HLS 音频流域补全（ultradns 同集群，DoH 核验） |
+| [Music/PocketCasts](Surge/Music/PocketCasts.list) | `*.pca.st`、`*.shiftyjelly.com` | [pocketcasts.com](https://pocketcasts.com/) | Pocket Casts 短链 pca.st 与原开发商域补全（DoH 核验） |
+| [Music/Audible](Surge/Music/Audible.list) | `*.audible.ca`、`*.audible.com.au`、`*.audible.fr`、`*.audible.it`、`*.audible.es`、`*.audible.in` | [www.audible.com](https://www.audible.com/) | Audible 全球各地区第一方站点补全（amzndns，DoH 核验） |
+| [Music/Shazam](Surge/Music/Shazam.list) | `*.shz.am` | [www.shazam.com](https://www.shazam.com/) | Shazam 官方短链 shz.am 补全（DoH 核验） |
+| [Music/Xiaoyuzhou](Surge/Music/Xiaoyuzhou.list) | `*.xyzcdn.net` | [www.xiaoyuzhoufm.com](https://www.xiaoyuzhoufm.com/) | 小宇宙播客静态资源 CDN 补全（DoH 核验） |
+| [Music/Lizhi](Surge/Music/Lizhi.list) | `*.lizhifm.com` | [www.lizhi.fm](https://www.lizhi.fm/) | 荔枝 FM 官方主域补全（DoH 核验） |

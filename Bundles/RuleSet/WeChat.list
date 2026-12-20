@@ -1,6 +1,8 @@
 # FlowAtlas Bundle: WeChat (RULE-SET)
-# Rules: 9 (DOMAIN-SUFFIX: 9)
+# Rules: 11 (DOMAIN: 2, DOMAIN-SUFFIX: 9)
 # Sources: 2 files
+DOMAIN,mmbiz.qpic.cn
+DOMAIN,weixin110.qq.com
 DOMAIN-SUFFIX,servicewechat.com
 DOMAIN-SUFFIX,wechat.com
 DOMAIN-SUFFIX,wechatpay.cn
