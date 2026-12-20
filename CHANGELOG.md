@@ -1,6 +1,6 @@
 # 变更记录
 
-## 未发布（main）
+## v1.1.2 · 国内/海外双域拆分、核心服务补全与 Pages 优化
 
 - **高频核心服务补全**：依据 Apple 官方文档（`HT203609`、`101555`）与 Google DoH 核验，扩充 [Apple Push (APNs)](Surge/Apple/Push.list)（补齐 `init-p01md.apple.com`、Akamai 推送域及 8 条官方 APNs IPv4/IPv6 网段，[Apple 聚合包](Bundles/RuleSet/Apple.list)同步转为仅提供 `RULE-SET`）、[App Store](Surge/Apple/AppStore.list)（新增 7 个 `*.itunes.apple.com` 下载与购单主机）、[Apple Intelligence](Surge/Apple/AppleIntelligence.list)（补齐 `apple-relay.mask.apple-dns.net`）、[YouTube](Surge/Media/YouTube.list)（补齐 `yt3.googleusercontent.com`）与 [Telegram](Surge/Social/Telegram.list)（补齐 `cdn-telegram.org`、`telesco.pe`、`tx.me`、`tg.dev`、`tdesktop.com`、`comments.app`、`fragment.com` 及其精确主机）。
 - **国内/海外双域拆分**：将原先混入 `*-Global` 聚合包的 14 处国内域名拆分为独立原子文件（如 `SiliconFlowCN`、`MiniMaxCN`、`KlingCN`、`MiHoYo`、`PUBGCN`、`TapTapCN`、`Huolala`、`AirbnbCN`、`HiltonCN`、`HotelsCN`、`VisaCN`，并将 `FamilyMart` 归入 `China-Direct`），避免国内请求被海外聚合包误命中。
