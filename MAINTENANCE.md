@@ -11,7 +11,7 @@
 [FlowAtlas auto-update](https://github.com/Luke-Lab666/FlowAtlas/actions/workflows/auto-update.yml) 每天 UTC 20:23（北京时间次日 04:23）自动运行，也支持手动触发：
 
 1. **官方机器可读源自动同步**：自动拉取 APNIC 8 地区最新分配报告（`tools/regions.py --latest --write`）与 Telegram 官方 CIDR 清单（`tools/service_ips.py --service telegram --latest --write`，同步更新 `SOURCES.md`）。仅当有实质变动且完整通过 `build.py --refresh`、全部单元测试、`audit.py` 边界审计、压缩包 `SHA256SUMS` 与 `build_pages.py` 校验后，才提交到 `main`，并通过可复用工作流 `pages.yml`（`workflow_call`）自动重建、部署并逐字节核对全部 Pages 镜像。
-2. **第一方上游变动监测（只提醒不盲改）**：通过 [tools/watch_upstream.py](tools/watch_upstream.py) 每日比对 Apple APNs 官方网段（`102266`）、GitHub `/meta` Actions 主机清单与 Google Antigravity 官方网络文档；每周一（或手动勾选 `check_dns`）同时执行全库 DoH 解析观测（排除已知未解析主机）。若检测到真实上游变动，自动创建或更新标题为 `[Auto-Watch] 上游官方来源变动提醒` 的 GitHub Issue；上游同步一致后自动关闭。
+2. **第一方上游变动监测**　每日核对 APNs、GitHub Actions 与 Antigravity 来源。周一或手动勾选 check_dns 时增加全库 DoH 检查。任一上游不可用时不覆盖或关闭跟踪提醒，完整复查没有差异时才自动关闭。精确主机未返回地址时应区分未解析、解析器故障与官方文档仍保留的入口。新增人工核对提示写入 tools/dns_review.json，恢复时移除对应记录。
 
 ### 发布草稿附件
 
@@ -157,3 +157,11 @@ python3 tools/surge_trace.py /path/to/recent.json --top 30 --csv dist/missed.csv
 | Disney+ / Netflix / YouTube 起播与 CDN 命中 | Bundles/DomainSet/Streaming-Global.list | 未测 |
 | 淘宝 / 京东 / 美团 / 12306 App 打开与下单页 | Bundles/DomainSet/China-Direct.list | 未测 |
 | 裸域访问（google.com / airbnb.com / jd.com / 12306.cn / baidu.com） | 对应服务规则首跳命中 | 未测 |
+
+## 编译范围与配置生成器
+
+- 在 tools/bundles.json 的聚合定义中启用 `scoped` 时，构建会以相同 includes 和 excludes 生成同名精细版，不继承 promote_suffixes。可用 select_domains 从已有文件提取跨服务的已补证子集。选择项必须精确对应来源条目，禁止同时扩展根后缀。
+- 编译后的覆盖关系按两个方向统计。A 在前时，B 中能被 A 单条规则完整包含的条目数记录在 bCovered。一个域名的精确规则不包含其同名后缀。网站按用户已选顺序再次计算第一条完全覆盖它的规则，数量不代表流量占比。
+- 新增根后缀前应解释服务边界、举出正反样本，并检查在 BUNDLES.md 中新增的交叉覆盖。禁止直接把多租户平台的根域视作某一租户的独占资源。优先用具体主机或选择精细版。
+- tools/test_planner.py 通过 Node 运行网站匹配与生成代码，遍历当前主库、细分与聚合条目。检查不同顺序、域名边界、CIDR、策略名及 URL 格式。变更 UI 时另在桌面与移动端试用四个组合，使用 Surge Mac 的 --check 验证片段所在配置的语法，并独立核查列表内容。
+- 网站内的旧规则对照只读取可识别的精确域名、后缀、CIDR 及纯域名行，不请求远程订阅。按单条完整包含判断，无法将多个碎片拼为更大的网段。请保留未被确认覆盖的现有规则和其他类型规则。

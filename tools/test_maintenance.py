@@ -135,4 +135,17 @@ assert(!ruleMatcher('notyoutube.com')('DOMAIN-SUFFIX,youtube.com'));
 assert(ruleMatcher('149.154.167.50:443')('IP-CIDR,149.154.160.0/20,no-resolve'));
 assert(ruleMatcher('[240e:3fff::20]:443')(ipv6));
 assert.equal(ruleMatcher.normalize('https://API.OpenAI.com:443/v1/models'), 'api.openai.com');
+assert.equal(ruleMatcher.normalize('github.com:443/path?a=1'), 'github.com');
+assert(ruleMatcher('https://[240e:3fff::20]:443/path')(ipv6));
+assert.equal(ruleMatcher.shareable('https://name:pass@example.com/foo?ref=DEMO#x'), 'example.com');
+assert.equal(ruleMatcher.shareable('token=DEMO'), '');
+assert.equal(ruleMatcher.shareable('240e::/18'), '240e::/18');
+assert(!ruleMatcher('apple.com')('DOMAIN,account.apple.com'));
+assert(!ruleMatcher('apple.com')('DOMAIN,appldnld.apple.com.edgesuite.net'));
+assert(!ruleMatcher('chat.com')('DOMAIN-SUFFIX,snapchat.com'));
+assert(!ruleMatcher('apple.com')('DOMAIN-SUFFIX,apps.apple.com'));
+assert(ruleMatcher('abc.apple.com')('DOMAIN-SUFFIX,apple.com'));
+assert(ruleMatcher('apple.com')('DOMAIN-SUFFIX,apple.com'));
+assert(ruleMatcher('apple')('DOMAIN,account.apple.com'));
+assert(!ruleMatcher('com.cn')('DOMAIN-SUFFIX,apple.com.cn'));
 """], check=True)

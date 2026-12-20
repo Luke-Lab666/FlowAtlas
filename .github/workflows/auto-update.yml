@@ -105,11 +105,13 @@ jobs:
           persist-credentials: false
 
       - name: Watch first-party upstream docs and APIs
+        id: watch
         run: |
           set -euo pipefail
           dns_flag=""
           if [ "${{ inputs.check_dns }}" = "true" ] || [ "$(date -u +%u)" = "1" ]; then
             dns_flag="--dns"
+            echo "full_scan=true" >> "$GITHUB_OUTPUT"
           fi
           python3 -B tools/watch_upstream.py --report /tmp/upstream-drift.md $dns_flag
 
@@ -118,7 +120,7 @@ jobs:
           set -euo pipefail
           TITLE="[Auto-Watch] 上游官方来源变动提醒"
           RUN_URL="https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
-          EXISTING=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search "\"${TITLE}\" in:title" --json number,title --jq ".[] | select(.title == \"${TITLE}\") | .number" | head -n 1 || true)
+          EXISTING=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search "\"${TITLE}\" in:title" --json number,title --jq ".[] | select(.title == \"${TITLE}\") | .number" | head -n 1)
 
           if [ -s /tmp/upstream-drift.md ]; then
             BODY="$(cat /tmp/upstream-drift.md)"$'\n\n'"触发记录：${RUN_URL}"
@@ -129,6 +131,8 @@ jobs:
               gh issue create -R "$GITHUB_REPOSITORY" --title "$TITLE" --body "$BODY"
               echo "已新建跟踪 Issue"
             fi
+          elif [ "${{ steps.watch.outputs.full_scan }}" != "true" ]; then
+            echo "本次未运行 DNS 全量观测，保留既有提醒，待完整复查后再关闭。"
           else
             echo "所有受监测官方上游均无变动。"
             if [ -n "$EXISTING" ]; then

@@ -188,7 +188,8 @@ class PagesTests(unittest.TestCase):
 
             # Stale DNS annotations dynamically parsed from docs/audits/AUDIT-11.md
             expected_stale = build_pages.load_stale_dns_hosts(check.ROOT)
-            self.assertEqual(len(expected_stale), 4)
+            self.assertIn("utscf.apple.com", expected_stale)
+            self.assertIn("desktop.chat.openai.com", expected_stale)
             stale_found = {h for item in primary["surge"] for h in item["staleHosts"]}
             self.assertEqual(stale_found, set(expected_stale))
 
@@ -198,7 +199,7 @@ class PagesTests(unittest.TestCase):
                 self.assertEqual(item["rules"], disk_lines, item["id"])
 
             # No private paths, emojis, or module install links leaked into built text assets
-            for rel in ("index.html", "styles.css", "app.js", "networks.js", "favicon.svg", "data/index.json", "data/extra.json"):
+            for rel in (*[s for s in build_pages.SITE_ASSETS if s.endswith((".html", ".js", ".css", ".svg"))], "data/index.json", "data/extra.json"):
                 text = (out / rel).read_text(encoding="utf-8")
                 self.assertNotIn("/Users/", text, rel)
                 self.assertNotIn("surge:///install-module", text, rel)

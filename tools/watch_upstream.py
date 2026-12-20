@@ -150,6 +150,10 @@ def check_dns_anomalies(*, root=None, provider="google"):
     samples = check.load_samples(rules, root=base)
     stale = set(build_pages.load_stale_dns_hosts(base))
     rows, probes = dns_report.observe(dns_report.query_rules(rules), samples, doh=provider)
+    # A partial observation cannot prove that existing alerts have cleared.
+    unknown = sum(row[-1] == "解析异常" for row in rows + probes)
+    if not rows or unknown or not any(row[-1] == "已解析" for row in rows):
+        raise ValueError(f"DNS 观测不完整，解析异常 {unknown} 项，保留现有提醒")
     new_nx = sorted(
         f"`{host}`（{path} · {status}）"
         for path, _, host, status in rows
@@ -225,14 +229,15 @@ def main():
             print(f"[WARN] DoH 观测: {exc}")
 
     if args.report:
+        # Stop before the workflow edits or closes an existing issue.
+        if warnings:
+            raise SystemExit("上游巡检不完整，本次不更新跟踪提醒。请检查日志并重试。")
         if sections:
             body = [
                 "自动巡检检测到第一方官方上游存在以下变动，请人工核对后按需更新主库并执行 `python3 tools/build.py --refresh`：",
                 "",
                 "\n\n".join(sections),
             ]
-            if warnings:
-                body += ["", "### 本次巡检警告", "", *warnings]
             args.report.write_text("\n".join(body) + "\n", encoding="utf-8")
         elif args.report.exists():
             args.report.unlink()

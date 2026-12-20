@@ -1,5 +1,7 @@
 (() => {
   const PAGE_SIZE = 50;
+  const assetVersion = document.currentScript ? new URL(document.currentScript.src).search : '';
+  let planner;
   const VIEWS = ['bundles', 'surge', 'specific', 'regions'];
   const VIEW_LABELS = {
     all: '全库结果',
@@ -74,10 +76,11 @@
         area.setAttribute('readonly', '');
         area.style.position = 'fixed';
         area.style.opacity = '0';
-        document.body.appendChild(area);
+        (document.querySelector('dialog[open]') || document.body).appendChild(area);
         area.select();
-        document.execCommand('copy');
-        document.body.removeChild(area);
+        const copied = document.execCommand('copy');
+        area.remove();
+        if (!copied) throw new Error('copy unavailable');
       }
       showToast(label || '已复制到剪贴板');
       return true;
@@ -142,7 +145,8 @@
   function buildUrl() {
     const params = new URLSearchParams();
     if (state.view && state.view !== 'bundles') params.set('view', state.view);
-    if (state.query.trim()) params.set('q', state.query.trim());
+    const safeQuery = ruleMatcher.shareable(state.query);
+    if (safeQuery) params.set('q', safeQuery);
     if (state.category && state.category !== 'all') params.set('cat', state.category);
     if (state.filter && state.filter !== 'all') params.set('filter', state.filter);
     if (state.activeItem) params.set('rule', state.activeItem.id);
@@ -164,12 +168,15 @@
   async function ensureExtra() {
     if (state.extra) return state.extra;
     if (!state.extraPromise) {
-      state.extraPromise = fetch('./data/extra.json')
+      state.extraPromise = fetch('./data/extra.json' + assetVersion)
         .then((res) => {
           if (!res.ok) throw new Error('HTTP ' + res.status);
           return res.json();
         })
         .then((data) => {
+          if (state.primary.summary.commit && state.primary.summary.commit !== data.commit) {
+            throw new Error('目录版本已更新，请刷新页面');
+          }
           // Index split files once and reuse their lines for combined views.
           for (const item of state.primary.regions) {
             const files = data.networks;
@@ -267,13 +274,19 @@
             <div class="rec-card-badges">${renderTypeBadges(item)}</div>
             <p class="rec-card-desc">${escapeHtml(desc)}</p>
           </div>
-          <div class="rec-card-actions">${actionsHtml}</div>
+          <div class="rec-card-actions">${actionsHtml}<button class="btn btn-sm" data-plan="${escapeHtml(item.id)}">加入配置</button></div>
         </article>
       `;
     }).join('');
-    $('overlapList').innerHTML = state.primary.summary.overlaps.map(({ a, b, relation, files }) => {
-      const names = files.map((path) => escapeHtml(path.slice(6, -5))).join('、');
-      return `<li><details><summary>${escapeHtml(a)} / ${escapeHtml(b)} · ${escapeHtml(relation)} · ${files.length} 份</summary>${names}</details></li>`;
+    const pairs = state.primary.summary.overlaps;
+    $('overlapCount').textContent = pairs.length + ' 对交集，其中 ' + pairs.filter(p => !p.files.length).length + ' 对无共同来源';
+    $('overlapList').innerHTML = [...pairs].sort((a,b) => a.files.length - b.files.length).map(p => {
+      const names = p.files.map(path => escapeHtml(path.slice(6, -5))).join('、');
+      const a = escapeHtml(p.a), b = escapeHtml(p.b);
+      const examples = (p.examples || []).map(escapeHtml).join('、');
+      return `<li><details><summary>${a} / ${b} · ${escapeHtml(p.relation)} · ${names ? '共同来源 ' + p.files.length + ' 份' : '跨来源'}</summary>
+        ${a} 在前可覆盖 ${b} 的 ${p.bCovered}/${p.bTotal} 条。反向覆盖 ${p.aCovered}/${p.aTotal} 条。
+        <br>交集示例　<code>${examples}</code>${names ? '<br>共同来源　' + names : ''}</details></li>`;
     }).join('');
   }
 
@@ -287,6 +300,7 @@
     const rawQ = state.query.trim().toLowerCase();
     const normQ = ruleMatcher.normalize ? ruleMatcher.normalize(rawQ) : rawQ;
     const matches = ruleMatcher(rawQ);
+    const asTarget = ruleMatcher.isTarget(rawQ);
     const isRegions = viewName === 'regions';
     const scanRegionRules = !isRegions || !normQ || canMatchRegionRule(normQ);
     const splitRegionHits = isRegions && normQ && scanRegionRules ? new Map() : null;
@@ -318,7 +332,7 @@
           matchedRule = (item.fullRules || item.rules).find(matches) || null;
         }
         const hayHit = hay.includes(rawQ) || (normQ && normQ !== rawQ && hay.includes(normQ));
-        if (!hayHit && !matchedRule) continue;
+        if (!matchedRule && ((asTarget && !normQ.endsWith('.list')) || !hayHit)) continue;
       }
       matched.push({ item, matchedRule });
     }
@@ -414,7 +428,7 @@
       badges.push(`<span class="badge badge-warn">暂未解析 ${item.staleHosts.length}</span>`);
     }
     const matchHtml = matchedRule
-      ? `<div class="row-match">命中：${escapeHtml(matchedRule)}</div>`
+      ? `<div class="row-match">${ruleMatcher.isTarget(state.query) ? '命中' : '包含文本'}：${escapeHtml(matchedRule)}</div>`
       : '';
     const formatBadge = item.format === 'DOMAIN-SET'
       ? '<span class="badge badge-accent">DOMAIN-SET</span>'
@@ -447,7 +461,7 @@
           <span class="count-num">${item.count.toLocaleString()}</span>
         </td>
         <td class="col-actions">
-          <div class="row-actions">${actionsHtml}</div>
+          <div class="row-actions">${actionsHtml}<button class="btn btn-sm" data-stop="1" data-plan="${escapeHtml(item.id)}">加入配置</button></div>
         </td>
       </tr>
     `;
@@ -666,6 +680,7 @@
         `<a class="btn btn-sm" href="${escapeHtml(item.githubUrl)}" target="_blank" rel="noopener">GitHub</a>`,
       );
     }
+    actionButtons.unshift(`<button type="button" class="btn btn-sm" data-plan="${escapeHtml(item.id)}">加入配置</button>`);
     $('detailActions').innerHTML = actionButtons.join('');
 
     $('drawerUsageNote').textContent = item.hasDomainSet
@@ -684,13 +699,19 @@
     }
     $('copyShareLinkBtn').addEventListener('click', () => {
       syncUrl(false);
-      copyText(window.location.href, '已复制本规则直达分享链接');
+      const share = new URL(window.location.href);
+      share.searchParams.delete('q');
+      share.hash = '';
+      copyText(share.href, '已复制本规则直达分享链接');
     });
 
     const shared = item.view === 'bundles' ? state.primary.summary.overlaps
       .filter((pair) => pair.a === item.name || pair.b === item.name)
-      .map((pair) => `${pair.a === item.name ? pair.b : pair.a}（${pair.files.length} 份）`) : [];
-    $('detailScenario').textContent = item.scenario + (shared.length ? ' 共同来源文件涉及 ' + shared.join('、') + '。' : '');
+      .map((pair) => {
+        const isA = pair.a === item.name;
+        return `${isA ? pair.b : pair.a}（该包排在前面时覆盖本包 ${isA ? pair.aCovered : pair.bCovered}/${item.count} 条）`;
+      }) : [];
+    $('detailScenario').textContent = item.scenario + (shared.length ? ' 匹配交集涉及 ' + shared.join('、') + '。' : '');
     if (item.matchSample) {
       $('detailSample').hidden = false;
       $('detailSample').innerHTML = `典型命中示例：<code>${escapeHtml(item.matchSample)}</code>`;
@@ -1002,7 +1023,7 @@
     });
 
     $('ruleTbody').addEventListener('keydown', (e) => {
-      if (e.key !== 'Enter') return;
+      if (e.key !== 'Enter' || e.target.closest('button,a,input')) return;
       const row = e.target.closest('tr[data-id]');
       if (!row) return;
       const item = findItemById(row.dataset.id);
@@ -1057,6 +1078,7 @@
     });
 
     document.addEventListener('keydown', (e) => {
+      if ($('planner').open || e.target.closest('textarea,select')) return;
       if (e.key === 'Escape' && state.activeItem) {
         closeDetail({ syncHistory: true });
       } else if (e.key === '/' && document.activeElement !== searchInput && !state.activeItem) {
@@ -1073,7 +1095,7 @@
     bindEvents();
     setupInfiniteScroll();
     try {
-      const res = await fetch('./data/index.json');
+      const res = await fetch('./data/index.json' + assetVersion);
       if (!res.ok) throw new Error('HTTP ' + res.status);
       state.primary = await res.json();
       indexItems(state.primary.bundles);
@@ -1081,7 +1103,18 @@
       indexItems(state.primary.regions);
       renderHeaderMeta(state.primary.summary);
       renderRecommended();
+      planner = createPlanner({ ensureExtra, items: () => itemsForView('all'),
+        summary: state.primary.summary, escapeHtml, copyText, showToast });
+      $('openPlan').disabled = false;
+      $('openPlan').onclick = () => planner.open();
+      document.addEventListener('click', event => {
+        const button = event.target.closest('[data-plan]');
+        if (!button) return;
+        if (state.activeItem) closeDetail({ syncHistory: true });
+        planner.open(button.dataset.plan);
+      });
       await applyUrlState();
+      if (location.hash === '#planner') planner.open();
     } catch (err) {
       $('resultsSummary').textContent = `索引加载失败：${err.message}`;
     }

@@ -10,3 +10,5 @@ DOMAIN,idv-prod1.apple.com
 DOMAIN,pos-device.apple.com
 DOMAIN,card.apple.com
 DOMAIN,wallet.apple.com
+DOMAIN,apple-pay-gateway.apple.com
+DOMAIN,cn-apple-pay-gateway.apple.com

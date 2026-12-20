@@ -280,7 +280,10 @@ class BundleTests(unittest.TestCase):
         ds_dir = check.ROOT / "Bundles/DomainSet"
         rs_dir = check.ROOT / "Bundles/RuleSet"
         ds_files = sorted(ds_dir.glob("*.list"))
-        self.assertEqual(len(ds_files), 28)
+        pure = {p.name for p in rs_dir.glob("*.list")
+                if not any(r.startswith("IP-CIDR") for r in p.read_text().splitlines())}
+        self.assertEqual({p.name for p in ds_files}, pure)
+        self.assertGreaterEqual(len(ds_files), 33)
 
         total_lines_checked = 0
         total_probes_checked = 0

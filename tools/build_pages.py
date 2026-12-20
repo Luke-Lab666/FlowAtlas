@@ -16,7 +16,7 @@ import regions
 
 REPO_BLOB = "https://github.com/Luke-Lab666/FlowAtlas/blob/main/"
 PAGES_LISTS_BASE = "https://luke-lab666.github.io/FlowAtlas/lists/"
-SITE_ASSETS = ("index.html", "styles.css", "app.js", "networks.js", "favicon.svg", "og.png")
+SITE_ASSETS = ("index.html", "styles.css", "app.js", "networks.js", "planner.js", "planner.css", "favicon.svg", "og.png")
 VERSION_RE = re.compile(r"^v\d+\.\d+\.\d+$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 RECOMMENDED_BUNDLES = (
@@ -85,6 +85,13 @@ def load_stale_dns_hosts(root):
                 stale[host] = f"{note}（复核时 DNS 暂未返回地址，按官方资料保留。）"
     if not found_section or not stale:
         raise ValueError("未能从 docs/audits/AUDIT-11.md 解析出未解析主机记录")
+    # The historical audit remains immutable. New observations stay separate.
+    recent = root / "tools" / "dns_review.json"
+    if recent.exists():
+        for host, note in json.loads(recent.read_text(encoding="utf-8")).items():
+            if not check.RULE.fullmatch("DOMAIN," + host) or not isinstance(note, str) or not note.strip():
+                raise ValueError(f"DNS 复查标记无效 {host}")
+            stale[host] = note
     return stale
 
 
@@ -125,7 +132,7 @@ def find_latest_audit(root):
 
 def revision(root):
     if (root / ".git").exists():
-        return subprocess.check_output(["git", "rev-parse", "--short=10", "HEAD"],
+        return subprocess.check_output(["git", "rev-parse", "HEAD"],
                                        cwd=root, text=True).strip()
     return None
 
@@ -238,6 +245,11 @@ def parse_rule_lines(text, stale_hosts):
 
 
 def sample_input_for(lines):
+    # Prefer recognisable, verified hosts when alphabetical sorting puts a CDN first.
+    for host in ("gemini.google.com", "youtubei.googleapis.com", "www.google.com",
+                 "copilot-proxy.githubusercontent.com", "testflight.apple.com", "news.apple.com"):
+        if "DOMAIN," + host in lines:
+            return host
     for line in lines:
         parts = line.split(",")
         if len(parts) < 2:
@@ -360,12 +372,14 @@ def build_data(root=check.ROOT):
         ds_url = (check.RAW + quote(ds_path)) if ds_path else None
         ds_mirror = pages_list_url(ds_path) if ds_path else None
         example = addresses(rs_mirror, rs_url, ds_mirror, ds_url)
-        group_label = "生态全家桶" if spec["group"] == "ecosystem" else "业务聚合"
+        group_label = "产品生态" if spec["group"] == "ecosystem" else "业务聚合"
         compile_desc = (
             f"合并 {len(item['sources'])} 份主库文件，自动去重、吸收冗余并折叠相邻 IP 网段。"
             if item["has_ip"]
             else f"合并 {len(item['sources'])} 份主库文件，自动去重并吸收冗余主机。"
         )
+        if spec.get("select_domains"):
+            compile_desc = f"从 {len(item['sources'])} 份主库中选取已核验的部分规则。"
         bundle_items.append({
             "id": rs_path,
             "view": "bundles",
@@ -385,6 +399,8 @@ def build_data(root=check.ROOT):
             "breakdown": counts,
             "rules": lines,
             "sourceCount": len(item["sources"]),
+            "variantOf": spec.get("variant_of"),
+            "promoted": spec.get("promote_suffixes", []),
             "domainSetMirrorUrl": ds_mirror,
             "domainSetUrl": ds_url,
             "mirrorUrl": rs_mirror,
@@ -569,15 +585,19 @@ def build_data(root=check.ROOT):
 
     all_items = bundle_items + surge_items + region_items + specific_items
     for item in bundle_items + surge_items:
-        shared = [suffix for suffix in ("hf.space", "bitbucket.io", "notion.site", "oraclecloud.com", "atlassian.net")
+        shared = [suffix for suffix in ("hf.space", "bitbucket.io", "notion.site", "oraclecloud.com", "atlassian.net",
+                                        "googleapis.com", "azure.com", "githubusercontent.com", "blogspot.com",
+                                        "figma.site", "oaiusercontent.com", "claudeusercontent.com", "translate.goog")
                   if f"DOMAIN-SUFFIX,{suffix}" in item["rules"]]
         if shared:
             item["scenario"] += " " + "、".join(shared) + " 也覆盖租户或用户自建站点。"
     assert_format_invariants(all_items, list_mirrors)
 
+    commit = revision(root)
     summary = {
         "version": version,
-        "revision": revision(root),
+        "revision": commit[:10] if commit else None,
+        "commit": commit,
         "overlaps": list(bundles.overlaps(compiled_bundles)),
         "updatedDate": updated_date,
         "latestAudit": latest_audit,
@@ -603,6 +623,7 @@ def build_data(root=check.ROOT):
         "regions": region_items,
     }
     extra = {
+        "commit": commit,
         "specific": specific_items,
         "networks": network_index,
     }
@@ -674,6 +695,15 @@ def write_site(out, root):
         shutil.copyfile(site_src / asset, out / asset)
     (out / ".nojekyll").write_text("", encoding="ascii")
 
+    # Keep scripts, styles, and the two lazy-loaded indexes on the same revision.
+    commit = primary["summary"]["commit"]
+    if commit:
+        index = out / "index.html"
+        text = index.read_text(encoding="utf-8")
+        for name in SITE_ASSETS:
+            if name.endswith((".js", ".css")):
+                text = text.replace(f'"./{name}"', f'"./{name}?v={commit}"')
+        index.write_text(text, encoding="utf-8")
     data_dir = out / "data"
     data_dir.mkdir(parents=True, exist_ok=True)
     (data_dir / "index.json").write_text(

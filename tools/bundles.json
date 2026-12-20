@@ -55,13 +55,29 @@
     "promote_suffixes": [
       "apple.com",
       "cdn-apple.com"
+    ],
+    "scoped": true
+  },
+  {
+    "name": "Apple-CDN",
+    "group": "ecosystem",
+    "title": "Apple 商店与静态资源",
+    "description": "只选 mzstatic.com、aaplimg.com 和支持站静态资源。区分下载和商店出口时放在 AppStore 前，不笼统匹配账户与系统更新域名",
+    "includes": [
+      "Surge/Apple/AppStore.list",
+      "Surge/Apple/AppleCore.list"
+    ],
+    "select_domains": [
+      "mzstatic.com",
+      "aaplimg.com",
+      "cdsassets.apple.com"
     ]
   },
   {
     "name": "Google",
     "group": "ecosystem",
     "title": "Google 核心服务",
-    "description": "合并全球 186 个地区站与全部 Google 核心服务，并自动升格 google.com / googleapis.com / gstatic.com / ggpht.com / googleusercontent.com / goo.gl 等第一方根后缀（不含广告域；YouTube 与 Gemini 若需单独策略请排在前面）",
+    "description": "含 186 个地区搜索后缀，另覆盖 google.com、googleapis.com 等共享后缀。区分 Gemini、YouTube 或 DNS 时请先匹配专用包，或改用 Google-Scoped",
     "includes": [
       "Surge/Google/*",
       "Surge/Cloud/Firebase.list",
@@ -76,13 +92,14 @@
       "goo.gl",
       "google.com.hk",
       "googledrive.com"
-    ]
+    ],
+    "scoped": true
   },
   {
     "name": "Microsoft",
     "group": "ecosystem",
     "title": "Microsoft 全服务",
-    "description": "合并 Microsoft 365、OneDrive、Outlook、Teams、Azure、Bing、Edge、Store、Windows 更新与 VS Code，并自动升格 microsoft.com / live.com / office.com / windows.com 等第一方根后缀（保持多租户 windows.net 精确边界）",
+    "description": "含 Microsoft 365、OneDrive、Outlook、Teams、Azure、Bing、Edge 与 Windows。azure.com 可覆盖 Copilot 和其他租户，独立分流可选 Microsoft-Scoped",
     "includes": [
       "Surge/Microsoft/*",
       "Surge/Developer/VSCode.list",
@@ -99,13 +116,14 @@
       "skype.com",
       "cloud.microsoft",
       "azure.com"
-    ]
+    ],
+    "scoped": true
   },
   {
     "name": "GitHub",
     "group": "ecosystem",
     "title": "GitHub 完整开发与 Actions",
-    "description": "合并 GitHub 主站、资源托管、Actions 调度与 140 个存储节点、构建证明",
+    "description": "GitHub 主站、托管、Actions 与构建证明。githubusercontent.com 也覆盖部分 Copilot 请求",
     "includes": [
       "Surge/Developer/GitHub.list",
       "Surge/Developer/GitHubActionsCompute.list",
@@ -115,7 +133,8 @@
     "promote_suffixes": [
       "githubapp.com",
       "githubusercontent.com"
-    ]
+    ],
+    "scoped": true
   },
   {
     "name": "Steam",
@@ -380,7 +399,8 @@
     "promote_suffixes": [
       "githubapp.com",
       "githubusercontent.com"
-    ]
+    ],
+    "scoped": true
   },
   {
     "name": "Game-Global",

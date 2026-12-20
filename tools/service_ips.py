@@ -54,6 +54,10 @@ def fetch(url):
 
 def merge_domain_and_ips(path, ip_lines):
     existing = path.read_text(encoding="utf-8").splitlines()
+    # Do not turn an ordering difference into a service address change.
+    current_ips = [line for line in existing if line.startswith("IP-CIDR")]
+    if sorted(current_ips) == sorted(ip_lines):
+        return path.read_text(encoding="utf-8")
     domain_lines = [line for line in existing if not line.startswith("IP-CIDR")]
     return "\n".join(domain_lines + ip_lines) + "\n"
 

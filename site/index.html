@@ -32,6 +32,7 @@
     })();
   </script>
   <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./planner.css">
 </head>
 <body>
   <header class="topbar">
@@ -41,7 +42,8 @@
         <span class="brand-meta" id="versionTag">加载中…</span>
       </div>
       <nav class="topbar-actions" aria-label="站点导航">
-        <a class="text-link" href="https://github.com/Luke-Lab666/FlowAtlas" target="_blank" rel="noopener">GitHub</a>
+        <button class="btn btn-primary btn-sm" id="openPlan" type="button" disabled>配置生成器 <span id="planCount"></span></button>
+        <a class="text-link hide-xs" href="https://github.com/Luke-Lab666/FlowAtlas" target="_blank" rel="noopener">GitHub</a>
         <a class="text-link hide-xs" href="https://github.com/Luke-Lab666/FlowAtlas/releases" target="_blank" rel="noopener">Releases</a>
         <button type="button" class="theme-btn" id="themeToggle" aria-label="切换浅色或深色主题">
           <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
@@ -63,14 +65,14 @@
           <span>地区 <strong id="mRegions">--</strong></span>
         </div>
       </div>
-      <p class="intro-lead">第一方来源独立整理、零第三方导入。检索主机、IP 或网段，按文件格式复制订阅地址。</p>
+      <p class="intro-lead">查服务名，或输入域名和 IP 查看实际匹配。将规则加入配置，试排顺序并导出 Surge 规则行。</p>
     </section>
 
     <section class="search-sticky" id="stickySearch" aria-label="全局搜索">
       <div class="search-row">
         <label class="search-box" for="searchInput">
           <svg class="icon search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <input id="searchInput" type="search" autocomplete="off" spellcheck="false" placeholder="按 / 搜索服务名、域名、IP 或中文名（跨全部视图匹配）">
+          <input id="searchInput" type="search" autocomplete="off" spellcheck="false" placeholder="搜索服务、域名、IP 或网段">
           <kbd class="kbd-hint hide-xs" id="searchKbd" aria-hidden="true">/</kbd>
           <button type="button" class="clear-btn" id="clearSearch" aria-label="清空搜索" hidden>清空</button>
         </label>
@@ -96,12 +98,12 @@
         <summary class="combo-summary">
           <span class="combo-summary-main">
             <strong>聚合包的包含关系与重叠范围</strong>
-            <span class="combo-summary-hint">按共同来源文件统计，点击查看相交的服务。</span>
+            <span class="combo-summary-hint"><span id="overlapCount"></span> · 展开查看覆盖数量、实例和共同来源。</span>
           </span>
           <span class="combo-toggle-text"></span>
         </summary>
         <div class="combo-body">
-          <p class="usage-note">同一主机可能出现在多个聚合包中。Surge 按规则顺序取首个匹配。</p>
+          <p class="usage-note">按编译后的域名和网段计算。覆盖比例按规则条目统计，不能换算为流量比例。完整包与同名精细版建议二选一。</p>
           <ul class="combo-rules" id="overlapList"></ul>
         </div>
       </details>
@@ -166,6 +168,69 @@
   </main>
 
   <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <dialog id="planner" aria-labelledby="plannerTitle">
+    <div class="plan-top">
+      <div><h2 id="plannerTitle">Surge 配置生成器</h2><p>先匹配的规则决定出口。所有试算只在当前页面运行。</p></div>
+      <button type="button" class="btn btn-sm" id="closePlan">返回目录</button>
+    </div>
+    <div class="plan-body">
+      <div class="plan-presets" id="recipes">
+        <strong>组合示例</strong>
+        <button class="btn btn-sm" data-recipe="0">Google 与 AI</button>
+        <button class="btn btn-sm" data-recipe="1">Apple 服务</button>
+        <button class="btn btn-sm" data-recipe="2">Copilot 与开发</button>
+        <button class="btn btn-sm" data-recipe="3">DNS 与地区 IP</button>
+      </div>
+      <div class="plan-grid">
+        <div>
+          <section>
+            <div class="plan-bar"><h3>规则顺序 <span id="selectionSize"></span></h3>
+              <button class="btn btn-sm" id="suggestOrder">窄范围优先</button>
+              <button class="btn btn-sm" id="emptyPlan">清空</button>
+            </div>
+            <p>可逐项修改策略、上下移动。组合示例只追加未选中的项目。</p>
+            <div id="selectedRules"></div>
+            <div id="orderingNotes" aria-live="polite"></div>
+          </section>
+          <section>
+            <div class="plan-bar"><h3>添加规则</h3><span id="planTotal"></span></div>
+            <input id="planSearch" type="search" aria-label="查找要添加的规则" placeholder="输入服务名或文件名" autocomplete="off" spellcheck="false">
+            <div id="planLibrary"></div>
+            <button type="button" class="btn btn-sm" id="morePlan">显示更多</button>
+          </section>
+        </div>
+        <div>
+          <section>
+            <h3>测试命中</h3>
+            <div class="plan-bar"><input id="planHost" type="text" placeholder="域名、URL 或目标 IP" aria-label="测试请求目标" autocomplete="off" spellcheck="false"><button id="probePlan" class="btn">检查</button></div>
+            <div id="planExamples"></div>
+            <div id="planResult" role="status"></div>
+            <p>仅模拟已选列表，不解析 DNS，不含 SNI、HTTP Host、模块与现有本地规则。地区表示登记地。</p>
+          </section>
+          <section>
+            <div class="plan-bar"><h3>导出规则行</h3><button class="btn btn-sm" id="savePlan">下载</button><button class="btn btn-sm btn-primary" id="copyPlan">复制片段</button></div>
+            <div class="plan-options">
+              <select id="planOrigin" aria-label="规则订阅来源"><option value="pages">Pages · 自动更新</option><option value="raw">Raw · 跟随 main</option><option value="pin">Raw · 固定当前提交</option></select>
+              <label><input id="planExtended" type="checkbox"> extended-matching</label>
+            </div>
+            <textarea rows="6" id="planOutput" readonly spellcheck="false" aria-label="生成的 Surge 规则片段"></textarea>
+            <p id="planStatus" role="status"></p>
+            <p>策略名称需在本机配置中存在。粘贴到 [Rule] 中，保留原有个人例外和 FINAL。地区规则加 no-resolve，混合包保留服务 IP。</p>
+          </section>
+          <section>
+            <details id="compareBox"><summary>对照旧规则</summary>
+              <p>粘贴旧列表正文。支持精确域名、后缀和 CIDR。不会请求订阅地址，不要粘贴完整配置或密钥。重叠时按首个完整覆盖的条目粗略比较范围。</p>
+              <textarea id="legacyInput" rows="5" aria-label="旧规则列表" autocomplete="off" spellcheck="false" placeholder="每行一条规则或域名"></textarea>
+              <div class="plan-bar"><button class="btn btn-sm" id="legacyClear">清除输入</button><button class="btn btn-sm btn-primary" id="legacyRun">检查覆盖</button></div>
+              <div id="legacyReport" role="status"></div>
+            </details>
+          </section>
+        </div>
+      </div>
+    </div>
+    <div id="planNotice" role="status" hidden></div>
+  </dialog>
+
   <aside class="drawer" id="detailDrawer" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="detailTitle">
     <div class="drawer-header">
       <div class="drawer-heading">
@@ -229,6 +294,7 @@
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
   <script src="./networks.js" defer></script>
+  <script src="./planner.js" defer></script>
   <script src="./app.js" defer></script>
 </body>
 </html>

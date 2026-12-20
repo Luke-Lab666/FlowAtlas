@@ -50,6 +50,19 @@ def load_manifest(root=None):
         ):
             raise ValueError(f"聚合包 promote_suffixes 非法或触及多租户根域 {name} {promoted!r}")
         seen.add(name)
+    # A scoped variant shares the manifest, but never promotes a root suffix.
+    for item in specs[:]:
+        if not item.get("scoped"):
+            continue
+        name = item["name"] + "-Scoped"
+        if name in seen or item["scoped"] is not True or not item.get("promote_suffixes"):
+            raise ValueError(f"精细版配置不合法 {name}")
+        seen.add(name)
+        removed = "、".join(item["promote_suffixes"])
+        specs.append({**item, "name": name, "variant_of": item["name"], "scoped": False,
+                      "title": item["name"] + " 精细版",
+                      "description": f"仅合并主库范围，保留原有后缀，不额外扩展 {removed}。与完整版二选一",
+                      "promote_suffixes": []})
     return specs
 
 
@@ -174,6 +187,15 @@ def compile_bundles(rules, documented, *, root=None):
     for spec in specs:
         sources = resolve_files(spec, available)
         entries = [item for path in sources for item in by_file[path]]
+        if "select_domains" in spec:
+            # Cross-service views can only reuse an existing, documented scope.
+            selected = spec["select_domains"]
+            if not isinstance(selected, list) or not selected or spec.get("promote_suffixes"):
+                raise ValueError(f"无法选择聚合子集 {spec['name']}")
+            entries = [(k, v) for k, v in entries if k in check.DOMAIN_KINDS and v in selected]
+            if {v for _, v in entries} != set(selected) or len(entries) != len(selected):
+                raise ValueError(f"聚合子集有未补证、重复或来源外域名 {spec['name']}")
+            sources = sorted({rules[value][1] for _, value in entries})
         for suf in spec.get("promote_suffixes", []):
             if not any(
                 kind in check.DOMAIN_KINDS and (val == suf or val.endswith("." + suf))
@@ -200,17 +222,45 @@ def compile_bundles(rules, documented, *, root=None):
     return results, outputs
 
 
+def _coverage_index(entries):
+    by_kind = defaultdict(set)
+    nets = []
+    for kind, value in entries:
+        by_kind[kind].add(value)
+        if kind in check.IP_KINDS:
+            nets.append(ip.ip_network(value))
+    return by_kind, nets
+
+
+def _covers(index, rule):
+    kind, value = rule
+    kinds, nets = index
+    if value in kinds[kind]:
+        return True
+    if kind in check.IP_KINDS:
+        net = ip.ip_network(value)
+        return any(n.version == net.version and net.subnet_of(n) for n in nets)
+    labels = value.split(".")
+    return any(".".join(labels[i:]) in kinds["DOMAIN-SUFFIX"] for i in range(len(labels)))
+
+
 def overlaps(compiled):
-    """Compare bundle membership by atomic file, independent of output syntax."""
-    for a, b in combinations(compiled, 2):
-        left, right = set(a["sources"]), set(b["sources"])
-        shared = left & right
-        if not shared:
+    """Compute both directions on compiled ranges, including promotions and IP subnets."""
+    indexed = [(item, _coverage_index(item["ordered"])) for item in compiled]
+    for (a, ai), (b, bi) in combinations(indexed, 2):
+        ab = [r for r in a["ordered"] if _covers(bi, r)]
+        ba = [r for r in b["ordered"] if _covers(ai, r)]
+        if not (ab or ba):
             continue
-        relation = ("来源相同" if left == right else "A 包含 B" if shared == right
-                    else "B 包含 A" if shared == left else "部分重叠")
-        yield {"a": a["spec"]["name"], "b": b["spec"]["name"],
-               "relation": relation, "files": sorted(shared)}
+        a_all = len(ab) == len(a["ordered"])
+        b_all = len(ba) == len(b["ordered"])
+        relation = ("匹配范围相同" if a_all and b_all else "A 包含 B" if b_all
+                    else "B 包含 A" if a_all else "部分重叠")
+        yield {"a": a["spec"]["name"], "b": b["spec"]["name"], "relation": relation,
+               "files": sorted(set(a["sources"]) & set(b["sources"])),
+               "aCovered": len(ab), "bCovered": len(ba),
+               "aTotal": len(a["ordered"]), "bTotal": len(b["ordered"]),
+               "examples": [v for _, v in (ab or ba)[:3]]}
 
 
 def catalog(compiled):
@@ -223,7 +273,8 @@ def catalog(compiled):
         "同一聚合包内自动去重、吸收被后缀覆盖的冗余主机并按类型稳定排序。",
         "",
         "- 纯域名聚合包同时提供 `RULE-SET` 与更省内存的 Surge 原生 `DOMAIN-SET`（精确域写 `host`，后缀写 `.suffix`）。",
-        "- 生态全家桶（如 `Google`、`Apple`、`Microsoft`、`OpenAI`、`Claude`、`Steam`、`GitHub`）在编译时会将拆散在多个主库文件中的自有第一方根域自动升格为完整 `DOMAIN-SUFFIX`（严格排除多租户公共云域），避免遗漏子域；如需把 `YouTube`、`Gemini` 等拆出单独策略，在 Surge `[Rule]` 中排在 `Google` 之前即可。",
+        "- 生态全家桶（如 `Google`、`Apple`、`Microsoft`、`OpenAI`、`Claude`、`Steam`、`GitHub`）在编译时会将拆散在多个主库文件中的自有第一方根域自动升格为完整 `DOMAIN-SUFFIX`（可能覆盖共享服务），避免遗漏子域；如需把 `YouTube`、`Gemini` 等拆出单独策略，在 Surge `[Rule]` 中排在 `Google` 之前即可。",
+        "- 名称带 `-Scoped` 的精细版只合并已有主库规则，不额外扩展根后缀。请与完整版二选一。",
         "- 包含官方服务 IP 的聚合包（如 `Apple`、`Telegram`、`Social-Global`、`Network-DNS`）仅提供 `RULE-SET`，并统一在 IP 行附加 `no-resolve`，避免误用 `DOMAIN-SET` 导致丢规则或触发多余 DNS 解析。",
         "",
         " · ".join(f"[{title}](#{title})" for _, title, _ in GROUPS),
@@ -254,12 +305,15 @@ def catalog(compiled):
                 f"| **{spec['title']}**（{spec['description']}） | {len(item['sources'])} | "
                 f"{len(item['ordered'])} | {kind_label} | {rs_cell} | {ds_cell} |"
             )
+    pairs = list(overlaps(compiled))
+    hidden = sum(not p["files"] for p in pairs)
     lines += ["", "## 聚合包交集", "",
-              "按共同主库文件统计。包含关系和部分重叠都可能使同一请求命中多个包，Surge 按顺序取首个匹配。",
-              "", "| A | B | 关系 | 共同文件数 | 共同来源 |", "| --- | --- | --- | ---: | --- |"]
-    for pair in overlaps(compiled):
-        files = pair["files"]
-        examples = "、".join(f"[{p[6:-5]}]({quote(p)})" for p in files[:3])
-        lines.append(f"| {pair['a']} | {pair['b']} | {pair['relation']} | {len(files)} | "
-                     f"{examples}{' 等' if len(files) > 3 else ''} |")
+              f"按编译后的域名和网段计算，共 {len(pairs)} 对，其中 {hidden} 对无共同来源文件。"
+              "A 在前时，表中第一列比例表示 B 被 A 完整覆盖的规则条数及 B 总条数。比例不代表流量。",
+              "", "| A | B | A 遮盖 B | B 遮盖 A | 共同来源文件数 | 交集示例 |",
+              "| --- | --- | ---: | ---: | ---: | --- |"]
+    for pair in pairs:
+        examples = "、".join(f"`{v}`" for v in pair["examples"])
+        lines.append(f"| {pair['a']} | {pair['b']} | {pair['bCovered']}/{pair['bTotal']} | "
+                     f"{pair['aCovered']}/{pair['aTotal']} | {len(pair['files'])} | {examples} |")
     return "\n".join(lines) + "\n"

@@ -9,7 +9,7 @@
 
 ## Apple
 
-按系统更新下载、App Store 安装、推送、认证、证书校验与 Siri 拆分，便于把大流量更新/下载与核心服务分开走不同策略。
+按新闻、测试分发、播客、图书、支付、应用验证、查找、更新下载、推送和认证等用途拆分，便于把大流量更新/下载与核心服务分开走不同策略。
 
 | 细分模块 | 所属主库 | 规则范围 | 依据与场景 | 纯文本 |
 | --- | --- | --- | --- | --- |
@@ -21,6 +21,13 @@
 | [证书与 OCSP 校验 · OCSP](Specific/Apple/OCSP.list) | [Apple/AppleCore](Surge/Apple/AppleCore.list) | `ocsp.apple.com`、`ocsp2.apple.com`、`crl.apple.com`、`certs.apple.com`、`valid.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555)（证书吊销与公证在线校验） | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Apple/OCSP.list) |
 | [Siri 与聚焦搜索 · SiriAndSearch](Specific/Apple/SiriAndSearch.list) | [Apple/AppleIntelligence](Surge/Apple/AppleIntelligence.list) | `guzzoni.apple.com`、`*.smoot.apple.com` | [support.apple.com](https://support.apple.com/en-us/101555)（Siri 语音与 Spotlight 搜索建议） | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Apple/SiriAndSearch.list) |
 | [iCloud专用代理 · PrivateRelay](Specific/Apple/PrivateRelay.list) | [Apple/iCloud](Surge/Apple/iCloud.list) | `mask-api.icloud.com`、`mask-h2.icloud.com`、`mask.icloud.com` | [support.apple.com](https://support.apple.com/en-us/101555) | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Apple/PrivateRelay.list) |
+| [TestFlight 测试分发 · TestFlight](Specific/Apple/TestFlight.list) | [Apple/AppStore](Surge/Apple/AppStore.list) | `testflight.apple.com`、`beta.itunes.apple.com` | [Apple](https://beta.itunes.apple.com/)（测试入口独立于普通 App Store，安装包仍可能使用共享下载域） | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Apple/TestFlight.list) |
+| [Apple 新闻 · AppleNews](Specific/Apple/AppleNews.list) | [Apple/AppleCore](Surge/Apple/AppleCore.list) | `*.apple.news`、`news.apple.com`、`news-assets.apple.com`、`news-client.apple.com`、`news-edge.apple.com`、`news-events.apple.com` | [Apple](https://www.apple.com/apple-news/)（新闻入口、资源与客户端接口，排在 AppleCore 之前） | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Apple/AppleNews.list) |
+| [播客 · Podcasts](Specific/Apple/Podcasts.list) | [Apple/AppleMusic](Surge/Apple/AppleMusic.list) | `podcasts.apple.com`、`podcastsconnect.apple.com`、`amp-api.podcasts.apple.com` | [Apple](https://podcasts.apple.com/)（播客入口与内容管理，独立于 Apple Music） | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Apple/Podcasts.list) |
+| [图书 · Books](Specific/Apple/Books.list) | [Apple/AppleCore](Surge/Apple/AppleCore.list) | `books.apple.com` | [Apple](https://books.apple.com/)（图书入口，不扩展到共享 iTunes 资源） | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Apple/Books.list) |
+| [Apple Pay 支付网关 · ApplePay](Specific/Apple/ApplePay.list) | [Apple/AppleAccount](Surge/Apple/AppleAccount.list) | `apple-pay-gateway.apple.com`、`cn-apple-pay-gateway.apple.com` | [Apple](https://developer.apple.com/documentation/applepayontheweb/requesting-an-apple-pay-payment-session)（支付会话专用端点，不包含证书校验与全部 Wallet 流量） | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Apple/ApplePay.list) |
+| [应用验证与设备证明 · AppVerification](Specific/Apple/AppVerification.list) | [Apple/AppStore](Surge/Apple/AppStore.list) | `ppq.apple.com`、`*.appattest.apple.com` | [Apple](https://support.apple.com/en-us/101555)（应用信任与证明，搭配独立的 OCSP 模块使用） | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Apple/AppVerification.list) |
+| [查找设备 · FindMy](Specific/Apple/FindMy.list) | [Apple/iCloud](Surge/Apple/iCloud.list) | `findmy.apple.com`、`fmf.icloud.com`、`fmip.icloud.com` | [Apple](https://www.icloud.com/find/)（查找相关入口，按精确主机匹配，不扩大整个 iCloud 的范围） | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Specific/Apple/FindMy.list) |
 
 ## Google
 

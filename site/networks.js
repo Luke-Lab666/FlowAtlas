@@ -5,23 +5,17 @@ const ruleMatcher = (() => {
   function normalizeQuery(raw) {
     let text = String(raw || '').trim().toLowerCase();
     if (!text) return '';
-    if (text.includes('://')) {
+    // Strip URL credentials, port, path, query and fragment before matching.
+    // Keep bare networks such as 1.1.1.0/24 or 240e::/18 intact.
+    const cidr = /^[0-9a-f.:]+\/\d{1,3}$/i.test(text) && parseAddress(text.split('/')[0]);
+    if (!cidr && !parseAddress(text) && (text.includes('://') ||
+        text.startsWith('[') || /^[^\s/?#]+\.[^\s/?#]+(?:[/?#]|:\d+)/.test(text))) {
       try {
-        text = new URL(text).hostname.toLowerCase();
+        const parsed = new URL(text.includes('://') ? text : 'https://' + text);
+        text = parsed.hostname.toLowerCase().replace(/^\[|\]$/g, '');
       } catch (_) {
-        text = text.replace(/^[a-z][a-z0-9+.-]*:\/\//, '').split(/[/?#]/)[0];
-      }
-    } else if (text.startsWith('[') && text.includes(']')) {
-      text = text.slice(1, text.indexOf(']'));
-    } else {
-      // Handle host:port or host/path without breaking IPv6 or CIDR queries.
-      if (!text.includes(':') && text.includes('/') && !/^\d+\.\d+\.\d+\.\d+\/\d+$/.test(text)) {
-        text = text.split(/[/?#]/)[0];
-      }
-      const colonIdx = text.indexOf(':');
-      if (colonIdx > 0 && colonIdx === text.lastIndexOf(':')) {
-        const port = text.slice(colonIdx + 1);
-        if (/^\d{1,5}$/.test(port)) text = text.slice(0, colonIdx);
+        // Never expose or match fragments of malformed URLs as hostnames.
+        return 'invalid host input';
       }
     }
     if (text.endsWith('.') && text.length > 1) text = text.slice(0, -1);
@@ -63,16 +57,32 @@ const ruleMatcher = (() => {
         return addr.bits === subnet.bits && ((addr.value ^ subnet.value) >> subnet.shift) === 0n;
       };
     }
-    const isHost = HOST_RE.test(q);
-    const suffixPrefix = 'DOMAIN-SUFFIX,';
-    return (line) => {
-      if (line.toLowerCase().includes(q)) return true;
-      if (!isHost || !line.startsWith(suffixPrefix)) return false;
-      const suffix = line.slice(suffixPrefix.length).toLowerCase();
-      return q === suffix || q.endsWith('.' + suffix);
-    };
+    if (HOST_RE.test(q)) {
+      return (line) => {
+        const [kind, value] = line.toLowerCase().split(',', 2);
+        if (kind === 'domain') return value === q;
+        return kind === 'domain-suffix' && (q === value || q.endsWith('.' + value));
+      };
+    }
+    if (q.includes('/') && parseAddress(q.split('/')[0])) {
+      return (line) => line.startsWith('IP-CIDR') && line.split(',')[1].toLowerCase() === q;
+    }
+    return (line) => line.toLowerCase().includes(q);
   }
 
+  ruleMatcher.isTarget = (raw) => {
+    const q = normalizeQuery(raw);
+    return HOST_RE.test(q) || Boolean(parseAddress(q));
+  };
+
+  ruleMatcher.shareable = (raw) => {
+    const text = String(raw || '').trim();
+    if (!text) return '';
+    if (ruleMatcher.isTarget(text)) return normalizeQuery(text);
+    if (/^[0-9a-f.:]+\/\d{1,3}$/i.test(text) && parseAddress(text.split('/')[0])) return text;
+    return /^[\p{L}\p{N} ._-]{1,80}$/u.test(text) ? text : '';
+  };
+  ruleMatcher.parseAddress = parseAddress;
   ruleMatcher.normalize = normalizeQuery;
   return ruleMatcher;
 })();

@@ -1,9 +1,10 @@
 # 聚合规则目录
 
-由 [聚合清单](tools/bundles.json) 从已补证主库自动编译，包含 **32 份 `RULE-SET`** 与 **28 份纯域名 `DOMAIN-SET`**。同一聚合包内自动去重、吸收被后缀覆盖的冗余主机并按类型稳定排序。
+由 [聚合清单](tools/bundles.json) 从已补证主库自动编译，包含 **38 份 `RULE-SET`** 与 **33 份纯域名 `DOMAIN-SET`**。同一聚合包内自动去重、吸收被后缀覆盖的冗余主机并按类型稳定排序。
 
 - 纯域名聚合包同时提供 `RULE-SET` 与更省内存的 Surge 原生 `DOMAIN-SET`（精确域写 `host`，后缀写 `.suffix`）。
-- 生态全家桶（如 `Google`、`Apple`、`Microsoft`、`OpenAI`、`Claude`、`Steam`、`GitHub`）在编译时会将拆散在多个主库文件中的自有第一方根域自动升格为完整 `DOMAIN-SUFFIX`（严格排除多租户公共云域），避免遗漏子域；如需把 `YouTube`、`Gemini` 等拆出单独策略，在 Surge `[Rule]` 中排在 `Google` 之前即可。
+- 生态全家桶（如 `Google`、`Apple`、`Microsoft`、`OpenAI`、`Claude`、`Steam`、`GitHub`）在编译时会将拆散在多个主库文件中的自有第一方根域自动升格为完整 `DOMAIN-SUFFIX`（可能覆盖共享服务），避免遗漏子域；如需把 `YouTube`、`Gemini` 等拆出单独策略，在 Surge `[Rule]` 中排在 `Google` 之前即可。
+- 名称带 `-Scoped` 的精细版只合并已有主库规则，不额外扩展根后缀。请与完整版二选一。
 - 包含官方服务 IP 的聚合包（如 `Apple`、`Telegram`、`Social-Global`、`Network-DNS`）仅提供 `RULE-SET`，并统一在 IP 行附加 `no-resolve`，避免误用 `DOMAIN-SET` 导致丢规则或触发多余 DNS 解析。
 
 [生态全家桶](#生态全家桶) · [业务聚合](#业务聚合)
@@ -18,9 +19,10 @@
 | **Claude 与 Anthropic 全家桶**（合并 Claude 客户端、Anthropic 官网与开发者控制台及 API） | 3 | 7 | 纯域名 | [Claude](Bundles/RuleSet/Claude.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Claude.list) | [Claude](Bundles/DomainSet/Claude.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Claude.list) |
 | **Google Gemini 与 AI 生态**（合并 Gemini、AI Studio、Gemini Enterprise、DeepMind、NotebookLM、Google Labs 与 Antigravity） | 6 | 23 | 纯域名 | [Gemini](Bundles/RuleSet/Gemini.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Gemini.list) | [Gemini](Bundles/DomainSet/Gemini.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Gemini.list) |
 | **Apple 全服务（含 APNs 官方 IP）**（合并全部 Apple 系统、iCloud、App Store、音乐、地图、推送（含 APNs 官方 IPv4/IPv6 网段）、更新与官网商城，并自动升格 apple.com / cdn-apple.com 根后缀） | 15 | 43 | 含 IP | [Apple](Bundles/RuleSet/Apple.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Apple.list) | 含 IP，请用 RULE-SET |
-| **Google 核心服务**（合并全球 186 个地区站与全部 Google 核心服务，并自动升格 google.com / googleapis.com / gstatic.com / ggpht.com / googleusercontent.com / goo.gl 等第一方根后缀（不含广告域；YouTube 与 Gemini 若需单独策略请排在前面）） | 24 | 319 | 纯域名 | [Google](Bundles/RuleSet/Google.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Google.list) | [Google](Bundles/DomainSet/Google.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Google.list) |
-| **Microsoft 全服务**（合并 Microsoft 365、OneDrive、Outlook、Teams、Azure、Bing、Edge、Store、Windows 更新与 VS Code，并自动升格 microsoft.com / live.com / office.com / windows.com 等第一方根后缀（保持多租户 windows.net 精确边界）） | 20 | 96 | 纯域名 | [Microsoft](Bundles/RuleSet/Microsoft.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Microsoft.list) | [Microsoft](Bundles/DomainSet/Microsoft.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Microsoft.list) |
-| **GitHub 完整开发与 Actions**（合并 GitHub 主站、资源托管、Actions 调度与 140 个存储节点、构建证明） | 4 | 163 | 纯域名 | [GitHub](Bundles/RuleSet/GitHub.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/GitHub.list) | [GitHub](Bundles/DomainSet/GitHub.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/GitHub.list) |
+| **Apple 商店与静态资源**（只选 mzstatic.com、aaplimg.com 和支持站静态资源。区分下载和商店出口时放在 AppStore 前，不笼统匹配账户与系统更新域名） | 2 | 3 | 纯域名 | [Apple-CDN](Bundles/RuleSet/Apple-CDN.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Apple-CDN.list) | [Apple-CDN](Bundles/DomainSet/Apple-CDN.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Apple-CDN.list) |
+| **Google 核心服务**（含 186 个地区搜索后缀，另覆盖 google.com、googleapis.com 等共享后缀。区分 Gemini、YouTube 或 DNS 时请先匹配专用包，或改用 Google-Scoped） | 24 | 319 | 纯域名 | [Google](Bundles/RuleSet/Google.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Google.list) | [Google](Bundles/DomainSet/Google.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Google.list) |
+| **Microsoft 全服务**（含 Microsoft 365、OneDrive、Outlook、Teams、Azure、Bing、Edge 与 Windows。azure.com 可覆盖 Copilot 和其他租户，独立分流可选 Microsoft-Scoped） | 20 | 96 | 纯域名 | [Microsoft](Bundles/RuleSet/Microsoft.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Microsoft.list) | [Microsoft](Bundles/DomainSet/Microsoft.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Microsoft.list) |
+| **GitHub 完整开发与 Actions**（GitHub 主站、托管、Actions 与构建证明。githubusercontent.com 也覆盖部分 Copilot 请求） | 4 | 163 | 纯域名 | [GitHub](Bundles/RuleSet/GitHub.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/GitHub.list) | [GitHub](Bundles/DomainSet/GitHub.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/GitHub.list) |
 | **Steam 全服务**（合并商店、社区、共享接口、下载节点与 Steamworks（不含蒸汽平台国服）） | 5 | 19 | 纯域名 | [Steam](Bundles/RuleSet/Steam.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Steam.list) | [Steam](Bundles/DomainSet/Steam.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Steam.list) |
 | **Telegram（含官方 DC IP）**（包含官方域名后缀与 core.telegram.org 公布的 IPv4/IPv6 网段（no-resolve）） | 1 | 28 | 含 IP | [Telegram](Bundles/RuleSet/Telegram.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Telegram.list) | 含 IP，请用 RULE-SET |
 | **Disney+ 完整播放**（合并 Disney+ 主站、播放鉴权接口与共享资源域） | 3 | 16 | 纯域名 | [Disney](Bundles/RuleSet/Disney.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Disney.list) | [Disney](Bundles/DomainSet/Disney.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Disney.list) |
@@ -28,6 +30,10 @@
 | **YouTube 全服务**（合并 YouTube 与 YouTube Kids） | 2 | 23 | 纯域名 | [YouTube](Bundles/RuleSet/YouTube.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/YouTube.list) | [YouTube](Bundles/DomainSet/YouTube.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/YouTube.list) |
 | **微信与微信支付**（合并微信主域与微信支付独立域名） | 2 | 11 | 纯域名 | [WeChat](Bundles/RuleSet/WeChat.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/WeChat.list) | [WeChat](Bundles/DomainSet/WeChat.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/WeChat.list) |
 | **阿里系国内服务**（合并淘宝、天猫、1688、闲鱼、支付宝、阿里云、钉钉、语雀、魔搭、高德、饿了么、盒马、飞猪、菜鸟、优酷与公共 CDN） | 21 | 131 | 纯域名 | [Alibaba](Bundles/RuleSet/Alibaba.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Alibaba.list) | [Alibaba](Bundles/DomainSet/Alibaba.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Alibaba.list) |
+| **Apple 精细版**（仅合并主库范围，保留原有后缀，不额外扩展 apple.com、cdn-apple.com。与完整版二选一） | 15 | 225 | 含 IP | [Apple-Scoped](Bundles/RuleSet/Apple-Scoped.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Apple-Scoped.list) | 含 IP，请用 RULE-SET |
+| **Google 精细版**（仅合并主库范围，保留原有后缀，不额外扩展 google.com、googleapis.com、gstatic.com、ggpht.com、googleusercontent.com、goo.gl、google.com.hk、googledrive.com。与完整版二选一） | 24 | 576 | 纯域名 | [Google-Scoped](Bundles/RuleSet/Google-Scoped.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Google-Scoped.list) | [Google-Scoped](Bundles/DomainSet/Google-Scoped.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Google-Scoped.list) |
+| **Microsoft 精细版**（仅合并主库范围，保留原有后缀，不额外扩展 microsoft.com、live.com、live.net、bing.com、office.com、office365.com、windows.com、skype.com、cloud.microsoft、azure.com。与完整版二选一） | 20 | 215 | 纯域名 | [Microsoft-Scoped](Bundles/RuleSet/Microsoft-Scoped.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Microsoft-Scoped.list) | [Microsoft-Scoped](Bundles/DomainSet/Microsoft-Scoped.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Microsoft-Scoped.list) |
+| **GitHub 精细版**（仅合并主库范围，保留原有后缀，不额外扩展 githubapp.com、githubusercontent.com。与完整版二选一） | 4 | 183 | 纯域名 | [GitHub-Scoped](Bundles/RuleSet/GitHub-Scoped.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/GitHub-Scoped.list) | [GitHub-Scoped](Bundles/DomainSet/GitHub-Scoped.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/GitHub-Scoped.list) |
 
 ## 业务聚合
 
@@ -53,38 +59,69 @@
 | **网络测速服务**（合并全部测速入口（Ookla、Cloudflare、Fast、MLab、NPerf、SpeedtestCN 等）） | 12 | 19 | 纯域名 | [SpeedTest](Bundles/RuleSet/SpeedTest.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/SpeedTest.list) | [SpeedTest](Bundles/DomainSet/SpeedTest.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/SpeedTest.list) |
 | **海外航旅出行与公共服务**（合并非中国大陆的航空、酒店旅行、公共交通、外卖餐饮、国际物流与港澳台及海外政务服务） | 134 | 348 | 纯域名 | [Life-Global](Bundles/RuleSet/Life-Global.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Life-Global.list) | [Life-Global](Bundles/DomainSet/Life-Global.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Life-Global.list) |
 | **公共 DNS 与时间服务**（合并全部 DNS 与 NTP 服务（含官方公开 DNS IP，no-resolve）） | 13 | 77 | 含 IP | [Network-DNS](Bundles/RuleSet/Network-DNS.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Network-DNS.list) | 含 IP，请用 RULE-SET |
+| **Developer 精细版**（仅合并主库范围，保留原有后缀，不额外扩展 githubapp.com、githubusercontent.com。与完整版二选一） | 47 | 345 | 纯域名 | [Developer-Scoped](Bundles/RuleSet/Developer-Scoped.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/RuleSet/Developer-Scoped.list) | [Developer-Scoped](Bundles/DomainSet/Developer-Scoped.list) · [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/Developer-Scoped.list) |
 
 ## 聚合包交集
 
-按共同主库文件统计。包含关系和部分重叠都可能使同一请求命中多个包，Surge 按顺序取首个匹配。
+按编译后的域名和网段计算，共 58 对，其中 13 对无共同来源文件。A 在前时，表中第一列比例表示 B 被 A 完整覆盖的规则条数及 B 总条数。比例不代表流量。
 
-| A | B | 关系 | 共同文件数 | 共同来源 |
-| --- | --- | --- | ---: | --- |
-| OpenAI | AI-Global | B 包含 A | 4 | [AI/ChatGPT](Surge/AI/ChatGPT.list)、[AI/OpenAI-API](Surge/AI/OpenAI-API.list)、[AI/OpenAI-Auth](Surge/AI/OpenAI-Auth.list) 等 |
-| OpenAI | AI | B 包含 A | 4 | [AI/ChatGPT](Surge/AI/ChatGPT.list)、[AI/OpenAI-API](Surge/AI/OpenAI-API.list)、[AI/OpenAI-Auth](Surge/AI/OpenAI-Auth.list) 等 |
-| Claude | AI-Global | B 包含 A | 3 | [AI/Anthropic-API](Surge/AI/Anthropic-API.list)、[AI/Anthropic](Surge/AI/Anthropic.list)、[AI/Claude](Surge/AI/Claude.list) |
-| Claude | AI | B 包含 A | 3 | [AI/Anthropic-API](Surge/AI/Anthropic-API.list)、[AI/Anthropic](Surge/AI/Anthropic.list)、[AI/Claude](Surge/AI/Claude.list) |
-| Gemini | AI-Global | B 包含 A | 6 | [AI/Antigravity](Surge/AI/Antigravity.list)、[AI/DeepMind](Surge/AI/DeepMind.list)、[AI/Gemini](Surge/AI/Gemini.list) 等 |
-| Gemini | AI | B 包含 A | 6 | [AI/Antigravity](Surge/AI/Antigravity.list)、[AI/DeepMind](Surge/AI/DeepMind.list)、[AI/Gemini](Surge/AI/Gemini.list) 等 |
-| Google | Developer | 部分重叠 | 1 | [Developer/GoogleMaven](Surge/Developer/GoogleMaven.list) |
-| Microsoft | Developer | 部分重叠 | 1 | [Developer/VSCode](Surge/Developer/VSCode.list) |
-| Microsoft | Network-DNS | 部分重叠 | 1 | [Network/WindowsTime](Surge/Network/WindowsTime.list) |
-| GitHub | Developer | B 包含 A | 4 | [Developer/GitHub](Surge/Developer/GitHub.list)、[Developer/GitHubActionsCompute](Surge/Developer/GitHubActionsCompute.list)、[Developer/GitHubActionsStorage](Surge/Developer/GitHubActionsStorage.list) 等 |
-| Steam | Game-Global | B 包含 A | 5 | [Game/SteamCommunity](Surge/Game/SteamCommunity.list)、[Game/SteamDownload](Surge/Game/SteamDownload.list)、[Game/SteamShared](Surge/Game/SteamShared.list) 等 |
-| Telegram | Social-Global | B 包含 A | 1 | [Social/Telegram](Surge/Social/Telegram.list) |
-| Disney | Hulu | 部分重叠 | 1 | [Media/DisneyShared](Surge/Media/DisneyShared.list) |
-| Disney | Streaming-Global | B 包含 A | 3 | [Media/DisneyPlayback](Surge/Media/DisneyPlayback.list)、[Media/DisneyPlus](Surge/Media/DisneyPlus.list)、[Media/DisneyShared](Surge/Media/DisneyShared.list) |
-| Hulu | Streaming-Global | B 包含 A | 2 | [Media/DisneyShared](Surge/Media/DisneyShared.list)、[Media/Hulu](Surge/Media/Hulu.list) |
-| YouTube | Streaming-Global | B 包含 A | 2 | [Media/YouTube](Surge/Media/YouTube.list)、[Media/YouTubeKids](Surge/Media/YouTubeKids.list) |
-| WeChat | China-Direct | B 包含 A | 2 | [Finance/WeChatPay](Surge/Finance/WeChatPay.list)、[Social/WeChat](Surge/Social/WeChat.list) |
-| Alibaba | AI-CN | 部分重叠 | 4 | [AI/ModelScope](Surge/AI/ModelScope.list)、[AI/Qianwen](Surge/AI/Qianwen.list)、[AI/Qwen-API](Surge/AI/Qwen-API.list) 等 |
-| Alibaba | AI | 部分重叠 | 4 | [AI/ModelScope](Surge/AI/ModelScope.list)、[AI/Qianwen](Surge/AI/Qianwen.list)、[AI/Qwen-API](Surge/AI/Qwen-API.list) 等 |
-| Alibaba | Streaming-CN | 部分重叠 | 2 | [Media/Tudou](Surge/Media/Tudou.list)、[Media/Youku](Surge/Media/Youku.list) |
-| Alibaba | China-Direct | B 包含 A | 21 | [AI/ModelScope](Surge/AI/ModelScope.list)、[AI/Qianwen](Surge/AI/Qianwen.list)、[AI/Qwen-API](Surge/AI/Qwen-API.list) 等 |
-| AI-Global | AI | B 包含 A | 71 | [AI/Anthropic-API](Surge/AI/Anthropic-API.list)、[AI/Anthropic](Surge/AI/Anthropic.list)、[AI/Antigravity](Surge/AI/Antigravity.list) 等 |
-| AI-CN | AI | B 包含 A | 19 | [AI/CozeCN](Surge/AI/CozeCN.list)、[AI/DeepSeek](Surge/AI/DeepSeek.list)、[AI/Doubao](Surge/AI/Doubao.list) 等 |
-| AI-CN | China-Direct | B 包含 A | 19 | [AI/CozeCN](Surge/AI/CozeCN.list)、[AI/DeepSeek](Surge/AI/DeepSeek.list)、[AI/Doubao](Surge/AI/Doubao.list) 等 |
-| AI | China-Direct | 部分重叠 | 19 | [AI/CozeCN](Surge/AI/CozeCN.list)、[AI/DeepSeek](Surge/AI/DeepSeek.list)、[AI/Doubao](Surge/AI/Doubao.list) 等 |
-| Streaming-CN | China-Direct | B 包含 A | 20 | [Media/AcFun](Surge/Media/AcFun.list)、[Media/Bilibili](Surge/Media/Bilibili.list)、[Media/CCTV](Surge/Media/CCTV.list) 等 |
-| Game-CN | China-Direct | B 包含 A | 11 | [Game/HonorOfKings](Surge/Game/HonorOfKings.list)、[Game/LoLCN](Surge/Game/LoLCN.list)、[Game/MiHoYo](Surge/Game/MiHoYo.list) 等 |
-| China-Direct | SpeedTest | 部分重叠 | 1 | [SpeedTest/SpeedtestCN](Surge/SpeedTest/SpeedtestCN.list) |
+| A | B | A 遮盖 B | B 遮盖 A | 共同来源文件数 | 交集示例 |
+| --- | --- | ---: | ---: | ---: | --- |
+| OpenAI | AI-Global | 7/144 | 7/7 | 4 | `chat.com`、`chatgpt.com`、`oaistatic.com` |
+| OpenAI | AI | 7/177 | 7/7 | 4 | `chat.com`、`chatgpt.com`、`oaistatic.com` |
+| Claude | AI-Global | 7/144 | 7/7 | 3 | `anthropic.ai`、`anthropic.com`、`clau.de` |
+| Claude | AI | 7/177 | 7/7 | 3 | `anthropic.ai`、`anthropic.com`、`clau.de` |
+| Gemini | Google | 0/319 | 16/23 | 0 | `aicode.googleapis.com`、`aistudio.google.com`、`alkalimakersuite-pa.clients6.google.com` |
+| Gemini | AI-Global | 23/144 | 23/23 | 6 | `ai.google.dev`、`aicode.googleapis.com`、`aistudio.google.com` |
+| Gemini | AI | 23/177 | 23/23 | 6 | `ai.google.dev`、`aicode.googleapis.com`、`aistudio.google.com` |
+| Apple | Apple-CDN | 3/3 | 2/43 | 2 | `aaplimg.com`、`mzstatic.com` |
+| Apple | Apple-Scoped | 225/225 | 41/43 | 15 | `app-site-association.networking.apple`、`appldnld.apple.com.edgesuite.net`、`apple-relay.cloudflare.com` |
+| Apple-CDN | Apple-Scoped | 3/225 | 3/3 | 2 | `cdsassets.apple.com`、`aaplimg.com`、`mzstatic.com` |
+| Google | YouTube | 10/23 | 0/319 | 0 | `jnn-pa.googleapis.com`、`youtube.googleapis.com`、`youtubeanalytics.googleapis.com` |
+| Google | AI-Global | 16/144 | 0/319 | 0 | `aicode.googleapis.com`、`aistudio.google.com`、`alkalimakersuite-pa.clients6.google.com` |
+| Google | AI | 16/177 | 0/319 | 0 | `aicode.googleapis.com`、`aistudio.google.com`、`alkalimakersuite-pa.clients6.google.com` |
+| Google | Streaming-Global | 10/317 | 0/319 | 0 | `jnn-pa.googleapis.com`、`youtube.googleapis.com`、`youtubeanalytics.googleapis.com` |
+| Google | Social-Global | 1/210 | 0/319 | 0 | `discord-attachments-uploads-prd.storage.googleapis.com` |
+| Google | Developer | 1/325 | 0/319 | 1 | `maven.google.com` |
+| Google | Network-DNS | 6/77 | 0/319 | 0 | `dns.google.com`、`time.google.com`、`time1.google.com` |
+| Google | Google-Scoped | 576/576 | 311/319 | 24 | `developer.android.google.cn`、`developer.chrome.google.cn`、`developers.google.cn` |
+| Google | Developer-Scoped | 1/345 | 0/319 | 1 | `maven.google.com` |
+| Microsoft | AI-Global | 7/144 | 0/96 | 0 | `production-copilot-host-austriaeast.webpubsub.azure.com`、`production-copilot-host-centralus-02.webpubsub.azure.com`、`production-copilot-host-centralus.webpubsub.azure.com` |
+| Microsoft | AI | 7/177 | 0/96 | 0 | `production-copilot-host-austriaeast.webpubsub.azure.com`、`production-copilot-host-centralus-02.webpubsub.azure.com`、`production-copilot-host-centralus.webpubsub.azure.com` |
+| Microsoft | Developer | 8/325 | 7/96 | 1 | `vscode-sync-insiders.trafficmanager.net`、`vscode-sync.trafficmanager.net`、`vscode.blob.core.windows.net` |
+| Microsoft | Network-DNS | 1/77 | 0/96 | 1 | `time.windows.com` |
+| Microsoft | Microsoft-Scoped | 215/215 | 86/96 | 20 | `account.activedirectory.windowsazure.com`、`accounts.accesscontrol.windows.net`、`enterpriseregistration.windows.net` |
+| Microsoft | Developer-Scoped | 8/345 | 7/96 | 1 | `vscode-sync-insiders.trafficmanager.net`、`vscode-sync.trafficmanager.net`、`vscode.blob.core.windows.net` |
+| GitHub | AI-Global | 2/144 | 0/163 | 0 | `copilot-proxy.githubusercontent.com`、`origin-tracker.githubusercontent.com` |
+| GitHub | AI | 2/177 | 0/163 | 0 | `copilot-proxy.githubusercontent.com`、`origin-tracker.githubusercontent.com` |
+| GitHub | Developer | 163/325 | 163/163 | 4 | `github-cloud.s3.amazonaws.com`、`mavenregistryv2prod.blob.core.windows.net`、`npmregistryv2prod.blob.core.windows.net` |
+| GitHub | GitHub-Scoped | 183/183 | 161/163 | 4 | `github-cloud.s3.amazonaws.com`、`mavenregistryv2prod.blob.core.windows.net`、`npmregistryv2prod.blob.core.windows.net` |
+| GitHub | Developer-Scoped | 183/345 | 161/163 | 4 | `github-cloud.s3.amazonaws.com`、`mavenregistryv2prod.blob.core.windows.net`、`npmregistryv2prod.blob.core.windows.net` |
+| Steam | Game-Global | 19/231 | 19/19 | 5 | `steamcdn-a.akamaihd.net`、`counter-strike.net`、`dota2.com` |
+| Telegram | Social-Global | 28/210 | 28/28 | 1 | `cdn-telegram.org`、`comments.app`、`contest.com` |
+| Disney | Hulu | 1/11 | 1/16 | 1 | `disney-plus.net` |
+| Disney | Streaming-Global | 16/317 | 16/16 | 3 | `bamgrid.com`、`disney-plus.net`、`disney.asia` |
+| Hulu | Streaming-Global | 11/317 | 11/11 | 2 | `assets.huluim.com`、`assetshuluimcom-a.akamaihd.net`、`disney-plus.net` |
+| YouTube | Streaming-Global | 23/317 | 23/23 | 2 | `jnn-pa.googleapis.com`、`youtube.googleapis.com`、`youtubeanalytics.googleapis.com` |
+| WeChat | China-Direct | 11/926 | 11/11 | 2 | `mmbiz.qpic.cn`、`weixin110.qq.com`、`servicewechat.com` |
+| Alibaba | AI-CN | 6/33 | 6/131 | 4 | `dashscope-intl.aliyuncs.com`、`dashscope.aliyuncs.com`、`tongyi.aliyun.com` |
+| Alibaba | AI | 6/177 | 6/131 | 4 | `dashscope-intl.aliyuncs.com`、`dashscope.aliyuncs.com`、`tongyi.aliyun.com` |
+| Alibaba | Streaming-CN | 10/151 | 10/131 | 2 | `alibaba-dme.com`、`cibntv.net`、`hujing-dme.com` |
+| Alibaba | China-Direct | 131/926 | 131/131 | 21 | `account.aliyun.com`、`aliyun.com`、`api.aliyun.com` |
+| AI-Global | AI | 144/177 | 144/144 | 71 | `ai.google.dev`、`ai.meta.com`、`aicode.googleapis.com` |
+| AI-Global | Developer | 0/325 | 2/144 | 0 | `copilot-proxy.githubusercontent.com`、`origin-tracker.githubusercontent.com` |
+| AI-CN | AI | 33/177 | 33/33 | 19 | `api.hunyuan.tencent.com`、`api.moonshot.cn`、`dashscope-intl.aliyuncs.com` |
+| AI-CN | China-Direct | 33/926 | 33/33 | 19 | `api.hunyuan.tencent.com`、`api.moonshot.cn`、`dashscope-intl.aliyuncs.com` |
+| AI | Developer | 0/325 | 2/177 | 0 | `copilot-proxy.githubusercontent.com`、`origin-tracker.githubusercontent.com` |
+| AI | China-Direct | 33/926 | 33/177 | 19 | `api.hunyuan.tencent.com`、`api.moonshot.cn`、`dashscope-intl.aliyuncs.com` |
+| Streaming-CN | China-Direct | 151/926 | 151/151 | 20 | `al.flv.huya.com`、`al.hls.huya.com`、`api.huya.com` |
+| Developer | Google-Scoped | 1/576 | 1/325 | 1 | `maven.google.com` |
+| Developer | Microsoft-Scoped | 8/215 | 8/325 | 1 | `vscode-sync-insiders.trafficmanager.net`、`vscode-sync.trafficmanager.net`、`vscode.blob.core.windows.net` |
+| Developer | GitHub-Scoped | 183/183 | 161/325 | 4 | `github-cloud.s3.amazonaws.com`、`mavenregistryv2prod.blob.core.windows.net`、`npmregistryv2prod.blob.core.windows.net` |
+| Developer | Developer-Scoped | 345/345 | 323/325 | 47 | `archive.ubuntu.com`、`assets.ubuntu.com`、`bugs.python.org` |
+| Game-CN | China-Direct | 24/926 | 24/24 | 11 | `game.qq.com`、`lol.qq.com`、`mc.163.com` |
+| China-Direct | SpeedTest | 1/19 | 1/926 | 1 | `speedtest.cn` |
+| Network-DNS | Microsoft-Scoped | 1/215 | 1/77 | 1 | `time.windows.com` |
+| Google-Scoped | Developer-Scoped | 1/345 | 1/576 | 1 | `maven.google.com` |
+| Microsoft-Scoped | Developer-Scoped | 8/345 | 8/215 | 1 | `vscode-sync-insiders.trafficmanager.net`、`vscode-sync.trafficmanager.net`、`vscode.blob.core.windows.net` |
+| GitHub-Scoped | Developer-Scoped | 183/345 | 183/183 | 4 | `avatars.githubusercontent.com`、`camo.githubusercontent.com`、`desktop.githubusercontent.com` |

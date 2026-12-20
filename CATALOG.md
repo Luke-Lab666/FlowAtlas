@@ -103,16 +103,16 @@
 
 | Apple | 规则 | 待补证 | 文件 |
 | --- | ---: | ---: | --- |
-| [AppleAccount](Surge/Apple/AppleAccount.list) | 12 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleAccount.list) |
-| [AppleCore](Surge/Apple/AppleCore.list) | 52 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleCore.list) |
+| [AppleAccount](Surge/Apple/AppleAccount.list) | 14 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleAccount.list) |
+| [AppleCore](Surge/Apple/AppleCore.list) | 53 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleCore.list) |
 | [AppleEnterprise](Surge/Apple/AppleEnterprise.list) | 24 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleEnterprise.list) |
 | [AppleIntelligence](Surge/Apple/AppleIntelligence.list) | 7 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleIntelligence.list) |
 | [AppleMaps](Surge/Apple/AppleMaps.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleMaps.list) |
 | [AppleMusic](Surge/Apple/AppleMusic.list) | 15 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleMusic.list) |
 | [AppleTV](Surge/Apple/AppleTV.list) | 7 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppleTV.list) |
-| [AppStore](Surge/Apple/AppStore.list) | 19 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppStore.list) |
+| [AppStore](Surge/Apple/AppStore.list) | 20 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/AppStore.list) |
 | [Developer](Surge/Apple/Developer.list) | 8 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/Developer.list) |
-| [iCloud](Surge/Apple/iCloud.list) | 13 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/iCloud.list) |
+| [iCloud](Surge/Apple/iCloud.list) | 14 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/iCloud.list) |
 | [Apple iMessage 与 FaceTime · Messaging](Surge/Apple/Messaging.list) | 5 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/Messaging.list) |
 | [Push](Surge/Apple/Push.list) | 13 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/Push.list) |
 | [SoftwareUpdate](Surge/Apple/SoftwareUpdate.list) | 33 | 0 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Surge/Apple/SoftwareUpdate.list) |

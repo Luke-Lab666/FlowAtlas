@@ -1,11 +1,39 @@
 """Offline unit tests for tools/watch_upstream.py."""
 import json
+from pathlib import Path
+import tempfile
+from unittest.mock import patch
+import service_ips
 import unittest
 
 import watch_upstream
 
 
 class WatchUpstreamTests(unittest.TestCase):
+    def test_incomplete_watch_does_not_clear_report(self):
+        with tempfile.TemporaryDirectory() as folder:
+            report = Path(folder) / "report.md"
+            report.write_text("previous")
+            with patch("sys.argv", ["watch", "--report", str(report)]), patch.object(
+                watch_upstream, "fetch_text", side_effect=OSError("offline")
+            ), self.assertRaises(SystemExit):
+                watch_upstream.main()
+            self.assertEqual(report.read_text(), "previous")
+
+    def test_all_dns_queries_failed(self):
+        with patch.object(watch_upstream.dns_report, "observe", return_value=(
+            [("a.list", "DOMAIN", "a.test", "解析异常")], []
+        )), self.assertRaises(ValueError):
+            watch_upstream.check_dns_anomalies()
+
+    def test_non_contiguous_ips_preserve_order_when_unchanged(self):
+        with tempfile.TemporaryDirectory() as folder:
+            p = Path(folder) / "demo.list"
+            ip = "IP-CIDR,1.1.1.1/32,no-resolve"
+            before = "DOMAIN,a.test\n" + ip + "\nDOMAIN,b.test\n"
+            p.write_text(before)
+            self.assertEqual(service_ips.merge_domain_and_ips(p, [ip]), before)
+
     def test_parse_apple_apns_cidrs_filters_slash_8(self):
         html = (
             "<p>Allow 17.0.0.0/8 or dedicated APNs blocks: "

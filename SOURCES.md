@@ -2171,3 +2171,12 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [谷歌共享服务 · SharedServices](Surge/Google/SharedServices.list) | `*.bdn.dev`、`*.floonet.goog` | [about.google](https://about.google/products/) | Google 下载重定向域 bdn.dev（YouTube TLS SAN / ns*.google.com）与联邦学习服务端域 floonet.goog（ns*.google.com，DoH 核验） |
 | [Google/Search](Surge/Google/Search.list) | `*.googleflights.net` | [www.google.com/travel/flights](https://www.google.com/travel/flights) | Google Flights QPX 机票引擎域 googleflights.net（ns*.googledomains.com，DoH 核验） |
 | [Cloud/Firebase](Surge/Cloud/Firebase.list) | `*.crashlytics.com` | [firebase.google.com/products/crashlytics](https://firebase.google.com/products/crashlytics) | Firebase Crashlytics 官方 SDK 配置与崩溃上报域（ns*.google.com，DoH 核验） |
+
+## Apple 服务补充 · 2026-12-21
+
+| 规则文件 | 匹配范围 | 依据 | 范围说明 |
+| --- | --- | --- | --- |
+| [Apple/AppleCore](Surge/Apple/AppleCore.list) | `news-assets.apple.com` | [Apple](https://news-assets.apple.com/) | Apple News 资源主机。Apple 域名、双 DoH 与 HTTPS 验证，仅匹配该主机，根路径返回 400。 |
+| [Apple/AppStore](Surge/Apple/AppStore.list) | `beta.itunes.apple.com` | [Apple](https://beta.itunes.apple.com/) | Apple 官方 TestFlight 入口，HTTPS 页面标题及描述明确标注 TestFlight。 |
+| [Apple/iCloud](Surge/Apple/iCloud.list) | `findmy.apple.com` | [Apple](https://findmy.apple.com/) | 查找服务主机。Apple 域名、双 DoH 与 HTTPS 验证，根路径返回 400。 |
+| [Apple/AppleAccount](Surge/Apple/AppleAccount.list) | `apple-pay-gateway.apple.com`、`cn-apple-pay-gateway.apple.com` | [Apple](https://developer.apple.com/documentation/applepayontheweb/requesting-an-apple-pay-payment-session) | Apple Pay 官方支付会话网关，区分全球与中国大陆入口。 |
