@@ -1,6 +1,6 @@
-DOMAIN,speedtest.net
-DOMAIN,www.speedtest.net
+DOMAIN,ipv6-api.speedtest.net
+DOMAIN,r.cdnst.net
 DOMAIN,results.speedtest.net
 DOMAIN,speedtest-univ-results-api.speedtest.net
-DOMAIN,r.cdnst.net
-DOMAIN,ipv6-api.speedtest.net
+DOMAIN,speedtest.net
+DOMAIN,www.speedtest.net

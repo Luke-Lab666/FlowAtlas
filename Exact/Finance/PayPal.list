@@ -1,6 +1,7 @@
-DOMAIN,www.paypal.com
-DOMAIN,developer.paypal.com
-DOMAIN,www.paypal.me
-DOMAIN,paypal.me
 DOMAIN,api-m.paypal.com
 DOMAIN,api-m.sandbox.paypal.com
+DOMAIN,developer.paypal.com
+DOMAIN,paypal.com
+DOMAIN,paypal.me
+DOMAIN,www.paypal.com
+DOMAIN,www.paypal.me

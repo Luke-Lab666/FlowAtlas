@@ -1,11 +1,11 @@
+DOMAIN,account.riotgames.com
+DOMAIN,auth.riotgames.com
+DOMAIN,authenticate.riotgames.com
 DOMAIN,ddragon.leagueoflegends.com
 DOMAIN,lol.secure.dyn.riotcdn.net
-DOMAIN,account.riotgames.com
-DOMAIN,authenticate.riotgames.com
-DOMAIN,auth.riotgames.com
+DOMAIN,playvalorant.com
 DOMAIN,status.riotgames.com
 DOMAIN,valorant.secure.dyn.riotcdn.net
 DOMAIN,wildrift.secure.dyn.riotcdn.net
-DOMAIN,playvalorant.com
 DOMAIN,www.leagueoflegends.com
 DOMAIN,www.riotgames.com

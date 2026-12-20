@@ -1,0 +1,39 @@
+# FlowAtlas Bundle: AI-CN (RULE-SET)
+# Rules: 36 (DOMAIN: 32, DOMAIN-SUFFIX: 4)
+# Sources: 13 files
+DOMAIN,api.hunyuan.tencent.com
+DOMAIN,api.moonshot.ai
+DOMAIN,api.moonshot.cn
+DOMAIN,api.qianwen.com
+DOMAIN,api.stepfun.com
+DOMAIN,api.z.ai
+DOMAIN,chat.z.ai
+DOMAIN,chat2-api.qianwen.com
+DOMAIN,chatglm.cn
+DOMAIN,dashscope-intl.aliyuncs.com
+DOMAIN,dashscope.aliyuncs.com
+DOMAIN,docs.z.ai
+DOMAIN,hunyuan.tencent.com
+DOMAIN,kimi.moonshot.cn
+DOMAIN,open.bigmodel.cn
+DOMAIN,platform.kimi.ai
+DOMAIN,platform.moonshot.ai
+DOMAIN,platform.moonshot.cn
+DOMAIN,platform.stepfun.com
+DOMAIN,qianwen.com
+DOMAIN,static.yuanbao.tencent.com
+DOMAIN,stepfun.com
+DOMAIN,studio.stepfun.com
+DOMAIN,tongyi.aliyun.com
+DOMAIN,wenxin.baidu.com
+DOMAIN,www.chatglm.cn
+DOMAIN,www.qianwen.com
+DOMAIN,www.stepfun.com
+DOMAIN,xinghuo.xfyun.cn
+DOMAIN,yiyan.baidu.com
+DOMAIN,yuanbao.tencent.com
+DOMAIN,z.ai
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,kimi.com
+DOMAIN-SUFFIX,qwen.ai

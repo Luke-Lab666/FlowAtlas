@@ -1,0 +1,189 @@
+"""Build declarative Surge RULE-SET and DOMAIN-SET bundles from atomic Surge rules."""
+import fnmatch
+import ipaddress as ip
+import json
+import re
+from collections import Counter, defaultdict
+from urllib.parse import quote
+
+import check
+
+NAME_PATTERN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9-]*$")
+GROUPS = (
+    ("ecosystem", "生态全家桶", "按同一厂商或产品生态合并入口、认证、API 与资源主机，降低拆单订阅导致的风控或漏匹配。"),
+    ("policy", "策略组聚合", "按典型 Surge 策略组场景组合多个服务，适合以 5~15 条规则快速搭建完整分流。"),
+)
+
+
+def load_manifest(root=None):
+    base = root if root is not None else check.ROOT
+    specs = json.loads((base / "tools/bundles.json").read_text(encoding="utf-8"))
+    if not isinstance(specs, list) or not specs:
+        raise ValueError("bundles.json 为空或格式错误")
+    seen = set()
+    valid_groups = {key for key, _, _ in GROUPS}
+    for item in specs:
+        name = item.get("name", "")
+        if not NAME_PATTERN.fullmatch(name) or name in seen:
+            raise ValueError(f"聚合包名称非法或重复 {name!r}")
+        if item.get("group") not in valid_groups:
+            raise ValueError(f"聚合包分组非法 {name} {item.get('group')!r}")
+        if not item.get("includes") or not item.get("title") or not item.get("description"):
+            raise ValueError(f"聚合包缺少必要字段 {name}")
+        seen.add(name)
+    return specs
+
+
+def resolve_files(spec, available):
+    matched = set()
+    for pattern in spec["includes"]:
+        hits = [path for path in available if fnmatch.fnmatchcase(path, pattern)]
+        if not hits:
+            raise ValueError(f"聚合包 {spec['name']} 的 includes 未匹配任何文件 {pattern}")
+        matched.update(hits)
+    for pattern in spec.get("excludes", []):
+        hits = [path for path in available if fnmatch.fnmatchcase(path, pattern)]
+        if not hits:
+            raise ValueError(f"聚合包 {spec['name']} 的 excludes 未匹配任何文件 {pattern}")
+        matched.difference_update(hits)
+    if not matched:
+        raise ValueError(f"聚合包 {spec['name']} 展开后为空")
+    return sorted(matched)
+
+
+def deduplicate_and_sort(entries):
+    """Deduplicate, absorb hosts covered by a suffix in the same bundle, and sort canonically."""
+    domains = set()
+    suffixes = set()
+    ipv4 = set()
+    ipv6 = set()
+    for kind, value in entries:
+        if kind == "DOMAIN":
+            domains.add(value)
+        elif kind == "DOMAIN-SUFFIX":
+            suffixes.add(value)
+        elif kind == "IP-CIDR":
+            ipv4.add(ip.IPv4Network(value, strict=True))
+        elif kind == "IP-CIDR6":
+            ipv6.add(ip.IPv6Network(value, strict=True))
+        else:
+            raise ValueError(f"未知规则类型 {kind}")
+
+    # Absorb narrower suffixes covered by broader suffixes in the same bundle.
+    kept_suffixes = set()
+    for suf in suffixes:
+        parts = suf.split(".")
+        if not any(".".join(parts[i:]) in suffixes for i in range(1, len(parts))):
+            kept_suffixes.add(suf)
+
+    kept_domains = set()
+    for host in domains:
+        parts = host.split(".")
+        if not any(".".join(parts[i:]) in kept_suffixes for i in range(len(parts))):
+            kept_domains.add(host)
+
+    ordered = (
+        [("DOMAIN", host) for host in sorted(kept_domains)]
+        + [("DOMAIN-SUFFIX", suf) for suf in sorted(kept_suffixes)]
+        + [("IP-CIDR", str(net)) for net in sorted(ipv4)]
+        + [("IP-CIDR6", str(net)) for net in sorted(ipv6)]
+    )
+    return ordered
+
+
+def render_ruleset(name, ordered, source_count):
+    counts = Counter(kind for kind, _ in ordered)
+    parts = [f"{k}: {counts[k]}" for k in ("DOMAIN", "DOMAIN-SUFFIX", "IP-CIDR", "IP-CIDR6") if counts[k]]
+    header = [
+        f"# FlowAtlas Bundle: {name} (RULE-SET)",
+        f"# Rules: {len(ordered)} ({', '.join(parts)})",
+        f"# Sources: {source_count} {'file' if source_count == 1 else 'files'}",
+    ]
+    body = [check.format_rule(kind, value) for kind, value in ordered]
+    return "\n".join(header + body) + "\n"
+
+
+def render_domainset(name, ordered, source_count):
+    counts = Counter(kind for kind, _ in ordered)
+    parts = [f"{k}: {counts[k]}" for k in ("DOMAIN", "DOMAIN-SUFFIX") if counts[k]]
+    header = [
+        f"# FlowAtlas Bundle: {name} (DOMAIN-SET)",
+        f"# Rules: {len(ordered)} ({', '.join(parts)})",
+        f"# Sources: {source_count} {'file' if source_count == 1 else 'files'}",
+    ]
+    body = [value if kind == "DOMAIN" else f".{value}" for kind, value in ordered]
+    return "\n".join(header + body) + "\n"
+
+
+def compile_bundles(rules, documented, *, root=None):
+    by_file = defaultdict(list)
+    for value, (kind, path) in rules.items():
+        if value in documented:
+            by_file[path].append((kind, value))
+    available = sorted(by_file)
+    specs = load_manifest(root)
+    results = []
+    outputs = {}
+    for spec in specs:
+        sources = resolve_files(spec, available)
+        entries = [item for path in sources for item in by_file[path]]
+        ordered = deduplicate_and_sort(entries)
+        has_ip = any(kind in check.IP_KINDS for kind, _ in ordered)
+        rs_path = f"Bundles/RuleSet/{spec['name']}.list"
+        outputs[rs_path] = render_ruleset(spec["name"], ordered, len(sources))
+        ds_path = None
+        if not has_ip:
+            ds_path = f"Bundles/DomainSet/{spec['name']}.list"
+            outputs[ds_path] = render_domainset(spec["name"], ordered, len(sources))
+        results.append({
+            "spec": spec,
+            "sources": sources,
+            "ordered": ordered,
+            "has_ip": has_ip,
+            "ruleset": rs_path,
+            "domainset": ds_path,
+        })
+    return results, outputs
+
+
+def catalog(compiled):
+    rs_count = len(compiled)
+    ds_count = sum(item["domainset"] is not None for item in compiled)
+    lines = [
+        "# 聚合规则目录",
+        "",
+        f"由 [聚合清单](tools/bundles.json) 从已补证主库自动编译，包含 **{rs_count} 份 `RULE-SET`** 与 **{ds_count} 份纯域名 `DOMAIN-SET`**。"
+        "同一聚合包内自动去重、吸收被后缀覆盖的冗余主机并按类型稳定排序。",
+        "",
+        "- 纯域名聚合包同时提供 `RULE-SET` 与更省内存的 Surge 原生 `DOMAIN-SET`（精确域写 `host`，后缀写 `.suffix`）。",
+        "- 包含官方服务 IP 的聚合包（如 `Telegram`、`Social-Global`、`Network-DNS`）仅提供 `RULE-SET`，并统一在 IP 行附加 `no-resolve`，避免误用 `DOMAIN-SET` 导致丢规则或触发多余 DNS 解析。",
+        "",
+        " · ".join(f"[{title}](#{title})" for _, title, _ in GROUPS),
+    ]
+    for key, title, intro in GROUPS:
+        lines += [
+            "",
+            f"## {title}",
+            "",
+            intro,
+            "",
+            "| 聚合包 | 来源文件 | 规则数 | 类型 | RULE-SET | DOMAIN-SET |",
+            "| --- | ---: | ---: | --- | --- | --- |",
+        ]
+        for item in compiled:
+            spec = item["spec"]
+            if spec["group"] != key:
+                continue
+            kind_label = "含 IP" if item["has_ip"] else "纯域名"
+            rs = quote(item["ruleset"])
+            rs_cell = f"[{spec['name']}]({rs}) · [原文]({check.RAW}{rs})"
+            if item["domainset"]:
+                ds = quote(item["domainset"])
+                ds_cell = f"[{spec['name']}]({ds}) · [原文]({check.RAW}{ds})"
+            else:
+                ds_cell = "含 IP，请用 RULE-SET"
+            lines.append(
+                f"| **{spec['title']}**（{spec['description']}） | {len(item['sources'])} | "
+                f"{len(item['ordered'])} | {kind_label} | {rs_cell} | {ds_cell} |"
+            )
+    return "\n".join(lines) + "\n"

@@ -1,0 +1,18 @@
+# FlowAtlas Bundle: Game-CN (RULE-SET)
+# Rules: 15 (DOMAIN: 15)
+# Sources: 8 files
+DOMAIN,api.steamchina.com
+DOMAIN,checkout.steamchina.com
+DOMAIN,game.qq.com
+DOMAIN,login.steamchina.com
+DOMAIN,lol.qq.com
+DOMAIN,mc.163.com
+DOMAIN,mc.res.netease.com
+DOMAIN,my.steamchina.com
+DOMAIN,pvp.qq.com
+DOMAIN,store.steamchina.com
+DOMAIN,val.qq.com
+DOMAIN,wegame.com.cn
+DOMAIN,wow.blizzard.cn
+DOMAIN,wow.res.netease.com
+DOMAIN,www.wegame.com.cn

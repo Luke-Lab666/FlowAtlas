@@ -1,4 +1,5 @@
 DOMAIN,code.visualstudio.com
+DOMAIN,main.vscode-cdn.net
 DOMAIN,update.code.visualstudio.com
 DOMAIN,vscode.dev
-DOMAIN,main.vscode-cdn.net
+DOMAIN,www.vscode.dev

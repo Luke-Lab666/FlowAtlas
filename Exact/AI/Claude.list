@@ -1,6 +1,6 @@
-DOMAIN,mcp-proxy.anthropic.com
 DOMAIN,assets-proxy.anthropic.com
 DOMAIN,assets.claude.ai
 DOMAIN,bridge.claudeusercontent.com
-DOMAIN,downloads.claude.ai
 DOMAIN,claude.ai
+DOMAIN,downloads.claude.ai
+DOMAIN,mcp-proxy.anthropic.com

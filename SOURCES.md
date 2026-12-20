@@ -648,7 +648,7 @@
 | [Shopping/JD](Surge/Shopping/JD.list) | `passport.jd.com` | [passport.jd.com](https://passport.jd.com/new/login.aspx) | 官网入口 |
 | [Shopping/JD](Surge/Shopping/JD.list) | `m.jd.com` | [m.jd.com](https://m.jd.com) | 官网入口 |
 | [Shopping/JD](Surge/Shopping/JD.list) | `search.jd.com` | [search.jd.com](https://search.jd.com) | 官网入口 |
-| [Shopping/JD](Surge/Shopping/JD.list) | `www.jd.com`、`img10.360buyimg.com`、`img12.360buyimg.com`、`misc.360buyimg.com` | [www.jd.com](https://www.jd.com) | 官网或文档列出的主机 |
+| [Shopping/JD](Surge/Shopping/JD.list) | `www.jd.com`、`*.360buyimg.com` | [www.jd.com](https://www.jd.com) | 官网页面引用多组 360buyimg 静态资源分片 |
 | [Shopping/Lazada](Surge/Shopping/Lazada.list) | `www.lazada.co.th` | [www.lazada.co.th](https://www.lazada.co.th) | 官网入口 |
 | [Shopping/Lazada](Surge/Shopping/Lazada.list) | `www.lazada.sg` | [www.lazada.sg](https://www.lazada.sg) | 官网入口 |
 | [Shopping/Mercari](Surge/Shopping/Mercari.list) | `www.mercari.com` | [www.mercari.com](https://www.mercari.com/) | 官网入口 |
@@ -675,7 +675,7 @@
 
 | 规则文件 | 精确主机 | 来源 | 核对方式 |
 | --- | --- | --- | --- |
-| [Cloud/AWS](Surge/Cloud/AWS.list) | `aws.amazon.com`、`console.aws.amazon.com`、`docs.aws.amazon.com`、`signin.aws.amazon.com` | [aws.amazon.com](https://aws.amazon.com) | 官网或文档列出的主机 |
+| [Cloud/AWS](Surge/Cloud/AWS.list) | `aws.amazon.com`、`*.console.aws.amazon.com`、`docs.aws.amazon.com`、`signin.aws.amazon.com` | [aws.amazon.com](https://aws.amazon.com/console/) | 官网控制台与区域子域文档 |
 | [Cloud/AWS](Surge/Cloud/AWS.list) | `ec2.amazonaws.com`、`ec2.us-east-1.amazonaws.com`、`ec2.ap-northeast-1.amazonaws.com`、`ec2.ap-southeast-1.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/ec2-service.html) | 官网或文档列出的主机 |
 | [Cloud/AWS](Surge/Cloud/AWS.list) | `iam.amazonaws.com` | [docs.aws.amazon.com](https://docs.aws.amazon.com/general/latest/gr/iam-service.html) | 官网或文档列出的主机 |
 | [Cloud/Aliyun](Surge/Cloud/Aliyun.list) | `ecs.aliyuncs.com`、`ecs.cn-hangzhou.aliyuncs.com`、`ecs.cn-shanghai.aliyuncs.com`、`ecs.cn-beijing.aliyuncs.com`、`ecs.cn-hongkong.aliyuncs.com`、`ecs.ap-southeast-1.aliyuncs.com` | [help.aliyun.com](https://help.aliyun.com/zh/ecs/developer-reference/api-ecs-2014-05-26-endpoint) | 官网或文档列出的主机 |
@@ -1416,3 +1416,349 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Microsoft/Account](Surge/Microsoft/Account.list) | `account.activedirectory.windowsazure.com`、`accounts.accesscontrol.windows.net`、`adminwebservice.microsoftonline.com`、`autologon.microsoftazuread-sso.com`、`clientconfig.microsoftonline-p.net`、`companymanager.microsoftonline.com`、`nexus.microsoftonline-p.com`、`enterpriseregistration.windows.net` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) |
 | [Microsoft/Office](Surge/Microsoft/Office.list) | `activation.sls.microsoft.com`、`officespeech.platform.bing.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) |
 | [Microsoft/Certificates](Surge/Microsoft/Certificates.list) | `crl.microsoft.com` | [endpoints.office.com](https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311) |
+
+## 第十三阶段
+
+本阶段补充第一方官方服务 IP（Telegram DC 与四大公共 DNS，均附 `no-resolve`）、实测核验的重点服务缺口及 294 个经 HTTPS 实测跳转或直达的裸域入口。
+
+### 官方服务 IP 与重点缺口
+
+| 规则文件 | 匹配范围 | 查阅链接 | 核对方式 |
+| --- | --- | --- | --- |
+| [Social/Telegram](Surge/Social/Telegram.list) | `91.105.192.0/23`、`91.108.4.0/22`、`91.108.8.0/22`、`91.108.12.0/22`、`91.108.16.0/22`、`91.108.20.0/22`、`91.108.56.0/22`、`149.154.160.0/20`、`185.76.151.0/24`、`2001:67c:4e8::/48`、`2001:b28:f23c::/48`、`2001:b28:f23d::/48`、`2001:b28:f23f::/48`、`2a0a:f280::/32` | [core.telegram.org](https://core.telegram.org/resources/cidr.txt) | Telegram 官方公布的 DC IPv4/IPv6 网段清单 |
+| [Network/CloudflareDNS](Surge/Network/CloudflareDNS.list) | `one.one.one.one`、`security.cloudflare-dns.com`、`family.cloudflare-dns.com`、`1.0.0.1/32`、`1.1.1.1/32`、`2606:4700:4700::1001/128`、`2606:4700:4700::1111/128` | [developers.cloudflare.com](https://developers.cloudflare.com/1.1.1.1/ip-addresses/)、[DoH](https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/make-api-requests/)、[Setup](https://developers.cloudflare.com/1.1.1.1/setup/) | Cloudflare 1.1.1.1 官方文档 |
+| [Network/GoogleDNS](Surge/Network/GoogleDNS.list) | `8.8.4.4/32`、`8.8.8.8/32`、`2001:4860:4860::8844/128`、`2001:4860:4860::8888/128` | [developers.google.com](https://developers.google.com/speed/public-dns/docs/using) | Google Public DNS 官方文档 |
+| [Network/AliDNS](Surge/Network/AliDNS.list) | `223.5.5.5/32`、`223.6.6.6/32`、`2400:3200::1/128`、`2400:3200:baba::1/128` | [www.alidns.com](https://www.alidns.com/) | 阿里公共 DNS 官网 |
+| [Network/Quad9](Surge/Network/Quad9.list) | `9.9.9.9/32`、`149.112.112.112/32`、`2620:fe::9/128`、`2620:fe::fe/128` | [www.quad9.net](https://www.quad9.net/service/service-addresses-and-features) | Quad9 官方服务地址清单 |
+| [AI/Gemini](Surge/AI/Gemini.list) | `ai.google.dev` | [ai.google.dev](https://ai.google.dev/gemini-api/docs) | Gemini API 官方开发者文档入口 |
+| [Productivity/ProtonMail](Surge/Productivity/ProtonMail.list) | `proton.me`、`account.proton.me` | [proton.me](https://proton.me/mail) | Proton Mail 官网及登录入口 |
+| [Media/DisneyPlayback](Surge/Media/DisneyPlayback.list) | `vod-bgc-na-east-1.media.dssott.com` | [www.disneyplus.com](https://www.disneyplus.com/) | 官网首页响应直接引用的媒体播放主机 |
+| [Cloud/OracleCloud](Surge/Cloud/OracleCloud.list) | `*.oraclecloud.com` | [docs.oracle.com](https://docs.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm) | OCI 官方区域域名文档及登录跳转 |
+| [阿里公共 CDN · AlibabaCDN](Surge/China/AlibabaCDN.list) | `*.alicdn.com` | [www.taobao.com](https://www.taobao.com/) | 官网首页直接引用多组 alicdn 静态资源主机 |
+| [China/Meituan](Surge/China/Meituan.list) | `*.meituan.net` | [www.meituan.com](https://www.meituan.com/) | 官网首页直接引用多组 meituan.net 静态资源主机 |
+| [China/Dianping](Surge/China/Dianping.list) | `www.dpfile.com` | [www.meituan.com](https://www.meituan.com/) | 美团点评官网页面直接引用资源主机 |
+| [China/DiDi](Surge/China/DiDi.list) | `*.didistatic.com` | [www.didiglobal.com](https://www.didiglobal.com/) | 官网页面直接引用静态资源域 |
+
+### 裸域入口补齐（HTTPS 实测跳转或直达）
+
+| 规则文件 | 匹配范围 | 查阅链接 | 核对方式 |
+| --- | --- | --- | --- |
+| [AI/AssemblyAI](Surge/AI/AssemblyAI.list) | `assemblyai.com` | [assemblyai.com](https://assemblyai.com/) | HTTPS 308 跳转至 www.assemblyai.com |
+| [AI/Cerebras](Surge/AI/Cerebras.list) | `cerebras.ai` | [cerebras.ai](https://cerebras.ai/) | HTTPS 308 跳转至 www.cerebras.ai |
+| [AI/Coze](Surge/AI/Coze.list) | `coze.com` | [coze.com](https://coze.com/) | HTTPS 301 跳转至 www.coze.com |
+| [AI/Genspark](Surge/AI/Genspark.list) | `genspark.ai` | [genspark.ai](https://genspark.ai/) | HTTPS 301 跳转至 www.genspark.ai |
+| [AI/MiniMax](Surge/AI/MiniMax.list) | `minimax.cn`、`minimax.io`、`minimaxi.com` | [minimax.cn](https://minimax.cn/)、[minimax.io](https://minimax.io/)、[minimaxi.com](https://minimaxi.com/) | HTTPS 200 直达官网；HTTPS 302 跳转至 www.minimax.io；HTTPS 302 跳转至同服务入口 |
+| [AI/Qianwen](Surge/AI/Qianwen.list) | `qianwen.com` | [qianwen.com](https://qianwen.com/) | HTTPS 301 跳转至 www.qianwen.com |
+| [AI/SiliconFlow](Surge/AI/SiliconFlow.list) | `siliconflow.cn`、`siliconflow.com` | [siliconflow.cn](https://siliconflow.cn/)、[siliconflow.com](https://siliconflow.com/) | HTTPS 301 跳转至 www.siliconflow.cn；HTTPS 308 跳转至 www.siliconflow.com |
+| [AI/StepFun](Surge/AI/StepFun.list) | `stepfun.com` | [stepfun.com](https://stepfun.com/) | HTTPS 308 跳转至 www.stepfun.com |
+| [AI/Together](Surge/AI/Together.list) | `together.ai` | [together.ai](https://together.ai/) | HTTPS 301 跳转至 www.together.ai |
+| [Airlines/ANA](Surge/Airlines/ANA.list) | `ana.co.jp` | [ana.co.jp](https://ana.co.jp/) | HTTPS 301 跳转至 www.ana.co.jp |
+| [Airlines/AirAsia](Surge/Airlines/AirAsia.list) | `airasia.com` | [airasia.com](https://airasia.com/) | HTTPS 301 跳转至 www.airasia.com |
+| [Airlines/AirCanada](Surge/Airlines/AirCanada.list) | `aircanada.com` | [aircanada.com](https://aircanada.com/) | HTTPS 301 跳转至同服务入口 |
+| [Airlines/AirNewZealand](Surge/Airlines/AirNewZealand.list) | `airnewzealand.com` | [airnewzealand.com](https://airnewzealand.com/) | HTTPS 301 跳转至 www.airnewzealand.com |
+| [Airlines/BritishAirways](Surge/Airlines/BritishAirways.list) | `britishairways.com` | [britishairways.com](https://britishairways.com/) | HTTPS 200 直达官网 |
+| [Airlines/Cathay](Surge/Airlines/Cathay.list) | `cathaypacific.com` | [cathaypacific.com](https://cathaypacific.com/) | HTTPS 301 跳转至 www.cathaypacific.com |
+| [Airlines/ChinaEastern](Surge/Airlines/ChinaEastern.list) | `ceair.com` | [ceair.com](https://ceair.com/) | HTTPS 301 跳转至 www.ceair.com |
+| [Airlines/ChinaSouthern](Surge/Airlines/ChinaSouthern.list) | `csair.com` | [csair.com](https://csair.com/) | HTTPS 200 直达官网 |
+| [Airlines/EasyJet](Surge/Airlines/EasyJet.list) | `easyjet.com` | [easyjet.com](https://easyjet.com/) | HTTPS 301 跳转至 www.easyjet.com |
+| [Airlines/Emirates](Surge/Airlines/Emirates.list) | `emirates.com` | [emirates.com](https://emirates.com/) | HTTPS 301 跳转至 www.emirates.com |
+| [Airlines/FlightAware](Surge/Airlines/FlightAware.list) | `flightaware.com` | [flightaware.com](https://flightaware.com/) | HTTPS 308 跳转至 www.flightaware.com |
+| [Airlines/Flightradar24](Surge/Airlines/Flightradar24.list) | `flightradar24.com` | [flightradar24.com](https://flightradar24.com/) | HTTPS 301 跳转至 www.flightradar24.com |
+| [Airlines/HainanAir](Surge/Airlines/HainanAir.list) | `hainanairlines.com` | [hainanairlines.com](https://hainanairlines.com/) | HTTPS 301 跳转至 www.hainanairlines.com |
+| [Airlines/JAL](Surge/Airlines/JAL.list) | `jal.co.jp` | [jal.co.jp](https://jal.co.jp/) | HTTPS 302 跳转至 www.jal.co.jp |
+| [Airlines/Lufthansa](Surge/Airlines/Lufthansa.list) | `lufthansa.com` | [lufthansa.com](https://lufthansa.com/) | HTTPS 301 跳转至 www.lufthansa.com |
+| [Airlines/Ryanair](Surge/Airlines/Ryanair.list) | `ryanair.com` | [ryanair.com](https://ryanair.com/) | HTTPS 302 跳转至 www.ryanair.com |
+| [Airlines/Scoot](Surge/Airlines/Scoot.list) | `flyscoot.com` | [flyscoot.com](https://flyscoot.com/) | HTTPS 301 跳转至 www.flyscoot.com |
+| [Airlines/SingaporeAir](Surge/Airlines/SingaporeAir.list) | `singaporeair.com` | [singaporeair.com](https://singaporeair.com/) | HTTPS 301 跳转至 www.singaporeair.com |
+| [Airlines/SpringAir](Surge/Airlines/SpringAir.list) | `ch.com` | [ch.com](https://ch.com/) | HTTPS 302 跳转至 www.ch.com |
+| [Airlines/United](Surge/Airlines/United.list) | `united.com` | [united.com](https://united.com/) | HTTPS 302 跳转至 www.united.com |
+| [Airlines/VariFlight](Surge/Airlines/VariFlight.list) | `variflight.com` | [variflight.com](https://variflight.com/) | HTTPS 301 跳转至 www.variflight.com |
+| [Apple/AppleWeb](Surge/Apple/AppleWeb.list) | `apple.com` | [apple.com](https://apple.com/) | HTTPS 301 跳转至 www.apple.com |
+| [China/AMap](Surge/China/AMap.list) | `amap.com` | [amap.com](https://amap.com/) | HTTPS 302 跳转至同服务入口 |
+| [China/Baidu](Surge/China/Baidu.list) | `baidu.com` | [baidu.com](https://baidu.com/) | HTTPS 301 跳转至 www.baidu.com |
+| [China/Cainiao](Surge/China/Cainiao.list) | `cainiao.com` | [cainiao.com](https://cainiao.com/) | HTTPS 301 跳转至 www.cainiao.com |
+| [China/ChinaMobile](Surge/China/ChinaMobile.list) | `10086.cn` | [10086.cn](https://10086.cn/) | HTTPS 200 直达官网 |
+| [China/ChinaRail](Surge/China/ChinaRail.list) | `12306.cn` | [12306.cn](https://12306.cn/) | HTTPS 302 跳转至 www.12306.cn |
+| [China/Ctrip](Surge/China/Ctrip.list) | `ctrip.com` | [ctrip.com](https://ctrip.com/) | HTTPS 301 跳转至 www.ctrip.com |
+| [China/DiDi](Surge/China/DiDi.list) | `didiglobal.com` | [didiglobal.com](https://didiglobal.com/) | HTTPS 200 直达官网 |
+| [China/Dianping](Surge/China/Dianping.list) | `dianping.com` | [dianping.com](https://dianping.com/) | HTTPS 301 跳转至 www.dianping.com |
+| [China/Douban](Surge/China/Douban.list) | `douban.com` | [douban.com](https://douban.com/) | HTTPS 301 跳转至 www.douban.com |
+| [China/Eleme](Surge/China/Eleme.list) | `ele.me` | [ele.me](https://ele.me/) | HTTPS 302 跳转至 www.ele.me |
+| [China/Kuaishou](Surge/China/Kuaishou.list) | `kuaishou.com` | [kuaishou.com](https://kuaishou.com/) | HTTPS 301 跳转至 www.kuaishou.com |
+| [China/Meituan](Surge/China/Meituan.list) | `meituan.com` | [meituan.com](https://meituan.com/) | HTTPS 301 跳转至 www.meituan.com |
+| [China/Toutiao](Surge/China/Toutiao.list) | `toutiao.com` | [toutiao.com](https://toutiao.com/) | HTTPS 301 跳转至 www.toutiao.com |
+| [China/Xunlei](Surge/China/Xunlei.list) | `xunlei.com` | [xunlei.com](https://xunlei.com/) | HTTPS 301 跳转至 www.xunlei.com |
+| [Cloud/Aliyun](Surge/Cloud/Aliyun.list) | `alibabacloud.com`、`aliyun.com` | [alibabacloud.com](https://alibabacloud.com/)、[aliyun.com](https://aliyun.com/) | HTTPS 301 跳转至 www.alibabacloud.com；HTTPS 301 跳转至 www.aliyun.com |
+| [Cloud/Cloudflare](Surge/Cloud/Cloudflare.list) | `cloudflare.com` | [cloudflare.com](https://cloudflare.com/) | HTTPS 301 跳转至 www.cloudflare.com |
+| [Cloud/DigitalOcean](Surge/Cloud/DigitalOcean.list) | `digitalocean.com` | [digitalocean.com](https://digitalocean.com/) | HTTPS 301 跳转至 www.digitalocean.com |
+| [Cloud/Heroku](Surge/Cloud/Heroku.list) | `heroku.com` | [heroku.com](https://heroku.com/) | HTTPS 301 跳转至 www.heroku.com |
+| [Cloud/Hetzner](Surge/Cloud/Hetzner.list) | `hetzner.com` | [hetzner.com](https://hetzner.com/) | HTTPS 301 跳转至 www.hetzner.com |
+| [Cloud/HuaweiCloud](Surge/Cloud/HuaweiCloud.list) | `huaweicloud.com` | [huaweicloud.com](https://huaweicloud.com/) | HTTPS 301 跳转至 www.huaweicloud.com |
+| [Cloud/Netlify](Surge/Cloud/Netlify.list) | `netlify.com` | [netlify.com](https://netlify.com/) | HTTPS 301 跳转至 www.netlify.com |
+| [Cloud/OVH](Surge/Cloud/OVH.list) | `ovhcloud.com` | [ovhcloud.com](https://ovhcloud.com/) | HTTPS 301 跳转至 www.ovhcloud.com |
+| [Cloud/Qiniu](Surge/Cloud/Qiniu.list) | `qiniu.com` | [qiniu.com](https://qiniu.com/) | HTTPS 301 跳转至 www.qiniu.com |
+| [Cloud/TencentCloud](Surge/Cloud/TencentCloud.list) | `qcloud.com` | [qcloud.com](https://qcloud.com/) | HTTPS 302 跳转至同服务入口 |
+| [Cloud/Upyun](Surge/Cloud/Upyun.list) | `upyun.com` | [upyun.com](https://upyun.com/) | HTTPS 301 跳转至 www.upyun.com |
+| [Cloud/Volcengine](Surge/Cloud/Volcengine.list) | `volcengine.com` | [volcengine.com](https://volcengine.com/) | HTTPS 301 跳转至 www.volcengine.com |
+| [Developer/JetBrains](Surge/Developer/JetBrains.list) | `jetbrains.net` | [jetbrains.net](https://jetbrains.net/) | HTTPS 301 跳转至同服务入口 |
+| [Finance/Adyen](Surge/Finance/Adyen.list) | `adyen.com` | [adyen.com](https://adyen.com/) | HTTPS 301 跳转至 www.adyen.com |
+| [Finance/Airwallex](Surge/Finance/Airwallex.list) | `airwallex.com` | [airwallex.com](https://airwallex.com/) | HTTPS 301 跳转至 www.airwallex.com |
+| [Finance/Alipay](Surge/Finance/Alipay.list) | `alipay.com` | [alipay.com](https://alipay.com/) | HTTPS 301 跳转至 www.alipay.com |
+| [Finance/AlipayHK](Surge/Finance/AlipayHK.list) | `alipayhk.com` | [alipayhk.com](https://alipayhk.com/) | HTTPS 302 跳转至同服务入口 |
+| [Finance/AlipayPlus](Surge/Finance/AlipayPlus.list) | `alipayplus.com` | [alipayplus.com](https://alipayplus.com/) | HTTPS 301 跳转至 www.alipayplus.com |
+| [Finance/Amex](Surge/Finance/Amex.list) | `americanexpress.com` | [americanexpress.com](https://americanexpress.com/) | HTTPS 301 跳转至 www.americanexpress.com |
+| [Finance/BankOfCommunications](Surge/Finance/BankOfCommunications.list) | `bankcomm.com` | [bankcomm.com](https://bankcomm.com/) | HTTPS 200 直达官网 |
+| [Finance/CCB](Surge/Finance/CCB.list) | `ccb.com` | [ccb.com](https://ccb.com/) | HTTPS 200 直达官网 |
+| [Finance/ChinaMerchantsBank](Surge/Finance/ChinaMerchantsBank.list) | `cmbchina.com` | [cmbchina.com](https://cmbchina.com/) | HTTPS 200 直达官网 |
+| [Finance/ICBC](Surge/Finance/ICBC.list) | `icbc.com.cn` | [icbc.com.cn](https://icbc.com.cn/) | HTTPS 200 直达官网 |
+| [Finance/JDPay](Surge/Finance/JDPay.list) | `jdpay.com` | [jdpay.com](https://jdpay.com/) | HTTPS 301 跳转至 www.jdpay.com |
+| [Finance/Mastercard](Surge/Finance/Mastercard.list) | `mastercard.com` | [mastercard.com](https://mastercard.com/) | HTTPS 301 跳转至 www.mastercard.com |
+| [Finance/PayPal](Surge/Finance/PayPal.list) | `paypal.com` | [paypal.com](https://paypal.com/) | HTTPS 301 跳转至 www.paypal.com |
+| [Finance/Payoneer](Surge/Finance/Payoneer.list) | `payoneer.com` | [payoneer.com](https://payoneer.com/) | HTTPS 301 跳转至 www.payoneer.com |
+| [Finance/UnionPay](Surge/Finance/UnionPay.list) | `unionpayintl.com` | [unionpayintl.com](https://unionpayintl.com/) | HTTPS 302 跳转至 www.unionpayintl.com |
+| [Finance/Visa](Surge/Finance/Visa.list) | `visa.com`、`visa.com.cn` | [visa.com](https://visa.com/)、[visa.com.cn](https://visa.com.cn/) | HTTPS 301 跳转至 www.visa.com；HTTPS 301 跳转至同服务入口 |
+| [Food/Dingdong](Surge/Food/Dingdong.list) | `100.me` | [100.me](https://100.me/) | HTTPS 200 直达官网 |
+| [Food/Dominos](Surge/Food/Dominos.list) | `dominos.com` | [dominos.com](https://dominos.com/) | HTTPS 301 跳转至 www.dominos.com |
+| [Food/Foodpanda](Surge/Food/Foodpanda.list) | `foodpanda.com`、`foodpanda.com.tw`、`foodpanda.hk`、`foodpanda.my`、`foodpanda.sg` | [foodpanda.com](https://foodpanda.com/)、[foodpanda.com.tw](https://foodpanda.com.tw/)、[foodpanda.hk](https://foodpanda.hk/)、[foodpanda.my](https://foodpanda.my/)、[foodpanda.sg](https://foodpanda.sg/) | HTTPS 301 跳转至 www.foodpanda.com；HTTPS 301 跳转至 www.foodpanda.com.tw；HTTPS 301 跳转至 www.foodpanda.hk；HTTPS 301 跳转至 www.foodpanda.my；HTTPS 301 跳转至 www.foodpanda.sg |
+| [Food/Grubhub](Surge/Food/Grubhub.list) | `grubhub.com` | [grubhub.com](https://grubhub.com/) | HTTPS 301 跳转至 www.grubhub.com |
+| [Food/Haidilao](Surge/Food/Haidilao.list) | `haidilao.com` | [haidilao.com](https://haidilao.com/) | HTTPS 200 直达官网 |
+| [Food/Hema](Surge/Food/Hema.list) | `freshippo.com` | [freshippo.com](https://freshippo.com/) | HTTPS 200 直达官网 |
+| [Food/HeyTea](Surge/Food/HeyTea.list) | `heytea.com` | [heytea.com](https://heytea.com/) | HTTPS 301 跳转至 www.heytea.com |
+| [Food/JustEat](Surge/Food/JustEat.list) | `just-eat.co.uk` | [just-eat.co.uk](https://just-eat.co.uk/) | HTTPS 301 跳转至 www.just-eat.co.uk |
+| [Food/Luckin](Surge/Food/Luckin.list) | `lkcoffee.com` | [lkcoffee.com](https://lkcoffee.com/) | HTTPS 200 直达官网 |
+| [Food/McDonalds](Surge/Food/McDonalds.list) | `mcdonalds.com` | [mcdonalds.com](https://mcdonalds.com/) | HTTPS 301 跳转至 www.mcdonalds.com |
+| [Food/OpenTable](Surge/Food/OpenTable.list) | `opentable.ca`、`opentable.co.uk`、`opentable.com` | [opentable.ca](https://opentable.ca/)、[opentable.co.uk](https://opentable.co.uk/)、[opentable.com](https://opentable.com/) | HTTPS 301 跳转至 www.opentable.ca；HTTPS 301 跳转至 www.opentable.co.uk；HTTPS 301 跳转至 www.opentable.com |
+| [Food/Starbucks](Surge/Food/Starbucks.list) | `starbucks.com` | [starbucks.com](https://starbucks.com/) | HTTPS 301 跳转至 www.starbucks.com |
+| [Food/StarbucksChina](Surge/Food/StarbucksChina.list) | `starbucks.com.cn` | [starbucks.com.cn](https://starbucks.com.cn/) | HTTPS 301 跳转至 www.starbucks.com.cn |
+| [Food/Subway](Surge/Food/Subway.list) | `subway.com` | [subway.com](https://subway.com/) | HTTPS 301 跳转至 www.subway.com |
+| [Food/TimHortons](Surge/Food/TimHortons.list) | `timhortons.com` | [timhortons.com](https://timhortons.com/) | HTTPS 301 跳转至 www.timhortons.com |
+| [Food/UberEats](Surge/Food/UberEats.list) | `ubereats.com` | [ubereats.com](https://ubereats.com/) | HTTPS 301 跳转至 www.ubereats.com |
+| [Game/Bungie](Surge/Game/Bungie.list) | `bungie.net` | [bungie.net](https://bungie.net/) | HTTPS 301 跳转至 www.bungie.net |
+| [Game/Faceit](Surge/Game/Faceit.list) | `faceit.com` | [faceit.com](https://faceit.com/) | HTTPS 301 跳转至 www.faceit.com |
+| [Game/FallGuys](Surge/Game/FallGuys.list) | `fallguys.com` | [fallguys.com](https://fallguys.com/) | HTTPS 301 跳转至同服务入口 |
+| [Game/Fortnite](Surge/Game/Fortnite.list) | `fortnite.com` | [fortnite.com](https://fortnite.com/) | HTTPS 301 跳转至同服务入口 |
+| [Game/GOG](Surge/Game/GOG.list) | `gog.com` | [gog.com](https://gog.com/) | HTTPS 301 跳转至 www.gog.com |
+| [Game/GuildWars2](Surge/Game/GuildWars2.list) | `guildwars2.com` | [guildwars2.com](https://guildwars2.com/) | HTTPS 302 跳转至 www.guildwars2.com |
+| [Game/HoYoverse](Surge/Game/HoYoverse.list) | `hoyolab.com`、`hoyoverse.com`、`mihoyo.com`、`miyoushe.com` | [hoyolab.com](https://hoyolab.com/)、[hoyoverse.com](https://hoyoverse.com/)、[mihoyo.com](https://mihoyo.com/)、[miyoushe.com](https://miyoushe.com/) | HTTPS 301 跳转至 www.hoyoverse.com；HTTPS 301 跳转至 www.mihoyo.com；HTTPS 302 跳转至同服务入口；HTTPS 307 跳转至 www.miyoushe.com |
+| [Game/HumbleBundle](Surge/Game/HumbleBundle.list) | `humblebundle.com` | [humblebundle.com](https://humblebundle.com/) | HTTPS 301 跳转至 www.humblebundle.com |
+| [Game/PUBG](Surge/Game/PUBG.list) | `pubg.com` | [pubg.com](https://pubg.com/) | HTTPS 302 跳转至同服务入口 |
+| [Game/PUBGMobile](Surge/Game/PUBGMobile.list) | `pubgmobile.com` | [pubgmobile.com](https://pubgmobile.com/) | HTTPS 301 跳转至 www.pubgmobile.com |
+| [Game/Rockstar](Surge/Game/Rockstar.list) | `rockstargames.com` | [rockstargames.com](https://rockstargames.com/) | HTTPS 301 跳转至 www.rockstargames.com |
+| [Game/SquareEnix](Surge/Game/SquareEnix.list) | `square-enix-games.com` | [square-enix-games.com](https://square-enix-games.com/) | HTTPS 301 跳转至 www.square-enix-games.com |
+| [Game/TapTap](Surge/Game/TapTap.list) | `taptap.cn`、`taptap.io` | [taptap.cn](https://taptap.cn/)、[taptap.io](https://taptap.io/) | HTTPS 301 跳转至 www.taptap.cn；HTTPS 301 跳转至同服务入口 |
+| [Game/Warframe](Surge/Game/Warframe.list) | `warframe.com` | [warframe.com](https://warframe.com/) | HTTPS 302 跳转至 www.warframe.com |
+| [Game/WeGame](Surge/Game/WeGame.list) | `wegame.com.cn` | [wegame.com.cn](https://wegame.com.cn/) | HTTPS 301 跳转至 www.wegame.com.cn |
+| [Google/Search](Surge/Google/Search.list) | `google.co.jp`、`google.co.uk`、`google.com`、`google.com.hk` | [google.co.jp](https://google.co.jp/)、[google.co.uk](https://google.co.uk/)、[google.com](https://google.com/)、[google.com.hk](https://google.com.hk/) | HTTPS 301 跳转至 www.google.co.jp；HTTPS 301 跳转至 www.google.co.uk；HTTPS 301 跳转至 www.google.com；HTTPS 301 跳转至 www.google.com.hk |
+| [Logistics/CanadaPost](Surge/Logistics/CanadaPost.list) | `canadapost-postescanada.ca` | [canadapost-postescanada.ca](https://canadapost-postescanada.ca/) | HTTPS 301 跳转至 www.canadapost-postescanada.ca |
+| [Logistics/DHL](Surge/Logistics/DHL.list) | `dhl.com` | [dhl.com](https://dhl.com/) | HTTPS 301 跳转至 www.dhl.com |
+| [Logistics/DPD](Surge/Logistics/DPD.list) | `dpd.com` | [dpd.com](https://dpd.com/) | HTTPS 301 跳转至 www.dpd.com |
+| [Logistics/FedEx](Surge/Logistics/FedEx.list) | `fedex.com` | [fedex.com](https://fedex.com/) | HTTPS 301 跳转至 www.fedex.com |
+| [Logistics/JDL](Surge/Logistics/JDL.list) | `jdl.com` | [jdl.com](https://jdl.com/) | HTTPS 301 跳转至 www.jdl.com |
+| [Logistics/JNT](Surge/Logistics/JNT.list) | `jtexpress.cn`、`jtexpress.com` | [jtexpress.cn](https://jtexpress.cn/)、[jtexpress.com](https://jtexpress.com/) | HTTPS 200 直达官网 |
+| [Logistics/KoreaPost](Surge/Logistics/KoreaPost.list) | `epost.go.kr` | [epost.go.kr](https://epost.go.kr/) | HTTPS 200 直达官网 |
+| [Logistics/Kuaidi100](Surge/Logistics/Kuaidi100.list) | `kuaidi100.com` | [kuaidi100.com](https://kuaidi100.com/) | HTTPS 302 跳转至 www.kuaidi100.com |
+| [Logistics/LaPoste](Surge/Logistics/LaPoste.list) | `laposte.fr` | [laposte.fr](https://laposte.fr/) | HTTPS 301 跳转至 www.laposte.fr |
+| [Logistics/RoyalMail](Surge/Logistics/RoyalMail.list) | `royalmail.com` | [royalmail.com](https://royalmail.com/) | HTTPS 301 跳转至 www.royalmail.com |
+| [Logistics/SingPost](Surge/Logistics/SingPost.list) | `singpost.com` | [singpost.com](https://singpost.com/) | HTTPS 301 跳转至 www.singpost.com |
+| [Logistics/Tracking17](Surge/Logistics/Tracking17.list) | `17track.net` | [17track.net](https://17track.net/) | HTTPS 301 跳转至 www.17track.net |
+| [Logistics/UPS](Surge/Logistics/UPS.list) | `ups.com` | [ups.com](https://ups.com/) | HTTPS 301 跳转至 www.ups.com |
+| [Logistics/USPS](Surge/Logistics/USPS.list) | `usps.com` | [usps.com](https://usps.com/) | HTTPS 301 跳转至 www.usps.com |
+| [Logistics/Yunda](Surge/Logistics/Yunda.list) | `yundaex.com` | [yundaex.com](https://yundaex.com/) | HTTPS 302 跳转至同服务入口 |
+| [Logistics/ZTO](Surge/Logistics/ZTO.list) | `zto.com` | [zto.com](https://zto.com/) | HTTPS 301 跳转至 www.zto.com |
+| [Media/AcFun](Surge/Media/AcFun.list) | `acfun.cn` | [acfun.cn](https://acfun.cn/) | HTTPS 301 跳转至 www.acfun.cn |
+| [Media/BritBox](Surge/Media/BritBox.list) | `britbox.com` | [britbox.com](https://britbox.com/) | HTTPS 302 跳转至 www.britbox.com |
+| [Media/Catchplay](Surge/Media/Catchplay.list) | `catchplay.com` | [catchplay.com](https://catchplay.com/) | HTTPS 301 跳转至 www.catchplay.com |
+| [Media/Channel4](Surge/Media/Channel4.list) | `channel4.com` | [channel4.com](https://channel4.com/) | HTTPS 301 跳转至 www.channel4.com |
+| [Media/DAZN](Surge/Media/DAZN.list) | `dazn.com` | [dazn.com](https://dazn.com/) | HTTPS 301 跳转至 www.dazn.com |
+| [Media/Dailymotion](Surge/Media/Dailymotion.list) | `dailymotion.com` | [dailymotion.com](https://dailymotion.com/) | HTTPS 301 跳转至 www.dailymotion.com |
+| [Media/DiscoveryPlus](Surge/Media/DiscoveryPlus.list) | `discoveryplus.com` | [discoveryplus.com](https://discoveryplus.com/) | HTTPS 301 跳转至 www.discoveryplus.com |
+| [Media/Douyu](Surge/Media/Douyu.list) | `douyu.com` | [douyu.com](https://douyu.com/) | HTTPS 301 跳转至 www.douyu.com |
+| [Media/ESPN](Surge/Media/ESPN.list) | `espn.com` | [espn.com](https://espn.com/) | HTTPS 301 跳转至 www.espn.com |
+| [Media/FandangoAtHome](Surge/Media/FandangoAtHome.list) | `vudu.com` | [vudu.com](https://vudu.com/) | HTTPS 301 跳转至 www.vudu.com |
+| [Media/Fubo](Surge/Media/Fubo.list) | `fubo.tv` | [fubo.tv](https://fubo.tv/) | HTTPS 301 跳转至 www.fubo.tv |
+| [Media/Hotstar](Surge/Media/Hotstar.list) | `hotstar.com` | [hotstar.com](https://hotstar.com/) | HTTPS 301 跳转至 www.hotstar.com |
+| [Media/HuluJP](Surge/Media/HuluJP.list) | `hulu.jp` | [hulu.jp](https://hulu.jp/) | HTTPS 302 跳转至 www.hulu.jp |
+| [Media/Huya](Surge/Media/Huya.list) | `huya.com` | [huya.com](https://huya.com/) | HTTPS 302 跳转至 www.huya.com |
+| [Media/ITVX](Surge/Media/ITVX.list) | `itv.com` | [itv.com](https://itv.com/) | HTTPS 301 跳转至 www.itv.com |
+| [Media/JioCinema](Surge/Media/JioCinema.list) | `jiocinema.com` | [jiocinema.com](https://jiocinema.com/) | HTTPS 301 跳转至 www.jiocinema.com |
+| [Media/LineTV](Surge/Media/LineTV.list) | `linetv.tw` | [linetv.tw](https://linetv.tw/) | HTTPS 301 跳转至 www.linetv.tw |
+| [Media/MyTVSuper](Surge/Media/MyTVSuper.list) | `mytvsuper.com` | [mytvsuper.com](https://mytvsuper.com/) | HTTPS 301 跳转至 www.mytvsuper.com |
+| [Media/ParamountPlus](Surge/Media/ParamountPlus.list) | `paramountplus.com` | [paramountplus.com](https://paramountplus.com/) | HTTPS 301 跳转至 www.paramountplus.com |
+| [Media/Peacock](Surge/Media/Peacock.list) | `peacocktv.com` | [peacocktv.com](https://peacocktv.com/) | HTTPS 301 跳转至 www.peacocktv.com |
+| [Media/Philo](Surge/Media/Philo.list) | `philo.com` | [philo.com](https://philo.com/) | HTTPS 301 跳转至 www.philo.com |
+| [Media/Plex](Surge/Media/Plex.list) | `plex.tv` | [plex.tv](https://plex.tv/) | HTTPS 302 跳转至同服务入口 |
+| [Media/SlingTV](Surge/Media/SlingTV.list) | `sling.com` | [sling.com](https://sling.com/) | HTTPS 301 跳转至 www.sling.com |
+| [Media/Tudou](Surge/Media/Tudou.list) | `tudou.com` | [tudou.com](https://tudou.com/) | HTTPS 200 直达官网 |
+| [Media/UNext](Surge/Media/UNext.list) | `unext.jp` | [unext.jp](https://unext.jp/) | HTTPS 301 跳转至同服务入口 |
+| [Media/Viki](Surge/Media/Viki.list) | `viki.com` | [viki.com](https://viki.com/) | HTTPS 301 跳转至 www.viki.com |
+| [Media/Viu](Surge/Media/Viu.list) | `viu.com` | [viu.com](https://viu.com/) | HTTPS 301 跳转至 www.viu.com |
+| [Media/Wowow](Surge/Media/Wowow.list) | `wowow.co.jp` | [wowow.co.jp](https://wowow.co.jp/) | HTTPS 301 跳转至 www.wowow.co.jp |
+| [Media/Yangshipin](Surge/Media/Yangshipin.list) | `yangshipin.cn` | [yangshipin.cn](https://yangshipin.cn/) | HTTPS 200 直达官网 |
+| [Media/YouTubeKids](Surge/Media/YouTubeKids.list) | `youtubekids.com` | [youtubekids.com](https://youtubekids.com/) | HTTPS 301 跳转至 www.youtubekids.com |
+| [Music/Audible](Surge/Music/Audible.list) | `audible.co.jp`、`audible.co.uk`、`audible.com`、`audible.de` | [audible.co.jp](https://audible.co.jp/)、[audible.co.uk](https://audible.co.uk/)、[audible.com](https://audible.com/)、[audible.de](https://audible.de/) | HTTPS 301 跳转至 www.audible.com；HTTPS 301 跳转至同服务入口 |
+| [Music/Genie](Surge/Music/Genie.list) | `genie.co.kr` | [genie.co.kr](https://genie.co.kr/) | HTTPS 200 直达官网 |
+| [Music/IHeart](Surge/Music/IHeart.list) | `iheart.com` | [iheart.com](https://iheart.com/) | HTTPS 301 跳转至 www.iheart.com |
+| [Music/Joox](Surge/Music/Joox.list) | `joox.com` | [joox.com](https://joox.com/) | HTTPS 301 跳转至 www.joox.com |
+| [Music/Kugou](Surge/Music/Kugou.list) | `kugou.com` | [kugou.com](https://kugou.com/) | HTTPS 301 跳转至 www.kugou.com |
+| [Music/Lizhi](Surge/Music/Lizhi.list) | `lizhi.fm` | [lizhi.fm](https://lizhi.fm/) | HTTPS 301 跳转至 www.lizhi.fm |
+| [Music/Melon](Surge/Music/Melon.list) | `melon.com` | [melon.com](https://melon.com/) | HTTPS 302 跳转至 www.melon.com |
+| [Music/Mixcloud](Surge/Music/Mixcloud.list) | `mixcloud.com` | [mixcloud.com](https://mixcloud.com/) | HTTPS 301 跳转至 www.mixcloud.com |
+| [Music/Pandora](Surge/Music/Pandora.list) | `pandora.com` | [pandora.com](https://pandora.com/) | HTTPS 301 跳转至 www.pandora.com |
+| [Music/Qobuz](Surge/Music/Qobuz.list) | `qobuz.com` | [qobuz.com](https://qobuz.com/) | HTTPS 301 跳转至 www.qobuz.com |
+| [Music/Shazam](Surge/Music/Shazam.list) | `shazam.com` | [shazam.com](https://shazam.com/) | HTTPS 308 跳转至同服务入口 |
+| [Music/Xiaoyuzhou](Surge/Music/Xiaoyuzhou.list) | `xiaoyuzhoufm.com` | [xiaoyuzhoufm.com](https://xiaoyuzhoufm.com/) | HTTPS 302 跳转至 www.xiaoyuzhoufm.com |
+| [Music/Ximalaya](Surge/Music/Ximalaya.list) | `ximalaya.com` | [ximalaya.com](https://ximalaya.com/) | HTTPS 301 跳转至 www.ximalaya.com |
+| [PublicService/GovAU](Surge/PublicService/GovAU.list) | `australia.gov.au` | [australia.gov.au](https://australia.gov.au/) | HTTPS 302 跳转至 www.australia.gov.au |
+| [PublicService/GovCA](Surge/PublicService/GovCA.list) | `canada.ca` | [canada.ca](https://canada.ca/) | HTTPS 302 跳转至 www.canada.ca |
+| [PublicService/GovMO](Surge/PublicService/GovMO.list) | `gov.mo` | [gov.mo](https://gov.mo/) | HTTPS 301 跳转至 www.gov.mo |
+| [PublicService/GovSG](Surge/PublicService/GovSG.list) | `gov.sg` | [gov.sg](https://gov.sg/) | HTTPS 301 跳转至 www.gov.sg |
+| [PublicService/GovTW](Surge/PublicService/GovTW.list) | `gov.tw` | [gov.tw](https://gov.tw/) | HTTPS 302 跳转至 www.gov.tw |
+| [PublicService/GovUK](Surge/PublicService/GovUK.list) | `gov.uk` | [gov.uk](https://gov.uk/) | HTTPS 301 跳转至 www.gov.uk |
+| [PublicService/GovUS](Surge/PublicService/GovUS.list) | `usa.gov` | [usa.gov](https://usa.gov/) | HTTPS 302 跳转至 www.usa.gov |
+| [PublicService/HealthHubSG](Surge/PublicService/HealthHubSG.list) | `healthhub.sg` | [healthhub.sg](https://healthhub.sg/) | HTTPS 301 跳转至 www.healthhub.sg |
+| [PublicService/IAMSmart](Surge/PublicService/IAMSmart.list) | `iamsmart.gov.hk` | [iamsmart.gov.hk](https://iamsmart.gov.hk/) | HTTPS 302 跳转至 www.iamsmart.gov.hk |
+| [PublicService/LifeSG](Surge/PublicService/LifeSG.list) | `life.gov.sg` | [life.gov.sg](https://life.gov.sg/) | HTTPS 301 跳转至同服务入口 |
+| [PublicService/MeteorologyAU](Surge/PublicService/MeteorologyAU.list) | `bom.gov.au` | [bom.gov.au](https://bom.gov.au/) | HTTPS 302 跳转至 www.bom.gov.au |
+| [PublicService/NHS](Surge/PublicService/NHS.list) | `nhs.uk` | [nhs.uk](https://nhs.uk/) | HTTPS 301 跳转至 www.nhs.uk |
+| [PublicService/NMC](Surge/PublicService/NMC.list) | `nmc.cn` | [nmc.cn](https://nmc.cn/) | HTTPS 200 直达官网 |
+| [PublicService/ShanghaiGov](Surge/PublicService/ShanghaiGov.list) | `shanghai.gov.cn` | [shanghai.gov.cn](https://shanghai.gov.cn/) | HTTPS 301 跳转至 www.shanghai.gov.cn |
+| [PublicService/Singpass](Surge/PublicService/Singpass.list) | `singpass.gov.sg` | [singpass.gov.sg](https://singpass.gov.sg/) | HTTPS 301 跳转至 www.singpass.gov.sg |
+| [PublicService/SocialInsurance](Surge/PublicService/SocialInsurance.list) | `12333.gov.cn` | [12333.gov.cn](https://12333.gov.cn/) | HTTPS 200 直达官网 |
+| [PublicService/StateGrid](Surge/PublicService/StateGrid.list) | `95598.cn` | [95598.cn](https://95598.cn/) | HTTPS 200 直达官网 |
+| [PublicService/WeatherChina](Surge/PublicService/WeatherChina.list) | `weather.com.cn` | [weather.com.cn](https://weather.com.cn/) | HTTPS 301 跳转至 www.weather.com.cn |
+| [Shopping/1688](Surge/Shopping/1688.list) | `1688.com` | [1688.com](https://1688.com/) | HTTPS 302 跳转至 www.1688.com |
+| [Shopping/AliExpress](Surge/Shopping/AliExpress.list) | `aliexpress.com` | [aliexpress.com](https://aliexpress.com/) | HTTPS 200 直达官网 |
+| [Shopping/Amazon](Surge/Shopping/Amazon.list) | `amazon.ca`、`amazon.co.jp`、`amazon.co.uk`、`amazon.com`、`amazon.com.au`、`amazon.de`、`amazon.es`、`amazon.fr`、`amazon.in`、`amazon.it`、`amazon.sg` | [amazon.ca](https://amazon.ca/)、[amazon.co.jp](https://amazon.co.jp/)、[amazon.co.uk](https://amazon.co.uk/)、[amazon.com](https://amazon.com/)、[amazon.com.au](https://amazon.com.au/)、[amazon.de](https://amazon.de/)、[amazon.es](https://amazon.es/)、[amazon.fr](https://amazon.fr/)、[amazon.in](https://amazon.in/)、[amazon.it](https://amazon.it/)、[amazon.sg](https://amazon.sg/) | HTTPS 301 跳转至 www.amazon.ca；HTTPS 301 跳转至 www.amazon.co.jp；HTTPS 301 跳转至 www.amazon.co.uk；HTTPS 301 跳转至 www.amazon.com；HTTPS 301 跳转至 www.amazon.com.au；HTTPS 301 跳转至 www.amazon.de；HTTPS 301 跳转至 www.amazon.es；HTTPS 301 跳转至 www.amazon.fr；HTTPS 301 跳转至 www.amazon.in；HTTPS 301 跳转至 www.amazon.it；HTTPS 301 跳转至同服务入口 |
+| [Shopping/BestBuy](Surge/Shopping/BestBuy.list) | `bestbuy.com` | [bestbuy.com](https://bestbuy.com/) | HTTPS 301 跳转至 www.bestbuy.com |
+| [Shopping/Costco](Surge/Shopping/Costco.list) | `costco.com` | [costco.com](https://costco.com/) | HTTPS 301 跳转至 www.costco.com |
+| [Shopping/Dangdang](Surge/Shopping/Dangdang.list) | `dangdang.com` | [dangdang.com](https://dangdang.com/) | HTTPS 301 跳转至 www.dangdang.com |
+| [Shopping/Etsy](Surge/Shopping/Etsy.list) | `etsy.com` | [etsy.com](https://etsy.com/) | HTTPS 301 跳转至 www.etsy.com |
+| [Shopping/HuaweiStore](Surge/Shopping/HuaweiStore.list) | `vmall.com` | [vmall.com](https://vmall.com/) | HTTPS 301 跳转至 www.vmall.com |
+| [Shopping/JD](Surge/Shopping/JD.list) | `jd.com` | [jd.com](https://jd.com/) | HTTPS 301 跳转至 www.jd.com |
+| [Shopping/Lazada](Surge/Shopping/Lazada.list) | `lazada.co.th`、`lazada.sg` | [lazada.co.th](https://lazada.co.th/)、[lazada.sg](https://lazada.sg/) | HTTPS 301 跳转至 www.lazada.co.th；HTTPS 301 跳转至 www.lazada.sg |
+| [Shopping/Mercari](Surge/Shopping/Mercari.list) | `mercari.com` | [mercari.com](https://mercari.com/) | HTTPS 301 跳转至 www.mercari.com |
+| [Shopping/Pinduoduo](Surge/Shopping/Pinduoduo.list) | `pinduoduo.com` | [pinduoduo.com](https://pinduoduo.com/) | HTTPS 200 直达官网 |
+| [Shopping/Rakuten](Surge/Shopping/Rakuten.list) | `rakuten.co.jp` | [rakuten.co.jp](https://rakuten.co.jp/) | HTTPS 301 跳转至 www.rakuten.co.jp |
+| [Shopping/SMZDM](Surge/Shopping/SMZDM.list) | `smzdm.com` | [smzdm.com](https://smzdm.com/) | HTTPS 301 跳转至 www.smzdm.com |
+| [Shopping/Shein](Surge/Shopping/Shein.list) | `shein.com` | [shein.com](https://shein.com/) | HTTPS 301 跳转至 www.shein.com |
+| [Shopping/Suning](Surge/Shopping/Suning.list) | `suning.com` | [suning.com](https://suning.com/) | HTTPS 302 跳转至 www.suning.com |
+| [Shopping/Taobao](Surge/Shopping/Taobao.list) | `taobao.com` | [taobao.com](https://taobao.com/) | HTTPS 302 跳转至 www.taobao.com |
+| [Shopping/Temu](Surge/Shopping/Temu.list) | `temu.com` | [temu.com](https://temu.com/) | HTTPS 301 跳转至 www.temu.com |
+| [Shopping/Tmall](Surge/Shopping/Tmall.list) | `tmall.com` | [tmall.com](https://tmall.com/) | HTTPS 302 跳转至 www.tmall.com |
+| [Shopping/Vipshop](Surge/Shopping/Vipshop.list) | `vip.com` | [vip.com](https://vip.com/) | HTTPS 301 跳转至 www.vip.com |
+| [Shopping/Walmart](Surge/Shopping/Walmart.list) | `walmart.com` | [walmart.com](https://walmart.com/) | HTTPS 301 跳转至 www.walmart.com |
+| [Shopping/Xianyu](Surge/Shopping/Xianyu.list) | `goofish.com` | [goofish.com](https://goofish.com/) | HTTPS 301 跳转至 www.goofish.com |
+| [Shopping/eBay](Surge/Shopping/eBay.list) | `ebay.co.uk`、`ebay.com` | [ebay.co.uk](https://ebay.co.uk/)、[ebay.com](https://ebay.com/) | HTTPS 301 跳转至 www.ebay.co.uk；HTTPS 301 跳转至 www.ebay.com |
+| [Social/Snapchat](Surge/Social/Snapchat.list) | `snapchat.com` | [snapchat.com](https://snapchat.com/) | HTTPS 301 跳转至同服务入口 |
+| [Social/Viber](Surge/Social/Viber.list) | `viber.com` | [viber.com](https://viber.com/) | HTTPS 301 跳转至同服务入口 |
+| [Social/Webex](Surge/Social/Webex.list) | `webex.com` | [webex.com](https://webex.com/) | HTTPS 302 跳转至 www.webex.com |
+| [SpeedTest/NPerf](Surge/SpeedTest/NPerf.list) | `nperf.com` | [nperf.com](https://nperf.com/) | HTTPS 301 跳转至 www.nperf.com |
+| [Transit/Avis](Surge/Transit/Avis.list) | `avis.com` | [avis.com](https://avis.com/) | HTTPS 301 跳转至 www.avis.com |
+| [Transit/Caocao](Surge/Transit/Caocao.list) | `caocao.com.cn` | [caocao.com.cn](https://caocao.com.cn/) | HTTPS 308 跳转至 www.caocao.com.cn |
+| [Transit/DeutscheBahn](Surge/Transit/DeutscheBahn.list) | `bahn.de` | [bahn.de](https://bahn.de/) | HTTPS 301 跳转至同服务入口 |
+| [Transit/Enterprise](Surge/Transit/Enterprise.list) | `enterprise.com` | [enterprise.com](https://enterprise.com/) | HTTPS 301 跳转至 www.enterprise.com |
+| [Transit/Gojek](Surge/Transit/Gojek.list) | `gojek.com` | [gojek.com](https://gojek.com/) | HTTPS 307 跳转至 www.gojek.com |
+| [Transit/Grab](Surge/Transit/Grab.list) | `grab.com` | [grab.com](https://grab.com/) | HTTPS 302 跳转至 www.grab.com |
+| [Transit/Hertz](Surge/Transit/Hertz.list) | `hertz.com` | [hertz.com](https://hertz.com/) | HTTPS 301 跳转至 www.hertz.com |
+| [Transit/Italo](Surge/Transit/Italo.list) | `italotreno.com` | [italotreno.com](https://italotreno.com/) | HTTPS 301 跳转至 www.italotreno.com |
+| [Transit/KMB](Surge/Transit/KMB.list) | `kmb.hk` | [kmb.hk](https://kmb.hk/) | HTTPS 200 直达官网 |
+| [Transit/Lalamove](Surge/Transit/Lalamove.list) | `huolala.cn`、`lalamove.com` | [huolala.cn](https://huolala.cn/)、[lalamove.com](https://lalamove.com/) | HTTPS 200 直达官网；HTTPS 301 跳转至 www.huolala.cn |
+| [Transit/Lyft](Surge/Transit/Lyft.list) | `lyft.com` | [lyft.com](https://lyft.com/) | HTTPS 301 跳转至 www.lyft.com |
+| [Transit/MTR](Surge/Transit/MTR.list) | `mtr.com.hk` | [mtr.com.hk](https://mtr.com.hk/) | HTTPS 301 跳转至 www.mtr.com.hk |
+| [Transit/NS](Surge/Transit/NS.list) | `ns.nl` | [ns.nl](https://ns.nl/) | HTTPS 301 跳转至 www.ns.nl |
+| [Transit/NationalRail](Surge/Transit/NationalRail.list) | `nationalrail.co.uk` | [nationalrail.co.uk](https://nationalrail.co.uk/) | HTTPS 301 跳转至同服务入口 |
+| [Transit/OeBB](Surge/Transit/OeBB.list) | `oebb.at` | [oebb.at](https://oebb.at/) | HTTPS 302 跳转至 www.oebb.at |
+| [Transit/RATP](Surge/Transit/RATP.list) | `ratp.fr` | [ratp.fr](https://ratp.fr/) | HTTPS 301 跳转至 www.ratp.fr |
+| [Transit/Renfe](Surge/Transit/Renfe.list) | `renfe.com` | [renfe.com](https://renfe.com/) | HTTPS 302 跳转至 www.renfe.com |
+| [Transit/SMRT](Surge/Transit/SMRT.list) | `smrt.com.sg` | [smrt.com.sg](https://smrt.com.sg/) | HTTPS 301 跳转至 www.smrt.com.sg |
+| [Transit/Shenzhou](Surge/Transit/Shenzhou.list) | `zuche.com` | [zuche.com](https://zuche.com/) | HTTPS 301 跳转至 www.zuche.com |
+| [Transit/SimplyGo](Surge/Transit/SimplyGo.list) | `simplygo.com.sg` | [simplygo.com.sg](https://simplygo.com.sg/) | HTTPS 200 直达官网 |
+| [Transit/Sixt](Surge/Transit/Sixt.list) | `sixt.com` | [sixt.com](https://sixt.com/) | HTTPS 301 跳转至 www.sixt.com |
+| [Transit/Trainline](Surge/Transit/Trainline.list) | `thetrainline.com` | [thetrainline.com](https://thetrainline.com/) | HTTPS 301 跳转至 www.thetrainline.com |
+| [Transit/Uber](Surge/Transit/Uber.list) | `uber.com` | [uber.com](https://uber.com/) | HTTPS 301 跳转至 www.uber.com |
+| [Transit/Zipcar](Surge/Transit/Zipcar.list) | `zipcar.com` | [zipcar.com](https://zipcar.com/) | HTTPS 301 跳转至 www.zipcar.com |
+| [Travel/Agoda](Surge/Travel/Agoda.list) | `agoda.com` | [agoda.com](https://agoda.com/) | HTTPS 301 跳转至 www.agoda.com |
+| [Travel/Airbnb](Surge/Travel/Airbnb.list) | `airbnb.cn`、`airbnb.com` | [airbnb.cn](https://airbnb.cn/)、[airbnb.com](https://airbnb.com/) | HTTPS 301 跳转至 www.airbnb.cn；HTTPS 301 跳转至 www.airbnb.com |
+| [Travel/Booking](Surge/Travel/Booking.list) | `booking.com` | [booking.com](https://booking.com/) | HTTPS 301 跳转至 www.booking.com |
+| [Travel/Expedia](Surge/Travel/Expedia.list) | `expedia.com` | [expedia.com](https://expedia.com/) | HTTPS 301 跳转至 www.expedia.com |
+| [Travel/Fliggy](Surge/Travel/Fliggy.list) | `fliggy.com` | [fliggy.com](https://fliggy.com/) | HTTPS 301 跳转至 www.fliggy.com |
+| [Travel/HWorld](Surge/Travel/HWorld.list) | `huazhu.com`、`hworld.com` | [huazhu.com](https://huazhu.com/)、[hworld.com](https://hworld.com/) | HTTPS 301 跳转至 www.huazhu.com；HTTPS 301 跳转至 www.hworld.com |
+| [Travel/Hilton](Surge/Travel/Hilton.list) | `hilton.com`、`hilton.com.cn` | [hilton.com](https://hilton.com/)、[hilton.com.cn](https://hilton.com.cn/) | HTTPS 301 跳转至 www.hilton.com；HTTPS 301 跳转至 www.hilton.com.cn |
+| [Travel/HomeInn](Surge/Travel/HomeInn.list) | `bthhotels.com` | [bthhotels.com](https://bthhotels.com/) | HTTPS 301 跳转至 www.bthhotels.com |
+| [Travel/Hostelworld](Surge/Travel/Hostelworld.list) | `hostelworld.com` | [hostelworld.com](https://hostelworld.com/) | HTTPS 301 跳转至 www.hostelworld.com |
+| [Travel/Hotels](Surge/Travel/Hotels.list) | `hotels.cn`、`hotels.com` | [hotels.cn](https://hotels.cn/)、[hotels.com](https://hotels.com/) | HTTPS 301 跳转至 www.hotels.cn；HTTPS 301 跳转至 www.hotels.com |
+| [Travel/Hyatt](Surge/Travel/Hyatt.list) | `hyatt.com` | [hyatt.com](https://hyatt.com/) | HTTPS 301 跳转至 www.hyatt.com |
+| [Travel/KKday](Surge/Travel/KKday.list) | `kkday.com` | [kkday.com](https://kkday.com/) | HTTPS 301 跳转至同服务入口 |
+| [Travel/Klook](Surge/Travel/Klook.list) | `klook.com` | [klook.com](https://klook.com/) | HTTPS 301 跳转至同服务入口 |
+| [Travel/Marriott](Surge/Travel/Marriott.list) | `marriott.com` | [marriott.com](https://marriott.com/) | HTTPS 301 跳转至 www.marriott.com |
+| [Travel/Qunar](Surge/Travel/Qunar.list) | `qunar.com` | [qunar.com](https://qunar.com/) | HTTPS 301 跳转至 www.qunar.com |
+| [Travel/Skyscanner](Surge/Travel/Skyscanner.list) | `skyscanner.com`、`skyscanner.net` | [skyscanner.com](https://skyscanner.com/)、[skyscanner.net](https://skyscanner.net/) | HTTPS 301 跳转至 www.skyscanner.com；HTTPS 301 跳转至 www.skyscanner.net |
+| [Travel/Tongcheng](Surge/Travel/Tongcheng.list) | `ly.com` | [ly.com](https://ly.com/) | HTTPS 301 跳转至 www.ly.com |
+| [Travel/Traveloka](Surge/Travel/Traveloka.list) | `traveloka.com` | [traveloka.com](https://traveloka.com/) | HTTPS 301 跳转至 www.traveloka.com |
+| [Travel/TripCom](Surge/Travel/TripCom.list) | `trip.com` | [trip.com](https://trip.com/) | HTTPS 301 跳转至 www.trip.com |
+| [Travel/Tujia](Surge/Travel/Tujia.list) | `tujia.com` | [tujia.com](https://tujia.com/) | HTTPS 301 跳转至 www.tujia.com |
+
+### www 入口补齐（HTTPS 实测跳转或直达）
+
+| 规则文件 | 匹配范围 | 查阅链接 | 核对方式 |
+| --- | --- | --- | --- |
+| [AI/Civitai](Surge/AI/Civitai.list) | `www.civitai.com` | [www.civitai.com](https://www.civitai.com/) | HTTPS 307 跳转至 civitai.com |
+| [AI/Cohere](Surge/AI/Cohere.list) | `www.cohere.com` | [www.cohere.com](https://www.cohere.com/) | HTTPS 308 跳转至 cohere.com |
+| [AI/Deepgram](Surge/AI/Deepgram.list) | `www.deepgram.com` | [www.deepgram.com](https://www.deepgram.com/) | HTTPS 308 跳转至 deepgram.com |
+| [AI/Dify](Surge/AI/Dify.list) | `www.dify.ai` | [www.dify.ai](https://www.dify.ai/) | HTTPS 200 直达官网 |
+| [AI/ElevenLabs](Surge/AI/ElevenLabs.list) | `www.elevenlabs.io` | [www.elevenlabs.io](https://www.elevenlabs.io/) | HTTPS 301 跳转至 elevenlabs.io |
+| [AI/Exa](Surge/AI/Exa.list) | `www.exa.ai` | [www.exa.ai](https://www.exa.ai/) | HTTPS 308 跳转至 exa.ai |
+| [AI/Fal](Surge/AI/Fal.list) | `www.fal.ai` | [www.fal.ai](https://www.fal.ai/) | HTTPS 308 跳转至 fal.ai |
+| [AI/Fireworks](Surge/AI/Fireworks.list) | `www.fireworks.ai` | [www.fireworks.ai](https://www.fireworks.ai/) | HTTPS 308 跳转至 fireworks.ai |
+| [AI/FishAudio](Surge/AI/FishAudio.list) | `www.fish.audio` | [www.fish.audio](https://www.fish.audio/) | HTTPS 301 跳转至 fish.audio |
+| [AI/GoogleLabs](Surge/AI/GoogleLabs.list) | `www.labs.google` | [www.labs.google](https://www.labs.google/) | HTTPS 200 直达官网 |
+| [AI/Groq](Surge/AI/Groq.list) | `www.groq.com` | [www.groq.com](https://www.groq.com/) | HTTPS 307 跳转至 groq.com |
+| [AI/Ideogram](Surge/AI/Ideogram.list) | `www.ideogram.ai` | [www.ideogram.ai](https://www.ideogram.ai/) | HTTPS 301 跳转至 ideogram.ai |
+| [AI/Kling](Surge/AI/Kling.list) | `www.klingai.com` | [www.klingai.com](https://www.klingai.com/) | HTTPS 200 直达官网 |
+| [AI/LMStudio](Surge/AI/LMStudio.list) | `www.lmstudio.ai` | [www.lmstudio.ai](https://www.lmstudio.ai/) | HTTPS 308 跳转至 lmstudio.ai |
+| [AI/Lovable](Surge/AI/Lovable.list) | `www.lovable.dev` | [www.lovable.dev](https://www.lovable.dev/) | HTTPS 301 跳转至 lovable.dev |
+| [AI/Luma](Surge/AI/Luma.list) | `www.lumalabs.ai` | [www.lumalabs.ai](https://www.lumalabs.ai/) | HTTPS 308 跳转至 lumalabs.ai |
+| [AI/Manus](Surge/AI/Manus.list) | `www.manus.im` | [www.manus.im](https://www.manus.im/) | HTTPS 302 跳转至 manus.im |
+| [AI/Ollama](Surge/AI/Ollama.list) | `www.ollama.com` | [www.ollama.com](https://www.ollama.com/) | HTTPS 308 跳转至 ollama.com |
+| [AI/OpenRouter](Surge/AI/OpenRouter.list) | `www.openrouter.ai` | [www.openrouter.ai](https://www.openrouter.ai/) | HTTPS 308 跳转至 openrouter.ai |
+| [AI/OpenWebUI](Surge/AI/OpenWebUI.list) | `www.openwebui.com` | [www.openwebui.com](https://www.openwebui.com/) | HTTPS 200 直达官网 |
+| [AI/Pika](Surge/AI/Pika.list) | `www.pika.art` | [www.pika.art](https://www.pika.art/) | HTTPS 308 跳转至 pika.art |
+| [AI/Replicate](Surge/AI/Replicate.list) | `www.replicate.com` | [www.replicate.com](https://www.replicate.com/) | HTTPS 301 跳转至 replicate.com |
+| [AI/Runway](Surge/AI/Runway.list) | `www.runway.com`、`www.runwayml.com` | [www.runway.com](https://www.runway.com/)、[www.runwayml.com](https://www.runwayml.com/) | HTTPS 301 跳转至 runway.com；HTTPS 301 跳转至 runwayml.com |
+| [AI/SambaNova](Surge/AI/SambaNova.list) | `www.sambanova.ai` | [www.sambanova.ai](https://www.sambanova.ai/) | HTTPS 301 跳转至 sambanova.ai |
+| [AI/Stability](Surge/AI/Stability.list) | `www.stability.ai` | [www.stability.ai](https://www.stability.ai/) | HTTPS 301 跳转至 stability.ai |
+| [AI/Tavily](Surge/AI/Tavily.list) | `www.tavily.com` | [www.tavily.com](https://www.tavily.com/) | HTTPS 200 直达官网 |
+| [AI/V0](Surge/AI/V0.list) | `www.v0.app` | [www.v0.app](https://www.v0.app/) | HTTPS 307 跳转至 v0.app |
+| [AI/Windsurf](Surge/AI/Windsurf.list) | `www.windsurf.com` | [www.windsurf.com](https://www.windsurf.com/) | HTTPS 301 跳转至 windsurf.com |
+| [AI/Zhipu](Surge/AI/Zhipu.list) | `www.chatglm.cn` | [www.chatglm.cn](https://www.chatglm.cn/) | HTTPS 200 直达官网 |
+| [Cloud/FlyIO](Surge/Cloud/FlyIO.list) | `www.fly.io` | [www.fly.io](https://www.fly.io/) | HTTPS 301 跳转至 fly.io |
+| [Cloud/Railway](Surge/Cloud/Railway.list) | `www.railway.com` | [www.railway.com](https://www.railway.com/) | HTTPS 301 跳转至 railway.com |
+| [Cloud/Render](Surge/Cloud/Render.list) | `www.render.com` | [www.render.com](https://www.render.com/) | HTTPS 301 跳转至 render.com |
+| [Cloud/Supabase](Surge/Cloud/Supabase.list) | `www.supabase.com` | [www.supabase.com](https://www.supabase.com/) | HTTPS 301 跳转至 supabase.com |
+| [Cloud/Vercel](Surge/Cloud/Vercel.list) | `www.vercel.com` | [www.vercel.com](https://www.vercel.com/) | HTTPS 308 跳转至 vercel.com |
+| [Developer/VSCode](Surge/Developer/VSCode.list) | `www.vscode.dev` | [www.vscode.dev](https://www.vscode.dev/) | HTTPS 302 跳转至 vscode.dev |
+| [Finance/Stripe](Surge/Finance/Stripe.list) | `www.stripe.com` | [www.stripe.com](https://www.stripe.com/) | HTTPS 301 跳转至 stripe.com |
+| [Finance/Wise](Surge/Finance/Wise.list) | `www.wise.com` | [www.wise.com](https://www.wise.com/) | HTTPS 301 跳转至 wise.com |
+| [Game/Itch](Surge/Game/Itch.list) | `www.itch.io` | [www.itch.io](https://www.itch.io/) | HTTPS 301 跳转至 itch.io |
+| [Game/WorldOfWarships](Surge/Game/WorldOfWarships.list) | `www.worldofwarships.asia`、`www.worldofwarships.com`、`www.worldofwarships.eu` | [www.worldofwarships.asia](https://www.worldofwarships.asia/)、[www.worldofwarships.com](https://www.worldofwarships.com/)、[www.worldofwarships.eu](https://www.worldofwarships.eu/) | HTTPS 301 跳转至 worldofwarships.asia；HTTPS 301 跳转至 worldofwarships.com；HTTPS 301 跳转至 worldofwarships.eu |
+| [Media/Emby](Surge/Media/Emby.list) | `www.emby.media` | [www.emby.media](https://www.emby.media/) | HTTPS 200 直达官网 |
+| [Media/Kick](Surge/Media/Kick.list) | `www.kick.com` | [www.kick.com](https://www.kick.com/) | HTTPS 302 跳转至 kick.com |
+| [Media/Pluto](Surge/Media/Pluto.list) | `www.pluto.tv` | [www.pluto.tv](https://www.pluto.tv/) | HTTPS 301 跳转至 pluto.tv |
+| [Media/Streamable](Surge/Media/Streamable.list) | `www.streamable.com` | [www.streamable.com](https://www.streamable.com/) | HTTPS 301 跳转至 streamable.com |
+| [Media/TVer](Surge/Media/TVer.list) | `www.tver.jp` | [www.tver.jp](https://www.tver.jp/) | HTTPS 301 跳转至 tver.jp |
+| [Microsoft/Copilot](Surge/Microsoft/Copilot.list) | `www.copilot.com` | [www.copilot.com](https://www.copilot.com/) | HTTPS 302 跳转至 copilot.com |
+| [Music/Audiomack](Surge/Music/Audiomack.list) | `www.audiomack.com` | [www.audiomack.com](https://www.audiomack.com/) | HTTPS 301 跳转至 audiomack.com |
+| [Music/Bandcamp](Surge/Music/Bandcamp.list) | `www.bandcamp.com` | [www.bandcamp.com](https://www.bandcamp.com/) | HTTPS 301 跳转至 bandcamp.com |
+| [Music/Castbox](Surge/Music/Castbox.list) | `www.castbox.fm` | [www.castbox.fm](https://www.castbox.fm/) | HTTPS 200 直达官网 |
+| [Productivity/ProtonMail](Surge/Productivity/ProtonMail.list) | `www.proton.me` | [www.proton.me](https://www.proton.me/) | HTTPS 301 跳转至 proton.me |
+| [Productivity/TencentMeeting](Surge/Productivity/TencentMeeting.list) | `www.voovmeeting.com` | [www.voovmeeting.com](https://www.voovmeeting.com/) | HTTPS 301 跳转至 voovmeeting.com |
+| [Social/Element](Surge/Social/Element.list) | `www.element.io` | [www.element.io](https://www.element.io/) | HTTPS 301 跳转至 element.io |
+| [Social/Kakao](Surge/Social/Kakao.list) | `www.kakao.com` | [www.kakao.com](https://www.kakao.com/) | HTTPS 302 跳转至 kakao.com |
+| [Social/MastodonSocial](Surge/Social/MastodonSocial.list) | `www.mastodon.social` | [www.mastodon.social](https://www.mastodon.social/) | HTTPS 308 跳转至 mastodon.social |
+| [Social/Matrix](Surge/Social/Matrix.list) | `www.matrix.org` | [www.matrix.org](https://www.matrix.org/) | HTTPS 200 直达官网 |
+| [Social/Whereby](Surge/Social/Whereby.list) | `www.whereby.com` | [www.whereby.com](https://www.whereby.com/) | HTTPS 302 跳转至 whereby.com |
+| [SpeedTest/Fast](Surge/SpeedTest/Fast.list) | `www.fast.com` | [www.fast.com](https://www.fast.com/) | HTTPS 301 跳转至 fast.com |
+| [SpeedTest/LibreSpeed](Surge/SpeedTest/LibreSpeed.list) | `www.librespeed.org` | [www.librespeed.org](https://www.librespeed.org/) | HTTPS 302 跳转至 librespeed.org |
+| [SpeedTest/MSpeed](Surge/SpeedTest/MSpeed.list) | `www.speedtest.im` | [www.speedtest.im](https://www.speedtest.im/) | HTTPS 200 直达官网 |
+| [Transit/Bolt](Surge/Transit/Bolt.list) | `www.bolt.eu` | [www.bolt.eu](https://www.bolt.eu/) | HTTPS 301 跳转至 bolt.eu |
+| [Transit/Citymapper](Surge/Transit/Citymapper.list) | `www.citymapper.com` | [www.citymapper.com](https://www.citymapper.com/) | HTTPS 301 跳转至 citymapper.com |

@@ -1,0 +1,7 @@
+# FlowAtlas Bundle: Hulu (DOMAIN-SET)
+# Rules: 4 (DOMAIN: 2, DOMAIN-SUFFIX: 2)
+# Sources: 2 files
+assets.huluim.com
+assetshuluimcom-a.akamaihd.net
+.disney-plus.net
+.hulu.com

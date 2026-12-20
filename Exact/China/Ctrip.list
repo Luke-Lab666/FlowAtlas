@@ -1,8 +1,9 @@
-DOMAIN,www.ctrip.com
-DOMAIN,hotels.ctrip.com
-DOMAIN,m.ctrip.com
-DOMAIN,flights.ctrip.com
-DOMAIN,trains.ctrip.com
 DOMAIN,bus.ctrip.com
 DOMAIN,car.ctrip.com
+DOMAIN,ctrip.com
+DOMAIN,flights.ctrip.com
+DOMAIN,hotels.ctrip.com
+DOMAIN,m.ctrip.com
 DOMAIN,my.ctrip.com
+DOMAIN,trains.ctrip.com
+DOMAIN,www.ctrip.com

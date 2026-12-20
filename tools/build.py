@@ -1,4 +1,4 @@
-"""Refresh the README or check a snapshot and export standalone rule archives."""
+"""Refresh indexes, README, exact lists, bundles and export standalone rule archives."""
 import argparse
 import hashlib
 import re
@@ -7,13 +7,22 @@ from pathlib import Path
 from urllib.parse import quote
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
+import bundles
+import check
 from check import RAW, ROOT, load_rules, load_samples, check_sources, check_pending, check_specific
 import exact
 import regions
 import verify_links
 
 
-def refresh(text, rules, documented, meta, details):
+def replace_once(pattern, repl, text):
+    updated, count = re.subn(pattern, repl, text)
+    if count != 1:
+        raise ValueError(f"README 模板替换异常（匹配 {count} 次）: {pattern}")
+    return updated
+
+
+def refresh(text, rules, documented, meta, details, compiled_bundles=None):
     categories = defaultdict(set)
     counts = defaultdict(int)
     for _, name in rules.values():
@@ -22,8 +31,8 @@ def refresh(text, rules, documented, meta, details):
         counts[category] += 1
     total = sum(map(len, categories.values()))
     detail_files = len({name for _, name in details.values()})
-    text = re.sub(r"细分目录共 \d+ 份文件、\d+ 条精确规则",
-                  f"细分目录共 {detail_files} 份文件、{len(details)} 条精确规则", text)
+    text = replace_once(r"细分目录共 \d+ 份文件、\d+ 条精确规则",
+                        f"细分目录共 {detail_files} 份文件、{len(details)} 条精确规则", text)
     # Keep the original Chinese section links in SPECIFIC.md.
     aliases = {"游戏": "game", "流媒体": "media", "音乐与音频": "music"}
     groups = defaultdict(list)
@@ -34,22 +43,31 @@ def refresh(text, rules, documented, meta, details):
         raise ValueError("README 细分目录与规则文件不一致")
     for key in anchors:
         files = groups[aliases.get(key, key)]
-        text = re.sub(rf"\(SPECIFIC.md#{key}\) \| \d+ \| \d+ \|",
-                      f"(SPECIFIC.md#{key}) | {len(set(files))} | {len(files)} |", text)
-    text = re.sub(r"\*\*\d+ 份文件 · \d+ 条规则\*\*", f"**{total} 份文件 · {len(rules)} 条规则**", text)
-    text = re.sub(r"当前 \d+ 条规则有", f"当前 {len(documented)} 条规则有", text)
-    text = re.sub(r"另有 \[\d+ 条待补证规则", f"另有 [{len(rules)-len(documented)} 条待补证规则", text)
+        text = replace_once(rf"\(SPECIFIC.md#{key}\) \| \d+ \| \d+ \|",
+                            f"(SPECIFIC.md#{key}) | {len(set(files))} | {len(files)} |", text)
+    text = replace_once(r"\*\*\d+ 份文件 · \d+ 条规则\*\*", f"**{total} 份文件 · {len(rules)} 条规则**", text)
+    text = replace_once(r"当前 \d+ 条规则有", f"当前 {len(documented)} 条规则有", text)
     rows = re.findall(r"\(Surge/(\w+)\) \| \d+ \| \d+ \|", text)
     if sorted(rows) != sorted(categories):
         raise ValueError("README 分类目录与规则文件不一致")
     for key in rows:
-        text = re.sub(rf"\(Surge/{key}\) \| \d+ \| \d+ \|",
-                      f"(Surge/{key}) | {len(categories[key])} | {counts[key]} |", text)
+        text = replace_once(rf"\(Surge/{key}\) \| \d+ \| \d+ \|",
+                            f"(Surge/{key}) | {len(categories[key])} | {counts[key]} |", text)
+
+    if compiled_bundles is not None:
+        rs_count = len(compiled_bundles)
+        ds_count = sum(item["domainset"] is not None for item in compiled_bundles)
+        text = replace_once(
+            r"聚合包共 \d+ 份 `RULE-SET`、\d+ 份纯域名 `DOMAIN-SET`",
+            f"聚合包共 {rs_count} 份 `RULE-SET`、{ds_count} 份纯域名 `DOMAIN-SET`",
+            text,
+        )
 
     table = [f'数据来自 [APNIC 分配报告 {meta["serial"]}]({meta["source"]})。'
              '代码表示登记分配地区，不能据此确定服务器位置。仅统计 APNIC 这份报告所列地址。', '',
-             '| 地区代码 | IPv4 网段 | IPv6 网段 |', '| --- | ---: | ---: |']
-    totals = [0, 0]
+             '| 地区代码 | IPv4 网段 | IPv6 网段 | 合并版（v4+v6） |',
+             '| --- | ---: | ---: | ---: |']
+    totals = [0, 0, 0]
     for cc in regions.CODES:
         cells = []
         for i, v in enumerate((4, 6)):
@@ -57,8 +75,12 @@ def refresh(text, rules, documented, meta, details):
             count = meta["files"][name]["prefixes"]
             totals[i] += count
             cells.append(f"[{count:,}](Regions/APNIC/{name})")
-        table.append(f"| {cc} | {cells[0]} | {cells[1]} |")
-    table.append(f"| 合计 | {totals[0]:,} | {totals[1]:,} |")
+        comb_name = f"{cc}.list"
+        comb_count = meta["files"][comb_name]["prefixes"]
+        totals[2] += comb_count
+        cells.append(f"[{comb_count:,}](Regions/APNIC/{comb_name})")
+        table.append(f"| {cc} | {cells[0]} | {cells[1]} | {cells[2]} |")
+    table.append(f"| 合计 | {totals[0]:,} | {totals[1]:,} | {totals[2]:,} |")
     start, end = "<!-- regions -->", "<!-- /regions -->"
     left, tail = text.split(start)
     _, right = tail.split(end)
@@ -85,7 +107,7 @@ def catalog(readme, rules, documented, meta, *, exact_files=None):
              "文件名链接到仓库内的内容，原文链接指向 main 分支的纯文本文件。"
              "待补证数量来自[复核清单](REVIEW.md#待补证)。", "",
              " · ".join([f"[{title}](#{key.lower()})" for title, key in categories]
-                        + ["[地区 IP](#apnic)", "[可选细分规则](SPECIFIC.md)"])]
+                        + ["[地区 IP](#apnic)", "[聚合规则](BUNDLES.md)", "[可选细分规则](SPECIFIC.md)"])]
     for title, key in categories:
         lines += ["", f"## {key}", "", f"| {title} | 规则 | 待补证 | 文件 |",
                   "| --- | ---: | ---: | --- |"]
@@ -94,7 +116,7 @@ def catalog(readme, rules, documented, meta, *, exact_files=None):
                 label = labels.get(name, Path(name).stem)
                 lines.append(f"| [{label}]({quote(name)}) | {counts[name]} | "
                              f"{pending[name]} | [原文]({raw}{quote(name)}) |")
-    lines += ["", "## APNIC", "", "按登记分配地区划分，详见[生成说明](Regions/README.md)。", "",
+    lines += ["", "## APNIC", "", "按登记分配地区划分，含分协议与合并版，详见[生成说明](Regions/README.md)。", "",
               "| 文件 | 网段 | 纯文本 |", "| --- | ---: | --- |"]
     for name, data in meta["files"].items():
         path = "Regions/APNIC/" + quote(name)
@@ -140,27 +162,38 @@ def archive(output, files):
     return hashlib.sha256(output.read_bytes()).hexdigest()
 
 
-def export(folder, rules, documented, details, exact_files):
+def export(folder, rules, documented, details, exact_files, bundle_outputs=None):
     folder.mkdir(exist_ok=True, parents=True)
     names = {name for _, name in rules.values()}
     full = {n: (ROOT / n).read_bytes() for n in names}
-    sourced = defaultdict(list)
-    for host, (kind, name) in rules.items():
-        if host in documented:
-            sourced[name].append(f"{kind},{host}\n")
+    if bundle_outputs is None:
+        _, bundle_outputs = bundles.compile_bundles(rules, documented)
+    ruleset_bundles = {
+        path: text.encode("utf-8")
+        for path, text in bundle_outputs.items()
+        if path.startswith("Bundles/RuleSet/")
+    }
+    domainset_bundles = {
+        path: text.encode("utf-8")
+        for path, text in bundle_outputs.items()
+        if path.startswith("Bundles/DomainSet/")
+    }
     ip_files = {p.relative_to(ROOT).as_posix(): p.read_bytes() for p in regions.ROOT.glob("*.list")}
-    bundles = {"Surge-Rules.zip": full,
-               "Surge-Exact.zip": {exact.target(n): v.encode() for n, v in exact_files.items()},
-               "Surge-Specific.zip": {n: (ROOT / n).read_bytes() for _, n in set(details.values())},
-               "Surge-Sourced.zip": {n: "".join(v).encode() for n, v in sourced.items()},
-               "Surge-APNIC.zip": ip_files}
-    sums = [f"{archive(folder / file, contents)}  {file}\n" for file, contents in bundles.items()]
+    packages = {
+        "Surge-Rules.zip": full,
+        "Surge-Bundles.zip": ruleset_bundles,
+        "Surge-DomainSet.zip": domainset_bundles,
+        "Surge-Exact.zip": {exact.target(n): v.encode("utf-8") for n, v in exact_files.items()},
+        "Surge-Specific.zip": {n: (ROOT / n).read_bytes() for _, n in set(details.values())},
+        "Surge-APNIC.zip": ip_files,
+    }
+    sums = [f"{archive(folder / file, contents)}  {file}\n" for file, contents in packages.items()]
     (folder / "SHA256SUMS").write_text("".join(sums), encoding="ascii")
 
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--refresh", action="store_true", help="Refresh indexes, README and exact lists")
+    parser.add_argument("--refresh", action="store_true", help="Refresh indexes, README, exact lists and bundles")
     parser.add_argument("--output", type=Path, help="Directory for ZIPs and SHA256SUMS")
     args = parser.parse_args()
     rules = load_rules()
@@ -168,24 +201,38 @@ def main():
     pending = check_pending(rules, docs)
     details = check_specific(rules, docs)
     load_samples(rules)
-    print(f"{len(rules)} 条域名规则，{len(docs)} 条有出处，{len(pending)} 条待补证")
+    ip_count = sum(kind in check.IP_KINDS for kind, _ in rules.values())
+    print(f"{len(rules)} 条主库规则（含 {ip_count} 条服务 IP），{len(docs)} 条有出处，{len(pending)} 条待补证")
     print(f"另有 {len(details)} 条可选细分规则")
     meta = regions.check()
+    compiled_bundles, bundle_outputs = bundles.compile_bundles(rules, docs)
+    ds_count = sum(item["domainset"] is not None for item in compiled_bundles)
+    print(f"聚合包 {len(compiled_bundles)} 份 RULE-SET，{ds_count} 份 DOMAIN-SET")
     readme = ROOT / "README.md"
     text = readme.read_text(encoding="utf-8")
-    updated = refresh(text, rules, docs, meta, details)
+    updated = refresh(text, rules, docs, meta, details, compiled_bundles=compiled_bundles)
     hosts = exact.collect(rules, docs, details)
     exact_files = exact.files(hosts)
     print(f"精确版 {len(exact_files)} 份文件，{len(hosts)} 个主机")
-    updated = re.sub(r"精确版共 \d+ 份文件、\d+ 个主机",
-                     f"精确版共 {len(exact_files)} 份文件、{len(hosts)} 个主机", updated)
-    outputs = {readme: updated, ROOT / "CATALOG.md": catalog(updated, rules, docs, meta),
-               ROOT / "EXACT.md": catalog(updated, rules, docs, meta, exact_files=exact_files)}
-    generated = {ROOT / exact.target(n): v for n, v in exact_files.items()}
-    stale = set((ROOT / "Exact").rglob("*.list")) - generated.keys()
-    if stale:
-        raise ValueError(f"请核对不再生成的精确文件 {sorted(stale)}")
-    outputs.update(generated)
+    updated = replace_once(r"精确版共 \d+ 份文件、\d+ 个主机",
+                           f"精确版共 {len(exact_files)} 份文件、{len(hosts)} 个主机", updated)
+    outputs = {
+        readme: updated,
+        ROOT / "CATALOG.md": catalog(updated, rules, docs, meta),
+        ROOT / "EXACT.md": catalog(updated, rules, docs, meta, exact_files=exact_files),
+        ROOT / "BUNDLES.md": bundles.catalog(compiled_bundles),
+    }
+    generated_exact = {ROOT / exact.target(n): v for n, v in exact_files.items()}
+    stale_exact = set((ROOT / "Exact").rglob("*.list")) - generated_exact.keys()
+    if stale_exact:
+        raise ValueError(f"请核对不再生成的精确文件 {sorted(stale_exact)}")
+    generated_bundles = {ROOT / rel: content for rel, content in bundle_outputs.items()}
+    bundle_root = ROOT / "Bundles"
+    stale_bundles = (set(bundle_root.rglob("*.list")) if bundle_root.exists() else set()) - generated_bundles.keys()
+    if stale_bundles:
+        raise ValueError(f"请核对不再生成的聚合文件 {sorted(stale_bundles)}")
+    outputs.update(generated_exact)
+    outputs.update(generated_bundles)
     for path, content in outputs.items():
         if not path.exists() or path.read_text(encoding="utf-8") != content:
             if not args.refresh:
@@ -194,7 +241,7 @@ def main():
             path.write_text(content, encoding="utf-8")
     print(f"原文链接与文件核对通过，共 {len(verify_links.index())} 份")
     if args.output:
-        export(args.output, rules, docs, details, exact_files)
+        export(args.output, rules, docs, details, exact_files, bundle_outputs=bundle_outputs)
 
 
 if __name__ == "__main__":

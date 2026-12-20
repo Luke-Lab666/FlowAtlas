@@ -1,4 +1,5 @@
-DOMAIN,www.digitalocean.com
-DOMAIN,cloud.digitalocean.com
-DOMAIN,docs.digitalocean.com
 DOMAIN,api.digitalocean.com
+DOMAIN,cloud.digitalocean.com
+DOMAIN,digitalocean.com
+DOMAIN,docs.digitalocean.com
+DOMAIN,www.digitalocean.com

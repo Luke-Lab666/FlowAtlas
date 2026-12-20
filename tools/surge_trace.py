@@ -1,0 +1,256 @@
+"""Replay local Surge request logs against FlowAtlas rules (100% offline, stdlib only).
+
+Supported input formats:
+  1. Surge HTTP API `/v1/requests/recent` JSON (object with "requests" list or JSON array)
+  2. JSONL (one request object per line)
+  3. CSV (columns such as Host/Hostname/Domain/URL, Process/App, Rule, Policy)
+  4. Plain text (one hostname or IP per line, ignoring # comments)
+"""
+import argparse
+import csv
+import ipaddress as ip
+import json
+from collections import Counter, defaultdict
+from pathlib import Path
+from urllib.parse import urlsplit
+
+import audit
+import check
+import regions
+
+
+def _extract_host(raw_value):
+    text = (raw_value or "").strip()
+    if not text:
+        return None
+    if "://" in text:
+        text = urlsplit(text).hostname or ""
+    else:
+        # Handle host:port or [ipv6]:port
+        if text.startswith("[") and "]" in text:
+            text = text[1:text.index("]")]
+        elif text.count(":") == 1:
+            host_part, port_part = text.rsplit(":", 1)
+            if port_part.isdigit():
+                text = host_part
+    return text.rstrip(".").lower() or None
+
+
+def _process_name(raw_process):
+    text = (raw_process or "").strip()
+    if not text:
+        return "(unknown)"
+    return Path(text).name if "/" in text or "\\" in text else text
+
+
+def load_trace(path):
+    """Return a list of (target_host_or_ip, process, observed_rule, observed_policy)."""
+    raw = Path(path).read_text(encoding="utf-8-sig").strip()
+    if not raw:
+        return []
+    suffix = Path(path).suffix.lower()
+    records = []
+
+    if suffix in (".json", ".jsonl") or raw.startswith("{") or raw.startswith("["):
+        items = []
+        try:
+            parsed = json.loads(raw)
+            if isinstance(parsed, dict) and isinstance(parsed.get("requests"), list):
+                items = parsed["requests"]
+            elif isinstance(parsed, list):
+                items = parsed
+            elif isinstance(parsed, dict):
+                items = [parsed]
+        except json.JSONDecodeError:
+            for line in raw.splitlines():
+                line = line.strip()
+                if line:
+                    items.append(json.loads(line))
+        for item in items:
+            if not isinstance(item, dict):
+                continue
+            target = _extract_host(
+                item.get("remoteHost")
+                or item.get("host")
+                or item.get("hostname")
+                or item.get("domain")
+                or item.get("URL")
+                or item.get("url")
+            )
+            if not target:
+                continue
+            proc = _process_name(item.get("processPath") or item.get("process") or item.get("app"))
+            rule = str(item.get("rule") or "")
+            policy = str(item.get("policyName") or item.get("policy") or "")
+            records.append((target, proc, rule, policy))
+        return records
+
+    if suffix == ".csv":
+        rows = list(csv.DictReader(raw.splitlines()))
+        for row in rows:
+            lower = {k.strip().lower(): (v or "").strip() for k, v in row.items() if k}
+            target = _extract_host(
+                lower.get("remotehost")
+                or lower.get("host")
+                or lower.get("hostname")
+                or lower.get("domain")
+                or lower.get("url")
+            )
+            if not target:
+                continue
+            proc = _process_name(lower.get("processpath") or lower.get("process") or lower.get("app"))
+            rule = lower.get("rule", "")
+            policy = lower.get("policyname") or lower.get("policy", "")
+            records.append((target, proc, rule, policy))
+        return records
+
+    for line in raw.splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        parts = line.split()
+        target = _extract_host(parts[0])
+        if target:
+            proc = _process_name(parts[1]) if len(parts) > 1 else "(unknown)"
+            records.append((target, proc, "", ""))
+    return records
+
+
+def load_region_networks(region_root=regions.ROOT):
+    nets = {4: [], 6: []}
+    if not region_root.exists():
+        return nets
+    for cc in regions.CODES:
+        for version in (4, 6):
+            path = region_root / f"{cc}-IPv{version}.list"
+            if not path.exists():
+                continue
+            label = f"Regions/APNIC/{path.name}"
+            for line in path.read_text(encoding="ascii").splitlines():
+                _, cidr = line.split(",")
+                nets[version].append((ip.ip_network(cidr, strict=True), label))
+    return nets
+
+
+def match_target(target, rules, region_nets=None):
+    try:
+        addr = ip.ip_address(target)
+    except ValueError:
+        addr = None
+
+    if addr is not None:
+        if addr.is_private or addr.is_loopback or addr.is_link_local or addr.is_multicast:
+            return "LAN/LOCAL"
+        hits = list(audit.matches_ip(addr, rules))
+        if hits:
+            return hits[0]
+        if region_nets:
+            for net, label in region_nets[addr.version]:
+                if addr in net:
+                    return label
+        return None
+
+    hits = list(audit.matches(target, rules))
+    return hits[0] if hits else None
+
+
+def analyze(records, rules, *, include_regions=True, region_root=regions.ROOT):
+    region_nets = load_region_networks(region_root) if include_regions else None
+    matched = []
+    missed = []
+    hits_by_file = Counter()
+    missed_hosts = Counter()
+    app_matched = defaultdict(Counter)
+    app_missed = defaultdict(Counter)
+    cache = {}
+
+    for target, proc, obs_rule, obs_policy in records:
+        if target not in cache:
+            cache[target] = match_target(target, rules, region_nets)
+        hit = cache[target]
+        if hit:
+            matched.append((target, proc, hit, obs_rule, obs_policy))
+            hits_by_file[hit] += 1
+            app_matched[proc][target] += 1
+        else:
+            missed.append((target, proc, obs_rule, obs_policy))
+            missed_hosts[target] += 1
+            app_missed[proc][target] += 1
+
+    split_apps = []
+    for proc in sorted(set(app_matched) & set(app_missed)):
+        if proc == "(unknown)":
+            continue
+        split_apps.append({
+            "process": proc,
+            "matched_count": sum(app_matched[proc].values()),
+            "missed_count": sum(app_missed[proc].values()),
+            "top_missed": app_missed[proc].most_common(10),
+        })
+    split_apps.sort(key=lambda item: item["missed_count"], reverse=True)
+
+    all_files = sorted({path for _, path in rules.values()})
+    unused_files = [path for path in all_files if path not in hits_by_file]
+
+    return {
+        "total": len(records),
+        "matched": matched,
+        "missed": missed,
+        "hits_by_file": hits_by_file,
+        "missed_hosts": missed_hosts,
+        "split_apps": split_apps,
+        "unused_files": unused_files,
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Replay local Surge request logs against FlowAtlas rules.")
+    parser.add_argument("log", type=Path, help="Exported Surge log file (JSON / JSONL / CSV / TXT)")
+    parser.add_argument("--folder", default="Surge", choices=("Surge", "Exact", "Specific"),
+                        help="Rule view to evaluate (default: Surge)")
+    parser.add_argument("--no-regions", action="store_true", help="Do not match IP literals against Regions/APNIC")
+    parser.add_argument("--top", type=int, default=30, help="Number of top missed hosts / hit files to display")
+    parser.add_argument("--unused", action="store_true", help="Print rule files with zero hits in this trace")
+    parser.add_argument("--csv", type=Path, help="Export missed hosts summary to CSV")
+    args = parser.parse_args()
+
+    rules = check.load_rules(args.folder)
+    records = load_trace(args.log)
+    report = analyze(records, rules, include_regions=not args.no_regions)
+
+    total = report["total"]
+    m_cnt = len(report["matched"])
+    u_cnt = len(report["missed"])
+    rate = (m_cnt * 100.0 / total) if total else 0.0
+    print(f"回放视图: {args.folder} | 总请求: {total} | 命中: {m_cnt} ({rate:.1f}%) | 未命中: {u_cnt}")
+
+    if report["split_apps"]:
+        print(f"\n[同应用分裂告警] {len(report['split_apps'])} 个进程存在部分命中、部分漏网：")
+        for item in report["split_apps"][:args.top]:
+            sample = ", ".join(f"{h}({c})" for h, c in item["top_missed"][:5])
+            print(f"  {item['process']}: 命中 {item['matched_count']} / 未命中 {item['missed_count']} -> {sample}")
+
+    if report["missed_hosts"]:
+        print(f"\n[未命中高频目标 Top {args.top}]（共 {len(report['missed_hosts'])} 个唯一目标）")
+        for host, count in report["missed_hosts"].most_common(args.top):
+            print(f"  {count:5d}  {host}")
+
+    if report["hits_by_file"]:
+        print(f"\n[命中规则文件 Top {args.top}]（共命中 {len(report['hits_by_file'])} 份文件）")
+        for path, count in report["hits_by_file"].most_common(args.top):
+            print(f"  {count:5d}  {path}")
+
+    if args.unused:
+        print(f"\n[零命中规则文件] 共 {len(report['unused_files'])} 份")
+        for path in report["unused_files"]:
+            print(f"  {path}")
+
+    if args.csv:
+        with args.csv.open("w", encoding="utf-8-sig", newline="") as stream:
+            writer = csv.writer(stream)
+            writer.writerow(["目标", "未命中次数"])
+            writer.writerows(report["missed_hosts"].most_common())
+
+
+if __name__ == "__main__":
+    main()

@@ -10,3 +10,4 @@ DOMAIN,billing.stripe.com
 DOMAIN,invoice.stripe.com
 DOMAIN,hooks.stripe.com
 DOMAIN,files.stripe.com
+DOMAIN,www.stripe.com

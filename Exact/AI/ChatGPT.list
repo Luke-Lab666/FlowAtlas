@@ -1,10 +1,10 @@
-DOMAIN,chat.openai.com
 DOMAIN,android.chat.openai.com
-DOMAIN,desktop.chat.openai.com
-DOMAIN,ios.chat.openai.com
-DOMAIN,tcr9i.chat.openai.com
-DOMAIN,persistent.oaistatic.com
-DOMAIN,files.oaiusercontent.com
-DOMAIN,ws.chatgpt.com
 DOMAIN,auth-cdn.oaistatic.com
+DOMAIN,chat.openai.com
 DOMAIN,chatgpt.com
+DOMAIN,desktop.chat.openai.com
+DOMAIN,files.oaiusercontent.com
+DOMAIN,ios.chat.openai.com
+DOMAIN,persistent.oaistatic.com
+DOMAIN,tcr9i.chat.openai.com
+DOMAIN,ws.chatgpt.com

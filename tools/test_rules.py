@@ -229,7 +229,8 @@ class DomainTests(unittest.TestCase):
         details = check.check_specific(rules, check.check_sources(rules))
         queries = dns_report.query_rules(rules)
         hosts = exact.collect(rules, check.check_sources(rules), details)
-        self.assertEqual(queries.keys(), rules.keys() | details.keys() | hosts.keys())
+        domain_rules = {k for k, (kind, _) in rules.items() if kind in check.DOMAIN_KINDS}
+        self.assertEqual(queries.keys(), domain_rules | details.keys() | hosts.keys())
         self.assertEqual(queries["api.github.com"], ("DOMAIN", "Specific/Developer/GitHubAPI.list"))
         self.assertEqual(queries["cli.github.com"], ("DOMAIN", "Exact/Developer/GitHub.list"))
         self.assertEqual(queries["github.com"], rules["github.com"])
@@ -391,11 +392,18 @@ class DomainTests(unittest.TestCase):
                 self.assertCountEqual(z.namelist(), [exact.target(n) for n in files])
                 for path in z.namelist():
                     self.assertEqual(z.read(path), (check.ROOT / path).read_bytes())
-            for name, hosts in (("Rules", set(rules)), ("Sourced", docs), ("Specific", set(details))):
+            for name, hosts in (("Rules", set(rules)), ("Specific", set(details))):
                 with ZipFile(dest / f"Surge-{name}.zip") as z:
                     actual = {line.split(",")[1] for p in z.namelist()
                               for line in z.read(p).decode().splitlines()}
                     self.assertEqual(actual, hosts)
+            for name, folder in (("Bundles", "Bundles/RuleSet"), ("DomainSet", "Bundles/DomainSet")):
+                with ZipFile(dest / f"Surge-{name}.zip") as z:
+                    expected = [p.relative_to(check.ROOT).as_posix()
+                                for p in (check.ROOT / folder).rglob("*.list")]
+                    self.assertCountEqual(z.namelist(), expected)
+                    for path in z.namelist():
+                        self.assertEqual(z.read(path), (check.ROOT / path).read_bytes())
             self.assertEqual(set(rules) - docs, pending)
 
 
@@ -432,6 +440,7 @@ apnic|CN|ipv6|2400::|32|20240101|allocated
             files = regions.generate(raw)
             self.assertEqual(files["CN-IPv4.list"], b"IP-CIDR,1.0.0.0/24\n")
             self.assertEqual(files["CN-IPv6.list"], b"IP-CIDR6,2400::/32\n")
+            self.assertEqual(files["CN.list"], b"IP-CIDR,1.0.0.0/24\nIP-CIDR6,2400::/32\n")
             for name, content in files.items():
                 (Path(tmp) / name).write_bytes(content)
             regions.check(Path(tmp))

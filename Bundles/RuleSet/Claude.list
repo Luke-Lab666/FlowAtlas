@@ -1,0 +1,13 @@
+# FlowAtlas Bundle: Claude (RULE-SET)
+# Rules: 10 (DOMAIN: 8, DOMAIN-SUFFIX: 2)
+# Sources: 3 files
+DOMAIN,anthropic.com
+DOMAIN,api.anthropic.com
+DOMAIN,assets-proxy.anthropic.com
+DOMAIN,console.anthropic.com
+DOMAIN,docs.anthropic.com
+DOMAIN,mcp-proxy.anthropic.com
+DOMAIN,platform.claude.com
+DOMAIN,www.anthropic.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claudeusercontent.com

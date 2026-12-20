@@ -11,7 +11,7 @@ permissions: {}
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     env:
       PYTHONDONTWRITEBYTECODE: '1'
     steps:
@@ -21,16 +21,21 @@ jobs:
           git fetch --depth=1 --no-tags "https://github.com/${GITHUB_REPOSITORY}.git" "$GITHUB_SHA"
           git checkout --detach FETCH_HEAD
       - name: Validate and rebuild archives
+        id: offline
         run: |
           python3 -m unittest discover -s tools -v
+          python3 tools/audit.py
           python3 tools/build.py --output dist
           (cd dist && sha256sum --check SHA256SUMS)
       - name: Compare all published lists with main
-        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+        if: steps.offline.outcome == 'success' && github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
         run: python3 tools/verify_links.py --online
+      - name: Compare official Telegram CIDR list
+        if: always() && !cancelled() && steps.offline.outcome == 'success' && github.event_name != 'push'
+        run: python3 tools/service_ips.py --service telegram --latest
       - name: Report DNS observations
-        if: github.event_name != 'push'
-        run: python3 tools/dns_report.py
+        if: always() && !cancelled() && steps.offline.outcome == 'success' && github.event_name != 'push'
+        run: python3 tools/dns_report.py --doh google
       - name: Compare latest APNIC report
-        if: github.event_name != 'push'
+        if: always() && !cancelled() && steps.offline.outcome == 'success' && github.event_name != 'push'
         run: python3 tools/regions.py --latest

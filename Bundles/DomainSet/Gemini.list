@@ -1,0 +1,14 @@
+# FlowAtlas Bundle: Gemini (DOMAIN-SET)
+# Rules: 11 (DOMAIN: 11)
+# Sources: 5 files
+ai.google.dev
+aistudio.google.com
+deepmind.google
+enterprise.gemini.google.com
+gemini.google.com
+generativelanguage.googleapis.com
+labs.google
+notebook.google.com
+notebooklm.google.com
+www.deepmind.google
+www.labs.google

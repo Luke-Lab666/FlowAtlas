@@ -1,0 +1,513 @@
+[
+  {
+    "name": "OpenAI",
+    "group": "ecosystem",
+    "title": "OpenAI 全家桶",
+    "description": "合并 ChatGPT、认证登录、开放 API 与官网，避免登录与对话走不同策略触发风控",
+    "includes": [
+      "Surge/AI/ChatGPT.list",
+      "Surge/AI/OpenAI.list",
+      "Surge/AI/OpenAI-API.list",
+      "Surge/AI/OpenAI-Auth.list"
+    ]
+  },
+  {
+    "name": "Claude",
+    "group": "ecosystem",
+    "title": "Claude 与 Anthropic 全家桶",
+    "description": "合并 Claude 客户端、Anthropic 官网与开发者控制台及 API",
+    "includes": [
+      "Surge/AI/Claude.list",
+      "Surge/AI/Anthropic.list",
+      "Surge/AI/Anthropic-API.list"
+    ]
+  },
+  {
+    "name": "Gemini",
+    "group": "ecosystem",
+    "title": "Google Gemini 与 AI 生态",
+    "description": "合并 Gemini、AI Studio、Gemini Enterprise、DeepMind、NotebookLM 与 Google Labs",
+    "includes": [
+      "Surge/AI/Gemini.list",
+      "Surge/AI/GeminiEnterprise.list",
+      "Surge/AI/DeepMind.list",
+      "Surge/AI/NotebookLM.list",
+      "Surge/AI/GoogleLabs.list"
+    ]
+  },
+  {
+    "name": "Apple",
+    "group": "ecosystem",
+    "title": "Apple 全服务",
+    "description": "合并全部 Apple 系统、iCloud、App Store、音乐、地图、推送、更新与官网商城",
+    "includes": [
+      "Surge/Apple/*",
+      "Surge/Shopping/AppleStore.list"
+    ]
+  },
+  {
+    "name": "Google",
+    "group": "ecosystem",
+    "title": "Google 核心服务",
+    "description": "合并搜索、账号、Drive、Gmail、Meet、FCM、Play、云平台及 Firebase 等（不含 YouTube 与 AI）",
+    "includes": [
+      "Surge/Google/*",
+      "Surge/Cloud/Firebase.list",
+      "Surge/Developer/GoogleMaven.list"
+    ]
+  },
+  {
+    "name": "Microsoft",
+    "group": "ecosystem",
+    "title": "Microsoft 全服务",
+    "description": "合并 Microsoft 365、OneDrive、Outlook、Teams、Azure、Edge、Windows 更新与 VS Code",
+    "includes": [
+      "Surge/Microsoft/*",
+      "Surge/Developer/VSCode.list",
+      "Surge/Network/WindowsTime.list"
+    ]
+  },
+  {
+    "name": "GitHub",
+    "group": "ecosystem",
+    "title": "GitHub 完整开发与 Actions",
+    "description": "合并 GitHub 主站、资源托管、Actions 调度与 140 个存储节点、构建证明",
+    "includes": [
+      "Surge/Developer/GitHub.list",
+      "Surge/Developer/GitHubActionsCompute.list",
+      "Surge/Developer/GitHubActionsStorage.list",
+      "Surge/Developer/GitHubAttestations.list"
+    ]
+  },
+  {
+    "name": "Steam",
+    "group": "ecosystem",
+    "title": "Steam 全服务",
+    "description": "合并商店、社区、共享接口、下载节点与 Steamworks（不含蒸汽平台国服）",
+    "includes": [
+      "Surge/Game/SteamStore.list",
+      "Surge/Game/SteamCommunity.list",
+      "Surge/Game/SteamShared.list",
+      "Surge/Game/SteamDownload.list",
+      "Surge/Game/Steamworks.list"
+    ]
+  },
+  {
+    "name": "Telegram",
+    "group": "ecosystem",
+    "title": "Telegram（含官方 DC IP）",
+    "description": "包含官方域名后缀与 core.telegram.org 公布的 IPv4/IPv6 网段（no-resolve）",
+    "includes": [
+      "Surge/Social/Telegram.list"
+    ]
+  },
+  {
+    "name": "Disney",
+    "group": "ecosystem",
+    "title": "Disney+ 完整播放",
+    "description": "合并 Disney+ 主站、播放鉴权接口与共享资源域",
+    "includes": [
+      "Surge/Media/DisneyPlus.list",
+      "Surge/Media/DisneyPlayback.list",
+      "Surge/Media/DisneyShared.list"
+    ]
+  },
+  {
+    "name": "Hulu",
+    "group": "ecosystem",
+    "title": "Hulu 完整服务",
+    "description": "合并 Hulu 主站、静态资源主机与 DisneyShared 共享域",
+    "includes": [
+      "Surge/Media/Hulu.list",
+      "Surge/Media/DisneyShared.list"
+    ]
+  },
+  {
+    "name": "YouTube",
+    "group": "ecosystem",
+    "title": "YouTube 全服务",
+    "description": "合并 YouTube 与 YouTube Kids",
+    "includes": [
+      "Surge/Media/YouTube.list",
+      "Surge/Media/YouTubeKids.list"
+    ]
+  },
+  {
+    "name": "WeChat",
+    "group": "ecosystem",
+    "title": "微信与微信支付",
+    "description": "合并微信主域与微信支付独立域名",
+    "includes": [
+      "Surge/Social/WeChat.list",
+      "Surge/Finance/WeChatPay.list"
+    ]
+  },
+  {
+    "name": "Alibaba",
+    "group": "ecosystem",
+    "title": "阿里系国内服务",
+    "description": "合并淘宝、天猫、1688、闲鱼、支付宝、阿里云、钉钉、高德、饿了么、盒马、飞猪、菜鸟、优酷与公共 CDN",
+    "includes": [
+      "Surge/China/AlibabaCDN.list",
+      "Surge/China/AMap.list",
+      "Surge/China/Cainiao.list",
+      "Surge/China/Eleme.list",
+      "Surge/Shopping/Taobao.list",
+      "Surge/Shopping/Tmall.list",
+      "Surge/Shopping/1688.list",
+      "Surge/Shopping/Xianyu.list",
+      "Surge/Finance/Alipay.list",
+      "Surge/Travel/Fliggy.list",
+      "Surge/Cloud/Aliyun.list",
+      "Surge/Productivity/AliyunDrive.list",
+      "Surge/Productivity/DingTalk.list",
+      "Surge/Food/Hema.list",
+      "Surge/Media/Youku.list",
+      "Surge/Media/Tudou.list",
+      "Surge/AI/Qwen.list",
+      "Surge/AI/Qwen-API.list",
+      "Surge/AI/Qianwen.list"
+    ]
+  },
+  {
+    "name": "AI-Global",
+    "group": "policy",
+    "title": "海外 AI 服务",
+    "description": "OpenAI、Claude、Gemini、Perplexity、Grok、Cursor、Copilot 等全部非纯国内 AI 服务",
+    "includes": [
+      "Surge/AI/*"
+    ],
+    "excludes": [
+      "Surge/AI/DeepSeek.list",
+      "Surge/AI/Doubao.list",
+      "Surge/AI/Hunyuan.list",
+      "Surge/AI/Kimi.list",
+      "Surge/AI/Kimi-API.list",
+      "Surge/AI/Qianwen.list",
+      "Surge/AI/Qwen.list",
+      "Surge/AI/Qwen-API.list",
+      "Surge/AI/Spark.list",
+      "Surge/AI/StepFun.list",
+      "Surge/AI/Wenxin.list",
+      "Surge/AI/Yuanbao.list",
+      "Surge/AI/Zhipu.list"
+    ]
+  },
+  {
+    "name": "AI-CN",
+    "group": "policy",
+    "title": "国内 AI 服务",
+    "description": "DeepSeek、通义千问、Kimi、豆包、文心、混元、元宝、智谱、讯飞星火与阶跃星辰",
+    "includes": [
+      "Surge/AI/DeepSeek.list",
+      "Surge/AI/Doubao.list",
+      "Surge/AI/Hunyuan.list",
+      "Surge/AI/Kimi.list",
+      "Surge/AI/Kimi-API.list",
+      "Surge/AI/Qianwen.list",
+      "Surge/AI/Qwen.list",
+      "Surge/AI/Qwen-API.list",
+      "Surge/AI/Spark.list",
+      "Surge/AI/StepFun.list",
+      "Surge/AI/Wenxin.list",
+      "Surge/AI/Yuanbao.list",
+      "Surge/AI/Zhipu.list"
+    ]
+  },
+  {
+    "name": "AI",
+    "group": "policy",
+    "title": "全部 AI 服务",
+    "description": "合并 Surge/AI 分类下全部 AI 服务规则",
+    "includes": [
+      "Surge/AI/*"
+    ]
+  },
+  {
+    "name": "Streaming-Global",
+    "group": "policy",
+    "title": "海外流媒体与音频",
+    "description": "YouTube、Netflix、Disney+、Hulu、HBO、Prime Video、Twitch、Spotify 等海外音视频平台",
+    "includes": [
+      "Surge/Media/*",
+      "Surge/Music/*"
+    ],
+    "excludes": [
+      "Surge/Media/AcFun.list",
+      "Surge/Media/Bilibili.list",
+      "Surge/Media/CCTV.list",
+      "Surge/Media/Douyin.list",
+      "Surge/Media/Douyu.list",
+      "Surge/Media/Huya.list",
+      "Surge/Media/HuyaLive.list",
+      "Surge/Media/IQIYI.list",
+      "Surge/Media/MangoTV.list",
+      "Surge/Media/NetEaseMusic.list",
+      "Surge/Media/QQMusic.list",
+      "Surge/Media/TencentVideo.list",
+      "Surge/Media/Tudou.list",
+      "Surge/Media/Yangshipin.list",
+      "Surge/Media/Youku.list",
+      "Surge/Music/Kugou.list",
+      "Surge/Music/Lizhi.list",
+      "Surge/Music/Migu.list",
+      "Surge/Music/Xiaoyuzhou.list",
+      "Surge/Music/Ximalaya.list"
+    ]
+  },
+  {
+    "name": "Streaming-CN",
+    "group": "policy",
+    "title": "国内流媒体与音频",
+    "description": "Bilibili、爱奇艺、优酷、腾讯视频、抖音、虎牙、斗鱼、QQ 音乐、网易云音乐、喜马拉雅等",
+    "includes": [
+      "Surge/Media/AcFun.list",
+      "Surge/Media/Bilibili.list",
+      "Surge/Media/CCTV.list",
+      "Surge/Media/Douyin.list",
+      "Surge/Media/Douyu.list",
+      "Surge/Media/Huya.list",
+      "Surge/Media/HuyaLive.list",
+      "Surge/Media/IQIYI.list",
+      "Surge/Media/MangoTV.list",
+      "Surge/Media/NetEaseMusic.list",
+      "Surge/Media/QQMusic.list",
+      "Surge/Media/TencentVideo.list",
+      "Surge/Media/Tudou.list",
+      "Surge/Media/Yangshipin.list",
+      "Surge/Media/Youku.list",
+      "Surge/Music/Kugou.list",
+      "Surge/Music/Lizhi.list",
+      "Surge/Music/Migu.list",
+      "Surge/Music/Xiaoyuzhou.list",
+      "Surge/Music/Ximalaya.list"
+    ]
+  },
+  {
+    "name": "Social-Global",
+    "group": "policy",
+    "title": "海外社交与通讯",
+    "description": "Telegram（含官方 IP）、X、Discord、Reddit、Meta 系、Signal、WhatsApp、LINE 等",
+    "includes": [
+      "Surge/Social/*"
+    ],
+    "excludes": [
+      "Surge/Social/WeChat.list",
+      "Surge/Social/Weibo.list",
+      "Surge/Social/Xiaohongshu.list",
+      "Surge/Social/Zhihu.list"
+    ]
+  },
+  {
+    "name": "Developer",
+    "group": "policy",
+    "title": "海外开发与包仓库",
+    "description": "GitHub、GitLab、Docker、NPM、PyPI、Crates、Homebrew、JetBrains、Stack Overflow 等（不含 Gitee）",
+    "includes": [
+      "Surge/Developer/*"
+    ],
+    "excludes": [
+      "Surge/Developer/Gitee.list"
+    ]
+  },
+  {
+    "name": "Game-Global",
+    "group": "policy",
+    "title": "海外游戏平台",
+    "description": "Steam、PlayStation、Xbox、Nintendo、Epic、Blizzard、Riot、Roblox、GOG 等（不含纯国服）",
+    "includes": [
+      "Surge/Game/*"
+    ],
+    "excludes": [
+      "Surge/Game/HonorOfKings.list",
+      "Surge/Game/LoLCN.list",
+      "Surge/Game/MinecraftCN.list",
+      "Surge/Game/SteamChina.list",
+      "Surge/Game/TencentGames.list",
+      "Surge/Game/ValorantCN.list",
+      "Surge/Game/WeGame.list",
+      "Surge/Game/WoWCN.list"
+    ]
+  },
+  {
+    "name": "Game-CN",
+    "group": "policy",
+    "title": "国内游戏平台",
+    "description": "蒸汽平台、WeGame、王者荣耀、国服英雄联盟/无畏契约/魔兽/我的世界与腾讯游戏",
+    "includes": [
+      "Surge/Game/HonorOfKings.list",
+      "Surge/Game/LoLCN.list",
+      "Surge/Game/MinecraftCN.list",
+      "Surge/Game/SteamChina.list",
+      "Surge/Game/TencentGames.list",
+      "Surge/Game/ValorantCN.list",
+      "Surge/Game/WeGame.list",
+      "Surge/Game/WoWCN.list"
+    ]
+  },
+  {
+    "name": "China-Direct",
+    "group": "policy",
+    "title": "中国大陆常用服务直连汇总",
+    "description": "跨国内服务、电商、金融银行、政务、交通航旅、外卖快递、国内云、社交、音视频、AI 与国服游戏",
+    "includes": [
+      "Surge/China/*",
+      "Surge/AI/DeepSeek.list",
+      "Surge/AI/Doubao.list",
+      "Surge/AI/Hunyuan.list",
+      "Surge/AI/Kimi.list",
+      "Surge/AI/Kimi-API.list",
+      "Surge/AI/Qianwen.list",
+      "Surge/AI/Qwen.list",
+      "Surge/AI/Qwen-API.list",
+      "Surge/AI/Spark.list",
+      "Surge/AI/StepFun.list",
+      "Surge/AI/Wenxin.list",
+      "Surge/AI/Yuanbao.list",
+      "Surge/AI/Zhipu.list",
+      "Surge/Media/AcFun.list",
+      "Surge/Media/Bilibili.list",
+      "Surge/Media/CCTV.list",
+      "Surge/Media/Douyin.list",
+      "Surge/Media/Douyu.list",
+      "Surge/Media/Huya.list",
+      "Surge/Media/HuyaLive.list",
+      "Surge/Media/IQIYI.list",
+      "Surge/Media/MangoTV.list",
+      "Surge/Media/NetEaseMusic.list",
+      "Surge/Media/QQMusic.list",
+      "Surge/Media/TencentVideo.list",
+      "Surge/Media/Tudou.list",
+      "Surge/Media/Yangshipin.list",
+      "Surge/Media/Youku.list",
+      "Surge/Music/Kugou.list",
+      "Surge/Music/Lizhi.list",
+      "Surge/Music/Migu.list",
+      "Surge/Music/Xiaoyuzhou.list",
+      "Surge/Music/Ximalaya.list",
+      "Surge/Social/WeChat.list",
+      "Surge/Social/Weibo.list",
+      "Surge/Social/Xiaohongshu.list",
+      "Surge/Social/Zhihu.list",
+      "Surge/Productivity/AliyunDrive.list",
+      "Surge/Productivity/BaiduPan.list",
+      "Surge/Productivity/DingTalk.list",
+      "Surge/Productivity/Feishu.list",
+      "Surge/Productivity/TencentMeeting.list",
+      "Surge/Developer/Gitee.list",
+      "Surge/Cloud/Aliyun.list",
+      "Surge/Cloud/BaiduCloud.list",
+      "Surge/Cloud/HuaweiCloud.list",
+      "Surge/Cloud/Qiniu.list",
+      "Surge/Cloud/TencentCloud.list",
+      "Surge/Cloud/Upyun.list",
+      "Surge/Cloud/Volcengine.list",
+      "Surge/Shopping/1688.list",
+      "Surge/Shopping/Dangdang.list",
+      "Surge/Shopping/HuaweiStore.list",
+      "Surge/Shopping/JD.list",
+      "Surge/Shopping/Pinduoduo.list",
+      "Surge/Shopping/SMZDM.list",
+      "Surge/Shopping/Suning.list",
+      "Surge/Shopping/Taobao.list",
+      "Surge/Shopping/Tmall.list",
+      "Surge/Shopping/Vipshop.list",
+      "Surge/Shopping/Xianyu.list",
+      "Surge/Finance/ABC.list",
+      "Surge/Finance/Alipay.list",
+      "Surge/Finance/BankOfChina.list",
+      "Surge/Finance/BankOfCommunications.list",
+      "Surge/Finance/CCB.list",
+      "Surge/Finance/CITIC.list",
+      "Surge/Finance/CMBC.list",
+      "Surge/Finance/ChinaMerchantsBank.list",
+      "Surge/Finance/ICBC.list",
+      "Surge/Finance/JDPay.list",
+      "Surge/Finance/PSBC.list",
+      "Surge/Finance/SPDB.list",
+      "Surge/Finance/Tenpay.list",
+      "Surge/Finance/UnionPay.list",
+      "Surge/Finance/WeChatPay.list",
+      "Surge/Food/Dingdong.list",
+      "Surge/Food/Haidilao.list",
+      "Surge/Food/Hema.list",
+      "Surge/Food/HeyTea.list",
+      "Surge/Food/KFCChina.list",
+      "Surge/Food/Luckin.list",
+      "Surge/Food/McDonaldsChina.list",
+      "Surge/Food/PizzaHutChina.list",
+      "Surge/Food/StarbucksChina.list",
+      "Surge/Airlines/AirChina.list",
+      "Surge/Airlines/ChinaEastern.list",
+      "Surge/Airlines/ChinaSouthern.list",
+      "Surge/Airlines/HainanAir.list",
+      "Surge/Airlines/ShenzhenAir.list",
+      "Surge/Airlines/SichuanAir.list",
+      "Surge/Airlines/SpringAir.list",
+      "Surge/Airlines/Umetrip.list",
+      "Surge/Airlines/VariFlight.list",
+      "Surge/Airlines/XiamenAir.list",
+      "Surge/Transit/BJMTR.list",
+      "Surge/Transit/BeijingBus.list",
+      "Surge/Transit/BeijingTransport.list",
+      "Surge/Transit/Caocao.list",
+      "Surge/Transit/EHi.list",
+      "Surge/Transit/MetroHZ.list",
+      "Surge/Transit/ShanghaiTransport.list",
+      "Surge/Transit/Shenzhou.list",
+      "Surge/Travel/Fliggy.list",
+      "Surge/Travel/HWorld.list",
+      "Surge/Travel/HomeInn.list",
+      "Surge/Travel/JinJiang.list",
+      "Surge/Travel/Mafengwo.list",
+      "Surge/Travel/Qunar.list",
+      "Surge/Travel/Tongcheng.list",
+      "Surge/Travel/Tujia.list",
+      "Surge/Logistics/ChinaPost.list",
+      "Surge/Logistics/Deppon.list",
+      "Surge/Logistics/EMS.list",
+      "Surge/Logistics/JDL.list",
+      "Surge/Logistics/JNT.list",
+      "Surge/Logistics/Kuaidi100.list",
+      "Surge/Logistics/STO.list",
+      "Surge/Logistics/YTO.list",
+      "Surge/Logistics/Yunda.list",
+      "Surge/Logistics/ZTO.list",
+      "Surge/PublicService/BeijingGov.list",
+      "Surge/PublicService/CMA.list",
+      "Surge/PublicService/GovCN.list",
+      "Surge/PublicService/GovernmentServices.list",
+      "Surge/PublicService/GuangdongGov.list",
+      "Surge/PublicService/HealthcareCN.list",
+      "Surge/PublicService/ImmigrationCN.list",
+      "Surge/PublicService/InvoiceCheck.list",
+      "Surge/PublicService/JiangsuGov.list",
+      "Surge/PublicService/LegalAid.list",
+      "Surge/PublicService/NMC.list",
+      "Surge/PublicService/ShanghaiGov.list",
+      "Surge/PublicService/SocialInsurance.list",
+      "Surge/PublicService/StateGrid.list",
+      "Surge/PublicService/TaxCN.list",
+      "Surge/PublicService/Traffic12123.list",
+      "Surge/PublicService/WeatherChina.list",
+      "Surge/SpeedTest/SpeedtestCN.list",
+      "Surge/Game/HonorOfKings.list",
+      "Surge/Game/LoLCN.list",
+      "Surge/Game/MinecraftCN.list",
+      "Surge/Game/SteamChina.list",
+      "Surge/Game/TencentGames.list",
+      "Surge/Game/ValorantCN.list",
+      "Surge/Game/WeGame.list",
+      "Surge/Game/WoWCN.list"
+    ]
+  },
+  {
+    "name": "Network-DNS",
+    "group": "policy",
+    "title": "公共 DNS 与时间服务",
+    "description": "合并全部 DNS 与 NTP 服务（含官方公开 DNS IP，no-resolve）",
+    "includes": [
+      "Surge/Network/*"
+    ]
+  }
+]

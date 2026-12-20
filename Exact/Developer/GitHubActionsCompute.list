@@ -1,6 +1,6 @@
-DOMAIN,hosted-compute-request-orchestrator-prod-iad-01.githubapp.com
-DOMAIN,hosted-compute-request-orchestrator-prod-iad-02.githubapp.com
-DOMAIN,hosted-compute-request-orchestrator-prod-eus-01.githubapp.com
-DOMAIN,hosted-compute-request-orchestrator-prod-eus-02.githubapp.com
 DOMAIN,hosted-compute-request-orchestrator-gccus02-01.githubapp.com
 DOMAIN,hosted-compute-request-orchestrator-gccus02-02.githubapp.com
+DOMAIN,hosted-compute-request-orchestrator-prod-eus-01.githubapp.com
+DOMAIN,hosted-compute-request-orchestrator-prod-eus-02.githubapp.com
+DOMAIN,hosted-compute-request-orchestrator-prod-iad-01.githubapp.com
+DOMAIN,hosted-compute-request-orchestrator-prod-iad-02.githubapp.com

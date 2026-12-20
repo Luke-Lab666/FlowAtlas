@@ -1,9 +1,10 @@
-DOMAIN,www.alipay.com
-DOMAIN,open.alipay.com
+DOMAIN,alipay.com
 DOMAIN,b.alipay.com
-DOMAIN,opendocs.alipay.com
-DOMAIN,render.alipay.com
-DOMAIN,webgw-internet.alipay.com
 DOMAIN,gw.alipayobjects.com
 DOMAIN,i.alipayobjects.com
 DOMAIN,mdn.alipayobjects.com
+DOMAIN,open.alipay.com
+DOMAIN,opendocs.alipay.com
+DOMAIN,render.alipay.com
+DOMAIN,webgw-internet.alipay.com
+DOMAIN,www.alipay.com

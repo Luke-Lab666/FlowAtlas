@@ -1,5 +1,6 @@
 """在本地检查 Surge 规则及来源索引。仅使用 Python 标准库。"""
 import csv
+import ipaddress as ip
 import re
 from collections import defaultdict
 from pathlib import Path
@@ -8,10 +9,31 @@ ROOT = Path(__file__).resolve().parents[1]
 RAW = "https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/"
 LABEL = r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?"
 RULE = re.compile(rf"(DOMAIN|DOMAIN-SUFFIX),((?:{LABEL}\.)+[a-z]{{2,63}})")
+IP_RULE = re.compile(r"(IP-CIDR|IP-CIDR6),([^,\s]+),no-resolve")
+DOMAIN_KINDS = ("DOMAIN", "DOMAIN-SUFFIX")
+IP_KINDS = ("IP-CIDR", "IP-CIDR6")
+
+
+def format_rule(kind, value):
+    if kind in IP_KINDS:
+        return f"{kind},{value},no-resolve"
+    return f"{kind},{value}"
+
+
+def parse_cidr(kind, cidr):
+    net = ip.ip_network(cidr, strict=True)
+    expected = "IP-CIDR" if net.version == 4 else "IP-CIDR6"
+    if kind != expected or str(net) != cidr:
+        raise ValueError(f"IP 规则格式或地址族不规范 {kind},{cidr}")
+    if not net.is_global or net.is_multicast or net.prefixlen == 0:
+        raise ValueError(f"非全球单播地址 {cidr}")
+    return net
 
 
 def load_rules(folder="Surge"):
     rules = {}
+    ip_entries = []
+    allow_ip = folder == "Surge"
     for path in sorted((ROOT / folder).rglob("*.list")):
         name = path.relative_to(ROOT).as_posix()
         lines = path.read_text(encoding="utf-8").splitlines()
@@ -19,20 +41,39 @@ def load_rules(folder="Surge"):
             raise ValueError(f"{name} 为空")
         for number, line in enumerate(lines, 1):
             match = RULE.fullmatch(line)
-            if not match or len(match[2]) > 253:
+            if match and len(match[2]) <= 253:
+                kind, value = match.groups()
+            elif allow_ip:
+                ip_match = IP_RULE.fullmatch(line)
+                if not ip_match:
+                    raise ValueError(f"{name}:{number} 格式错误 {line!r}")
+                kind, value = ip_match.groups()
+                try:
+                    net = parse_cidr(kind, value)
+                except ValueError as exc:
+                    raise ValueError(f"{name}:{number} {exc}") from exc
+                ip_entries.append((net, name))
+            else:
                 raise ValueError(f"{name}:{number} 格式错误 {line!r}")
-            kind, host = match.groups()
-            if host in rules:
-                raise ValueError(f"{name}:{number} 与 {rules[host][1]} 重复 {host}")
-            rules[host] = (kind, name)
+            if value in rules:
+                raise ValueError(f"{name}:{number} 与 {rules[value][1]} 重复 {value}")
+            rules[value] = (kind, name)
     if not rules:
         raise ValueError("未找到规则")
-    for host, (_, name) in rules.items():
-        parts = host.split(".")
+    for value, (kind, name) in rules.items():
+        if kind not in DOMAIN_KINDS:
+            continue
+        parts = value.split(".")
         for i in range(1, len(parts)):
             parent = ".".join(parts[i:])
             if parent in rules and rules[parent][0] == "DOMAIN-SUFFIX":
-                raise ValueError(f"{name} 的 {host} 被 {rules[parent][1]} 的 {parent} 覆盖")
+                raise ValueError(f"{name} 的 {value} 被 {rules[parent][1]} 的 {parent} 覆盖")
+    last = {}
+    for net, name in sorted(ip_entries, key=lambda item: (item[0].version, item[0])):
+        prev = last.get(net.version)
+        if prev and prev[0].overlaps(net):
+            raise ValueError(f"服务 IP 网段重叠 {prev[1]}:{prev[0]} / {name}:{net}")
+        last[net.version] = (net, name)
     return rules
 
 
@@ -40,8 +81,9 @@ def check_specific(rules, documented):
     """A detail must narrow one base file without copying pending hosts."""
     details = load_rules("Specific")
     by_parent = defaultdict(set)
-    for host, (_, name) in rules.items():
-        by_parent[name].add(host)
+    for host, (kind, name) in rules.items():
+        if kind in DOMAIN_KINDS:
+            by_parent[name].add(host)
     by_file = defaultdict(list)
     for host, (kind, name) in details.items():
         if kind != "DOMAIN":
@@ -102,7 +144,7 @@ def check_sources(rules):
     section_source = None
     reference = re.compile(r"\]\(https://[^/\s)]+(?:/[^\s)]*)?\)")
     for line in (ROOT / "SOURCES.md").read_text(encoding="utf-8").splitlines():
-        if line.startswith("#"):
+        if line.startswith("# ") or line.startswith("## "):
             section_source = reference.search(line) if line.startswith("## [") else None
         if not line.startswith("| ["):
             continue
@@ -113,12 +155,22 @@ def check_sources(rules):
         if not link or not names:
             raise ValueError(f"来源索引格式错误 {line}")
         for pattern in names:
-            suffix = pattern.startswith("*.")
-            host = pattern[2:] if suffix else pattern
-            kind = "DOMAIN-SUFFIX" if suffix else "DOMAIN"
-            if rules.get(host) != (kind, link[1]):
+            if "/" in pattern:
+                try:
+                    net = ip.ip_network(pattern, strict=True)
+                except ValueError as exc:
+                    raise ValueError(f"来源 CIDR 格式错误 {link[1]} {pattern}") from exc
+                key = str(net)
+                kind = "IP-CIDR" if net.version == 4 else "IP-CIDR6"
+            elif pattern.startswith("*."):
+                key = pattern[2:]
+                kind = "DOMAIN-SUFFIX"
+            else:
+                key = pattern
+                kind = "DOMAIN"
+            if rules.get(key) != (kind, link[1]):
                 raise ValueError(f"来源与文件不一致 {link[1]} {pattern}")
-            documented.add(host)
+            documented.add(key)
     if not documented:
         raise ValueError("来源索引为空")
     return documented
@@ -129,18 +181,18 @@ def check_pending(rules, documented):
     pending = set()
     review = (ROOT / "REVIEW.md").read_text(encoding="utf-8")
     for line in review.splitlines():
-        if "`DOMAIN" not in line:
+        if "`DOMAIN" not in line and "`IP-CIDR" not in line:
             continue
         link = re.search(r"\]\((Surge/[^)]+\.list)\)", line)
-        entry = re.search(r"`(DOMAIN(?:-SUFFIX)?),([^`]+)`", line)
+        entry = re.search(r"`(DOMAIN(?:-SUFFIX)?|IP-CIDR6?),([^,`]+)(?:,no-resolve)?`", line)
         if not link or not entry:
             raise ValueError(f"待补证记录格式错误 {line}")
-        kind, host = entry.groups()
-        if rules.get(host) != (kind, link[1]):
-            raise ValueError(f"待补证记录与文件不一致 {link[1]} {host}")
-        if host in documented or host in pending:
-            raise ValueError(f"来源或待补证状态重复 {host}")
-        pending.add(host)
+        kind, value = entry.groups()
+        if rules.get(value) != (kind, link[1]):
+            raise ValueError(f"待补证记录与文件不一致 {link[1]} {value}")
+        if value in documented or value in pending:
+            raise ValueError(f"来源或待补证状态重复 {value}")
+        pending.add(value)
     missing = rules.keys() - documented - pending
     if missing:
         raise ValueError(f"缺少来源或待补证记录 {sorted(missing)}")
@@ -152,7 +204,8 @@ if __name__ == "__main__":
     documented = check_sources(rules)
     pending = check_pending(rules, documented)
     details = check_specific(rules, documented)
+    ip_count = sum(kind in IP_KINDS for kind, _ in rules.values())
     print(f"{len(load_samples(rules))} 个 DNS 子域样本")
-    print(f"{len({name for _, name in rules.values()})} 份文件，{len(rules)} 条规则，"
-          f"{len(documented)} 条有出处，{len(pending)} 条待补证")
+    print(f"{len({name for _, name in rules.values()})} 份文件，{len(rules)} 条规则"
+          f"（含 {ip_count} 条服务 IP），{len(documented)} 条有出处，{len(pending)} 条待补证")
     print(f"另有 {len(details)} 条可选细分规则")

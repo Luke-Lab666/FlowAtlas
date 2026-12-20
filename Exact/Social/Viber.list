@@ -1,4 +1,5 @@
-DOMAIN,www.viber.com
-DOMAIN,download.viber.com
-DOMAIN,download.cdn.viber.com
 DOMAIN,chatapi.viber.com
+DOMAIN,download.cdn.viber.com
+DOMAIN,download.viber.com
+DOMAIN,viber.com
+DOMAIN,www.viber.com

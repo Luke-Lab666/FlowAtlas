@@ -13,7 +13,7 @@ def owner(host, rules, documented):
         key = ".".join(labels[i:])
         if key in documented:
             kind, path = rules[key]
-            if i == 0 or kind == "DOMAIN-SUFFIX":
+            if kind in check.DOMAIN_KINDS and (i == 0 or kind == "DOMAIN-SUFFIX"):
                 return path
     raise ValueError(f"精确主机缺少已补证的主库规则 {host}")
 
@@ -42,8 +42,11 @@ def collect(rules, documented, details):
 def files(by_host):
     grouped = defaultdict(list)
     for host, path in by_host.items():
-        grouped[path].append("DOMAIN," + host + "\n")
-    return {path: "".join(lines) for path, lines in grouped.items()}
+        grouped[path].append(host)
+    return {
+        path: "".join("DOMAIN," + host + "\n" for host in sorted(hosts))
+        for path, hosts in grouped.items()
+    }
 
 
 def target(path):

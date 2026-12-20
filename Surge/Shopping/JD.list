@@ -12,6 +12,5 @@ DOMAIN,h5.m.jd.com
 DOMAIN,app.jd.com
 DOMAIN,passport.jd.com
 DOMAIN,open.jd.com
-DOMAIN,img10.360buyimg.com
-DOMAIN,img12.360buyimg.com
-DOMAIN,misc.360buyimg.com
+DOMAIN-SUFFIX,360buyimg.com
+DOMAIN,jd.com

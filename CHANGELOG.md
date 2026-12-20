@@ -1,5 +1,13 @@
 # 变更记录
 
+## 第十三阶段 · Surge 实战化与聚合发布
+
+- 新增 [聚合规则目录](BUNDLES.md) 与声明式清单 [tools/bundles.json](tools/bundles.json)，自动编译 25 份 `RULE-SET`（14 份生态全家桶 + 11 份策略组聚合）与 22 份 Surge 原生纯域名 `DOMAIN-SET`。
+- 主库支持第一方官方服务 IP（强制 `no-resolve`），接入 [Telegram 官方 CIDR](Surge/Social/Telegram.list) 与 Cloudflare / Google / AliDNS / Quad9 官方 DNS IP，新增 [tools/service_ips.py](tools/service_ips.py) 同步校验。
+- 实测核验并补齐 294 处 HTTPS 裸域、63 处 `www.*` 入口及 JD、阿里公共 CDN、美团/点评、滴滴、AWS 控制台、Oracle Cloud、Gemini、ProtonMail、Disney+ 等高频实战缺口（371 个新增域名全部通过 Google DoH 解析核验，新增聚合包与服务 IP 已通过 Surge 官方解析器 `6012000` 校验）。
+- `Regions/APNIC/` 为 8 个地区同步新增 IPv4+IPv6 合并版（如 `CN.list`），`tools/regions.py` 扩展支持本地处理 ARIN/RIPE 统计文件并补充 `no-resolve` 接入说明。
+- 修复 `build.py` / `check.py` / `verify_links.py` 细节，为 `dns_report.py` 增加 DoH 观测模式，新增本地离线抓包回放工具 [tools/surge_trace.py](tools/surge_trace.py)。详见 [第十三阶段核验](AUDIT-13.md)。
+
 ## v1.0.0 · 第十二阶段
 
 - [核验记录](AUDIT-12.md)列出 Surge 官方解析器和 1,734 个订阅链接的检查结果。未进行真机测试。

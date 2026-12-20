@@ -1,9 +1,9 @@
-DOMAIN,dhi.io
-DOMAIN,docker-pinata-support.s3.amazonaws.com
 DOMAIN,api.docker.com
 DOMAIN,auth.docker.com
 DOMAIN,auth.docker.io
 DOMAIN,desktop.docker.com
+DOMAIN,dhi.io
+DOMAIN,docker-pinata-support.s3.amazonaws.com
 DOMAIN,docker.com
 DOMAIN,docs.docker.com
 DOMAIN,hub.docker.com

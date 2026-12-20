@@ -2,39 +2,71 @@
 import argparse
 import csv
 import hashlib
+import http.client
 import re
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from http.client import HTTPException
 from pathlib import Path
-from urllib.parse import quote, unquote
+from urllib.parse import quote, unquote, urlsplit
 from urllib.request import HTTPRedirectHandler, build_opener
 
 from check import ROOT, RAW
 
-CATALOGS = {"CATALOG.md": ("Surge", "Regions"), "EXACT.md": ("Exact",),
-            "SPECIFIC.md": ("Specific",)}
+CATALOGS = {
+    "CATALOG.md": ("Surge", "Regions"),
+    "EXACT.md": ("Exact",),
+    "SPECIFIC.md": ("Specific",),
+    "BUNDLES.md": ("Bundles/RuleSet", "Bundles/DomainSet"),
+}
+USER_AGENT = "FlowAtlas/1.1 (+https://github.com/Luke-Lab666/FlowAtlas)"
+_THREAD_LOCAL = threading.local()
+
+
+def _parse_standard_row(doc, number, line, expected):
+    row = re.fullmatch(r"\| \[[^]]+\]\(([^)]+)\) \| .* \| \[原文\]\(([^)]+)\) \|", line)
+    if not row or line.count("[原文](") != 1:
+        raise ValueError(f"{doc}:{number} 目录行格式错误")
+    return [(row[1], row[2])]
+
+
+def _parse_bundle_row(doc, number, line, expected):
+    pairs = re.findall(r"\[[^]]+\]\((Bundles/(?:RuleSet|DomainSet)/[^)]+\.list)\) · \[原文\]\(([^)]+)\)", line)
+    if not pairs or len(pairs) != line.count("[原文]("):
+        raise ValueError(f"{doc}:{number} 聚合目录行格式错误")
+    return pairs
 
 
 def index(root=ROOT):
     links = {}
     for doc, folders in CATALOGS.items():
-        expected = {p.relative_to(root).as_posix() for folder in folders
-                    for p in (root / folder).rglob("*.list")}
-        for number, line in enumerate((root / doc).read_text(encoding="utf-8").splitlines(), 1):
-            if not line.startswith("| [") and "[原文](" not in line:
+        expected = {
+            p.relative_to(root).as_posix()
+            for folder in folders
+            if (root / folder).exists()
+            for p in (root / folder).rglob("*.list")
+        }
+        doc_path = root / doc
+        if not doc_path.exists():
+            if expected:
+                raise ValueError(f"缺少目录文件 {doc}")
+            continue
+        parser = _parse_bundle_row if doc == "BUNDLES.md" else _parse_standard_row
+        for number, line in enumerate(doc_path.read_text(encoding="utf-8").splitlines(), 1):
+            if not line.startswith("| ") or "[原文](" not in line:
+                if line.startswith("| [") and doc != "BUNDLES.md":
+                    raise ValueError(f"{doc}:{number} 目录行格式错误")
                 continue
-            row = re.fullmatch(r"\| \[[^]]+\]\(([^)]+)\) \| .* \| \[原文\]\(([^)]+)\) \|", line)
-            if not row or line.count("[原文](") != 1:
-                raise ValueError(f"{doc}:{number} 目录行格式错误")
-            name = unquote(row[1])
-            if name not in expected or row[1] != quote(name) or row[2] != RAW + quote(name):
-                raise ValueError(f"{doc}:{number} 文件或原文链接错误、重复 {name}")
-            expected.remove(name)
-            data = (root / name).read_bytes()
-            if not data.endswith(b"\n") or b"\r" in data or not data.isascii():
-                raise ValueError(f"{name} 需要无 BOM 的 ASCII 文本及 LF 行尾")
-            links[name] = row[2]
+            for rel_encoded, raw_url in parser(doc, number, line, expected):
+                name = unquote(rel_encoded)
+                if name not in expected or rel_encoded != quote(name) or raw_url != RAW + quote(name):
+                    raise ValueError(f"{doc}:{number} 文件或原文链接错误、重复 {name}")
+                expected.remove(name)
+                data = (root / name).read_bytes()
+                if not data.endswith(b"\n") or b"\r" in data or not data.isascii():
+                    raise ValueError(f"{name} 需要无 BOM 的 ASCII 文本及 LF 行尾")
+                links[name] = raw_url
         if expected:
             raise ValueError(f"{doc} 漏列 {sorted(expected)}")
     if not links:
@@ -47,22 +79,66 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 
+def _get_conn(host, port):
+    pool = getattr(_THREAD_LOCAL, "conns", None)
+    if pool is None:
+        pool = {}
+        _THREAD_LOCAL.conns = pool
+    key = (host, port)
+    conn = pool.get(key)
+    if conn is None:
+        conn = http.client.HTTPSConnection(host, port, timeout=15)
+        pool[key] = conn
+    return conn, pool, key
+
+
+def fetch_raw(url, limit):
+    """Fetch via persistent HTTPSConnection when available (no redirects)."""
+    parts = urlsplit(url)
+    host = parts.hostname
+    port = parts.port or 443
+    target = parts.path + (f"?{parts.query}" if parts.query else "")
+    conn, pool, key = _get_conn(host, port)
+    try:
+        conn.request("GET", target, headers={"User-Agent": USER_AGENT, "Connection": "keep-alive"})
+        response = conn.getresponse()
+        body = response.read(limit)
+        # Drain any trailing unread byte cleanly before reusing the connection.
+        if response.read(1):
+            conn.close()
+            pool.pop(key, None)
+        return response.status, body
+    except (OSError, HTTPException):
+        conn.close()
+        pool.pop(key, None)
+        raise
+
+
 def compare(item):
     name, url = item
     data = (ROOT / name).read_bytes()
-    opener = build_opener(NoRedirect)
+    use_opener = build_opener is not _ORIG_BUILD_OPENER
+    opener = build_opener(NoRedirect) if use_opener else None
     for delay in (0, 2, 5):
         if delay:
             time.sleep(delay)
         try:
-            with opener.open(url, timeout=15) as response:
-                if response.status == 200 and response.read(len(data) + 1) == data:
-                    status = "一致"
-                    break
-                status = f"HTTP {response.status} 状态或内容不符"
+            if use_opener:
+                with opener.open(url, timeout=15) as response:
+                    status_code = response.status
+                    body = response.read(len(data) + 1)
+            else:
+                status_code, body = fetch_raw(url, len(data) + 1)
+            if status_code == 200 and body == data:
+                status = "一致"
+                break
+            status = f"HTTP {status_code} 状态或内容不符"
         except (OSError, HTTPException) as error:
             status = str(error)
     return name, url, hashlib.sha256(data).hexdigest(), status
+
+
+_ORIG_BUILD_OPENER = build_opener
 
 
 def main():

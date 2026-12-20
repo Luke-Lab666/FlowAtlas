@@ -11,6 +11,10 @@
       "prefixes": 2016,
       "sha256": "ec82ea96a5d3e5dadeb2b58a7edf43c804e2488ea75fb49fde5a5874d291082d"
     },
+    "CN.list": {
+      "prefixes": 7513,
+      "sha256": "ed3afe9b7ea69ba65a6a34c6ec6326b9bca592d0cc625d9a4c07f63d9317e8d2"
+    },
     "HK-IPv4.list": {
       "prefixes": 2513,
       "sha256": "e7ac28d3bd1ed6eb6ae97226d7934131123f829186d8a408b5cb62869db9d8cf"
@@ -18,6 +22,10 @@
     "HK-IPv6.list": {
       "prefixes": 719,
       "sha256": "6d0ca6ad2ef372321abf1bb5750118b27cbe73feeff2f50684a00baaf78474ce"
+    },
+    "HK.list": {
+      "prefixes": 3232,
+      "sha256": "edccbbce929843161d32fcc9f41e17b925f5f2ea6ce6a3e82e1e0dd1970db31f"
     },
     "MO-IPv4.list": {
       "prefixes": 30,
@@ -27,6 +35,10 @@
       "prefixes": 11,
       "sha256": "cd2729f716312d539e99ed5ef1f0897d84f2a5e5e6acb7e00f424ab4c25b3d70"
     },
+    "MO.list": {
+      "prefixes": 41,
+      "sha256": "33595a7739219ef0f76cdd60c98e125d9372511e623ae899318b83a4f4feefb4"
+    },
     "TW-IPv4.list": {
       "prefixes": 731,
       "sha256": "1125734f9a11f961bf417c56482f1ec5ac4daaa0f1388172a8c3361e2f2b9202"
@@ -34,6 +46,10 @@
     "TW-IPv6.list": {
       "prefixes": 312,
       "sha256": "0024bb50c401dbd983448428ac747a3db41addfe7fb33ab2cdaae3312abc27e6"
+    },
+    "TW.list": {
+      "prefixes": 1043,
+      "sha256": "b99d51e1d1a43de7885e0261fef8bd380063c6bccb1f50008b570a4359576297"
     },
     "JP-IPv4.list": {
       "prefixes": 3149,
@@ -43,6 +59,10 @@
       "prefixes": 647,
       "sha256": "3673dd0b12b6e0c5cd05595ba989822cca2b4c1a36120b8f527622453320cbda"
     },
+    "JP.list": {
+      "prefixes": 3796,
+      "sha256": "4a5891e794f81339cb0b78d53720dbe994bfeaa3c2eafd47cd8da957bbcb5ec5"
+    },
     "KR-IPv4.list": {
       "prefixes": 992,
       "sha256": "e21e1f985b2b3633b43b2a70d986b550af34902dadf89908ffa97beff50346f4"
@@ -50,6 +70,10 @@
     "KR-IPv6.list": {
       "prefixes": 137,
       "sha256": "a2609b8d03fd75cc7525698e8dd2856baef561977af1b718d5133d4c70f3f2bb"
+    },
+    "KR.list": {
+      "prefixes": 1129,
+      "sha256": "84b21ec390b2d9d29b9f7b5235cc7ac53173a06cde0208a2995c16343ae09690"
     },
     "SG-IPv4.list": {
       "prefixes": 1642,
@@ -59,6 +83,10 @@
       "prefixes": 443,
       "sha256": "a54892d4f0feb7e8c08a40c1c7c8cf67b21eeb8957d913ce0c053191d09c8111"
     },
+    "SG.list": {
+      "prefixes": 2085,
+      "sha256": "1a99c9d2ff03537769c3d0444a5ea9b36fcc4e81fbb1003f97a082a2699aeaa7"
+    },
     "AU-IPv4.list": {
       "prefixes": 5591,
       "sha256": "3c280dee55e42a539998942147eca8e5eca9a4cd2f753f411fd14ae473d58a36"
@@ -66,6 +94,10 @@
     "AU-IPv6.list": {
       "prefixes": 1656,
       "sha256": "e71aa58d9887b0c14a72435ac5bc62ab2b03848f7b747dfa77e0339f57ad3d03"
+    },
+    "AU.list": {
+      "prefixes": 7247,
+      "sha256": "f79ec678baa99862e248a06696af7effadfcf2c3d1bd1757f44382f83d691a31"
     }
   }
 }

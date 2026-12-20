@@ -1,4 +1,5 @@
-DOMAIN,www.netlify.com
+DOMAIN,api.netlify.com
 DOMAIN,app.netlify.com
 DOMAIN,docs.netlify.com
-DOMAIN,api.netlify.com
+DOMAIN,netlify.com
+DOMAIN,www.netlify.com

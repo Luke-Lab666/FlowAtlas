@@ -23,6 +23,7 @@ jobs:
           git fetch --depth=1 --no-tags "https://github.com/${GITHUB_REPOSITORY}.git" "$GITHUB_SHA"
           git checkout --detach FETCH_HEAD
           python3 -B -m unittest discover -s tools -v
+          python3 -B tools/audit.py
           python3 -B tools/build.py --output dist
           (cd dist && sha256sum --check SHA256SUMS && cat SHA256SUMS)
       - name: Attach verified files to the matching empty draft
@@ -36,5 +37,5 @@ jobs:
           tag=$(gh api "$endpoint" | jq -er --arg sha "$GITHUB_SHA" '
             select(.draft and .target_commitish == $sha and (.assets | length) == 0)
             | .tag_name | select(test("^v[0-9]+[.][0-9]+[.][0-9]+$"))')
-          gh release upload "$tag" -R "$GITHUB_REPOSITORY" dist/Surge-{Rules,Sourced,Exact,Specific,APNIC}.zip dist/SHA256SUMS
-          gh api "$endpoint" | jq -e '.draft and (.assets | length) == 6'
+          gh release upload "$tag" -R "$GITHUB_REPOSITORY" dist/Surge-{Rules,Bundles,DomainSet,Exact,Specific,APNIC}.zip dist/SHA256SUMS
+          gh api "$endpoint" | jq -e '.draft and (.assets | length) == 7'

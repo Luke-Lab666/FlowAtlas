@@ -1,0 +1,24 @@
+# FlowAtlas Bundle: Steam (RULE-SET)
+# Rules: 21 (DOMAIN: 19, DOMAIN-SUFFIX: 2)
+# Sources: 5 files
+DOMAIN,api.steampowered.com
+DOMAIN,avatars.fastly.steamstatic.com
+DOMAIN,avatars.steamstatic.com
+DOMAIN,cdn.fastly.steamstatic.com
+DOMAIN,checkout.steampowered.com
+DOMAIN,clan.fastly.steamstatic.com
+DOMAIN,community.fastly.steamstatic.com
+DOMAIN,community.steamstatic.com
+DOMAIN,help.steampowered.com
+DOMAIN,login.steampowered.com
+DOMAIN,partner.steam-api.com
+DOMAIN,partner.steamgames.com
+DOMAIN,partner.steampowered.com
+DOMAIN,shared.fastly.steamstatic.com
+DOMAIN,steamcdn-a.akamaihd.net
+DOMAIN,store.fastly.steamstatic.com
+DOMAIN,store.steampowered.com
+DOMAIN,store.steamstatic.com
+DOMAIN,video.fastly.steamstatic.com
+DOMAIN-SUFFIX,steamcommunity.com
+DOMAIN-SUFFIX,steamcontent.com

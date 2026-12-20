@@ -1,4 +1,5 @@
-DOMAIN,www.adyen.com
-DOMAIN,docs.adyen.com
+DOMAIN,adyen.com
 DOMAIN,ca-live.adyen.com
 DOMAIN,ca-test.adyen.com
+DOMAIN,docs.adyen.com
+DOMAIN,www.adyen.com

@@ -1,15 +1,73 @@
-"""Query the local resolver. A missing apex does not invalidate a suffix rule."""
+"""Query local resolver or DoH. A missing apex does not invalidate a suffix rule."""
 import argparse
 import csv
+import json
 import socket
 import sys
 import time
+import urllib.parse
+import urllib.request
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
+import check
 import exact
 from check import load_rules, check_sources, check_specific, load_samples
+
+DOH_ENDPOINTS = {
+    "google": "https://dns.google/resolve",
+    "cloudflare": "https://cloudflare-dns.com/dns-query",
+}
+USER_AGENT = "FlowAtlas/1.1 (+https://github.com/Luke-Lab666/FlowAtlas)"
+
+
+def doh_query(endpoint, host, qtype, timeout=8):
+    url = f"{endpoint}?name={urllib.parse.quote(host)}&type={qtype}"
+    req = urllib.request.Request(
+        url,
+        headers={"Accept": "application/dns-json", "User-Agent": USER_AGENT},
+    )
+    with urllib.request.urlopen(req, timeout=timeout) as response:
+        if response.status != 200:
+            raise OSError(f"HTTP {response.status}")
+        return json.loads(response.read().decode("utf-8"))
+
+
+def lookup_doh(item, provider="google", timeout=8):
+    host, (kind, path) = item
+    endpoint = DOH_ENDPOINTS[provider]
+    result = "解析异常"
+    for attempt in range(2):
+        try:
+            statuses = []
+            has_addr = False
+            for qtype in ("A", "AAAA"):
+                payload = doh_query(endpoint, host, qtype, timeout=timeout)
+                statuses.append(payload.get("Status"))
+                if any(ans.get("type") in (1, 28) for ans in payload.get("Answer", [])):
+                    has_addr = True
+                    break
+            if has_addr:
+                result = "已解析"
+                break
+            if kind == "DOMAIN-SUFFIX":
+                soa = doh_query(endpoint, host, "SOA", timeout=timeout)
+                if soa.get("Status") == 3:
+                    result = "后缀NXDOMAIN"
+                elif soa.get("Answer") or soa.get("Authority"):
+                    result = "根域无记录(活区)"
+                else:
+                    result = "根域无记录"
+                break
+            if all(s in (0, 3) for s in statuses):
+                result = "主机无记录"
+                break
+        except (OSError, ValueError):
+            result = "解析异常"
+        if not attempt:
+            time.sleep(0.5)
+    return path, kind, host, result
 
 
 def lookup(item):
@@ -34,17 +92,19 @@ def query_rules(rules):
     documented = check_sources(rules)
     details = check_specific(rules, documented)
     hosts = exact.collect(rules, documented, details)
+    domain_base = {h: v for h, v in rules.items() if v[0] in check.DOMAIN_KINDS}
     extra = {h: ("DOMAIN", exact.target(path)) for h, path in hosts.items()}
-    return extra | details | rules
+    return extra | details | domain_base
 
 
-def observe(rules, samples):
+def observe(rules, samples, *, doh=None, timeout=8):
     # Reuse answers for samples already covered by an optional DOMAIN file.
     queries = rules.copy()
     for suffix, host in samples.items():
         queries.setdefault(host, ("DOMAIN", rules[suffix][1]))
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        answers = {row[2]: row for row in pool.map(lookup, sorted(queries.items()))}
+    worker = (lambda item: lookup_doh(item, provider=doh, timeout=timeout)) if doh else lookup
+    with ThreadPoolExecutor(max_workers=8 if doh else 6) as pool:
+        answers = {row[2]: row for row in pool.map(worker, sorted(queries.items()))}
     rows = [answers[host] for host in sorted(rules)]
     probes = [(suffix, answers[suffix][-1], host, answers[host][-1])
               for suffix, host in sorted(samples.items())]
@@ -55,11 +115,14 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--csv", help="Write per-host results to this local file")
     parser.add_argument("--samples-csv", help="Write separate suffix and sample observations")
+    parser.add_argument("--doh", choices=sorted(DOH_ENDPOINTS),
+                        help="Query via DNS-over-HTTPS instead of local OS resolver")
+    parser.add_argument("--timeout", type=int, default=8, help="Per-request timeout for DoH mode")
     args = parser.parse_args()
     stamp = datetime.now(timezone.utc).isoformat(timespec="seconds")
     rules = load_rules()
     samples = load_samples(rules)
-    rows, probes = observe(query_rules(rules), samples)
+    rows, probes = observe(query_rules(rules), samples, doh=args.doh, timeout=args.timeout)
     if args.csv:
         with open(args.csv, "w", encoding="utf-8-sig", newline="") as stream:
             writer = csv.writer(stream)
