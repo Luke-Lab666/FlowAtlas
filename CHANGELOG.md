@@ -1,5 +1,12 @@
 # 变更记录
 
+## 未发布（main）
+
+- **高频核心服务补全**：依据 Apple 官方文档（`HT203609`、`101555`）与 Google DoH 核验，扩充 [Apple Push (APNs)](Surge/Apple/Push.list)（补齐 `init-p01md.apple.com`、Akamai 推送域及 8 条官方 APNs IPv4/IPv6 网段，[Apple 聚合包](Bundles/RuleSet/Apple.list)同步转为仅提供 `RULE-SET`）、[App Store](Surge/Apple/AppStore.list)（新增 7 个 `*.itunes.apple.com` 下载与购单主机）、[Apple Intelligence](Surge/Apple/AppleIntelligence.list)（补齐 `apple-relay.mask.apple-dns.net`）、[YouTube](Surge/Media/YouTube.list)（补齐 `yt3.googleusercontent.com`）与 [Telegram](Surge/Social/Telegram.list)（补齐 `cdn-telegram.org`、`telesco.pe`、`tx.me`、`tg.dev`、`tdesktop.com`、`comments.app`、`fragment.com` 及其精确主机）。
+- **国内/海外双域拆分**：将原先混入 `*-Global` 聚合包的 14 处国内域名拆分为独立原子文件（如 `SiliconFlowCN`、`MiniMaxCN`、`KlingCN`、`MiHoYo`、`PUBGCN`、`TapTapCN`、`Huolala`、`AirbnbCN`、`HiltonCN`、`HotelsCN`、`VisaCN`，并将 `FamilyMart` 归入 `China-Direct`），避免国内请求被海外聚合包误命中。
+- **Pages 性能与交互优化**：搜索输入增加防抖与竞态保护；非 IP/网段查询跳过扫描 52,172 条地区 CIDR 行，合并地区文件直接复用分协议匹配结果；详情抽屉打开非截断大包时自动滚动定位首个命中行；改进直达链接的容错提示。
+- **工具链与文档整理**：修复 `build_pages.py` 跨目录 `root` 传递、URL 解码与全量规则不变量校验；更新 `test_pages.py` 过时固件并补齐跨项重叠与全量镜像负向测试；`surge_trace.py` 改用 `not addr.is_global` 正确归类 `100.64.0.0/10`（CGNAT / Tailscale）；`verify_links.py` 代理分支补齐 `User-Agent`；`check.yml` 新增 `pull_request` 触发；重构 [README.md](README.md) 结构并补齐漏列的 `AI` 聚合包与文档同步项。
+
 ## v1.1.1 · 规则目录和维护工具修复
 
 - 订阅按钮只复制 URL。删除预设策略组合，保留全部订阅路径和规则内容。增加聚合包交集说明及多租户后缀提示。

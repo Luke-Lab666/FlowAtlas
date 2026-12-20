@@ -59,7 +59,7 @@ python3 tools/audit.py --csv dist/coverage.csv
 
 - 同一聚合包内自动去重、吸收已被同包后缀覆盖的冗余主机，并按规则类型稳定排序。
 - 纯域名聚合包同时生成 `Bundles/RuleSet/<Name>.list` 与 `Bundles/DomainSet/<Name>.list`。
-- 包含服务 IP 规则的聚合包（如 `Telegram`、`Social-Global`、`Network-DNS`）仅生成 `Bundles/RuleSet/<Name>.list`，避免在 Surge 中误用 `DOMAIN-SET` 导致丢失 IP 规则。
+- 包含服务 IP 规则的聚合包（如 `Apple`、`Telegram`、`Social-Global`、`Network-DNS`）仅生成 `Bundles/RuleSet/<Name>.list`，避免在 Surge 中误用 `DOMAIN-SET` 导致丢失 IP 规则。
 - 直接编辑 `Bundles/` 下的文件会在下次 `--refresh` 时被覆盖；调整聚合范围请修改 `tools/bundles.json`。
 
 ### 精确版维护
