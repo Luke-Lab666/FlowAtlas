@@ -1,6 +1,6 @@
 # 变更记录
 
-## 未发布（main）
+## v2.1.1 · Google 全球域补全与生态聚合包根后缀升格
 
 - **Google 全球官方域补全与生态全家桶根后缀升格（主库达 4,246 条）**：
   - 依据 Google 官方 `supported_domains` 清单与 Google DoH / 权威 NS 独立核验，补齐全部剩余 **139 个海外 Google 地区搜索 ccTLD**（覆盖全球 186 个非 `.cn` 地区站）及 **58 个** Google 旗下第一方产品与功能域（`bdn.dev`、`floonet.goog`、`googleflights.net`、`crashlytics.com`、`widevine.com`、`google.org`、`google.net`、`google.io`、`gvt5-7/9.com`、`gmodules.com`、`recaptcha.com`、`virustotal.com`、`apigee.com`、`looker.com`、`mandiant.com`、`chronicle.security`、`dialogflow.com`、`firebase.com`、`deepmind.com`、`v8.dev`、`lit.dev` 及 `.google` 品牌域；严格排除停放域、死域、非官方域与广告追踪域）。
