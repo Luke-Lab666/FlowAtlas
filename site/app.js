@@ -638,7 +638,8 @@
         `<button type="button" class="btn btn-sm" id="copyRsBtn">复制 RULE-SET 引用</button>`,
         `<a class="btn btn-sm" href="${escapeHtml(item.domainSetMirrorUrl)}" target="_blank" rel="noopener">DOMAIN-SET 镜像</a>`,
         `<a class="btn btn-sm" href="${escapeHtml(item.mirrorUrl)}" target="_blank" rel="noopener">RULE-SET 镜像</a>`,
-        `<a class="btn btn-sm" href="${escapeHtml(item.domainSetUrl)}" target="_blank" rel="noopener">GitHub Raw</a>`,
+        `<a class="btn btn-sm" href="${escapeHtml(item.domainSetUrl)}" target="_blank" rel="noopener">DOMAIN-SET Raw</a>`,
+        `<a class="btn btn-sm" href="${escapeHtml(item.rawUrl)}" target="_blank" rel="noopener">RULE-SET Raw</a>`,
         `<button type="button" class="btn btn-sm" id="copyShareLinkBtn">分享链接</button>`,
         `<a class="btn btn-sm" href="${escapeHtml(item.githubUrl)}" target="_blank" rel="noopener">GitHub</a>`,
       );

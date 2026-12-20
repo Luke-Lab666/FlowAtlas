@@ -6,6 +6,7 @@ import unittest
 from pathlib import Path
 
 import build_pages
+import bundles
 import check
 
 EMOJI_RE = re.compile(r"[\U0001F300-\U0001FAFF\u2600-\u27BF]")
@@ -72,6 +73,8 @@ class PagesTests(unittest.TestCase):
             self.assertEqual(len(published_lists), summary["listMirrorCount"])
             self.assertEqual(summary["listMirrorCount"], len(all_items) + summary["bundleDomainSetCount"])
             mirror_prefix = build_pages.PAGES_LISTS_BASE
+            all_ds_urls = set()
+            all_rs_urls = set()
 
             for item in all_items:
                 for forbidden in ("modulePath", "moduleUrl", "moduleRawUrl", "installUrl"):
@@ -84,6 +87,8 @@ class PagesTests(unittest.TestCase):
                 self.assertTrue(item["githubUrl"].startswith(build_pages.REPO_BLOB))
                 self.assertIn(mirror_prefix, item["example"])
                 self.assertIn(check.RAW, item["example"])
+                all_rs_urls.add(item["mirrorUrl"])
+                all_rs_urls.add(item["rawUrl"])
 
                 # Mirrored .list file matches repository source file byte-for-byte
                 built_list = out / "lists" / item["id"]
@@ -96,7 +101,9 @@ class PagesTests(unittest.TestCase):
                     l.strip() for l in disk_bytes.decode("utf-8").splitlines()
                     if l.strip() and not l.strip().startswith("#")
                 ]
-                actual_has_ip = any(l.startswith(("IP-CIDR,", "IP-CIDR6,")) for l in disk_lines)
+                disk_kinds = {l.split(",")[0] for l in disk_lines}
+                actual_has_ip = bool(disk_kinds & set(check.IP_KINDS))
+                has_ruleset_only_kind = bool(disk_kinds & bundles.RULE_SET_ONLY_KINDS)
                 self.assertEqual(item["hasIp"], actual_has_ip, f"hasIp mismatch for {item['id']}")
 
                 active_example_lines = [
@@ -104,33 +111,50 @@ class PagesTests(unittest.TestCase):
                     if l.strip() and not l.strip().startswith("#")
                 ]
                 self.assertTrue(active_example_lines, f"empty example for {item['id']}")
+                for ex in active_example_lines:
+                    ex_parts = ex.split(",")
+                    if ex_parts[0] == "DOMAIN-SET":
+                        all_ds_urls.add(ex_parts[1])
+                    elif ex_parts[0] == "RULE-SET":
+                        all_rs_urls.add(ex_parts[1])
 
-                if actual_has_ip:
-                    # IP-containing files MUST NEVER be labeled DOMAIN-SET
-                    self.assertEqual(item["format"], "RULE-SET", f"IP file {item['id']} labeled {item['format']}")
-                    self.assertFalse(item["hasDomainSet"], f"IP file {item['id']} hasDomainSet=True")
-                    self.assertIsNone(item.get("domainSetUrl"), f"IP file {item['id']} must not have domainSetUrl")
+                if actual_has_ip or has_ruleset_only_kind:
+                    # IP / DOMAIN-KEYWORD / DOMAIN-WILDCARD files MUST NEVER be labeled DOMAIN-SET
+                    self.assertEqual(item["format"], "RULE-SET", f"RULE-SET-only file {item['id']} labeled {item['format']}")
+                    self.assertFalse(item["hasDomainSet"], f"RULE-SET-only file {item['id']} hasDomainSet=True")
+                    self.assertIsNone(item.get("domainSetUrl"), f"RULE-SET-only file {item['id']} must not have domainSetUrl")
                     self.assertIsNone(item.get("domainSetMirrorUrl"))
                     for ex in active_example_lines:
-                        self.assertTrue(ex.startswith("RULE-SET,"), f"IP file {item['id']} example must use RULE-SET: {ex}")
+                        self.assertTrue(ex.startswith("RULE-SET,"), f"RULE-SET-only file {item['id']} example must use RULE-SET: {ex}")
                 elif item["view"] == "bundles":
-                    # Pure-domain bundles MUST be labeled DOMAIN-SET (never RULE-SET-only)
+                    # Pure-domain bundles MUST be labeled DOMAIN-SET and have a separate pure-domain file
                     self.assertEqual(item["format"], "DOMAIN-SET", f"pure-domain bundle {item['id']} must be DOMAIN-SET")
                     self.assertTrue(item["hasDomainSet"])
                     self.assertTrue(item["hasRuleSet"])
                     self.assertTrue(item["domainSetMirrorUrl"].startswith(mirror_prefix))
                     self.assertTrue(item["domainSetUrl"].startswith(check.RAW))
+                    self.assertNotEqual(item["domainSetMirrorUrl"], item["mirrorUrl"])
+                    self.assertNotEqual(item["domainSetUrl"], item["rawUrl"])
+                    all_ds_urls.add(item["domainSetMirrorUrl"])
+                    all_ds_urls.add(item["domainSetUrl"])
                     ds_rel = item["domainSetMirrorUrl"][len(mirror_prefix):]
                     built_ds = out / "lists" / ds_rel
                     self.assertTrue(built_ds.is_file(), f"missing mirrored domainset {ds_rel}")
                     ds_bytes = (check.ROOT / ds_rel).read_bytes()
                     self.assertEqual(built_ds.read_bytes(), ds_bytes)
-                    # Verify DomainSet file itself contains strictly pure domain syntax (no RULE-SET keywords or IPs)
-                    for ds_line in ds_bytes.decode("utf-8").splitlines():
-                        s = ds_line.strip()
-                        if not s or s.startswith("#"):
-                            continue
-                        self.assertNotIn(",", s, f"DomainSet file {ds_rel} contains comma rule: {s}")
+                    self.assertNotEqual(ds_bytes, disk_bytes, f"{ds_rel} must be a distinct DOMAIN-SET file")
+                    # Line-by-line pure domain validation + 1:1 conversion check vs RULE-SET lines
+                    ds_lines = [
+                        l.strip() for l in ds_bytes.decode("utf-8").splitlines()
+                        if l.strip() and not l.strip().startswith("#")
+                    ]
+                    expected_ds = [
+                        (l.split(",")[1] if l.startswith("DOMAIN,") else f".{l.split(',')[1]}")
+                        for l in disk_lines
+                    ]
+                    for ds_line in ds_lines:
+                        self.assertTrue(bundles.is_valid_domainset_line(ds_line), f"invalid DOMAIN-SET line in {ds_rel}: {ds_line!r}")
+                    self.assertEqual(ds_lines, expected_ds, f"conversion mismatch between {item['id']} and {ds_rel}")
                     self.assertTrue(active_example_lines[0].startswith("DOMAIN-SET,"), item["id"])
                     self.assertTrue(any(ex.startswith("RULE-SET,") for ex in active_example_lines), item["id"])
                 else:
@@ -145,6 +169,11 @@ class PagesTests(unittest.TestCase):
                     self.assertIn("[Rule] 末尾", item["example"], item["id"])
                     for ex in active_example_lines:
                         self.assertTrue(ex.endswith(",no-resolve"), f"region {item['id']} must append no-resolve: {ex}")
+
+            # Hard invariant: ZERO URL may ever be offered as both DOMAIN-SET and RULE-SET
+            self.assertTrue(all_ds_urls, "expected non-empty DOMAIN-SET URL set")
+            self.assertTrue(all_rs_urls, "expected non-empty RULE-SET URL set")
+            self.assertEqual(all_ds_urls & all_rs_urls, set(), "same URL used as both DOMAIN-SET and RULE-SET")
 
             # Stale DNS annotations dynamically parsed from docs/audits/AUDIT-11.md
             expected_stale = build_pages.load_stale_dns_hosts(check.ROOT)
@@ -205,3 +234,51 @@ class PagesTests(unittest.TestCase):
             self.assertEqual(build_pages.detect_release_meta(root, "20261220"), ("v1.2.3", "2026-12-20"))
             with self.assertRaises(ValueError):
                 build_pages.detect_release_meta(root, "bad-serial")
+
+    def test_format_invariants_reject_url_reuse_and_bad_kinds(self):
+        base = build_pages.PAGES_LISTS_BASE
+        # 1. Reusing the same URL as both DOMAIN-SET and RULE-SET must fail fast
+        bad_reuse = [{
+            "id": "Bundles/RuleSet/Demo.list",
+            "format": "DOMAIN-SET",
+            "hasDomainSet": True,
+            "rules": ["DOMAIN,example.com"],
+            "mirrorUrl": f"{base}Bundles/RuleSet/Demo.list",
+            "rawUrl": f"{check.RAW}Bundles/RuleSet/Demo.list",
+            "domainSetMirrorUrl": f"{base}Bundles/RuleSet/Demo.list",
+            "domainSetUrl": f"{check.RAW}Bundles/RuleSet/Demo.list",
+            "example": f"DOMAIN-SET,{base}Bundles/RuleSet/Demo.list,PROXY",
+        }]
+        with self.assertRaises(ValueError):
+            build_pages.assert_format_invariants(bad_reuse, {"Bundles/RuleSet/Demo.list": b"DOMAIN,example.com\n"})
+
+        # 2. Labeling DOMAIN-KEYWORD / DOMAIN-WILDCARD / IP files as DOMAIN-SET must fail fast
+        for rule_line in ("DOMAIN-KEYWORD,openai", "DOMAIN-WILDCARD,*.openai.com", "IP-CIDR,1.1.1.1/32,no-resolve"):
+            bad_kind_item = [{
+                "id": "Bundles/RuleSet/Bad.list",
+                "format": "DOMAIN-SET",
+                "hasDomainSet": True,
+                "rules": [rule_line],
+                "mirrorUrl": f"{base}Bundles/RuleSet/Bad.list",
+                "rawUrl": f"{check.RAW}Bundles/RuleSet/Bad.list",
+                "domainSetMirrorUrl": f"{base}Bundles/DomainSet/Bad.list",
+                "domainSetUrl": f"{check.RAW}Bundles/DomainSet/Bad.list",
+                "example": f"DOMAIN-SET,{base}Bundles/DomainSet/Bad.list,PROXY",
+            }]
+            with self.assertRaises(ValueError):
+                build_pages.assert_format_invariants(bad_kind_item, {"Bundles/DomainSet/Bad.list": b"example.com\n"})
+
+        # 3. RULE-SET line disguised inside a DOMAIN-SET file must fail fast
+        disguised_item = [{
+            "id": "Bundles/RuleSet/Fake.list",
+            "format": "DOMAIN-SET",
+            "hasDomainSet": True,
+            "rules": ["DOMAIN,example.com"],
+            "mirrorUrl": f"{base}Bundles/RuleSet/Fake.list",
+            "rawUrl": f"{check.RAW}Bundles/RuleSet/Fake.list",
+            "domainSetMirrorUrl": f"{base}Bundles/DomainSet/Fake.list",
+            "domainSetUrl": f"{check.RAW}Bundles/DomainSet/Fake.list",
+            "example": f"DOMAIN-SET,{base}Bundles/DomainSet/Fake.list,PROXY",
+        }]
+        with self.assertRaises(ValueError):
+            build_pages.assert_format_invariants(disguised_item, {"Bundles/DomainSet/Fake.list": b"DOMAIN,example.com\n"})

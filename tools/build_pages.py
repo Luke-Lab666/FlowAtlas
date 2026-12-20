@@ -275,6 +275,66 @@ def make_policy(view, category, name):
     return "PROXY"
 
 
+def assert_format_invariants(all_items, list_mirrors):
+    """Hard build-time guard: DOMAIN-SET and RULE-SET URLs must be disjoint and match actual file syntax."""
+    ds_urls = set()
+    rs_urls = set()
+
+    for item in all_items:
+        item_id = item["id"]
+        rule_kinds = {line.split(",")[0] for line in item["rules"] if "," in line}
+        has_non_ds_kind = bool(rule_kinds & bundles.RULE_SET_ONLY_KINDS) or bool(
+            rule_kinds - bundles.DOMAIN_SET_KINDS
+        )
+
+        rs_urls.add(item["mirrorUrl"])
+        rs_urls.add(item["rawUrl"])
+
+        if has_non_ds_kind:
+            if item["format"] == "DOMAIN-SET" or item.get("hasDomainSet"):
+                raise ValueError(f"含非纯域名规则 {sorted(rule_kinds)}，禁止标为 DOMAIN-SET: {item_id}")
+            if item.get("domainSetMirrorUrl") or item.get("domainSetUrl"):
+                raise ValueError(f"含非纯域名规则，禁止提供 DOMAIN-SET 链接: {item_id}")
+
+        if item["format"] == "DOMAIN-SET" or item.get("hasDomainSet"):
+            ds_mirror = item.get("domainSetMirrorUrl")
+            ds_raw = item.get("domainSetUrl")
+            if not ds_mirror or not ds_raw:
+                raise ValueError(f"标注 DOMAIN-SET 但缺少独立 DOMAIN-SET 文件地址: {item_id}")
+            if ds_mirror == item["mirrorUrl"] or ds_raw == item["rawUrl"]:
+                raise ValueError(f"禁止复用 RULE-SET 地址冒充 DOMAIN-SET: {item_id}")
+            ds_urls.add(ds_mirror)
+            ds_urls.add(ds_raw)
+            ds_rel = ds_mirror[len(PAGES_LISTS_BASE):]
+            if ds_rel not in list_mirrors:
+                raise ValueError(f"DOMAIN-SET 镜像文件缺失: {ds_rel}")
+            for line in list_mirrors[ds_rel].decode("utf-8").splitlines():
+                s = line.strip()
+                if not s or s.startswith("#"):
+                    continue
+                if not bundles.is_valid_domainset_line(s):
+                    raise ValueError(f"DOMAIN-SET 文件含非法纯域名行 {ds_rel}: {s!r}")
+
+        for raw_line in item["example"].splitlines():
+            s = raw_line.strip()
+            if not s or s.startswith("#"):
+                continue
+            parts = s.split(",")
+            if len(parts) < 2:
+                continue
+            prefix, url = parts[0], parts[1]
+            if prefix == "DOMAIN-SET":
+                if has_non_ds_kind:
+                    raise ValueError(f"含非纯域名规则的示例出现 DOMAIN-SET: {item_id}")
+                ds_urls.add(url)
+            elif prefix == "RULE-SET":
+                rs_urls.add(url)
+
+    overlap = ds_urls & rs_urls
+    if overlap:
+        raise ValueError(f"同一 URL 不得同时作为 DOMAIN-SET 和 RULE-SET 提供: {sorted(overlap)}")
+
+
 def build_data(root=check.ROOT):
     rules = check.load_rules()
     docs = check.check_sources(rules)
@@ -596,6 +656,9 @@ def build_data(root=check.ROOT):
     for name in meta_regions["files"]:
         rel = f"Regions/APNIC/{name}"
         list_mirrors[rel] = (root / rel).read_bytes()
+
+    all_items = bundle_items + surge_items + region_items + exact_items + specific_items
+    assert_format_invariants(all_items, list_mirrors)
 
     summary = {
         "version": version,
