@@ -6,7 +6,13 @@
 
 [FlowAtlas checks](https://github.com/Luke-Lab666/FlowAtlas/actions/workflows/check.yml) 在推送到 main 时运行离线测试、打包和文件摘要核对。每周一 UTC 04:17（北京时间 12:17）及手动触发时还会检查 DNS 和 APNIC 最新报告。在 main 分支手动触发还会逐份比对线上订阅文件。计划任务可能因 GitHub 排队延迟。
 
-工作流仅读取公开仓库，无写入权限。打开相应运行日志中的 `Report DNS observations` 和 `Compare latest APNIC report` 可查看异常主机和发生变化的地区文件。流程成功表示检查完成，仍可能有需要人工核实的记录。不会自动修改仓库或发布版本。
+检查工作流仅读取公开仓库，无写入权限。打开相应运行日志中的 `Report DNS observations` 和 `Compare latest APNIC report` 可查看异常主机和发生变化的地区文件。流程成功表示检查完成，仍可能有需要人工核实的记录。不会自动修改仓库或发布版本。
+
+### 发布草稿附件
+
+[Package release draft](https://github.com/Luke-Lab666/FlowAtlas/actions/workflows/draft.yml) 是独立的手动工作流。先建立空的发布草稿，使用形如 `v1.0.0` 的标签，将目标设为 main 当前提交的完整 SHA。再从 main 手动运行，填入草稿的数字 ID。可以用 `gh api repos/Luke-Lab666/FlowAtlas/releases --jq '.[] | select(.draft) | [.id,.tag_name,.target_commitish]'` 核对。
+
+该任务需要仓库内容写入权限，只有上传步骤显式使用临时令牌。任务重新运行测试和构建，核对草稿状态、目标提交和附件数量后，上传下列五个规则包及 SHA256SUMS。不会覆盖已有附件或发布草稿。发布前核对附件摘要与目标提交，并确认在线检查结果。
 
 ## 离线检查与打包
 

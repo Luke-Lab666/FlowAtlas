@@ -1,0 +1,40 @@
+name: Package release draft
+on:
+  workflow_dispatch:
+    inputs:
+      release_id:
+        description: Numeric ID of an empty draft targeting the current main commit
+        required: true
+        type: string
+
+permissions: {}
+
+jobs:
+  package:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - name: Fetch and verify this public repository
+        run: |
+          git init -q
+          git fetch --depth=1 --no-tags "https://github.com/${GITHUB_REPOSITORY}.git" "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          python3 -B -m unittest discover -s tools -v
+          python3 -B tools/build.py --output dist
+          (cd dist && sha256sum --check SHA256SUMS && cat SHA256SUMS)
+      - name: Attach verified files to the matching empty draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_ID: ${{ inputs.release_id }}
+        run: |
+          set -euo pipefail
+          [[ "$RELEASE_ID" =~ ^[0-9]+$ ]]
+          endpoint="repos/$GITHUB_REPOSITORY/releases/$RELEASE_ID"
+          tag=$(gh api "$endpoint" | jq -er --arg sha "$GITHUB_SHA" '
+            select(.draft and .target_commitish == $sha and (.assets | length) == 0)
+            | .tag_name | select(test("^v[0-9]+[.][0-9]+[.][0-9]+$"))')
+          gh release upload "$tag" -R "$GITHUB_REPOSITORY" dist/Surge-{Rules,Sourced,Exact,Specific,APNIC}.zip dist/SHA256SUMS
+          gh api "$endpoint" | jq -e '.draft and (.assets | length) == 6'
