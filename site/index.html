@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>FlowAtlas — Surge 分流规则检索与一键导入</title>
-  <meta name="description" content="独立整理、零第三方规则导入的 Surge 分流规则库：跨全库全局检索、常用聚合包直达、自动生成 .sgmodule 模块支持一键导入 Surge 与扫码导入。">
+  <title>FlowAtlas — Surge 分流规则检索与引用目录</title>
+  <meta name="description" content="独立整理、零第三方规则导入的 Surge 分流规则库：跨全库全局检索，区分 DOMAIN-SET 与 RULE-SET，复制引用写入主配置 [Rule] 即用。">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="FlowAtlas — Surge 分流规则检索与一键导入">
-  <meta property="og:description" content="全第一方来源核对、零第三方导入。提供聚合包 DOMAIN-SET / RULE-SET、23 类主库服务、APNIC 地区 IP 与一键导入 Surge 模块。">
+  <meta property="og:title" content="FlowAtlas — Surge 分流规则检索与引用目录">
+  <meta property="og:description" content="全第一方来源核对、零第三方导入。提供纯域名 DOMAIN-SET 聚合包、含官方 IP 的 RULE-SET、23 类主库与 APNIC 地区 IP。">
   <meta property="og:url" content="https://luke-lab666.github.io/FlowAtlas/">
   <meta property="og:image" content="https://luke-lab666.github.io/FlowAtlas/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="FlowAtlas — Surge 分流规则检索与一键导入">
-  <meta name="twitter:description" content="全第一方来源核对、零第三方导入。支持全局检索、URL 分享直达与一键导入 Surge 模块。">
+  <meta name="twitter:title" content="FlowAtlas — Surge 分流规则检索与引用目录">
+  <meta name="twitter:description" content="全第一方来源核对、零第三方导入。支持全局检索、URL 分享直达与一键复制 DOMAIN-SET / RULE-SET 引用。">
   <meta name="twitter:image" content="https://luke-lab666.github.io/FlowAtlas/og.png">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <script>
@@ -56,10 +56,10 @@
           <span>聚合 <strong id="mBundles">--</strong></span>
           <span>服务 <strong id="mSurge">--</strong></span>
           <span>规则 <strong id="mRules">--</strong></span>
-          <span>模块 <strong id="mModules">--</strong></span>
+          <span>地区 <strong id="mRegions">--</strong></span>
         </div>
       </div>
-      <p class="intro-lead">第一方来源独立整理、零第三方导入。跨全库检索服务与域名，或通过自动生成的 Surge 模块一键导入。</p>
+      <p class="intro-lead">第一方来源独立整理、零第三方导入。复制引用行写入主配置 <code>[Rule]</code> 即可使用，策略名请替换为你的策略组名。</p>
     </section>
 
     <section class="search-sticky" id="stickySearch" aria-label="全局搜索">
@@ -85,7 +85,7 @@
           <h2>常用聚合包</h2>
           <span class="rec-count" id="recCount"></span>
         </div>
-        <p class="import-note">导入的是模块，启用时把 <code>policy</code> 改成你自己的策略组名；模块规则会排在现有规则前面。</p>
+        <p class="usage-note">唯一推荐用法：复制引用写进主配置 <code>[Rule]</code>，策略名改为自己的策略组；细分版排在聚合包前，地区 IP 放最后。</p>
       </div>
       <div class="rec-grid" id="recommendedGrid"></div>
       <details class="combo-guide" id="comboGuide">
@@ -98,9 +98,10 @@
         </summary>
         <div class="combo-body">
           <ul class="combo-rules">
+            <li><strong>唯一推荐用法</strong>：直接复制 <code>DOMAIN-SET</code> / <code>RULE-SET</code> 粘贴到主配置 <code>[Rule]</code>，把示例策略名换成你自己的策略组名。</li>
             <li><strong>国内直连互斥</strong>：启用 <code>China-Direct</code> 后不要再叠加 <code>Streaming-CN</code>、<code>AI-CN</code>、<code>Game-CN</code>（已完整包含，重复叠加会增加遍历与内存）。</li>
             <li><strong>海外 AI / 社交互斥</strong>：启用 <code>AI-Global</code> 后无需再叠 <code>OpenAI</code> / <code>Claude</code> / <code>Gemini</code>（仅单独拆节点时前置）；启用 <code>Social-Global</code> 后无需再叠 <code>Telegram</code>。</li>
-            <li><strong>地区 IP 顺序</strong>：<code>Regions/APNIC/*.sgmodule</code> 模块默认带 <code>no-resolve</code> 防止前置触发本地 DNS；如需对未命中域名做国内 IP 兜底直连，请把不带 <code>no-resolve</code> 的 <code>CN.list</code> 写在主配置 <code>[Rule]</code> 末尾。</li>
+            <li><strong>顺序规则</strong>：细分版须排在对应聚合包/主库之前；地区 IP 放主配置 <code>[Rule]</code> 末尾做兜底（默认附带 <code>no-resolve</code>）。</li>
           </ul>
           <div class="combo-snippet-head">
             <span class="combo-snippet-title">建议顺序（共 10 条 · 默认 Pages 镜像，策略名按需替换）</span>
@@ -140,14 +141,14 @@
         <section class="results" aria-label="规则列表">
           <div class="results-bar">
             <span class="results-summary" id="resultsSummary">正在加载规则索引…</span>
-            <span class="results-hint">点击任意条目查看规则正文、一键导入模块与分享链接</span>
+            <span class="results-hint">点击任意条目查看规则正文、配置示例与分享链接</span>
           </div>
           <div class="rule-table-wrap">
             <table class="rule-table" id="ruleTable">
               <thead>
                 <tr>
                   <th class="col-title">规则集与适用场景</th>
-                  <th class="col-format">格式</th>
+                  <th class="col-format">类型</th>
                   <th class="col-count">条目</th>
                   <th class="col-actions">操作</th>
                 </tr>
@@ -188,19 +189,7 @@
 
     <div class="drawer-actions-bar">
       <div class="detail-actions" id="detailActions"></div>
-      <p class="drawer-import-note">导入的是模块，启用时把 <code>policy</code> 改成你自己的策略组名；模块规则会排在现有规则前面。</p>
-      <div class="qr-panel" id="drawerQrPanel" hidden>
-        <div class="qr-box" id="drawerQrSvg"></div>
-        <div class="qr-info">
-          <div class="qr-title">手机扫码导入 Surge</div>
-          <p class="qr-desc">桌面端点击无反应时，用 iPhone 相机扫码，或复制下方模块链接在 Surge 中安装。</p>
-          <div class="qr-url" id="drawerQrUrl"></div>
-          <div class="qr-actions">
-            <button type="button" class="btn btn-sm" id="drawerCopyModBtn">复制模块链接</button>
-            <a class="btn btn-sm" id="drawerModRawLink" href="#" target="_blank" rel="noopener">查看 .sgmodule 原文</a>
-          </div>
-        </div>
-      </div>
+      <p class="drawer-usage-note" id="drawerUsageNote"></p>
     </div>
 
     <div class="drawer-body" id="drawerBody">
@@ -234,29 +223,6 @@
     </div>
   </aside>
 
-  <div class="modal-backdrop" id="qrModalBackdrop" hidden></div>
-  <div class="qr-modal" id="qrModal" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle" hidden>
-    <div class="qr-modal-head">
-      <div>
-        <h3 id="qrModalTitle">扫码导入 Surge 模块</h3>
-        <p class="qr-modal-sub" id="qrModalSub"></p>
-      </div>
-      <button type="button" class="icon-btn" id="closeQrModal" aria-label="关闭二维码弹窗">
-        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
-      </button>
-    </div>
-    <div class="qr-modal-body">
-      <div class="qr-box qr-box-lg" id="qrModalSvg"></div>
-      <p class="import-note">导入的是模块，启用时把 <code>policy</code> 改成你自己的策略组名；模块规则会排在现有规则前面。</p>
-      <div class="qr-url" id="qrModalUrl"></div>
-      <div class="qr-modal-actions">
-        <a class="btn btn-primary" id="qrModalInstallLink" href="#">一键导入 Surge</a>
-        <button type="button" class="btn" id="qrModalCopyBtn">复制模块链接</button>
-        <a class="btn" id="qrModalRawLink" href="#" target="_blank" rel="noopener">查看 .sgmodule</a>
-      </div>
-    </div>
-  </div>
-
   <footer class="footer">
     <div class="container footer-inner">
       <span>FlowAtlas · 独立整理的 Surge 分流规则库 · MIT License</span>
@@ -271,7 +237,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="./qr.js" defer></script>
   <script src="./app.js" defer></script>
 </body>
 </html>

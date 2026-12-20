@@ -6,8 +6,8 @@
 
 ## 怎么选与怎么用
 
-1. **按场景直接引用（推荐）**：打开 [在线检索站](https://luke-lab666.github.io/FlowAtlas/) 或 [聚合规则目录](BUNDLES.md)，直接用 **8～12 条** `DOMAIN-SET` / `RULE-SET` 搭完日常分流；纯域名聚合包优先用 `DOMAIN-SET`，含官方服务 IP 的聚合包用 `RULE-SET`。规则文件同时提供 **Pages 镜像（默认）**（`https://luke-lab666.github.io/FlowAtlas/lists/...`）与 **GitHub Raw（备选）**（`https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/...`），均由仓库规则文件自动构建。
-2. **一键导入 Surge 模块或复制规则**：在 [GitHub Pages](https://luke-lab666.github.io/FlowAtlas/) 按分类或关键词搜索，一键导入自动生成的 `.sgmodule` 模块（启用时将 `policy` 改为你自己的策略组名），或复制单条规则、整份规则与引用行。
+1. **唯一推荐用法 — 复制引用写入主配置 `[Rule]`**：打开 [在线检索站](https://luke-lab666.github.io/FlowAtlas/) 或 [聚合规则目录](BUNDLES.md)，直接复制 **8～12 条** `DOMAIN-SET` / `RULE-SET` 粘贴进主配置的 `[Rule]`，并将示例策略名替换为你的策略组名。规则文件同时提供 **Pages 镜像（默认）**（`https://luke-lab666.github.io/FlowAtlas/lists/...`）与 **GitHub Raw（备选）**（`https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/...`），均由仓库规则文件自动构建。
+2. **规则类型与顺序原则**：纯域名聚合包优先用 `DOMAIN-SET`（省内存）；含官方服务 IP 的聚合包、主库、精确版、细分版、地区 IP 一律用 `RULE-SET`（不可混用）。细分版排在对应聚合包/主库之前，地区 IP 放 `[Rule]` 末尾做兜底并默认带 `no-resolve`。
 3. **固定版本或离线使用**：GitHub Raw 订阅可将链接中的 `/main/` 替换为发布标签（例如 `/v1.1.0/`）；离线使用可在 [Releases](https://github.com/Luke-Lab666/FlowAtlas/releases) 下载对应 ZIP 并用 `SHA256SUMS` 校验。
 
 ## 目录导航
@@ -19,7 +19,6 @@
 | [Exact/](Exact/) · [目录](EXACT.md) | 严格单主机版（仅 `DOMAIN`，自动派生） | 不希望通配后缀误伤同域其他业务时使用 |
 | [Specific/](Specific/) · [目录](SPECIFIC.md) | 业务细分主机（登录、下载、推流、API 等，仅 `DOMAIN`） | 置于主库/聚合包之前，为单一子功能单独指派策略 |
 | [Regions/](Regions/) · [说明](Regions/README.md) | APNIC 8 地区 IPv4 / IPv6 与合并版 `CC.list` | 放在域名规则之后，按登记地区做直连或分流兜底 |
-| [Modules/](Modules/) | 自动编译的 Surge `.sgmodule` 一键导入模块（随 Pages 同步发布） | 在线一键导入或扫码导入 Surge，启用时将 `policy` 改为你的策略组名 |
 | [site/](site/) · [tools/](tools/) | GitHub Pages 前端源码与全标准库校验/构建/抓包回放脚本 | 本地校验、刷新索引、构建 Pages 与回放 Surge 日志 |
 | 核验与溯源文档 | [SOURCES.md](SOURCES.md)、[REVIEW.md](REVIEW.md)、[MAINTENANCE.md](MAINTENANCE.md)、[CHANGELOG.md](CHANGELOG.md) 及 [docs/audits/](docs/audits/) 历史核验归档、[LICENSE](LICENSE) | 查阅每条规则的第一方出处、过时/未解析标注与历史审计 |
 
@@ -44,11 +43,12 @@
 
 ### 互斥组合与日常推荐顺序（10 条以内）
 
-> **避免重复叠加（减少规则集遍历与内存占用）**：
+> **避免重复叠加与顺序原则**：
+> - **唯一推荐用法**：复制 `DOMAIN-SET` / `RULE-SET` 引用行直接写进主配置 `[Rule]`，把示例策略名换成你自己的策略组名。
 > - 订阅了 **`China-Direct`** 后，**不要再叠加 `Streaming-CN`、`AI-CN`、`Game-CN`**（`China-Direct` 已完整包含三者）。
 > - 订阅了 **`AI-Global`** 后，**无需再叠加 `OpenAI`、`Claude`、`Gemini`**（仅当你希望为其中某一家单独指定不同策略组时，将该生态包放在 `AI-Global` 之前）。
 > - 订阅了 **`Social-Global`** 后，**无需再叠加 `Telegram`**（前者已包含折叠后的 Telegram 官方 IP 段与域名）。
-> - **地区 IP 兜底**：一键导入的 `Modules/Regions/APNIC/*.sgmodule`（含 `CN*.sgmodule`）因模块规则排在主配置之前，已**默认附带 `no-resolve`** 以免提前触发本地 DNS；若要对未命中域名做国内 IP 兜底直连，请将不带 `no-resolve` 的 `CN.list` 写在主配置 `[Rule]` 末尾。
+> - **细分版放前面、地区 IP 放最后**：细分规则须排在对应聚合包/主库之前；地区 IP 放在 `[Rule]` 末尾做兜底（默认附带 `no-resolve`；若希望国内 IP 对未解析域名触发本地 DNS 判定直连，可去掉 `,no-resolve`）。
 
 以下 **10 条日常主力组合** 按优先级与命中热度排序，**默认使用 Pages 镜像**（`https://luke-lab666.github.io/FlowAtlas/lists/...`），如需切换 **GitHub Raw（备选）**，只需把前缀 `https://luke-lab666.github.io/FlowAtlas/lists/` 替换为 `https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/`；策略名请按你的配置自行替换：
 
@@ -73,8 +73,8 @@ DOMAIN-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/DomainSet/Micro
 # 5. 国内直连总包（已含 Streaming-CN / AI-CN / Game-CN，请勿重复叠加）
 DOMAIN-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/DomainSet/China-Direct.list,DIRECT
 
-# 6. 地区 IP 放主配置 [Rule] 末尾：国内兜底直连可省 no-resolve；境外地区加 no-resolve
-RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Regions/APNIC/CN.list,DIRECT
+# 6. 地区 IP 放主配置 [Rule] 末尾做兜底（默认附带 no-resolve；国内域名兜底直连可按需去掉 ,no-resolve）
+RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Regions/APNIC/CN.list,DIRECT,no-resolve
 
 # GitHub Raw 备选前缀示例：
 # DOMAIN-SET,https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Bundles/DomainSet/AI-Global.list,PROXY_AI
