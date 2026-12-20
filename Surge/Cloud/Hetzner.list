@@ -1,12 +1,2 @@
-DOMAIN,www.hetzner.com
-DOMAIN,console.hetzner.cloud
-DOMAIN,console.hetzner.com
-DOMAIN,accounts.hetzner.com
-DOMAIN,docs.hetzner.cloud
-DOMAIN,hetzner.com
-DOMAIN,cdn.hetzner.com
-DOMAIN,docs.hetzner.com
-DOMAIN,konsoleh.hetzner.com
-DOMAIN,robot.hetzner.com
-DOMAIN,status.hetzner.com
-DOMAIN,website-price-api.hetzner.com
+DOMAIN-SUFFIX,hetzner.cloud
+DOMAIN-SUFFIX,hetzner.com

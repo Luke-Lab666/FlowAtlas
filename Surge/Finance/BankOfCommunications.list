@@ -1,11 +1,4 @@
-DOMAIN,www.bankcomm.com
-DOMAIN,m.bankcomm.com
-DOMAIN,ebank.bankcomm.cn
-DOMAIN,pbank.bankcomm.cn
 DOMAIN,pbank.95559.com.cn
 DOMAIN,ebank.95559.com.cn
-DOMAIN,creditcard.bankcomm.com
-DOMAIN,open.bankcomm.com
-DOMAIN,open.bankcomm.cn
-DOMAIN,bankcomm.com
-DOMAIN,www.bankcomm.cn
+DOMAIN-SUFFIX,bankcomm.cn
+DOMAIN-SUFFIX,bankcomm.com

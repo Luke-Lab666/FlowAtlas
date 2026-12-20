@@ -1,6 +1,1 @@
-DOMAIN,www.stepfun.com
-DOMAIN,platform.stepfun.com
-DOMAIN,api.stepfun.com
-DOMAIN,studio.stepfun.com
-DOMAIN,stepfun.com
-DOMAIN,static-openapi.stepfun.com
+DOMAIN-SUFFIX,stepfun.com

@@ -1,6 +1,2 @@
-DOMAIN,www.unionpay.com
-DOMAIN,www.unionpayintl.com
-DOMAIN,cn.unionpay.com
-DOMAIN,m.unionpayintl.com
-DOMAIN,unionpayintl.com
-DOMAIN,open.unionpayintl.com
+DOMAIN-SUFFIX,unionpay.com
+DOMAIN-SUFFIX,unionpayintl.com

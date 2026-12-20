@@ -1,6 +1,1 @@
-DOMAIN,www.vip.com
-DOMAIN,m.vip.com
-DOMAIN,vip.com
-DOMAIN,captcha.vip.com
-DOMAIN,common.vip.com
-DOMAIN,mlogin.vip.com
+DOMAIN-SUFFIX,vip.com

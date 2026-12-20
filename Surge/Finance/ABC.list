@@ -1,5 +1,2 @@
-DOMAIN,www.abchina.com
-DOMAIN,app.abchina.com
-DOMAIN,ebank.abchina.com.cn
-DOMAIN,app.abchina.com.cn
-DOMAIN,www.abchina.com.cn
+DOMAIN-SUFFIX,abchina.com
+DOMAIN-SUFFIX,abchina.com.cn

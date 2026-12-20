@@ -136,11 +136,17 @@ class DomainTests(unittest.TestCase):
             "www.hbo.com": "Media/HBO",
             "store.nintendo.eu": "Game/Nintendo",
             "play.origin.com": "Game/EA",
+            "cdn.ooklaserver.net": "SpeedTest/Ookla",
+            "www.paypalobjects.com": "Finance/PayPal",
+            "m.stripe.network": "Finance/Stripe",
+            "images-na.ssl-images-amazon.com": "Shopping/Amazon",
+            "test.api.siliconflow.cn": "AI/SiliconFlowCN",
+            "download.jetbrains.net": "Developer/JetBrains",
         }
         for name, path in cases.items():
             self.assertEqual(match(name), ["Surge/" + path + ".list"])
         for name in ("other.steamchina.com", "x.player.kick.com", "other.mastodon.social",
-                     "test.api.siliconflow.cn", "api.siliconflow.com.example",
+                     "api.siliconflow.com.example",
                      "huluim.com", "www.huluim.com", "test.assets.huluim.com",
                      "nflximg.com", "other.nflximg.com", "x.cdn-0.nflximg.com",
                      "twitchcdn.net", "other.twitchcdn.net", "unrelated.akamaihd.net",
@@ -154,7 +160,7 @@ class DomainTests(unittest.TestCase):
                      "x.qqmusic.qq.com", "x.slack-imgs.com",
                      "x.music.amazon.com", "test.dashscope.aliyuncs.com",
                      "cdn.gog-statics.com", "x.time.google.com", "examplehuya.com",
-                     "test.b23.tv", "test.jetbrains.net", "test.tidalhifi.com",
+                     "test.b23.tv", "test.tidalhifi.com",
                      "examplechatgpt.com", "chatgpt.com.example", "x.api.openai.com",
                      "example.1drv.com", "bsky.video", "unrelated.googleapis.com"):
             self.assertEqual(match(name), [])

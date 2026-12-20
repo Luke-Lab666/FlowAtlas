@@ -1,4 +1,4 @@
-DOMAIN,bugzilla.mozilla.org
-DOMAIN,developer.mozilla.org
-DOMAIN,support.mozilla.org
-DOMAIN,www.mozilla.org
+DOMAIN-SUFFIX,mozilla.org
+DOMAIN-SUFFIX,mozilla.net
+DOMAIN-SUFFIX,mozilla.com
+DOMAIN-SUFFIX,mozgcp.net

@@ -1,8 +1,1 @@
-DOMAIN,www.netlify.com
-DOMAIN,app.netlify.com
-DOMAIN,docs.netlify.com
-DOMAIN,api.netlify.com
-DOMAIN,netlify.com
-DOMAIN,cli.netlify.com
-DOMAIN,developers.netlify.com
-DOMAIN,open-api.netlify.com
+DOMAIN-SUFFIX,netlify.com

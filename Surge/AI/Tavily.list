@@ -1,6 +1,1 @@
-DOMAIN,tavily.com
-DOMAIN,app.tavily.com
-DOMAIN,api.tavily.com
-DOMAIN,mcp.tavily.com
-DOMAIN,www.tavily.com
-DOMAIN,docs.tavily.com
+DOMAIN-SUFFIX,tavily.com

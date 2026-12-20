@@ -1,6 +1,1 @@
-DOMAIN,fireworks.ai
-DOMAIN,app.fireworks.ai
-DOMAIN,api.fireworks.ai
-DOMAIN,www.fireworks.ai
-DOMAIN,docs.fireworks.ai
-DOMAIN,status.fireworks.ai
+DOMAIN-SUFFIX,fireworks.ai

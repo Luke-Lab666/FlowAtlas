@@ -1,7 +1,4 @@
-DOMAIN,speedtest.net
-DOMAIN,www.speedtest.net
-DOMAIN,results.speedtest.net
-DOMAIN,speedtest-univ-results-api.speedtest.net
-DOMAIN,r.cdnst.net
-DOMAIN,ipv6-api.speedtest.net
-DOMAIN,b.cdnst.net
+DOMAIN-SUFFIX,cdnst.net
+DOMAIN-SUFFIX,speedtest.net
+DOMAIN-SUFFIX,ooklaserver.net
+DOMAIN-SUFFIX,ookla.com

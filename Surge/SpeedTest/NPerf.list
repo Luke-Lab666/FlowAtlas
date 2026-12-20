@@ -1,5 +1,1 @@
-DOMAIN,www.nperf.com
-DOMAIN,cdn.nperf.com
-DOMAIN,ws.nperf.com
-DOMAIN,stats.nperf.com
-DOMAIN,nperf.com
+DOMAIN-SUFFIX,nperf.com

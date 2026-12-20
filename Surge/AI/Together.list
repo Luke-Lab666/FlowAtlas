@@ -1,5 +1,1 @@
-DOMAIN,www.together.ai
-DOMAIN,api.together.ai
-DOMAIN,together.ai
-DOMAIN,chat.together.ai
-DOMAIN,docs.together.ai
+DOMAIN-SUFFIX,together.ai

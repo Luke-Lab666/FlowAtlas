@@ -1,5 +1,2 @@
-DOMAIN,www.vmall.com
-DOMAIN,m.vmall.com
-DOMAIN,openapi.vmall.com
-DOMAIN,res.vmallres.com
-DOMAIN,vmall.com
+DOMAIN-SUFFIX,vmall.com
+DOMAIN-SUFFIX,vmallres.com

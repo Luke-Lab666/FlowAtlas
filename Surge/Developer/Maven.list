@@ -1,4 +1,3 @@
 DOMAIN,repo.maven.apache.org
-DOMAIN,repo1.maven.org
-DOMAIN,search.maven.org
 DOMAIN,central.sonatype.com
+DOMAIN-SUFFIX,maven.org

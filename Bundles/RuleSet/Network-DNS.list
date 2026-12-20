@@ -1,33 +1,15 @@
 # FlowAtlas Bundle: Network-DNS (RULE-SET)
-# Rules: 85 (DOMAIN: 54, DOMAIN-SUFFIX: 3, IP-CIDR: 12, IP-CIDR6: 16)
+# Rules: 70 (DOMAIN: 34, DOMAIN-SUFFIX: 8, IP-CIDR: 12, IP-CIDR6: 16)
 # Sources: 13 files
-DOMAIN,0.ch.pool.ntp.org
-DOMAIN,0.pool.ntp.org
 DOMAIN,1.ntp.ubuntu.com
-DOMAIN,1.pool.ntp.org
 DOMAIN,2.ntp.ubuntu.com
-DOMAIN,2.pool.ntp.org
 DOMAIN,3.ntp.ubuntu.com
-DOMAIN,3.pool.ntp.org
 DOMAIN,4.ntp.ubuntu.com
-DOMAIN,ch.pool.ntp.org
-DOMAIN,cloudflare-dns.com
-DOMAIN,dns.alidns.com
-DOMAIN,dns.google
 DOMAIN,dns.google.com
-DOMAIN,dns.quad9.net
-DOMAIN,dns10.quad9.net
-DOMAIN,dns11.quad9.net
-DOMAIN,dns12.quad9.net
-DOMAIN,dns64.dns.google
-DOMAIN,docs.quad9.net
-DOMAIN,family.cloudflare-dns.com
 DOMAIN,ipv6.ntp.ubuntu.com
 DOMAIN,ntp-bootstrap.ubuntu.com
 DOMAIN,ntp.ubuntu.com
 DOMAIN,one.one.one.one
-DOMAIN,pool.ntp.org
-DOMAIN,security.cloudflare-dns.com
 DOMAIN,time-a-b.nist.gov
 DOMAIN,time-a-g.nist.gov
 DOMAIN,time-a-wwv.nist.gov
@@ -53,11 +35,14 @@ DOMAIN,time1.google.com
 DOMAIN,time2.google.com
 DOMAIN,time3.google.com
 DOMAIN,time4.google.com
-DOMAIN,www.alidns.com
-DOMAIN,www.quad9.net
 DOMAIN-SUFFIX,adguard-dns.com
 DOMAIN-SUFFIX,adguard-dns.io
+DOMAIN-SUFFIX,alidns.com
+DOMAIN-SUFFIX,cloudflare-dns.com
+DOMAIN-SUFFIX,dns.google
 DOMAIN-SUFFIX,nextdns.io
+DOMAIN-SUFFIX,pool.ntp.org
+DOMAIN-SUFFIX,quad9.net
 IP-CIDR,1.0.0.1/32,no-resolve
 IP-CIDR,1.1.1.1/32,no-resolve
 IP-CIDR,8.8.4.4/32,no-resolve

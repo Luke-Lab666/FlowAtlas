@@ -1,10 +1,2 @@
-DOMAIN,www.qiniu.com
-DOMAIN,portal.qiniu.com
-DOMAIN,developer.qiniu.com
-DOMAIN,status.qiniu.com
-DOMAIN,sso.qiniu.com
-DOMAIN,api.qiniuapi.com
-DOMAIN,qiniu.com
-DOMAIN,developer-doc.qiniu.com
-DOMAIN,static.qiniu.com
-DOMAIN,support.qiniu.com
+DOMAIN-SUFFIX,qiniu.com
+DOMAIN-SUFFIX,qiniuapi.com

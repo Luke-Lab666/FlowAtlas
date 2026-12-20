@@ -1,6 +1,3 @@
-DOMAIN,wise.com
-DOMAIN,api.wise.com
-DOMAIN,api.wise-sandbox.com
-DOMAIN,www.wise.com
-DOMAIN,docs.wise.com
-DOMAIN,status.wise.com
+DOMAIN-SUFFIX,wise-sandbox.com
+DOMAIN-SUFFIX,wise.com
+DOMAIN-SUFFIX,transferwise.com

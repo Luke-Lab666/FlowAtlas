@@ -1,4 +1,2 @@
-DOMAIN,fal.ai
-DOMAIN,queue.fal.run
-DOMAIN,www.fal.ai
-DOMAIN,status.fal.ai
+DOMAIN-SUFFIX,fal.ai
+DOMAIN-SUFFIX,fal.run

@@ -1,4 +1,1 @@
-DOMAIN,discuss.pytorch.org
-DOMAIN,docs.pytorch.org
-DOMAIN,download.pytorch.org
-DOMAIN,pytorch.org
+DOMAIN-SUFFIX,pytorch.org

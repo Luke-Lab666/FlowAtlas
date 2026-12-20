@@ -1,10 +1,9 @@
 # FlowAtlas Bundle: WeChat (DOMAIN-SET)
-# Rules: 10 (DOMAIN: 2, DOMAIN-SUFFIX: 8)
+# Rules: 9 (DOMAIN-SUFFIX: 9)
 # Sources: 2 files
-gtimg.wechatpay.cn
-pay.wechatpay.cn
 .servicewechat.com
 .wechat.com
+.wechatpay.cn
 .weixin.com
 .weixin.qq.com
 .weixinbridge.com

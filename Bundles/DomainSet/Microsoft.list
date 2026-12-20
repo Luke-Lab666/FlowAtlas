@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Microsoft (DOMAIN-SET)
-# Rules: 193 (DOMAIN: 164, DOMAIN-SUFFIX: 29)
+# Rules: 190 (DOMAIN: 158, DOMAIN-SUFFIX: 32)
 # Sources: 20 files
 account.activedirectory.windowsazure.com
 account.live.com
@@ -36,7 +36,6 @@ checkappexec.microsoft.com
 clientconfig.microsoftonline-p.net
 clients.config.office.net
 cn.bing.com
-code.visualstudio.com
 companymanager.microsoftonline.com
 compliance.microsoft.com
 config.edge.skype.com
@@ -88,7 +87,6 @@ m365.cloud.microsoft
 main.prod.marketplacedataprovider.azure.com
 management.azure.com
 marketplace.microsoft.com
-marketplace.visualstudio.com
 mscrl.microsoft.com
 msdn.microsoft.com
 msedge.api.cdp.microsoft.com
@@ -142,14 +140,11 @@ time.windows.com
 to-do.microsoft.com
 tse1.mm.bing.net
 uhf.microsoft.com
-update.code.visualstudio.com
 ux.console.azure.com
 visualstudio.microsoft.com
 vscode-sync-insiders.trafficmanager.net
 vscode-sync.trafficmanager.net
-vscode.dev
 vscode.download.prss.microsoft.com
-vsmarketplacebadges.dev
 wcpstatic.microsoft.com
 wdcp.microsoft.com
 windows.msn.com
@@ -164,7 +159,6 @@ www.msn.com
 www.office.com
 www.outlook.com
 www.sway.com
-www.vscode.dev
 .1drv.ms
 .auth.microsoft.com
 .delivery.mp.microsoft.com
@@ -191,6 +185,9 @@ www.vscode.dev
 .teams.live.com
 .teams.microsoft.com
 .update.microsoft.com
+.visualstudio.com
 .vscode-cdn.net
+.vscode.dev
+.vsmarketplacebadges.dev
 .windowsupdate.com
 .windowsupdate.microsoft.com

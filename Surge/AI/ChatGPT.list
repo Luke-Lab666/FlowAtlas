@@ -6,4 +6,4 @@ DOMAIN,android.chat.openai.com
 DOMAIN,desktop.chat.openai.com
 DOMAIN,ios.chat.openai.com
 DOMAIN,tcr9i.chat.openai.com
-DOMAIN,cdn.openaimerge.com
+DOMAIN-SUFFIX,openaimerge.com

@@ -1,10 +1,1 @@
-DOMAIN,www.speedtest.cn
-DOMAIN,speedtest.cn
-DOMAIN,m.speedtest.cn
-DOMAIN,api-v3.speedtest.cn
-DOMAIN,api-v3-ipv6.speedtest.cn
-DOMAIN,nodes-api.speedtest.cn
-DOMAIN,file2.speedtest.cn
-DOMAIN,forge.speedtest.cn
-DOMAIN,tisu-api-v3.speedtest.cn
-DOMAIN,tisu-api.speedtest.cn
+DOMAIN-SUFFIX,speedtest.cn

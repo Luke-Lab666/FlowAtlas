@@ -1,8 +1,2 @@
-DOMAIN,www.ccb.com
-DOMAIN,ebank.ccb.com
-DOMAIN,ibsbjstar.ccb.com.cn
-DOMAIN,ebanking1.ccb.com.cn
-DOMAIN,ccb.com
-DOMAIN,image3.ccb.com
-DOMAIN,image4.ccb.com
-DOMAIN,jp.ccb.com
+DOMAIN-SUFFIX,ccb.com
+DOMAIN-SUFFIX,ccb.com.cn

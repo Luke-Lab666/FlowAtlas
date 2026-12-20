@@ -1,12 +1,11 @@
 # FlowAtlas Bundle: OpenAI (RULE-SET)
-# Rules: 22 (DOMAIN: 17, DOMAIN-SUFFIX: 5)
+# Rules: 22 (DOMAIN: 16, DOMAIN-SUFFIX: 6)
 # Sources: 4 files
 DOMAIN,academy.openai.com
 DOMAIN,android.chat.openai.com
 DOMAIN,api.openai.com
 DOMAIN,auth0.openai.com
 DOMAIN,cdn.openai.com
-DOMAIN,cdn.openaimerge.com
 DOMAIN,cdn.platform.openai.com
 DOMAIN,chat.openai.com
 DOMAIN,desktop.chat.openai.com
@@ -22,4 +21,5 @@ DOMAIN-SUFFIX,auth.openai.com
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,sora.com

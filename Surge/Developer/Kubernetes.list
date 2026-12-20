@@ -1,4 +1,2 @@
-DOMAIN,discuss.kubernetes.io
-DOMAIN,dl.k8s.io
-DOMAIN,kubernetes.io
-DOMAIN,pkgs.k8s.io
+DOMAIN-SUFFIX,k8s.io
+DOMAIN-SUFFIX,kubernetes.io

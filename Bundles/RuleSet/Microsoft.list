@@ -1,5 +1,5 @@
 # FlowAtlas Bundle: Microsoft (RULE-SET)
-# Rules: 193 (DOMAIN: 164, DOMAIN-SUFFIX: 29)
+# Rules: 190 (DOMAIN: 158, DOMAIN-SUFFIX: 32)
 # Sources: 20 files
 DOMAIN,account.activedirectory.windowsazure.com
 DOMAIN,account.live.com
@@ -36,7 +36,6 @@ DOMAIN,checkappexec.microsoft.com
 DOMAIN,clientconfig.microsoftonline-p.net
 DOMAIN,clients.config.office.net
 DOMAIN,cn.bing.com
-DOMAIN,code.visualstudio.com
 DOMAIN,companymanager.microsoftonline.com
 DOMAIN,compliance.microsoft.com
 DOMAIN,config.edge.skype.com
@@ -88,7 +87,6 @@ DOMAIN,m365.cloud.microsoft
 DOMAIN,main.prod.marketplacedataprovider.azure.com
 DOMAIN,management.azure.com
 DOMAIN,marketplace.microsoft.com
-DOMAIN,marketplace.visualstudio.com
 DOMAIN,mscrl.microsoft.com
 DOMAIN,msdn.microsoft.com
 DOMAIN,msedge.api.cdp.microsoft.com
@@ -142,14 +140,11 @@ DOMAIN,time.windows.com
 DOMAIN,to-do.microsoft.com
 DOMAIN,tse1.mm.bing.net
 DOMAIN,uhf.microsoft.com
-DOMAIN,update.code.visualstudio.com
 DOMAIN,ux.console.azure.com
 DOMAIN,visualstudio.microsoft.com
 DOMAIN,vscode-sync-insiders.trafficmanager.net
 DOMAIN,vscode-sync.trafficmanager.net
-DOMAIN,vscode.dev
 DOMAIN,vscode.download.prss.microsoft.com
-DOMAIN,vsmarketplacebadges.dev
 DOMAIN,wcpstatic.microsoft.com
 DOMAIN,wdcp.microsoft.com
 DOMAIN,windows.msn.com
@@ -164,7 +159,6 @@ DOMAIN,www.msn.com
 DOMAIN,www.office.com
 DOMAIN,www.outlook.com
 DOMAIN,www.sway.com
-DOMAIN,www.vscode.dev
 DOMAIN-SUFFIX,1drv.ms
 DOMAIN-SUFFIX,auth.microsoft.com
 DOMAIN-SUFFIX,delivery.mp.microsoft.com
@@ -191,6 +185,9 @@ DOMAIN-SUFFIX,teams.cloud.microsoft
 DOMAIN-SUFFIX,teams.live.com
 DOMAIN-SUFFIX,teams.microsoft.com
 DOMAIN-SUFFIX,update.microsoft.com
+DOMAIN-SUFFIX,visualstudio.com
 DOMAIN-SUFFIX,vscode-cdn.net
+DOMAIN-SUFFIX,vscode.dev
+DOMAIN-SUFFIX,vsmarketplacebadges.dev
 DOMAIN-SUFFIX,windowsupdate.com
 DOMAIN-SUFFIX,windowsupdate.microsoft.com

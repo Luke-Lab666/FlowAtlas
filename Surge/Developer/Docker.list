@@ -1,4 +1,5 @@
 DOMAIN-SUFFIX,docker.com
 DOMAIN-SUFFIX,docker.io
-DOMAIN,dhi.io
 DOMAIN,docker-pinata-support.s3.amazonaws.com
+DOMAIN-SUFFIX,dhi.io
+DOMAIN-SUFFIX,dockerstatic.com

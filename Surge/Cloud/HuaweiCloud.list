@@ -1,16 +1,1 @@
-DOMAIN,www.huaweicloud.com
-DOMAIN,support.huaweicloud.com
-DOMAIN,console.huaweicloud.com
-DOMAIN,portal.huaweicloud.com
-DOMAIN,huaweicloud.com
-DOMAIN,account.huaweicloud.com
-DOMAIN,auth.huaweicloud.com
-DOMAIN,beian.huaweicloud.com
-DOMAIN,codearts.huaweicloud.com
-DOMAIN,devcloud.cn-north-4.huaweicloud.com
-DOMAIN,developer.huaweicloud.com
-DOMAIN,devstation.developer.huaweicloud.com
-DOMAIN,edu.huaweicloud.com
-DOMAIN,mirrors.huaweicloud.com
-DOMAIN,reg.huaweicloud.com
-DOMAIN,status.service.huaweicloud.com
+DOMAIN-SUFFIX,huaweicloud.com

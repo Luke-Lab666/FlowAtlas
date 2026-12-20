@@ -1,7 +1,1 @@
-DOMAIN,dify.ai
-DOMAIN,cloud.dify.ai
-DOMAIN,api.dify.ai
-DOMAIN,www.dify.ai
-DOMAIN,assets.dify.ai
-DOMAIN,docs.dify.ai
-DOMAIN,marketplace.dify.ai
+DOMAIN-SUFFIX,dify.ai

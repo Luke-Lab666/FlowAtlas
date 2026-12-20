@@ -1,4 +1,4 @@
-DOMAIN,vercel.com
-DOMAIN,api.vercel.com
-DOMAIN,www.vercel.com
-DOMAIN,assets.vercel.com
+DOMAIN-SUFFIX,vercel.com
+DOMAIN-SUFFIX,vercel-dns.com
+DOMAIN-SUFFIX,vercel-status.com
+DOMAIN-SUFFIX,zeit.co

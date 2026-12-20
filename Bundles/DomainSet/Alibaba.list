@@ -1,13 +1,10 @@
 # FlowAtlas Bundle: Alibaba (DOMAIN-SET)
-# Rules: 119 (DOMAIN: 70, DOMAIN-SUFFIX: 49)
+# Rules: 112 (DOMAIN: 62, DOMAIN-SUFFIX: 50)
 # Sources: 21 files
 account.aliyun.com
 aliyun.com
 api.aliyun.com
-api.qianwen.com
 beian.aliyun.com
-chat-side.qianwen.com
-chat2-api.qianwen.com
 dashscope-intl.aliyuncs.com
 dashscope.aliyuncs.com
 developer.aliyun.com
@@ -58,9 +55,6 @@ oss-rg-china-mainland.aliyuncs.com
 oss-sa-east-1.aliyuncs.com
 oss-us-east-1.aliyuncs.com
 oss-us-west-1.aliyuncs.com
-p.qianwen.com
-qianwen.com
-sec.qianwen.com
 status.aliyun.com
 tongyi.aliyun.com
 tudou.com
@@ -68,9 +62,7 @@ wanwang.aliyun.com
 www.aliyun.com
 www.fliggy.com
 www.freshippo.com
-www.qianwen.com
 www.tudou.com
-zd.qianwen.com
 .1688.com
 .alibabacloud.com
 .alicdn.com
@@ -107,6 +99,7 @@ zd.qianwen.com
 .kumiao.com
 .laiwang.com
 .modelscope.cn
+.qianwen.com
 .qwen.ai
 .soku.com
 .taobao.com

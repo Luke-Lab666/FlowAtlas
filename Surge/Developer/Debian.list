@@ -1,6 +1,1 @@
-DOMAIN,cdimage.debian.org
-DOMAIN,cloud.debian.org
-DOMAIN,salsa.debian.org
-DOMAIN,search.debian.org
-DOMAIN,wiki.debian.org
-DOMAIN,www.debian.org
+DOMAIN-SUFFIX,debian.org

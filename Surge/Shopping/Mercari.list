@@ -1,7 +1,3 @@
-DOMAIN,www.mercari.com
-DOMAIN,jp.mercari.com
-DOMAIN,mercari.com
-DOMAIN,auth.mercari.com
-DOMAIN,help.jp.mercari.com
-DOMAIN,static.jp.mercari.com
-DOMAIN,status.mercari.com
+DOMAIN-SUFFIX,mercari.com
+DOMAIN-SUFFIX,mercari.jp
+DOMAIN-SUFFIX,mercdn.net
