@@ -1,0 +1,14 @@
+{
+  "id": "Media/WarnerBros",
+  "name": "Warner Bros.",
+  "entry": "warnerbros.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,wbd.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.max.com", "url": "https://www.max.com/", "note": "HBO / Max 全球及亚洲版主域、视频 CDN、Cinemax 与华纳兄弟探索集团域（DoH 核验）", "legacy": ["Surge/Media/HBO.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,warnerbros.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.max.com", "url": "https://www.max.com/", "note": "Max / HBO 页面实测 WarnerMedia CDN 与华纳官方域补全（DoH / NS 核验）", "legacy": ["Surge/Media/HBO.list:14"]},
+    {"rule": "DOMAIN-SUFFIX,wb.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.max.com", "url": "https://www.max.com/", "note": "Max / HBO 页面实测 WarnerMedia CDN 与华纳官方域补全（DoH / NS 核验）", "legacy": ["Surge/Media/HBO.list:15"]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "Apple/SwiftPlaygrounds",
+  "name": "Swift Playgrounds",
+  "entry": "Swift Playgrounds App",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,playground-assets-cdn.apple.com", "role": "静态资源/CDN", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/Developer.list:4"]},
+    {"rule": "DOMAIN,playground-cdn.apple.com", "role": "静态资源/CDN", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/Developer.list:5"]}
+  ]
+}

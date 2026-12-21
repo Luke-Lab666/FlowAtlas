@@ -1,0 +1,16 @@
+{
+  "id": "PublicService/GovAU",
+  "name": "澳大利亚 myGov",
+  "entry": "www.australia.gov.au",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.australia.gov.au", "role": "入口", "source": "第七阶段 · www.australia.gov.au", "url": "https://www.australia.gov.au/", "note": "入口、跳转、引用", "legacy": ["Surge/PublicService/GovAU.list:1"]},
+    {"rule": "DOMAIN,my.gov.au", "role": "业务主机", "source": "第七阶段 · www.australia.gov.au", "url": "https://www.australia.gov.au/", "note": "入口、跳转、引用", "legacy": ["Surge/PublicService/GovAU.list:2"]},
+    {"rule": "DOMAIN,login.my.gov.au", "role": "账号登录", "source": "第七阶段 · www.australia.gov.au", "url": "https://www.australia.gov.au/", "note": "入口、跳转、引用", "legacy": ["Surge/PublicService/GovAU.list:3"]},
+    {"rule": "DOMAIN,apigw.my.gov.au", "role": "业务主机", "source": "第七阶段 · www.australia.gov.au", "url": "https://www.australia.gov.au/", "note": "入口、跳转、引用", "legacy": ["Surge/PublicService/GovAU.list:4"]},
+    {"rule": "DOMAIN,australia.gov.au", "role": "业务主机", "source": "第十三阶段 · australia.gov.au", "url": "https://australia.gov.au/", "note": "HTTPS 302 跳转至 www.australia.gov.au", "legacy": ["Surge/PublicService/GovAU.list:5"]}
+  ]
+}

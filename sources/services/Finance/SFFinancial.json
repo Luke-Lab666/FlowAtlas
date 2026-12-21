@@ -1,0 +1,12 @@
+{
+  "id": "Finance/SFFinancial",
+  "name": "顺丰金融",
+  "entry": "sf-financial.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,sf-financial.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.sf-express.com", "url": "https://www.sf-express.com/", "note": "顺丰国内备用域与顺丰金融官方域补全（DoH 核验）", "legacy": ["Surge/China/SFExpress.list:8"]}
+  ]
+}

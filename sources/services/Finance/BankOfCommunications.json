@@ -1,0 +1,15 @@
+{
+  "id": "Finance/BankOfCommunications",
+  "name": "交通银行",
+  "entry": "bankcomm.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,pbank.95559.com.cn", "role": "业务主机", "source": "第三阶段扩充 · www.bankcomm.com", "url": "https://www.bankcomm.com/BankCommSite/default.shtml", "note": "官网或文档列出的主机", "legacy": ["Surge/Finance/BankOfCommunications.list:1"]},
+    {"rule": "DOMAIN,ebank.95559.com.cn", "role": "业务主机", "source": "第三阶段扩充 · www.bankcomm.com", "url": "https://www.bankcomm.com/BankCommSite/default.shtml", "note": "官网或文档列出的主机", "legacy": ["Surge/Finance/BankOfCommunications.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,bankcomm.cn", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · bankcomm.cn", "url": "https://bankcomm.cn/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Finance/BankOfCommunications.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,bankcomm.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · bankcomm.cn", "url": "https://bankcomm.cn/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Finance/BankOfCommunications.list:4"]}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "Network/CloudflareDNS",
+  "name": "CloudflareDNS",
+  "entry": "cloudflare-dns.com",
+  "region": "global",
+  "scene": null,
+  "shared": [],
+  "notes": ["E-05 批复 B：不进任何场景聚合，只提供主库"],
+  "rules": [
+    {"rule": "IP-CIDR,1.0.0.1/32,no-resolve", "role": "服务 IP", "source": "第十三阶段 · developers.cloudflare.com", "url": "https://developers.cloudflare.com/1.1.1.1/ip-addresses/", "note": "、DoH、Setup Cloudflare 1.1.1.1 官方文档", "legacy": ["Surge/Network/CloudflareDNS.list:1"]},
+    {"rule": "IP-CIDR,1.1.1.1/32,no-resolve", "role": "服务 IP", "source": "第十三阶段 · developers.cloudflare.com", "url": "https://developers.cloudflare.com/1.1.1.1/ip-addresses/", "note": "、DoH、Setup Cloudflare 1.1.1.1 官方文档", "legacy": ["Surge/Network/CloudflareDNS.list:2"]},
+    {"rule": "IP-CIDR6,2606:4700:4700::1001/128,no-resolve", "role": "服务 IP", "source": "第十三阶段 · developers.cloudflare.com", "url": "https://developers.cloudflare.com/1.1.1.1/ip-addresses/", "note": "、DoH、Setup Cloudflare 1.1.1.1 官方文档", "legacy": ["Surge/Network/CloudflareDNS.list:3"]},
+    {"rule": "IP-CIDR6,2606:4700:4700::1111/128,no-resolve", "role": "服务 IP", "source": "第十三阶段 · developers.cloudflare.com", "url": "https://developers.cloudflare.com/1.1.1.1/ip-addresses/", "note": "、DoH、Setup Cloudflare 1.1.1.1 官方文档", "legacy": ["Surge/Network/CloudflareDNS.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,cloudflare-dns.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · cloudflare-dns.com", "url": "https://cloudflare-dns.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Network/CloudflareDNS.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,one.one", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · one.one", "url": "https://one.one/", "note": "Cloudflare 1.1.1.1 官方门户域 one.one 补全（DoH 核验）", "legacy": ["Surge/Network/CloudflareDNS.list:6"]}
+  ]
+}

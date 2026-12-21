@@ -1,0 +1,18 @@
+{
+  "id": "Microsoft/Store",
+  "name": "微软共享服务",
+  "entry": "apps.microsoft.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Microsoft-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,getmicrosoftkey.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · www.microsoft.com", "url": "https://www.microsoft.com/", "note": "Microsoft 官方短链 aka.ms、静态资源与基础域升级补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/SharedServices.list:15"]},
+    {"rule": "DOMAIN,apps.microsoft.com", "role": "入口", "source": "服务覆盖复查 · www.microsoft.com", "url": "https://www.microsoft.com/en-us/software-download/windows11", "note": "官网链接或资源引用", "legacy": ["Surge/Microsoft/Store.list:1"]},
+    {"rule": "DOMAIN,displaycatalog.mp.microsoft.com", "role": "业务主机", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Store.list:2"]},
+    {"rule": "DOMAIN,licensing.mp.microsoft.com", "role": "业务主机", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Store.list:3"]},
+    {"rule": "DOMAIN,livetileedge.dsx.mp.microsoft.com", "role": "业务主机", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Store.list:4"]},
+    {"rule": "DOMAIN,storecatalogrevocation.storequality.microsoft.com", "role": "业务主机", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Store.list:5"]},
+    {"rule": "DOMAIN,storeedgefd.dsx.mp.microsoft.com", "role": "业务主机", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Store.list:6"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Developer/NextJS",
+  "name": "Next.js",
+  "entry": "nextjs.org",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,nextjs.org", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · vercel.com", "url": "https://vercel.com/", "note": "Vercel 存储/预览域及旗下 Next.js / Turborepo 官方域补全（vercel-dns.com，DoH 核验）", "legacy": ["Surge/Cloud/Vercel.list:8"]}
+  ]
+}

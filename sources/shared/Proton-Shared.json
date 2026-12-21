@@ -1,0 +1,8 @@
+{
+  "id": "@Proton-Shared",
+  "name": "Proton 各产品共用账号",
+  "users": ["Finance/ProtonWallet", "Productivity/Proton", "Productivity/ProtonCalendar", "Productivity/ProtonDrive", "Productivity/ProtonMail", "Productivity/ProtonMeet", "Productivity/ProtonPass", "Productivity/ProtonVPN"],
+  "rules": [
+    {"rule": "DOMAIN,account.proton.me", "role": "账号登录", "source": "第十三阶段 · proton.me", "url": "https://proton.me/mail", "note": "Proton Mail 官网及登录入口", "legacy": ["Surge/Productivity/ProtonMail.list:2"]}
+  ]
+}

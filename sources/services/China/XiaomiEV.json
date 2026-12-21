@@ -1,0 +1,12 @@
+{
+  "id": "China/XiaomiEV",
+  "name": "小米汽车",
+  "entry": "xiaomiev.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,xiaomiev.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.mi.com", "url": "https://www.mi.com/", "note": "小米生态（米家/小米汽车/小米有品/小米电视/小米钱包/多看/云服务）官方域补全（DoH 核验）", "legacy": ["Surge/China/XiaomiCloud.list:15"]}
+  ]
+}

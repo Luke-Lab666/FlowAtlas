@@ -1,0 +1,12 @@
+{
+  "id": "Social/MastodonSocial",
+  "name": "Mastodon.social",
+  "entry": "mastodon.social",
+  "region": "global",
+  "scene": "社交",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,mastodon.social", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · mastodon.social", "url": "https://mastodon.social/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Social/MastodonSocial.list:1"]}
+  ]
+}

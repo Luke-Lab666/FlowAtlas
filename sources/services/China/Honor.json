@@ -1,0 +1,15 @@
+{
+  "id": "China/Honor",
+  "name": "荣耀",
+  "entry": "honor.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,honor.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · honor.com", "url": "https://honor.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/China/Honor.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,hihonor.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.honor.com", "url": "https://www.honor.com/", "note": "荣耀商城与荣耀云服务官方域补全（DoH 核验）", "legacy": ["Surge/China/Honor.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,hihonorcloud.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.honor.com", "url": "https://www.honor.com/", "note": "荣耀商城与荣耀云服务官方域补全（DoH 核验）", "legacy": ["Surge/China/Honor.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,honor.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.honor.com", "url": "https://www.honor.com/", "note": "荣耀商城与荣耀云服务官方域补全（DoH 核验）", "legacy": ["Surge/China/Honor.list:4"]}
+  ]
+}

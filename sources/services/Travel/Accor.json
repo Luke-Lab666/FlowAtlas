@@ -1,0 +1,14 @@
+{
+  "id": "Travel/Accor",
+  "name": "雅高",
+  "entry": "accor.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,accor.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · accor.com", "url": "https://accor.com/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Travel/Accor.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,accorhotels.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · all.accor.com", "url": "https://all.accor.com/", "note": "雅高心悦界 ALL 与雅高酒店官方域补全（DoH 核验）", "legacy": ["Surge/Travel/Accor.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,all.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · all.accor.com", "url": "https://all.accor.com/", "note": "雅高心悦界 ALL 与雅高酒店官方域补全（DoH 核验）", "legacy": ["Surge/Travel/Accor.list:3"]}
+  ]
+}

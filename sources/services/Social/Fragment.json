@@ -1,0 +1,12 @@
+{
+  "id": "Social/Fragment",
+  "name": "Fragment",
+  "entry": "fragment.com",
+  "region": "global",
+  "scene": "社交",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,fragment.com", "role": "入口", "source": "第一阶段补充依据 · fragment.com", "url": "https://fragment.com/", "note": "Telegram 官方 Fragment 用户名与匿名号平台", "legacy": ["Surge/Social/Telegram.list:11"]}
+  ]
+}

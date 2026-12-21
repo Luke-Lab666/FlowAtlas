@@ -1,0 +1,18 @@
+{
+  "id": "Google/Drive",
+  "name": "Drive",
+  "entry": "drive.google.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,drive.usercontent.google.com", "role": "业务主机", "source": "Google · 云端硬盘和协作平台网络要求", "url": "https://support.google.com/a/answer/2589954?hl=en", "legacy": ["Surge/Google/Drive.list:1", "Specific/Google/DriveDownload.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,drive.google.com", "role": "入口", "source": "Google · 云端硬盘和协作平台网络要求", "url": "https://support.google.com/a/answer/2589954?hl=en", "legacy": ["Surge/Google/Drive.list:2"]},
+    {"rule": "DOMAIN,googledrive.com", "role": "业务主机", "source": "Google · 云端硬盘和协作平台网络要求", "url": "https://support.google.com/a/answer/2589954?hl=en", "legacy": ["Surge/Google/Drive.list:3"]},
+    {"rule": "DOMAIN,drive-data-export.usercontent.google.com", "role": "业务主机", "source": "Google · 云端硬盘和协作平台网络要求", "url": "https://support.google.com/a/answer/2589954?hl=en", "legacy": ["Surge/Google/Drive.list:4", "Specific/Google/DriveDownload.list:2"]},
+    {"rule": "DOMAIN,drive-data-export-eu.usercontent.google.com", "role": "业务主机", "source": "Google · 云端硬盘和协作平台网络要求", "url": "https://support.google.com/a/answer/2589954?hl=en", "legacy": ["Surge/Google/Drive.list:5", "Specific/Google/DriveDownload.list:3"]},
+    {"rule": "DOMAIN,driveactivity.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/Drive.list:6"]},
+    {"rule": "DOMAIN,drivelabels.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/Drive.list:7"]}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "Game/HoYoverse",
+  "name": "HoYoverse 公司站",
+  "entry": "hoyoverse.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,hoyoverse.com", "role": "入口", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.hoyoverse.com", "url": "https://www.hoyoverse.com/", "note": "HoYoverse 国际服主域、HoYoLAB、短链与崩坏3/绝区零国际服域（DoH 核验）", "legacy": ["Surge/Game/HoYoverse.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,hoyo.link", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.hoyoverse.com", "url": "https://www.hoyoverse.com/", "note": "HoYoverse 国际服主域、HoYoLAB、短链与崩坏3/绝区零国际服域（DoH 核验）", "legacy": ["Surge/Game/HoYoverse.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,hoyoverse.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.hoyoverse.com", "url": "https://www.hoyoverse.com/", "note": "HoYoverse 国际服游戏官方域补全（DoH 核验）", "legacy": ["Surge/Game/HoYoverse.list:8"]}
+  ]
+}

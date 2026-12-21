@@ -1,0 +1,12 @@
+{
+  "id": "Network/WindowsTime",
+  "name": "WindowsTime",
+  "entry": "time.windows.com",
+  "region": "global",
+  "scene": null,
+  "shared": [],
+  "notes": ["E-05 批复 B：不进任何场景聚合，只提供主库"],
+  "rules": [
+    {"rule": "DOMAIN,time.windows.com", "role": "入口", "source": "第四阶段 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/windows-time-service-tools-and-settings", "legacy": ["Surge/Network/WindowsTime.list:1"]}
+  ]
+}

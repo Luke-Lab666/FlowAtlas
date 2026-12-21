@@ -1,0 +1,13 @@
+{
+  "id": "Network/NextDNS",
+  "name": "NextDNS",
+  "entry": "nextdns.io",
+  "region": "global",
+  "scene": null,
+  "shared": [],
+  "notes": ["E-05 批复 B：不进任何场景聚合，只提供主库"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,nextdns.io", "role": "入口", "source": "第十三阶段 · nextdns.io", "url": "https://nextdns.io/", "note": "NextDNS 官方 DoH/DoT 与控制台域（DoH 已核验）", "legacy": ["Surge/Network/NextDNS.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,nextdns.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · nextdns.io", "url": "https://nextdns.io/", "note": "NextDNS 官方 .com 域补全（同 Cloudflare NS，DoH 核验）", "legacy": ["Surge/Network/NextDNS.list:2"]}
+  ]
+}

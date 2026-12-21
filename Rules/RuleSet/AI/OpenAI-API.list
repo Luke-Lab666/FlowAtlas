@@ -1,0 +1,7 @@
+# FlowAtlas · OpenAI 开发者平台（AI/OpenAI-API） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,api.openai.com
+DOMAIN,platform.openai.com
+DOMAIN,cdn.platform.openai.com
+DOMAIN,developers.openai.com
+DOMAIN,community.openai.com
+DOMAIN,cookbook.openai.com

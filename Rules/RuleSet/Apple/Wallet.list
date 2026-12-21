@@ -1,0 +1,9 @@
+# FlowAtlas · Wallet 与 Apple Pay（Apple/Wallet） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,smp-device-content.apple.com
+DOMAIN,pos-device.apple.com
+DOMAIN,card.apple.com
+DOMAIN,wallet.apple.com
+DOMAIN,apple-pay-gateway.apple.com
+DOMAIN,cn-apple-pay-gateway.apple.com
+DOMAIN-SUFFIX,apple-pay.com
+DOMAIN,applepay.cdn-apple.com

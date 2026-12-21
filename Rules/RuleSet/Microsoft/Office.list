@@ -1,0 +1,26 @@
+# FlowAtlas · Microsoft 365（Microsoft/Office） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,office.com
+DOMAIN,www.office.com
+DOMAIN,officecdn.microsoft.com
+DOMAIN,config.office.com
+DOMAIN-SUFFIX,officeapps.live.com
+DOMAIN-SUFFIX,online.office.com
+DOMAIN,office.live.com
+DOMAIN,officeclient.microsoft.com
+DOMAIN,office15client.microsoft.com
+DOMAIN,appsforoffice.microsoft.com
+DOMAIN,activation.sls.microsoft.com
+DOMAIN,officespeech.platform.bing.com
+DOMAIN,o15.officeredir.microsoft.com
+DOMAIN,officehomeblobs.blob.core.windows.net
+DOMAIN,officepreviewredir.microsoft.com
+DOMAIN,officeredir.microsoft.com
+DOMAIN,r.office.microsoft.com
+DOMAIN,substrate.office.com
+DOMAIN,admin.microsoft.com
+DOMAIN,endpoints.office.com
+DOMAIN,m365.cloud.microsoft
+DOMAIN-SUFFIX,office.net
+DOMAIN-SUFFIX,microsoft365.com
+DOMAIN-SUFFIX,msocdn.com
+DOMAIN-SUFFIX,o365weve.com

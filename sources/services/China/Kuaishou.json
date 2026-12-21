@@ -1,0 +1,28 @@
+{
+  "id": "China/Kuaishou",
+  "name": "快手",
+  "entry": "kuaishou.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [".ksyun.com：E", ".ksyun.com：-", ".ksyun.com：1", ".ksyun.com：2", ".ksyun.com： ", ".ksyun.com：金", ".ksyun.com：山", ".ksyun.com：云", ".ksyun.com：整", ".ksyun.com：域", ".ksyun.com：后", ".ksyun.com：缀", ".ksyun.com：，", ".ksyun.com：仅", ".ksyun.com：为", ".ksyun.com：快", ".ksyun.com：手", ".ksyun.com： ", ".ksyun.com：C", ".ksyun.com：D", ".ksyun.com：N", ".ksyun.com： ", ".ksyun.com：时", ".ksyun.com：范", ".ksyun.com：围", ".ksyun.com：过", ".ksyun.com：宽", ".ksyun.com：（", ".ksyun.com：第", ".ksyun.com： ", ".ksyun.com：8", ".ksyun.com： ", ".ksyun.com：条", ".ksyun.com：复", ".ksyun.com：核", ".ksyun.com：）"],
+  "rules": [
+    {"rule": "DOMAIN,www.kuaishou.com", "role": "业务主机", "source": "第三阶段扩充 · www.kuaishou.com", "url": "https://www.kuaishou.com", "note": "官网入口", "legacy": ["Surge/China/Kuaishou.list:1"]},
+    {"rule": "DOMAIN,live.kuaishou.com", "role": "业务主机", "source": "第三阶段扩充 · live.kuaishou.com", "url": "https://live.kuaishou.com", "note": "官网入口", "legacy": ["Surge/China/Kuaishou.list:2"]},
+    {"rule": "DOMAIN,kuaishou.com", "role": "业务主机", "source": "第十三阶段 · kuaishou.com", "url": "https://kuaishou.com/", "note": "HTTPS 301 跳转至 www.kuaishou.com", "legacy": ["Surge/China/Kuaishou.list:3"]},
+    {"rule": "DOMAIN,m.kuaishou.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.kuaishou.com", "url": "https://www.kuaishou.com/", "note": "快手国内版核心主机、图床视频 CDN、API 与金山云（保留可灵归属 AI/KlingCN，不含海外 kwai.com，DoH 核验）", "legacy": ["Surge/China/Kuaishou.list:4"]},
+    {"rule": "DOMAIN,v.kuaishou.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.kuaishou.com", "url": "https://www.kuaishou.com/", "note": "快手国内版核心主机、图床视频 CDN、API 与金山云（保留可灵归属 AI/KlingCN，不含海外 kwai.com，DoH 核验）", "legacy": ["Surge/China/Kuaishou.list:5"]},
+    {"rule": "DOMAIN,open.kuaishou.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.kuaishou.com", "url": "https://www.kuaishou.com/", "note": "快手国内版核心主机、图床视频 CDN、API 与金山云（保留可灵归属 AI/KlingCN，不含海外 kwai.com，DoH 核验）", "legacy": ["Surge/China/Kuaishou.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,kuaishou.cn", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.kuaishou.com", "url": "https://www.kuaishou.com/", "note": "快手国内版核心主机、图床视频 CDN、API 与金山云（保留可灵归属 AI/KlingCN，不含海外 kwai.com，DoH 核验）", "legacy": ["Surge/China/Kuaishou.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,kwaicdn.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.kuaishou.com", "url": "https://www.kuaishou.com/", "note": "快手国内版核心主机、图床视频 CDN、API 与金山云（保留可灵归属 AI/KlingCN，不含海外 kwai.com，DoH 核验）", "legacy": ["Surge/China/Kuaishou.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,kwimgs.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.kuaishou.com", "url": "https://www.kuaishou.com/", "note": "快手国内版核心主机、图床视频 CDN、API 与金山云（保留可灵归属 AI/KlingCN，不含海外 kwai.com，DoH 核验）", "legacy": ["Surge/China/Kuaishou.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,yximgs.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.kuaishou.com", "url": "https://www.kuaishou.com/", "note": "快手国内版核心主机、图床视频 CDN、API 与金山云（保留可灵归属 AI/KlingCN，不含海外 kwai.com，DoH 核验）", "legacy": ["Surge/China/Kuaishou.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,gifshow.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.kuaishou.com", "url": "https://www.kuaishou.com/", "note": "快手国内版核心主机、图床视频 CDN、API 与金山云（保留可灵归属 AI/KlingCN，不含海外 kwai.com，DoH 核验）", "legacy": ["Surge/China/Kuaishou.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,ksapisrv.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.kuaishou.com", "url": "https://www.kuaishou.com/", "note": "快手国内版核心主机、图床视频 CDN、API 与金山云（保留可灵归属 AI/KlingCN，不含海外 kwai.com，DoH 核验）", "legacy": ["Surge/China/Kuaishou.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,ksyun.com", "role": "第三方 CDN/托管：由快手实际使用（2②）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.kuaishou.com", "url": "https://www.kuaishou.com/", "note": "快手国内版核心主机、图床视频 CDN、API 与金山云（保留可灵归属 AI/KlingCN，不含海外 kwai.com，DoH 核验）", "legacy": ["Surge/China/Kuaishou.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,kuaishouzt.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.kuaishou.com", "url": "https://www.kuaishou.com/", "note": "快手小店/支付/主体域补全（DoH 核验）", "legacy": ["Surge/China/Kuaishou.list:14"]},
+    {"rule": "DOMAIN-SUFFIX,kuaishoupay.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.kuaishou.com", "url": "https://www.kuaishou.com/", "note": "快手小店/支付/主体域补全（DoH 核验）", "legacy": ["Surge/China/Kuaishou.list:15"]},
+    {"rule": "DOMAIN-SUFFIX,kwaishop.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.kuaishou.com", "url": "https://www.kuaishou.com/", "note": "快手小店/支付/主体域补全（DoH 核验）", "legacy": ["Surge/China/Kuaishou.list:16"]},
+    {"rule": "DOMAIN-SUFFIX,chenzhongtech.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.kuaishou.com", "url": "https://www.kuaishou.com/", "note": "快手小店/支付/主体域补全（DoH 核验）", "legacy": ["Surge/China/Kuaishou.list:17"]}
+  ]
+}

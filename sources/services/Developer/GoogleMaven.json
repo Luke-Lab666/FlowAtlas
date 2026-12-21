@@ -1,0 +1,12 @@
+{
+  "id": "Developer/GoogleMaven",
+  "name": "GoogleMaven",
+  "entry": "maven.google.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,maven.google.com", "role": "入口", "source": "第十一阶段 · docs.github.com", "url": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference", "legacy": ["Surge/Developer/GoogleMaven.list:1"]}
+  ]
+}

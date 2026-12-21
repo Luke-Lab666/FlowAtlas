@@ -1,0 +1,12 @@
+{
+  "id": "Apple/AppleBusinessConnect",
+  "name": "Apple Business Connect",
+  "entry": "businessconnect.apple.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,businessconnect.apple.com", "role": "入口", "source": "服务覆盖复查 · maps.apple.com", "url": "https://maps.apple.com/", "note": "官网链接或资源引用", "legacy": ["Surge/Apple/AppleEnterprise.list:16"]}
+  ]
+}

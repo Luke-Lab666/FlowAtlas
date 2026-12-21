@@ -1,0 +1,13 @@
+{
+  "id": "PublicService/GovUK",
+  "name": "英国政府",
+  "entry": "www.gov.uk",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.gov.uk", "role": "入口", "source": "第七阶段 · www.gov.uk", "url": "https://www.gov.uk/", "note": "入口", "legacy": ["Surge/PublicService/GovUK.list:1"]},
+    {"rule": "DOMAIN,gov.uk", "role": "业务主机", "source": "第十三阶段 · gov.uk", "url": "https://gov.uk/", "note": "HTTPS 301 跳转至 www.gov.uk", "legacy": ["Surge/PublicService/GovUK.list:2"]}
+  ]
+}

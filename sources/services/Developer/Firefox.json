@@ -1,0 +1,13 @@
+{
+  "id": "Developer/Firefox",
+  "name": "火狐浏览器",
+  "entry": "firefox.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,firefox.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · firefox.com", "url": "https://firefox.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Developer/Firefox.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,firefoxusercontent.com", "role": "静态资源/CDN", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · firefox.com", "url": "https://firefox.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Developer/Firefox.list:2"]}
+  ]
+}

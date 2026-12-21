@@ -1,0 +1,12 @@
+{
+  "id": "Developer/Codeberg",
+  "name": "Codeberg",
+  "entry": "codeberg.org",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,codeberg.org", "role": "入口", "source": "第一阶段补充依据 · codeberg.org", "url": "https://codeberg.org", "note": "官方入口 codeberg.org", "legacy": ["Surge/Developer/Codeberg.list:1"]}
+  ]
+}

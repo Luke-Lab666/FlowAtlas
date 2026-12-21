@@ -1,0 +1,13 @@
+{
+  "id": "Media/Xigua",
+  "name": "西瓜视频",
+  "entry": "ixigua.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@ByteDance-CN-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,ixigua.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.douyin.com", "url": "https://www.douyin.com/", "note": "抖音图片/静态/直播/活动 CDN、西瓜视频与字节国内 SDK 接口（DoH 核验）", "legacy": ["Surge/Media/Douyin.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,ixiguavideo.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.douyin.com", "url": "https://www.douyin.com/", "note": "抖音图片/静态/直播/活动 CDN、西瓜视频与字节国内 SDK 接口（DoH 核验）", "legacy": ["Surge/Media/Douyin.list:11"]}
+  ]
+}

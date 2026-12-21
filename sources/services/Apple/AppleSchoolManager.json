@@ -1,0 +1,15 @@
+{
+  "id": "Apple/AppleSchoolManager",
+  "name": "Apple School Manager",
+  "entry": "school.apple.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,school.apple.com", "role": "入口", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppleEnterprise.list:17"]},
+    {"rule": "DOMAIN,api-school.apple.com", "role": "接口", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppleEnterprise.list:18"]},
+    {"rule": "DOMAIN,api.edu.apple.com", "role": "接口", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppleEnterprise.list:19"]},
+    {"rule": "DOMAIN,upload.appleschoolcontent.com", "role": "静态资源/CDN", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppleEnterprise.list:20"]}
+  ]
+}

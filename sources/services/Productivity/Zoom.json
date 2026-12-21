@@ -1,0 +1,17 @@
+{
+  "id": "Productivity/Zoom",
+  "name": "Zoom",
+  "entry": "zoom.us",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": ["E-16 会议类"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,zoom.us", "role": "入口", "source": "第一阶段补充依据 · zoom.us", "url": "https://zoom.us", "note": "zoom.us → www.zoom.com", "legacy": ["Surge/Productivity/Zoom.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,zoom.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.zoom.com", "url": "https://www.zoom.com", "note": "官方入口 www.zoom.com", "legacy": ["Surge/Productivity/Zoom.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,zoomgov.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · zoom.us", "url": "https://zoom.us/", "note": "Zoom 政府版、静态 CDN 与短链（DoH 核验）", "legacy": ["Surge/Productivity/Zoom.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,zoomcdn.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · zoom.us", "url": "https://zoom.us/", "note": "Zoom 政府版、静态 CDN 与短链（DoH 核验）", "legacy": ["Surge/Productivity/Zoom.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,zm.me", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · zoom.us", "url": "https://zoom.us/", "note": "Zoom 政府版、静态 CDN 与短链（DoH 核验）", "legacy": ["Surge/Productivity/Zoom.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,zoomdev.us", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · zoom.us", "url": "https://zoom.us/", "note": "Zoom 官网实测引用域 zoomdev.us 补全（DoH 核验）", "legacy": ["Surge/Productivity/Zoom.list:6"]}
+  ]
+}

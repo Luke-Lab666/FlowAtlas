@@ -1,0 +1,13 @@
+{
+  "id": "AI/Yuanbao",
+  "name": "腾讯元宝",
+  "entry": "yuanbao.tencent.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,yuanbao.tencent.com", "role": "入口", "source": "第八阶段 · yuanbao.tencent.com", "url": "https://yuanbao.tencent.com/", "legacy": ["Surge/AI/Yuanbao.list:1"]},
+    {"rule": "DOMAIN,static.yuanbao.tencent.com", "role": "静态资源/CDN", "source": "第八阶段 · yuanbao.tencent.com", "url": "https://yuanbao.tencent.com/", "legacy": ["Surge/AI/Yuanbao.list:2"]}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "Google/Fonts",
+  "name": "Fonts",
+  "entry": "fonts.google.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,fonts.googleapis.com", "role": "业务主机", "source": "第一阶段补充依据 · fonts.google.com", "url": "https://fonts.google.com", "note": "资料或网页引用 fonts.googleapis.com", "legacy": ["Surge/Google/Fonts.list:1"]},
+    {"rule": "DOMAIN,fonts.gstatic.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · fonts.google.com", "url": "https://fonts.google.com", "note": "资料或网页引用 fonts.gstatic.com", "legacy": ["Surge/Google/Fonts.list:2"]},
+    {"rule": "DOMAIN,fonts.google.com", "role": "入口", "source": "第一阶段补充依据 · fonts.google.com", "url": "https://fonts.google.com", "note": "官方入口 fonts.google.com", "legacy": ["Surge/Google/Fonts.list:3"]}
+  ]
+}

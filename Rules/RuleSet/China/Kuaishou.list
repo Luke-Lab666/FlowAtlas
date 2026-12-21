@@ -1,0 +1,18 @@
+# FlowAtlas · 快手（China/Kuaishou） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,www.kuaishou.com
+DOMAIN,live.kuaishou.com
+DOMAIN,kuaishou.com
+DOMAIN,m.kuaishou.com
+DOMAIN,v.kuaishou.com
+DOMAIN,open.kuaishou.com
+DOMAIN-SUFFIX,kuaishou.cn
+DOMAIN-SUFFIX,kwaicdn.com
+DOMAIN-SUFFIX,kwimgs.com
+DOMAIN-SUFFIX,yximgs.com
+DOMAIN-SUFFIX,gifshow.com
+DOMAIN-SUFFIX,ksapisrv.com
+DOMAIN-SUFFIX,ksyun.com
+DOMAIN-SUFFIX,kuaishouzt.com
+DOMAIN-SUFFIX,kuaishoupay.com
+DOMAIN-SUFFIX,kwaishop.com
+DOMAIN-SUFFIX,chenzhongtech.com

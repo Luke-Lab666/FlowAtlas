@@ -1,0 +1,15 @@
+{
+  "id": "Media/Paramount",
+  "name": "Paramount 公司站",
+  "entry": "paramount.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,paramount.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.paramountplus.com", "url": "https://www.paramountplus.com/", "note": "Paramount+ / CBS / Viacom 官方同 NS 集群域补全（p09.nsone.net，DoH 核验）", "legacy": ["Surge/Media/ParamountPlus.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,paramount.tech", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.paramountplus.com", "url": "https://www.paramountplus.com/", "note": "Paramount+ / CBS / Viacom 官方同 NS 集群域补全（p09.nsone.net，DoH 核验）", "legacy": ["Surge/Media/ParamountPlus.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,viacom.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.paramountplus.com", "url": "https://www.paramountplus.com/", "note": "Paramount+ / CBS / Viacom 官方同 NS 集群域补全（p09.nsone.net，DoH 核验）", "legacy": ["Surge/Media/ParamountPlus.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,viacomcbs.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.paramountplus.com", "url": "https://www.paramountplus.com/", "note": "Paramount+ / CBS / Viacom 官方同 NS 集群域补全（p09.nsone.net，DoH 核验）", "legacy": ["Surge/Media/ParamountPlus.list:11"]}
+  ]
+}

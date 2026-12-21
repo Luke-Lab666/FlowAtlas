@@ -1,0 +1,13 @@
+{
+  "id": "China/QQMail",
+  "name": "腾讯 QQ",
+  "entry": "qqmail.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Tencent-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,qqmail.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · im.qq.com", "url": "https://im.qq.com/", "note": "QQ 与 QQ 空间图床 CDN、应用宝、短链、QQ 邮箱辅助域及核心非冲突 qq.com 主机（ns1.qq.com / DoH 核验）", "legacy": ["Surge/China/QQ.list:22"]},
+    {"rule": "DOMAIN,mail.qq.com", "role": "业务主机", "source": "第三阶段扩充 · mail.qq.com", "url": "https://mail.qq.com", "note": "官网入口", "legacy": ["Surge/China/QQMail.list:1"]}
+  ]
+}

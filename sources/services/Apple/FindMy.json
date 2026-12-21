@@ -1,0 +1,12 @@
+{
+  "id": "Apple/FindMy",
+  "name": "查找 Find My",
+  "entry": "findmy.apple.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,findmy.apple.com", "role": "入口", "source": "Apple 服务补充 · 2026-12-21 · Apple", "url": "https://findmy.apple.com/", "note": "查找服务主机。Apple 域名、双 DoH 与 HTTPS 验证，根路径返回 400。", "legacy": ["Surge/Apple/iCloud.list:14", "Specific/Apple/FindMy.list:1"]}
+  ]
+}

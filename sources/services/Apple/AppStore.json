@@ -1,0 +1,26 @@
+{
+  "id": "Apple/AppStore",
+  "name": "App Store",
+  "entry": "apps.apple.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,apps.apple.com", "role": "入口", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppStore.list:1"]},
+    {"rule": "DOMAIN,bag.itunes.apple.com", "role": "业务主机", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppStore.list:2"]},
+    {"rule": "DOMAIN,buy.itunes.apple.com", "role": "业务主机", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppStore.list:3", "Specific/Apple/AppStoreDownload.list:3"]},
+    {"rule": "DOMAIN,init.itunes.apple.com", "role": "业务主机", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppStore.list:4"]},
+    {"rule": "DOMAIN,iosapps.itunes.apple.com", "role": "业务主机", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppStore.list:5", "Specific/Apple/AppStoreDownload.list:1"]},
+    {"rule": "DOMAIN,osxapps.itunes.apple.com", "role": "业务主机", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppStore.list:6", "Specific/Apple/AppStoreDownload.list:2"]},
+    {"rule": "DOMAIN,se.itunes.apple.com", "role": "业务主机", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppStore.list:7"]},
+    {"rule": "DOMAIN,su.itunes.apple.com", "role": "业务主机", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppStore.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,apps-marketplace.apple.com", "role": "官方域名（含子域）", "source": "服务覆盖复查 · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "网页及第三方应用市场安装", "legacy": ["Surge/Apple/AppStore.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,appstore.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "App Store 官方主机与 appstore.com 独占域补全（DoH 核验）", "legacy": ["Surge/Apple/AppStore.list:14"]},
+    {"rule": "DOMAIN,ns.itunes.apple.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "App Store 官方主机与 appstore.com 独占域补全（DoH 核验）", "legacy": ["Surge/Apple/AppStore.list:15"]},
+    {"rule": "DOMAIN,sandbox.itunes.apple.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "App Store 官方主机与 appstore.com 独占域补全（DoH 核验）", "legacy": ["Surge/Apple/AppStore.list:16"]},
+    {"rule": "DOMAIN,client-api.itunes.apple.com", "role": "接口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "App Store 官方主机与 appstore.com 独占域补全（DoH 核验）", "legacy": ["Surge/Apple/AppStore.list:17"]},
+    {"rule": "DOMAIN,search.itunes.apple.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "App Store 官方主机与 appstore.com 独占域补全（DoH 核验）", "legacy": ["Surge/Apple/AppStore.list:18"]},
+    {"rule": "DOMAIN,sp.itunes.apple.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "App Store 官方主机与 appstore.com 独占域补全（DoH 核验）", "legacy": ["Surge/Apple/AppStore.list:19"]}
+  ]
+}

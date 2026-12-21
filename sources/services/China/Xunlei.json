@@ -1,0 +1,18 @@
+{
+  "id": "China/Xunlei",
+  "name": "迅雷",
+  "entry": "xunlei.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [".onethingcloud.com：E", ".onethingcloud.com：-", ".onethingcloud.com：1", ".onethingcloud.com：2", ".onethingcloud.com： ", ".onethingcloud.com：网", ".onethingcloud.com：心", ".onethingcloud.com：科", ".onethingcloud.com：技", ".onethingcloud.com：独", ".onethingcloud.com：立", ".onethingcloud.com：产", ".onethingcloud.com：品"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,xunlei.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · xunlei.com", "url": "https://xunlei.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/China/Xunlei.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,sandai.net", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · xunlei.com", "url": "https://xunlei.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/China/Xunlei.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,xycdn.com", "role": "静态资源/CDN", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · xunlei.com", "url": "https://xunlei.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/China/Xunlei.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,xunlei.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.xunlei.com", "url": "https://www.xunlei.com/", "note": "迅雷及网心云官方域补全（DoH 核验）", "legacy": ["Surge/China/Xunlei.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,kanimg.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.xunlei.com", "url": "https://www.xunlei.com/", "note": "迅雷及网心云官方域补全（DoH 核验）", "legacy": ["Surge/China/Xunlei.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,onethingcloud.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.xunlei.com", "url": "https://www.xunlei.com/", "note": "迅雷及网心云官方域补全（DoH 核验）", "legacy": ["Surge/China/Xunlei.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,onethingpcs.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.xunlei.com", "url": "https://www.xunlei.com/", "note": "迅雷及网心云官方域补全（DoH 核验）", "legacy": ["Surge/China/Xunlei.list:7"]}
+  ]
+}

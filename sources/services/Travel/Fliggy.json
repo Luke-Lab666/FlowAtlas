@@ -1,0 +1,16 @@
+{
+  "id": "Travel/Fliggy",
+  "name": "飞猪",
+  "entry": "fliggy.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,fliggy.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · fliggy.com", "url": "https://fliggy.com/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Travel/Fliggy.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,alitrip.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.fliggy.com", "url": "https://www.fliggy.com/", "note": "飞猪 TLS SAN 实测发现的阿里旅行与香港域补全（taobao.com / alibabadns，DoH 核验）", "legacy": ["Surge/Travel/Fliggy.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,feizhu.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.fliggy.com", "url": "https://www.fliggy.com/", "note": "飞猪 TLS SAN 实测发现的阿里旅行与香港域补全（taobao.com / alibabadns，DoH 核验）", "legacy": ["Surge/Travel/Fliggy.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,feizhu.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.fliggy.com", "url": "https://www.fliggy.com/", "note": "飞猪 TLS SAN 实测发现的阿里旅行与香港域补全（taobao.com / alibabadns，DoH 核验）", "legacy": ["Surge/Travel/Fliggy.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,fliggy.hk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.fliggy.com", "url": "https://www.fliggy.com/", "note": "飞猪 TLS SAN 实测发现的阿里旅行与香港域补全（taobao.com / alibabadns，DoH 核验）", "legacy": ["Surge/Travel/Fliggy.list:5"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Knowledge/OpenLibrary",
+  "name": "Open Library",
+  "entry": "openlibrary.org",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,openlibrary.org", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · archive.org", "url": "https://archive.org/", "note": "Internet Archive 旗下 Open Library / Wayback Machine / Archive-It 官方域补全（ns*.archive.org，DoH 核验）", "legacy": ["Surge/Knowledge/InternetArchive.list:2"]}
+  ]
+}

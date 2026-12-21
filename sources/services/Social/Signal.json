@@ -1,0 +1,18 @@
+{
+  "id": "Social/Signal",
+  "name": "Signal",
+  "entry": "signal.org",
+  "region": "global",
+  "scene": "社交",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,signal.org", "role": "入口", "source": "第一阶段补充依据 · signal.org", "url": "https://signal.org", "note": "官方入口 signal.org", "legacy": ["Surge/Social/Signal.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,signal.me", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · support.signal.org", "url": "https://support.signal.org/hc/en-us/articles/360007320291-Firewall-and-Internet-settings", "note": "资料或网页引用 signal.me", "legacy": ["Surge/Social/Signal.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,signal.group", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · support.signal.org", "url": "https://support.signal.org/hc/en-us/articles/360007320291-Firewall-and-Internet-settings", "note": "资料或网页引用 signal.group", "legacy": ["Surge/Social/Signal.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,signal.art", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · support.signal.org", "url": "https://support.signal.org/hc/en-us/articles/360007320291-Firewall-and-Internet-settings", "note": "资料或网页引用 signal.art", "legacy": ["Surge/Social/Signal.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,whispersystems.org", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · signal.org", "url": "https://signal.org/", "note": "Signal 原官方域名 Whisper Systems（DoH 核验）", "legacy": ["Surge/Social/Signal.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,signalfoundation.org", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · signal.org", "url": "https://signal.org/", "note": "Signal 基金会与官方支持/用户域补全（同 Cloudflare NS，DoH 核验）", "legacy": ["Surge/Social/Signal.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,signalusers.org", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · signal.org", "url": "https://signal.org/", "note": "Signal 基金会与官方支持/用户域补全（同 Cloudflare NS，DoH 核验）", "legacy": ["Surge/Social/Signal.list:7"]}
+  ]
+}

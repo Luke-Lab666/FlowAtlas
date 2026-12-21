@@ -1,0 +1,12 @@
+{
+  "id": "Apple/iWork",
+  "name": "iWork",
+  "entry": "iwork.apple.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,iwork.apple.com", "role": "入口", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/iCloud.list:8"]}
+  ]
+}

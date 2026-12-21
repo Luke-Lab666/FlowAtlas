@@ -1,0 +1,22 @@
+{
+  "id": "Cloud/TencentCloud",
+  "name": "腾讯云",
+  "entry": "cloud.tencent.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,cloud.tencent.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · cloud.tencent.com", "url": "https://cloud.tencent.com/", "note": "腾讯云主域、CDN、COS、API、DNSPod 与云解析完整后缀（DoH 核验）", "legacy": ["Surge/Cloud/TencentCloud.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,qcloud.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · cloud.tencent.com", "url": "https://cloud.tencent.com/", "note": "腾讯云主域、CDN、COS、API、DNSPod 与云解析完整后缀（DoH 核验）", "legacy": ["Surge/Cloud/TencentCloud.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,qcloudcdn.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · cloud.tencent.com", "url": "https://cloud.tencent.com/", "note": "腾讯云主域、CDN、COS、API、DNSPod 与云解析完整后缀（DoH 核验）", "legacy": ["Surge/Cloud/TencentCloud.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,qcloudimg.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · cloud.tencent.com", "url": "https://cloud.tencent.com/", "note": "腾讯云主域、CDN、COS、API、DNSPod 与云解析完整后缀（DoH 核验）", "legacy": ["Surge/Cloud/TencentCloud.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,qcloudcos.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · cloud.tencent.com", "url": "https://cloud.tencent.com/", "note": "腾讯云主域、CDN、COS、API、DNSPod 与云解析完整后缀（DoH 核验）", "legacy": ["Surge/Cloud/TencentCloud.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,tencentcloud.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · cloud.tencent.com", "url": "https://cloud.tencent.com/", "note": "腾讯云主域、CDN、COS、API、DNSPod 与云解析完整后缀（DoH 核验）", "legacy": ["Surge/Cloud/TencentCloud.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,tencentcloudapi.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · cloud.tencent.com", "url": "https://cloud.tencent.com/", "note": "腾讯云主域、CDN、COS、API、DNSPod 与云解析完整后缀（DoH 核验）", "legacy": ["Surge/Cloud/TencentCloud.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,tencent-cloud.net", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · cloud.tencent.com", "url": "https://cloud.tencent.com/", "note": "腾讯云主域、CDN、COS、API、DNSPod 与云解析完整后缀（DoH 核验）", "legacy": ["Surge/Cloud/TencentCloud.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,tencent-cloud.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · cloud.tencent.com", "url": "https://cloud.tencent.com/", "note": "腾讯云主域、CDN、COS、API、DNSPod 与云解析完整后缀（DoH 核验）", "legacy": ["Surge/Cloud/TencentCloud.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,tencentyun.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · cloud.tencent.com", "url": "https://cloud.tencent.com/", "note": "腾讯云主域、CDN、COS、API、DNSPod 与云解析完整后缀（DoH 核验）", "legacy": ["Surge/Cloud/TencentCloud.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,tencentcloud.com.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · cloud.tencent.com", "url": "https://cloud.tencent.com/", "note": "腾讯云国内官方域补全（DoH 核验）", "legacy": ["Surge/Cloud/TencentCloud.list:14"]}
+  ]
+}

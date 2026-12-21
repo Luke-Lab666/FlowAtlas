@@ -1,0 +1,12 @@
+{
+  "id": "Finance/ProtonWallet",
+  "name": "Proton Wallet",
+  "entry": "wallet.proton.me",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Proton-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,wallet.proton.me", "role": "入口", "source": "服务覆盖复查 · proton.me", "url": "https://proton.me/support/what-is-difference-between-proton-domains", "note": "官网链接或资源引用", "legacy": ["Surge/Productivity/Proton.list:6"]}
+  ]
+}

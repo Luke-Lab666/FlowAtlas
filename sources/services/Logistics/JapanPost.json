@@ -1,0 +1,13 @@
+{
+  "id": "Logistics/JapanPost",
+  "name": "日本邮便",
+  "entry": "japanpost.jp",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,japanpost.jp", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · japanpost.jp", "url": "https://japanpost.jp/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Logistics/JapanPost.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,yu-bin.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.post.japanpost.jp", "url": "https://www.post.japanpost.jp/", "note": "日本邮便官方服务域 yu-bin.jp 补全（DoH 核验）", "legacy": ["Surge/Logistics/JapanPost.list:2"]}
+  ]
+}

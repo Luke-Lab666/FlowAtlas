@@ -1,0 +1,15 @@
+{
+  "id": "Productivity/Linear",
+  "name": "Linear",
+  "entry": "linear.app",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,linear.app", "role": "入口", "source": "第十三阶段 · linear.app", "url": "https://linear.app/", "note": "Linear 项目协作官方域（DoH 已核验）", "legacy": ["Surge/Productivity/Linear.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,linear.dev", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · linear.app", "url": "https://linear.app/", "note": "Linear CSP 实测发现的开发/状态官方域补全（同 Cloudflare NS，DoH 核验）", "legacy": ["Surge/Productivity/Linear.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,linear.run", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · linear.app", "url": "https://linear.app/", "note": "Linear CSP 实测发现的开发/状态官方域补全（同 Cloudflare NS，DoH 核验）", "legacy": ["Surge/Productivity/Linear.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,linearstatus.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · linear.app", "url": "https://linear.app/", "note": "Linear CSP 实测发现的开发/状态官方域补全（同 Cloudflare NS，DoH 核验）", "legacy": ["Surge/Productivity/Linear.list:4"]}
+  ]
+}

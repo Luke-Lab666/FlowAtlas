@@ -1,0 +1,13 @@
+{
+  "id": "Transit/ShanghaiTransport",
+  "name": "上海市交通委",
+  "entry": "jtw.sh.gov.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,jtw.sh.gov.cn", "role": "入口", "source": "第七阶段 · jtw.sh.gov.cn", "url": "https://jtw.sh.gov.cn/", "note": "入口、引用", "legacy": ["Surge/Transit/ShanghaiTransport.list:1"]},
+    {"rule": "DOMAIN,cx.jtw.sh.gov.cn", "role": "业务主机", "source": "第七阶段 · jtw.sh.gov.cn", "url": "https://jtw.sh.gov.cn/", "note": "入口、引用", "legacy": ["Surge/Transit/ShanghaiTransport.list:2"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Game/Activision",
+  "name": "Activision",
+  "entry": "activision.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,activision.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.xbox.com", "url": "https://www.xbox.com/", "note": "Xbox 官方短域及微软游戏旗下 Bethesda / Activision 第一方域补全（azure-dns / akam.net，DoH 核验）", "legacy": ["Surge/Game/Xbox.list:18"]}
+  ]
+}

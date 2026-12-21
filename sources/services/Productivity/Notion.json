@@ -1,0 +1,16 @@
+{
+  "id": "Productivity/Notion",
+  "name": "Notion",
+  "entry": "notion.so",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,notion.so", "role": "入口", "source": "第一阶段补充依据 · www.notion.so", "url": "https://www.notion.so", "note": "www.notion.so → www.notion.com", "legacy": ["Surge/Productivity/Notion.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,notion.site", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.notion.com", "url": "https://www.notion.com/help/allowlist-ip", "note": "资料或网页引用 notion.site", "legacy": ["Surge/Productivity/Notion.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,notion.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.notion.com", "url": "https://www.notion.com", "note": "官方入口 www.notion.com", "legacy": ["Surge/Productivity/Notion.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,notion-static.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · www.notion.com", "url": "https://www.notion.com/help/allowlist-ip", "note": "资料或网页引用 secure.notion-static.com", "legacy": ["Surge/Productivity/Notion.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,notion.new", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.notion.so", "url": "https://www.notion.so/", "note": "Notion 快捷创建域与旗下 Notion Calendar (Cron) 域补全（DoH 核验）", "legacy": ["Surge/Productivity/Notion.list:5"]}
+  ]
+}

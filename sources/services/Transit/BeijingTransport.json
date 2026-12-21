@@ -1,0 +1,13 @@
+{
+  "id": "Transit/BeijingTransport",
+  "name": "北京市交通委",
+  "entry": "jtw.beijing.gov.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,jtw.beijing.gov.cn", "role": "入口", "source": "第七阶段 · jtw.beijing.gov.cn", "url": "https://jtw.beijing.gov.cn/", "note": "入口、引用", "legacy": ["Surge/Transit/BeijingTransport.list:1"]},
+    {"rule": "DOMAIN,service.jtw.beijing.gov.cn", "role": "业务主机", "source": "第七阶段 · jtw.beijing.gov.cn", "url": "https://jtw.beijing.gov.cn/", "note": "入口、引用", "legacy": ["Surge/Transit/BeijingTransport.list:2"]}
+  ]
+}

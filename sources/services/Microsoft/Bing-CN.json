@@ -1,0 +1,13 @@
+{
+  "id": "Microsoft/Bing-CN",
+  "name": "必应中国",
+  "entry": "cn.bing.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Microsoft-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,cn.bing.com", "role": "入口", "source": "第一阶段补充依据 · cn.bing.com", "url": "https://cn.bing.com", "note": "cn.bing.com → www.bing.com", "legacy": ["Surge/Microsoft/Bing.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,bing.com.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · www.bing.com", "url": "https://www.bing.com/", "note": "Bing 搜索接口、资源域与 Bing 地图 virtualearth.net 补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Bing.list:12"]}
+  ]
+}

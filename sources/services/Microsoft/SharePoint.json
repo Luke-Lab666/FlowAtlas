@@ -1,0 +1,14 @@
+{
+  "id": "Microsoft/SharePoint",
+  "name": "SharePoint",
+  "entry": "sharepoint.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Microsoft-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,sharepoint.com", "role": "入口", "source": "Microsoft 365 · 全球版服务端点", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311", "legacy": ["Surge/Microsoft/SharePoint.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,sharepointonline.com", "role": "官方域名（含子域）", "source": "Microsoft 365 · 全球版服务端点", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311", "legacy": ["Surge/Microsoft/SharePoint.list:2"]},
+    {"rule": "DOMAIN,spoprod-a.akamaihd.net", "role": "第三方 CDN/托管：由SharePoint实际使用（2②）", "source": "Microsoft 365 · 全球版服务端点", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311", "legacy": ["Surge/Microsoft/SharePoint.list:3"]}
+  ]
+}

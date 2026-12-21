@@ -1,0 +1,12 @@
+{
+  "id": "China/NetEaseQiye",
+  "name": "网易企业邮箱",
+  "entry": "qiye.163.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,qiye.163.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · mail.163.com", "url": "https://mail.163.com/", "note": "网易 126/188 邮箱升级完整后缀及 VIP/企业邮箱主机补全（ns*.166.com / nease.net，DoH 核验）", "legacy": ["Surge/China/NetEaseMail.list:13"]}
+  ]
+}

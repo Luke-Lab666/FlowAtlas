@@ -1,0 +1,15 @@
+{
+  "id": "PublicService/GovCN",
+  "name": "中国政府网",
+  "entry": "www.gov.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.gov.cn", "role": "入口", "source": "第七阶段 · www.gov.cn", "url": "https://www.gov.cn/", "note": "入口、引用", "legacy": ["Surge/PublicService/GovCN.list:1"]},
+    {"rule": "DOMAIN,sousuo.www.gov.cn", "role": "业务主机", "source": "第七阶段 · www.gov.cn", "url": "https://www.gov.cn/", "note": "入口、引用", "legacy": ["Surge/PublicService/GovCN.list:2"]},
+    {"rule": "DOMAIN,liuyan.www.gov.cn", "role": "业务主机", "source": "第七阶段 · www.gov.cn", "url": "https://www.gov.cn/", "note": "入口、引用", "legacy": ["Surge/PublicService/GovCN.list:3"]},
+    {"rule": "DOMAIN,user.www.gov.cn", "role": "业务主机", "source": "第七阶段 · www.gov.cn", "url": "https://www.gov.cn/", "note": "入口、引用", "legacy": ["Surge/PublicService/GovCN.list:4"]}
+  ]
+}

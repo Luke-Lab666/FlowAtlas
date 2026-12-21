@@ -1,0 +1,14 @@
+{
+  "id": "Game/Bungie",
+  "name": "Bungie",
+  "entry": "bungie.net",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,bungie.net", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · bungie.net", "url": "https://bungie.net/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Game/Bungie.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,bungie.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.bungie.net", "url": "https://www.bungie.net/", "note": "Bungie 官方主域与商店域补全（DoH 核验）", "legacy": ["Surge/Game/Bungie.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,bungiestore.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.bungie.net", "url": "https://www.bungie.net/", "note": "Bungie 官方主域与商店域补全（DoH 核验）", "legacy": ["Surge/Game/Bungie.list:3"]}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "AI/Poe",
+  "name": "Poe",
+  "entry": "poe.com",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [".quoracdn.net：E", ".quoracdn.net：-", ".quoracdn.net：1", ".quoracdn.net：2", ".quoracdn.net： ", ".quoracdn.net：Q", ".quoracdn.net：u", ".quoracdn.net：o", ".quoracdn.net：r", ".quoracdn.net：a", ".quoracdn.net： ", ".quoracdn.net：的", ".quoracdn.net： ", ".quoracdn.net：C", ".quoracdn.net：D", ".quoracdn.net：N", ".quoracdn.net：，", ".quoracdn.net：Q", ".quoracdn.net：u", ".quoracdn.net：o", ".quoracdn.net：r", ".quoracdn.net：a", ".quoracdn.net： ", ".quoracdn.net：不", ".quoracdn.net：在", ".quoracdn.net：库", ".quoracdn.net：（", ".quoracdn.net：按", ".quoracdn.net：第", ".quoracdn.net： ", ".quoracdn.net：2", ".quoracdn.net： ", ".quoracdn.net：条", ".quoracdn.net：②", ".quoracdn.net：留", ".quoracdn.net：在", ".quoracdn.net： ", ".quoracdn.net：P", ".quoracdn.net：o", ".quoracdn.net：e", ".quoracdn.net： ", ".quoracdn.net：并", ".quoracdn.net：标", ".quoracdn.net：注", ".quoracdn.net：）"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,poe.com", "role": "入口", "source": "第一阶段补充依据 · poe.com", "url": "https://poe.com", "note": "官方入口 poe.com", "legacy": ["Surge/AI/Poe.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,poecdn.net", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · poe.com", "url": "https://poe.com/", "note": "Poe TLS SAN 实测发现的静态与附件资源 CDN 补全（DoH 核验）", "legacy": ["Surge/AI/Poe.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,poeusercontent.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · poe.com", "url": "https://poe.com/", "note": "Poe TLS SAN 实测发现的静态与附件资源 CDN 补全（DoH 核验）", "legacy": ["Surge/AI/Poe.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,quoracdn.net", "role": "第三方 CDN/托管：由Poe实际使用（2②）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · poe.com", "url": "https://poe.com/", "note": "Poe TLS SAN 实测发现的静态与附件资源 CDN 补全（DoH 核验）", "legacy": ["Surge/AI/Poe.list:4"]}
+  ]
+}

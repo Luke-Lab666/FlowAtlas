@@ -1,0 +1,15 @@
+{
+  "id": "AI/Kimi",
+  "name": "Kimi 智能助手",
+  "entry": "kimi.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,kimi.com", "role": "入口", "source": "第一阶段补充依据 · www.kimi.com", "url": "https://www.kimi.com", "note": "官方入口 www.kimi.com", "legacy": ["Surge/AI/Kimi.list:1"]},
+    {"rule": "DOMAIN,kimi.moonshot.cn", "role": "业务主机", "source": "第一阶段补充依据 · kimi.moonshot.cn", "url": "https://kimi.moonshot.cn", "note": "kimi.moonshot.cn → www.kimi.com", "legacy": ["Surge/AI/Kimi.list:2"]},
+    {"rule": "DOMAIN,moonshot.cn", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · kimi.moonshot.cn", "url": "https://kimi.moonshot.cn/", "note": "月之暗面官网主域（与 Kimi-API 保持精确拆分，DoH 核验）", "legacy": ["Surge/AI/Kimi.list:3"]},
+    {"rule": "DOMAIN,www.moonshot.cn", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · kimi.moonshot.cn", "url": "https://kimi.moonshot.cn/", "note": "月之暗面官网主域（与 Kimi-API 保持精确拆分，DoH 核验）", "legacy": ["Surge/AI/Kimi.list:4"]}
+  ]
+}

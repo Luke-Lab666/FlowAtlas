@@ -1,0 +1,12 @@
+{
+  "id": "AI/Doubao",
+  "name": "豆包",
+  "entry": "doubao.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,doubao.com", "role": "入口", "source": "第一阶段补充依据 · www.doubao.com", "url": "https://www.doubao.com", "note": "官方入口 www.doubao.com", "legacy": ["Surge/AI/Doubao.list:1"]}
+  ]
+}

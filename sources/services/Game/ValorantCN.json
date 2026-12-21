@@ -1,0 +1,12 @@
+{
+  "id": "Game/ValorantCN",
+  "name": "无畏契约国服",
+  "entry": "val.qq.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,val.qq.com", "role": "入口", "source": "第四阶段 · val.qq.com", "url": "https://val.qq.com", "legacy": ["Surge/Game/ValorantCN.list:1"]}
+  ]
+}

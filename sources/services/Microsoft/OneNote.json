@@ -1,0 +1,13 @@
+{
+  "id": "Microsoft/OneNote",
+  "name": "OneNote",
+  "entry": "onenote.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Microsoft-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,onenote.com", "role": "入口", "source": "Microsoft 365 · 全球版服务端点", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311", "legacy": ["Surge/Microsoft/Office.list:27"]},
+    {"rule": "DOMAIN-SUFFIX,onenote.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7", "note": "Microsoft 365 官方端点清单中的 Office/Sway/Yammer/静态资源完整后缀补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Office.list:36"]}
+  ]
+}

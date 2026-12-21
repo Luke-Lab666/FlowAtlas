@@ -1,0 +1,12 @@
+{
+  "id": "Developer/NuGet",
+  "name": "NuGet",
+  "entry": "nuget.org",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,nuget.org", "role": "入口", "source": "第一阶段补充依据 · www.nuget.org", "url": "https://www.nuget.org", "note": "官方入口 www.nuget.org", "legacy": ["Surge/Developer/NuGet.list:1"]}
+  ]
+}

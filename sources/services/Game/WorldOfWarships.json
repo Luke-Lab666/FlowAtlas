@@ -1,0 +1,14 @@
+{
+  "id": "Game/WorldOfWarships",
+  "name": "战舰世界",
+  "entry": "worldofwarships.asia",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,worldofwarships.asia", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · worldofwarships.asia", "url": "https://worldofwarships.asia/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Game/WorldOfWarships.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,worldofwarships.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · worldofwarships.asia", "url": "https://worldofwarships.asia/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Game/WorldOfWarships.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,worldofwarships.eu", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · worldofwarships.asia", "url": "https://worldofwarships.asia/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Game/WorldOfWarships.list:3"]}
+  ]
+}

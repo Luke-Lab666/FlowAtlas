@@ -1,0 +1,12 @@
+{
+  "id": "AI/Muse",
+  "name": "Meta Muse",
+  "entry": "muse.ai",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,muse.ai", "role": "入口", "source": "第十三阶段 · muse.ai", "url": "https://muse.ai/", "note": "Meta 个人 AI 助手 Muse 官方域（muse.ai、www.muse.ai、api.muse.ai、auth.muse.ai 均解析至 Meta 基础设施，DoH 已核验）", "legacy": ["Surge/AI/Muse.list:1"]}
+  ]
+}

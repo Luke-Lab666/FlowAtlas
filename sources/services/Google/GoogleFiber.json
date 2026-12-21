@@ -1,0 +1,13 @@
+{
+  "id": "Google/GoogleFiber",
+  "name": "Google Fiber",
+  "entry": "fiber.google.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,googlefiber.com", "role": "官方域名（含子域）", "source": "第十七阶段 · Google 全球官方域名清单与生态全家桶根后缀升格 · about.google", "url": "https://about.google/products/", "note": "Google 官方 .google 品牌域及经 ns*.google.com / zdns.google 核验的第一方产品与历史域补全（DoH 核验）", "legacy": ["Surge/Google/Search.list:247"]},
+    {"rule": "DOMAIN-SUFFIX,googlefiber.net", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · googlefiber.net", "url": "https://googlefiber.net/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/SpeedTest/GoogleFiber.list:1"]}
+  ]
+}

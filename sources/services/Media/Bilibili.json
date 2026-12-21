@@ -1,0 +1,25 @@
+{
+  "id": "Media/Bilibili",
+  "name": "哔哩哔哩",
+  "entry": "bilibili.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,bilibili.com", "role": "入口", "source": "第一阶段补充依据 · www.bilibili.com", "url": "https://www.bilibili.com/blackboard/aboutUs.html", "note": "官方入口 www.bilibili.com", "legacy": ["Surge/Media/Bilibili.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,bilivideo.com", "role": "官方域名（含子域）", "source": "第五阶段复核 · 哔哩哔哩外链播放器", "url": "https://player.bilibili.com/player.html?bvid=BV1xx411c7mD", "note": "、播放器脚本 脚本引用 bvc-drm.bilivideo.com，确认播放授权服务，不代表所有视频分片都在该域。", "legacy": ["Surge/Media/Bilibili.list:3", "Specific/Media/BilibiliCDN.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,bilivideo.cn", "role": "官方域名（含子域）", "source": "第十阶段复核 · 哔哩哔哩下载中心", "url": "https://app.bilibili.com/", "note": "响应头 Content-Security-Policy-Report-Only 的 default-src 明确列出该通配域。这是报告模式的资源域声明，未确认具体播放请求或根域可用性。", "legacy": ["Surge/Media/Bilibili.list:4", "Specific/Media/BilibiliCDN.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,hdslb.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.bilibili.tv", "url": "https://www.bilibili.tv", "note": "资料或网页引用 s1.hdslb.com", "legacy": ["Surge/Media/Bilibili.list:5", "Specific/Media/BilibiliCDN.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,biliapi.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.bilibili.com", "url": "https://www.bilibili.com/", "note": "哔哩哔哩 API、短链、视频分发、B 站游戏与猫耳 FM CDN（不含海外 biliintl.com，ns1.hdslb.net / DoH 核验）", "legacy": ["Surge/Media/Bilibili.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,biliapi.net", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.bilibili.com", "url": "https://www.bilibili.com/", "note": "哔哩哔哩 API、短链、视频分发、B 站游戏与猫耳 FM CDN（不含海外 biliintl.com，ns1.hdslb.net / DoH 核验）", "legacy": ["Surge/Media/Bilibili.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,acg.tv", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.bilibili.com", "url": "https://www.bilibili.com/", "note": "哔哩哔哩 API、短链、视频分发、B 站游戏与猫耳 FM CDN（不含海外 biliintl.com，ns1.hdslb.net / DoH 核验）", "legacy": ["Surge/Media/Bilibili.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,acgvideo.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.bilibili.com", "url": "https://www.bilibili.com/", "note": "哔哩哔哩 API、短链、视频分发、B 站游戏与猫耳 FM CDN（不含海外 biliintl.com，ns1.hdslb.net / DoH 核验）", "legacy": ["Surge/Media/Bilibili.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,b23.tv", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · b23.tv", "url": "https://b23.tv/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Media/Bilibili.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,bilibili.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.bilibili.com", "url": "https://www.bilibili.com/", "note": "B站 TLS SAN 实测 bilibili.cn 及官方短域/漫画域补全（DoH 核验）", "legacy": ["Surge/Media/Bilibili.list:15"]},
+    {"rule": "DOMAIN-SUFFIX,bili22.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.bilibili.com", "url": "https://www.bilibili.com/", "note": "B站 TLS SAN 实测 bilibili.cn 及官方短域/漫画域补全（DoH 核验）", "legacy": ["Surge/Media/Bilibili.list:16"]},
+    {"rule": "DOMAIN-SUFFIX,bili23.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.bilibili.com", "url": "https://www.bilibili.com/", "note": "B站 TLS SAN 实测 bilibili.cn 及官方短域/漫画域补全（DoH 核验）", "legacy": ["Surge/Media/Bilibili.list:17"]},
+    {"rule": "DOMAIN-SUFFIX,bili33.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.bilibili.com", "url": "https://www.bilibili.com/", "note": "B站 TLS SAN 实测 bilibili.cn 及官方短域/漫画域补全（DoH 核验）", "legacy": ["Surge/Media/Bilibili.list:18"]},
+    {"rule": "DOMAIN-SUFFIX,bili2233.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.bilibili.com", "url": "https://www.bilibili.com/", "note": "B站 TLS SAN 实测 bilibili.cn 及官方短域/漫画域补全（DoH 核验）", "legacy": ["Surge/Media/Bilibili.list:19"]}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "Music/Audible",
+  "name": "Audible",
+  "entry": "audible.co.jp",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": ["@Amazon-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,audible.co.jp", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · audible.co.jp", "url": "https://audible.co.jp/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Music/Audible.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,audible.co.uk", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · audible.co.jp", "url": "https://audible.co.jp/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Music/Audible.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,audible.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · audible.co.jp", "url": "https://audible.co.jp/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Music/Audible.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,audible.de", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · audible.co.jp", "url": "https://audible.co.jp/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Music/Audible.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,audible.ca", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.audible.com", "url": "https://www.audible.com/", "note": "Audible 全球各地区第一方站点补全（amzndns，DoH 核验）", "legacy": ["Surge/Music/Audible.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,audible.com.au", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.audible.com", "url": "https://www.audible.com/", "note": "Audible 全球各地区第一方站点补全（amzndns，DoH 核验）", "legacy": ["Surge/Music/Audible.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,audible.fr", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.audible.com", "url": "https://www.audible.com/", "note": "Audible 全球各地区第一方站点补全（amzndns，DoH 核验）", "legacy": ["Surge/Music/Audible.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,audible.it", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.audible.com", "url": "https://www.audible.com/", "note": "Audible 全球各地区第一方站点补全（amzndns，DoH 核验）", "legacy": ["Surge/Music/Audible.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,audible.es", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.audible.com", "url": "https://www.audible.com/", "note": "Audible 全球各地区第一方站点补全（amzndns，DoH 核验）", "legacy": ["Surge/Music/Audible.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,audible.in", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.audible.com", "url": "https://www.audible.com/", "note": "Audible 全球各地区第一方站点补全（amzndns，DoH 核验）", "legacy": ["Surge/Music/Audible.list:10"]}
+  ]
+}

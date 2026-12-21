@@ -1,0 +1,12 @@
+{
+  "id": "Finance/PSBC",
+  "name": "中国邮政储蓄银行",
+  "entry": "psbc.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,psbc.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · psbc.com", "url": "https://psbc.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Finance/PSBC.list:1"]}
+  ]
+}

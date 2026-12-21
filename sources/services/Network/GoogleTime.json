@@ -1,0 +1,16 @@
+{
+  "id": "Network/GoogleTime",
+  "name": "GoogleTime",
+  "entry": "time.google.com",
+  "region": "global",
+  "scene": null,
+  "shared": [],
+  "notes": ["E-05 批复 B：不进任何场景聚合，只提供主库"],
+  "rules": [
+    {"rule": "DOMAIN,time.google.com", "role": "入口", "source": "第四阶段 · developers.google.com", "url": "https://developers.google.com/time/guides", "legacy": ["Surge/Network/GoogleTime.list:1"]},
+    {"rule": "DOMAIN,time1.google.com", "role": "业务主机", "source": "第四阶段 · developers.google.com", "url": "https://developers.google.com/time/guides", "legacy": ["Surge/Network/GoogleTime.list:2"]},
+    {"rule": "DOMAIN,time2.google.com", "role": "业务主机", "source": "第四阶段 · developers.google.com", "url": "https://developers.google.com/time/guides", "legacy": ["Surge/Network/GoogleTime.list:3"]},
+    {"rule": "DOMAIN,time3.google.com", "role": "业务主机", "source": "第四阶段 · developers.google.com", "url": "https://developers.google.com/time/guides", "legacy": ["Surge/Network/GoogleTime.list:4"]},
+    {"rule": "DOMAIN,time4.google.com", "role": "业务主机", "source": "第四阶段 · developers.google.com", "url": "https://developers.google.com/time/guides", "legacy": ["Surge/Network/GoogleTime.list:5"]}
+  ]
+}

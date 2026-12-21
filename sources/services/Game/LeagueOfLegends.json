@@ -1,0 +1,14 @@
+{
+  "id": "Game/LeagueOfLegends",
+  "name": "英雄联盟（国际服）",
+  "entry": "leagueoflegends.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,leagueoflegends.com", "role": "入口", "source": "第一阶段补充依据 · www.leagueoflegends.com", "url": "https://www.leagueoflegends.com", "note": "官方入口 www.leagueoflegends.com", "legacy": ["Surge/Game/RiotGames.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,lolstatic.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.riotgames.com", "url": "https://www.riotgames.com/", "note": "Riot Games TLS SAN 实测静态资源与日本站域补全（riotdns.com，DoH 核验）", "legacy": ["Surge/Game/RiotGames.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,lolusercontent.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.riotgames.com", "url": "https://www.riotgames.com/", "note": "Riot Games TLS SAN 实测静态资源与日本站域补全（riotdns.com，DoH 核验）", "legacy": ["Surge/Game/RiotGames.list:12"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Transit/Renfe",
+  "name": "西班牙国家铁路",
+  "entry": "renfe.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,renfe.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · renfe.com", "url": "https://renfe.com/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Transit/Renfe.list:1"]}
+  ]
+}

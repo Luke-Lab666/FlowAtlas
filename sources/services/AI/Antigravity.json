@@ -1,0 +1,22 @@
+{
+  "id": "AI/Antigravity",
+  "name": "Google Antigravity",
+  "entry": "antigravity.google",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,antigravity.google", "role": "入口", "source": "第十三阶段 · antigravity.google/docs/business/networking", "url": "https://antigravity.google/docs/business/networking/", "note": "Google Antigravity 官方网络与防火墙放行清单中的专属主机（全部通过 Google DoH 核验）", "legacy": ["Surge/AI/Antigravity.list:1"]},
+    {"rule": "DOMAIN,antigravity.google.com", "role": "业务主机", "source": "第十三阶段 · antigravity.google/docs/business/networking", "url": "https://antigravity.google/docs/business/networking/", "note": "Google Antigravity 官方网络与防火墙放行清单中的专属主机（全部通过 Google DoH 核验）", "legacy": ["Surge/AI/Antigravity.list:2"]},
+    {"rule": "DOMAIN,aicode.googleapis.com", "role": "业务主机", "source": "第十三阶段 · antigravity.google/docs/business/networking", "url": "https://antigravity.google/docs/business/networking/", "note": "Google Antigravity 官方网络与防火墙放行清单中的专属主机（全部通过 Google DoH 核验）", "legacy": ["Surge/AI/Antigravity.list:3"]},
+    {"rule": "DOMAIN,cloudcode-pa.googleapis.com", "role": "业务主机", "source": "第十三阶段 · antigravity.google/docs/business/networking", "url": "https://antigravity.google/docs/business/networking/", "note": "Google Antigravity 官方网络与防火墙放行清单中的专属主机（全部通过 Google DoH 核验）", "legacy": ["Surge/AI/Antigravity.list:4"]},
+    {"rule": "DOMAIN,daily-cloudcode-pa.googleapis.com", "role": "业务主机", "source": "第十三阶段 · antigravity.google/docs/business/networking", "url": "https://antigravity.google/docs/business/networking/", "note": "Google Antigravity 官方网络与防火墙放行清单中的专属主机（全部通过 Google DoH 核验）", "legacy": ["Surge/AI/Antigravity.list:5"]},
+    {"rule": "DOMAIN,businessaicode.googleapis.com", "role": "业务主机", "source": "第十三阶段 · antigravity.google/docs/business/networking", "url": "https://antigravity.google/docs/business/networking/", "note": "Google Antigravity 官方网络与防火墙放行清单中的专属主机（全部通过 Google DoH 核验）", "legacy": ["Surge/AI/Antigravity.list:6"]},
+    {"rule": "DOMAIN,businessaicode.us.rep.googleapis.com", "role": "业务主机", "source": "第十三阶段 · antigravity.google/docs/business/networking", "url": "https://antigravity.google/docs/business/networking/", "note": "Google Antigravity 官方网络与防火墙放行清单中的专属主机（全部通过 Google DoH 核验）", "legacy": ["Surge/AI/Antigravity.list:7"]},
+    {"rule": "DOMAIN,businessaicode.eu.rep.googleapis.com", "role": "业务主机", "source": "第十三阶段 · antigravity.google/docs/business/networking", "url": "https://antigravity.google/docs/business/networking/", "note": "Google Antigravity 官方网络与防火墙放行清单中的专属主机（全部通过 Google DoH 核验）", "legacy": ["Surge/AI/Antigravity.list:8"]},
+    {"rule": "DOMAIN,businessaicode.mtls.googleapis.com", "role": "业务主机", "source": "第十三阶段 · antigravity.google/docs/business/networking", "url": "https://antigravity.google/docs/business/networking/", "note": "Google Antigravity 官方网络与防火墙放行清单中的专属主机（全部通过 Google DoH 核验）", "legacy": ["Surge/AI/Antigravity.list:9"]},
+    {"rule": "DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app", "role": "业务主机", "source": "第十三阶段 · antigravity.google/docs/business/networking", "url": "https://antigravity.google/docs/business/networking/", "note": "Google Antigravity 官方网络与防火墙放行清单中的专属主机（全部通过 Google DoH 核验）", "legacy": ["Surge/AI/Antigravity.list:10"]},
+    {"rule": "DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app", "role": "业务主机", "source": "第十三阶段 · antigravity.google/docs/business/networking", "url": "https://antigravity.google/docs/business/networking/", "note": "Google Antigravity 官方网络与防火墙放行清单中的专属主机（全部通过 Google DoH 核验）", "legacy": ["Surge/AI/Antigravity.list:11"]}
+  ]
+}

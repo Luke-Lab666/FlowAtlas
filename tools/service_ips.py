@@ -6,15 +6,18 @@ import time
 import urllib.request
 from pathlib import Path
 
+import atlas
 import check
 
 SOURCES = {
     "telegram": {
         "url": "https://core.telegram.org/resources/cidr.txt",
         "target": "Surge/Social/Telegram.list",
+        "service": "Social/Telegram",
+        "label": "Telegram · 官方 CIDR 列表",
     },
 }
-USER_AGENT = "FlowAtlas/1.1 (+https://github.com/Luke-Lab666/FlowAtlas)"
+USER_AGENT = "FlowAtlas/4.0 (+https://github.com/Luke-Lab666/FlowAtlas)"
 
 
 def parse_cidrs(raw):
@@ -76,6 +79,56 @@ def sync_sources_text(sources_text, target_rel, source_url, ip_lines):
     return updated
 
 
+def update_service_source(root, spec, ip_lines):
+    """把官方 CIDR 写入 sources/ 中的服务源文件；旧 URL 兼容行号接在原文件域名行之后。"""
+    path = Path(root) / atlas.SOURCES / "services" / f"{spec['service']}.json"
+    data = atlas.json.loads(path.read_text(encoding="utf-8"))
+    current = [r for r in data["rules"] if r["rule"].startswith("IP-CIDR")]
+    if sorted(r["rule"] for r in current) == sorted(ip_lines):
+        return False
+    keep = [r for r in data["rules"] if not r["rule"].startswith("IP-CIDR")]
+    old = {r["rule"]: r for r in current}
+    rows = []
+    for line in ip_lines:
+        item = dict(old.get(line, {"rule": line, "role": "服务 IP", "source": spec["label"], "url": spec["url"]}))
+        item["legacy"] = [t for t in item.get("legacy", []) if not t.startswith(spec["target"] + ":")]
+        rows.append(item)
+    data["rules"] = keep + rows
+    atlas.write_json(path, data)
+    # 与旧版行为一致：旧 URL 中域名行按原顺序在前，官方 CIDR 依次接在后面
+    docs = {}
+    for file in (Path(root) / atlas.SOURCES).rglob("*.json"):
+        docs[file] = atlas.json.loads(file.read_text(encoding="utf-8"))
+    tagged = []
+    for file, doc in docs.items():
+        for item in doc.get("rules", []):
+            for tag in item.get("legacy", []):
+                rel, _, n = tag.rpartition(":")
+                if rel == spec["target"] and not item["rule"].startswith("IP-CIDR"):
+                    tagged.append((int(n), file, item))
+    tagged.sort(key=lambda x: x[0])
+    position = {}
+    for i, (_, file, item) in enumerate(tagged, 1):
+        position[id(item)] = (file, i)
+    ip_items = [r for r in docs[path]["rules"] if r["rule"] in set(ip_lines)]
+    ip_items.sort(key=lambda r: ip_lines.index(r["rule"]))
+    for i, item in enumerate(ip_items, len(tagged) + 1):
+        position[id(item)] = (path, i)
+    touched = set()
+    for file, doc in docs.items():
+        for item in doc.get("rules", []):
+            if id(item) in position:
+                _, i = position[id(item)]
+                item["legacy"] = [t for t in item.get("legacy", []) if not t.startswith(spec["target"] + ":")]
+                item["legacy"].append(f"{spec['target']}:{i}")
+                touched.add(file)
+    for file in touched:
+        if file.parent.name == "compat":
+            continue
+        atlas.write_json(file, docs[file])
+    return True
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--service", choices=sorted(SOURCES), default="telegram")
@@ -99,7 +152,8 @@ def main():
         sources_path = check.ROOT / "SOURCES.md"
         sources_current = sources_path.read_text(encoding="utf-8")
         sources_updated = sync_sources_text(sources_current, spec["target"], spec["url"], ip_lines)
-        target.write_text(updated, encoding="utf-8")
+        update_service_source(check.ROOT, spec, ip_lines)
+        atlas.Atlas(check.ROOT).build()
         if sources_updated != sources_current:
             sources_path.write_text(sources_updated, encoding="utf-8")
         print(f"已更新 {spec['target']} 并同步 SOURCES.md，共 {len(ip_lines)} 条官方 CIDR")

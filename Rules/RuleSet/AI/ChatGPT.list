@@ -1,0 +1,11 @@
+# FlowAtlas · ChatGPT（AI/ChatGPT） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,chat.openai.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN,android.chat.openai.com
+DOMAIN,desktop.chat.openai.com
+DOMAIN,ios.chat.openai.com
+DOMAIN,tcr9i.chat.openai.com
+DOMAIN-SUFFIX,openaimerge.com
+DOMAIN-SUFFIX,chat.com

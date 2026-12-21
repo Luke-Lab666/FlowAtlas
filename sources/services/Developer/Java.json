@@ -1,0 +1,13 @@
+{
+  "id": "Developer/Java",
+  "name": "Java",
+  "entry": "java.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,java.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.oracle.com", "url": "https://www.oracle.com/", "note": "Oracle TLS SAN 实测资源域及旗下 Java / MySQL / VirtualBox 官方域补全（dns.oraclecloud.net，DoH 核验）", "legacy": ["Surge/Cloud/OracleCloud.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,java.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.oracle.com", "url": "https://www.oracle.com/", "note": "Oracle TLS SAN 实测资源域及旗下 Java / MySQL / VirtualBox 官方域补全（dns.oraclecloud.net，DoH 核验）", "legacy": ["Surge/Cloud/OracleCloud.list:6"]}
+  ]
+}

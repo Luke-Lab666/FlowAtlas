@@ -1,0 +1,12 @@
+{
+  "id": "Productivity/Thunderbird",
+  "name": "Thunderbird",
+  "entry": "thunderbird.net",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,thunderbird.net", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.mozilla.org", "url": "https://www.mozilla.org/", "note": "Mozilla 基金会、Thunderbird 与基础设施域补全（mozilla.org 页面引用，DoH 核验）", "legacy": ["Surge/Developer/Mozilla.list:6"]}
+  ]
+}

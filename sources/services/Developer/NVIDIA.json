@@ -1,0 +1,25 @@
+{
+  "id": "Developer/NVIDIA",
+  "name": "英伟达开发者",
+  "entry": "nvidia.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,nvidia.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · nvidia.com", "url": "https://nvidia.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Developer/NVIDIA.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,geforce.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · nvidia.com", "url": "https://nvidia.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Developer/NVIDIA.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,nvidia.co.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.nvidia.com", "url": "https://www.nvidia.com/", "note": "NVIDIA TLS SAN 实测全球各地区站点、Mellanox 与 GTC 官方域补全（nsone 同集群，DoH 核验）", "legacy": ["Surge/Developer/NVIDIA.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,nvidia.co.kr", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.nvidia.com", "url": "https://www.nvidia.com/", "note": "NVIDIA TLS SAN 实测全球各地区站点、Mellanox 与 GTC 官方域补全（nsone 同集群，DoH 核验）", "legacy": ["Surge/Developer/NVIDIA.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,nvidia.asia", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.nvidia.com", "url": "https://www.nvidia.com/", "note": "NVIDIA TLS SAN 实测全球各地区站点、Mellanox 与 GTC 官方域补全（nsone 同集群，DoH 核验）", "legacy": ["Surge/Developer/NVIDIA.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,nvidia.be", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.nvidia.com", "url": "https://www.nvidia.com/", "note": "NVIDIA TLS SAN 实测全球各地区站点、Mellanox 与 GTC 官方域补全（nsone 同集群，DoH 核验）", "legacy": ["Surge/Developer/NVIDIA.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,nvidia.in", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.nvidia.com", "url": "https://www.nvidia.com/", "note": "NVIDIA TLS SAN 实测全球各地区站点、Mellanox 与 GTC 官方域补全（nsone 同集群，DoH 核验）", "legacy": ["Surge/Developer/NVIDIA.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,nvidia.eu", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.nvidia.com", "url": "https://www.nvidia.com/", "note": "NVIDIA TLS SAN 实测全球各地区站点、Mellanox 与 GTC 官方域补全（nsone 同集群，DoH 核验）", "legacy": ["Surge/Developer/NVIDIA.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,nvidia.de", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.nvidia.com", "url": "https://www.nvidia.com/", "note": "NVIDIA TLS SAN 实测全球各地区站点、Mellanox 与 GTC 官方域补全（nsone 同集群，DoH 核验）", "legacy": ["Surge/Developer/NVIDIA.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,nvidia.fr", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.nvidia.com", "url": "https://www.nvidia.com/", "note": "NVIDIA TLS SAN 实测全球各地区站点、Mellanox 与 GTC 官方域补全（nsone 同集群，DoH 核验）", "legacy": ["Surge/Developer/NVIDIA.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,nvidia.co.uk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.nvidia.com", "url": "https://www.nvidia.com/", "note": "NVIDIA TLS SAN 实测全球各地区站点、Mellanox 与 GTC 官方域补全（nsone 同集群，DoH 核验）", "legacy": ["Surge/Developer/NVIDIA.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,nvidia.tw", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.nvidia.com", "url": "https://www.nvidia.com/", "note": "NVIDIA TLS SAN 实测全球各地区站点、Mellanox 与 GTC 官方域补全（nsone 同集群，DoH 核验）", "legacy": ["Surge/Developer/NVIDIA.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,mellanox.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.nvidia.com", "url": "https://www.nvidia.com/", "note": "NVIDIA TLS SAN 实测全球各地区站点、Mellanox 与 GTC 官方域补全（nsone 同集群，DoH 核验）", "legacy": ["Surge/Developer/NVIDIA.list:14"]},
+    {"rule": "DOMAIN-SUFFIX,gputechconf.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.nvidia.com", "url": "https://www.nvidia.com/", "note": "NVIDIA TLS SAN 实测全球各地区站点、Mellanox 与 GTC 官方域补全（nsone 同集群，DoH 核验）", "legacy": ["Surge/Developer/NVIDIA.list:15"]}
+  ]
+}

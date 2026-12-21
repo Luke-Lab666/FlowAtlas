@@ -1,0 +1,32 @@
+{
+  "id": "Cloud/Firebase",
+  "name": "Firebase",
+  "entry": "firebase.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,firebase.google.com", "role": "业务主机", "source": "第三阶段扩充 · firebase.google.com", "url": "https://firebase.google.com", "note": "官网入口", "legacy": ["Surge/Cloud/Firebase.list:1"]},
+    {"rule": "DOMAIN,console.firebase.google.com", "role": "业务主机", "source": "第三阶段扩充 · console.firebase.google.com", "url": "https://console.firebase.google.com", "note": "入口跳转至 accounts.google.com", "legacy": ["Surge/Cloud/Firebase.list:2"]},
+    {"rule": "DOMAIN,firebase.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Cloud/Firebase.list:3"]},
+    {"rule": "DOMAIN,firebaseappcheck.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Cloud/Firebase.list:4"]},
+    {"rule": "DOMAIN,firebaseappdistribution.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Cloud/Firebase.list:5"]},
+    {"rule": "DOMAIN,firebaseapphosting.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Cloud/Firebase.list:6"]},
+    {"rule": "DOMAIN,firebasedatabase.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Cloud/Firebase.list:7"]},
+    {"rule": "DOMAIN,firebasedataconnect.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Cloud/Firebase.list:8"]},
+    {"rule": "DOMAIN,firebasehosting.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Cloud/Firebase.list:9"]},
+    {"rule": "DOMAIN,firebaseinstallations.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · support.google.com", "url": "https://support.google.com/work/android/answer/10513641", "note": "官方网络清单或接口文档", "legacy": ["Surge/Cloud/Firebase.list:10"]},
+    {"rule": "DOMAIN,firebaseml.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Cloud/Firebase.list:11"]},
+    {"rule": "DOMAIN,firebaserules.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Cloud/Firebase.list:12"]},
+    {"rule": "DOMAIN,firebasestorage.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Cloud/Firebase.list:13"]},
+    {"rule": "DOMAIN,identitytoolkit.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Cloud/Firebase.list:14"]},
+    {"rule": "DOMAIN,status.firebase.google.com", "role": "业务主机", "source": "服务覆盖复查 · firebase.google.com", "url": "https://firebase.google.com/docs/cloud-messaging/network-configuration", "note": "官网链接或资源引用", "legacy": ["Surge/Cloud/Firebase.list:15"]},
+    {"rule": "DOMAIN-SUFFIX,firebase.com", "role": "入口", "source": "第十七阶段 · Google 全球官方域名清单与生态全家桶根后缀升格 · firebase.google.com", "url": "https://firebase.google.com/", "note": "Firebase 官方品牌域补全（DoH / NS 核验）", "legacy": ["Surge/Cloud/Firebase.list:16"]},
+    {"rule": "DOMAIN-SUFFIX,crashlytics.com", "role": "官方域名（含子域）", "source": "第十七阶段 · Google 功能域补充（方案 C 核对） · firebase.google.com/products/crashlytics", "url": "https://firebase.google.com/products/crashlytics", "note": "Firebase Crashlytics 官方 SDK 配置与崩溃上报域（ns*.google.com，DoH 核验）", "legacy": ["Surge/Cloud/Firebase.list:17"]},
+    {"rule": "DOMAIN,fcm.googleapis.com", "role": "推送", "source": "Firebase · FCM 网络要求", "url": "https://firebase.google.com/docs/cloud-messaging/network-configuration", "legacy": ["Surge/Google/FCM.list:2"]},
+    {"rule": "DOMAIN,fcmregistrations.googleapis.com", "role": "业务主机", "source": "第一阶段补充依据 · firebase.google.com", "url": "https://firebase.google.com/docs/cloud-messaging/js/client", "note": "资料或网页引用 fcmregistrations.googleapis.com", "legacy": ["Surge/Google/FCM.list:3"]},
+    {"rule": "DOMAIN,fcmconnection.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · knowledge.workspace.google.com", "url": "https://knowledge.workspace.google.com/admin/drive/drive-and-sites-firewall-and-proxy-settings?hl=en", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/FCM.list:15"]},
+    {"rule": "DOMAIN,fcmdata.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/FCM.list:16"]}
+  ]
+}

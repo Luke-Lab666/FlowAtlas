@@ -1,0 +1,12 @@
+{
+  "id": "Finance/MYbank",
+  "name": "网商银行",
+  "entry": "mybank.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,mybank.cn", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.alipay.com", "url": "https://www.alipay.com/", "note": "蚂蚁集团网商银行、芝麻信用、口碑与支付宝开发/DNS 域补全（ns*.alipay.com / taobao.com，DoH 核验）", "legacy": ["Surge/Finance/Alipay.list:10"]}
+  ]
+}

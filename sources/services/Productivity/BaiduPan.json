@@ -1,0 +1,17 @@
+{
+  "id": "Productivity/BaiduPan",
+  "name": "百度网盘",
+  "entry": "pan.baidu.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Baidu-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,pcsdata.baidu.com", "role": "业务主机", "source": "服务覆盖复查 · yun.baidu.com", "url": "https://yun.baidu.com/union/", "note": "官网链接或资源引用", "legacy": ["Surge/Productivity/BaiduPan.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,pan.baidu.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · pan.baidu.com", "url": "https://pan.baidu.com/", "note": "百度网盘主域、PCS 下载分发与企业网盘（DoH 核验）", "legacy": ["Surge/Productivity/BaiduPan.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,yun.baidu.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · pan.baidu.com", "url": "https://pan.baidu.com/", "note": "百度网盘主域、PCS 下载分发与企业网盘（DoH 核验）", "legacy": ["Surge/Productivity/BaiduPan.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,pcs.baidu.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · pan.baidu.com", "url": "https://pan.baidu.com/", "note": "百度网盘主域、PCS 下载分发与企业网盘（DoH 核验）", "legacy": ["Surge/Productivity/BaiduPan.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,baidupcs.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · pan.baidu.com", "url": "https://pan.baidu.com/", "note": "百度网盘主域、PCS 下载分发与企业网盘（DoH 核验）", "legacy": ["Surge/Productivity/BaiduPan.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,eyun.baidu.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · pan.baidu.com", "url": "https://pan.baidu.com/", "note": "百度网盘主域、PCS 下载分发与企业网盘（DoH 核验）", "legacy": ["Surge/Productivity/BaiduPan.list:6"]}
+  ]
+}

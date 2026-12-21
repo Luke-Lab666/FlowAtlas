@@ -1,0 +1,12 @@
+{
+  "id": "Network/CloudflareTime",
+  "name": "CloudflareTime",
+  "entry": "time.cloudflare.com",
+  "region": "global",
+  "scene": null,
+  "shared": [],
+  "notes": ["E-05 批复 B：不进任何场景聚合，只提供主库"],
+  "rules": [
+    {"rule": "DOMAIN,time.cloudflare.com", "role": "入口", "source": "第四阶段 · developers.cloudflare.com", "url": "https://developers.cloudflare.com/time-services/ntp/usage/", "legacy": ["Surge/Network/CloudflareTime.list:1"]}
+  ]
+}

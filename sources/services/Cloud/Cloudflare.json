@@ -1,0 +1,26 @@
+{
+  "id": "Cloud/Cloudflare",
+  "name": "Cloudflare",
+  "entry": "cloudflare.net",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.cloudflare.com", "role": "业务主机", "source": "第三阶段扩充 · www.cloudflare.com", "url": "https://www.cloudflare.com", "note": "官网入口", "legacy": ["Surge/Cloud/Cloudflare.list:1"]},
+    {"rule": "DOMAIN,dash.cloudflare.com", "role": "业务主机", "source": "第三阶段扩充 · dash.cloudflare.com", "url": "https://dash.cloudflare.com", "note": "官网入口", "legacy": ["Surge/Cloud/Cloudflare.list:2"]},
+    {"rule": "DOMAIN,developers.cloudflare.com", "role": "业务主机", "source": "第三阶段扩充 · developers.cloudflare.com", "url": "https://developers.cloudflare.com", "note": "官网入口", "legacy": ["Surge/Cloud/Cloudflare.list:3"]},
+    {"rule": "DOMAIN,api.cloudflare.com", "role": "接口", "source": "第三阶段扩充 · developers.cloudflare.com", "url": "https://developers.cloudflare.com/api/", "note": "官网或文档列出的主机", "legacy": ["Surge/Cloud/Cloudflare.list:4"]},
+    {"rule": "DOMAIN,cloudflare.com", "role": "业务主机", "source": "第十三阶段 · cloudflare.com", "url": "https://cloudflare.com/", "note": "HTTPS 301 跳转至 www.cloudflare.com", "legacy": ["Surge/Cloud/Cloudflare.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,cloudflare.net", "role": "入口", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.cloudflare.com", "url": "https://www.cloudflare.com/", "note": "Cloudflare 官方基础设施、Zero Trust Access、WARP 客户端与状态页（不含第三方租户域，DoH 核验）", "legacy": ["Surge/Cloud/Cloudflare.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,cloudflarestatus.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.cloudflare.com", "url": "https://www.cloudflare.com/", "note": "Cloudflare 官方基础设施、Zero Trust Access、WARP 客户端与状态页（不含第三方租户域，DoH 核验）", "legacy": ["Surge/Cloud/Cloudflare.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,cloudflareaccess.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.cloudflare.com", "url": "https://www.cloudflare.com/", "note": "Cloudflare 官方基础设施、Zero Trust Access、WARP 客户端与状态页（不含第三方租户域，DoH 核验）", "legacy": ["Surge/Cloud/Cloudflare.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,cloudflarestream.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.cloudflare.com", "url": "https://www.cloudflare.com/", "note": "Cloudflare CSP 实测及官方 WARP / Tunnel / Stream / Images 域补全（DoH / NS 核验）", "legacy": ["Surge/Cloud/Cloudflare.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,videodelivery.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.cloudflare.com", "url": "https://www.cloudflare.com/", "note": "Cloudflare CSP 实测及官方 WARP / Tunnel / Stream / Images 域补全（DoH / NS 核验）", "legacy": ["Surge/Cloud/Cloudflare.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,imagedelivery.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.cloudflare.com", "url": "https://www.cloudflare.com/", "note": "Cloudflare CSP 实测及官方 WARP / Tunnel / Stream / Images 域补全（DoH / NS 核验）", "legacy": ["Surge/Cloud/Cloudflare.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,cfargotunnel.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.cloudflare.com", "url": "https://www.cloudflare.com/", "note": "Cloudflare CSP 实测及官方 WARP / Tunnel / Stream / Images 域补全（DoH / NS 核验）", "legacy": ["Surge/Cloud/Cloudflare.list:15"]},
+    {"rule": "DOMAIN-SUFFIX,argotunnel.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.cloudflare.com", "url": "https://www.cloudflare.com/", "note": "Cloudflare CSP 实测及官方 WARP / Tunnel / Stream / Images 域补全（DoH / NS 核验）", "legacy": ["Surge/Cloud/Cloudflare.list:16"]},
+    {"rule": "DOMAIN-SUFFIX,cloudflare.tv", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.cloudflare.com", "url": "https://www.cloudflare.com/", "note": "Cloudflare CSP 实测及官方 WARP / Tunnel / Stream / Images 域补全（DoH / NS 核验）", "legacy": ["Surge/Cloud/Cloudflare.list:17"]},
+    {"rule": "DOMAIN-SUFFIX,cfdata.org", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.cloudflare.com", "url": "https://www.cloudflare.com/", "note": "Cloudflare CSP 实测及官方 WARP / Tunnel / Stream / Images 域补全（DoH / NS 核验）", "legacy": ["Surge/Cloud/Cloudflare.list:18"]}
+  ]
+}

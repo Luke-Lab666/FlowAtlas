@@ -1,0 +1,12 @@
+{
+  "id": "AI/Grok-Platform",
+  "name": "Grok-Platform",
+  "entry": "x.ai",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": ["E-13 xAI 官网与 API 控制台同在 .x.ai"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,x.ai", "role": "入口", "source": "第四阶段 · docs.x.ai", "url": "https://docs.x.ai/", "note": "xAI 官方主站、控制台、文档与开放 API（x.ai、www.x.ai、api.x.ai、console.x.ai、docs.x.ai、accounts.x.ai 均通过 DoH 核验）", "legacy": ["Surge/AI/Grok-Platform.list:1"]}
+  ]
+}

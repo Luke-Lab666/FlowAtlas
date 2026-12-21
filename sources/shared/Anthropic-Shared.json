@@ -1,0 +1,8 @@
+{
+  "id": "@Anthropic-Shared",
+  "name": "Claude、Claude Code 与开发者平台共用 SSO",
+  "users": ["AI/Anthropic-API", "AI/Claude", "AI/ClaudeCode"],
+  "rules": [
+    {"rule": "DOMAIN,sso.claude.com", "role": "账号登录", "source": "第十三阶段 · code.claude.com", "url": "https://code.claude.com/docs/en/network-config", "note": "Claude Code 官方网络要求文档", "legacy": ["Surge/AI/Claude.list:6"]}
+  ]
+}

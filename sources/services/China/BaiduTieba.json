@@ -1,0 +1,12 @@
+{
+  "id": "China/BaiduTieba",
+  "name": "百度贴吧",
+  "entry": "tieba.baidu.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Baidu-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,tieba.baidu.com", "role": "入口", "source": "第三阶段扩充 · www.baidu.com", "url": "https://www.baidu.com", "note": "官网或文档列出的主机", "legacy": ["Surge/China/Baidu.list:9"]}
+  ]
+}

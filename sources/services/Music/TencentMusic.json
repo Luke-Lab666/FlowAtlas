@@ -1,0 +1,13 @@
+{
+  "id": "Music/TencentMusic",
+  "name": "腾讯音乐娱乐集团",
+  "entry": "tencentmusic.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,tencentmusic.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · y.qq.com", "url": "https://y.qq.com/", "note": "腾讯音乐集团与 QQ 音乐音频流分发域（DoH 核验）", "legacy": ["Surge/Media/QQMusic.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,tmeoa.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · y.qq.com", "url": "https://y.qq.com/", "note": "腾讯音乐集团与 QQ 音乐音频流分发域（DoH 核验）", "legacy": ["Surge/Media/QQMusic.list:5"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Logistics/Kuaidi100",
+  "name": "快递100",
+  "entry": "kuaidi100.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,kuaidi100.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · kuaidi100.com", "url": "https://kuaidi100.com/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Logistics/Kuaidi100.list:1"]}
+  ]
+}

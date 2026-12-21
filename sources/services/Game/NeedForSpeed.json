@@ -1,0 +1,12 @@
+{
+  "id": "Game/NeedForSpeed",
+  "name": "极品飞车",
+  "entry": "needforspeed.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,needforspeed.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.ea.com", "url": "https://www.ea.com/", "note": "EA TLS SAN 实测与旗下游戏官方域补全（同 EA Akamai NS，DoH 核验）", "legacy": ["Surge/Game/EA.list:17"]}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "@Tencent-Shared",
+  "name": "腾讯系产品共用静态资源、QQ 互联登录与下载",
+  "users": ["China/QQ", "China/QQMail", "China/Tencent", "Game/TencentGames", "Media/QQMusic", "Media/TencentVideo", "Social/Qzone", "Social/TIM", "Social/WeChat"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,qlogo.cn", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · im.qq.com", "url": "https://im.qq.com/", "note": "QQ 与 QQ 空间图床 CDN、应用宝、短链、QQ 邮箱辅助域及核心非冲突 qq.com 主机（ns1.qq.com / DoH 核验）", "legacy": ["Surge/China/QQ.list:17"]},
+    {"rule": "DOMAIN-SUFFIX,gtimg.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · im.qq.com", "url": "https://im.qq.com/", "note": "QQ 与 QQ 空间图床 CDN、应用宝、短链、QQ 邮箱辅助域及核心非冲突 qq.com 主机（ns1.qq.com / DoH 核验）", "legacy": ["Surge/China/QQ.list:18"]},
+    {"rule": "DOMAIN-SUFFIX,idqqimg.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · im.qq.com", "url": "https://im.qq.com/", "note": "QQ 与 QQ 空间图床 CDN、应用宝、短链、QQ 邮箱辅助域及核心非冲突 qq.com 主机（ns1.qq.com / DoH 核验）", "legacy": ["Surge/China/QQ.list:19"]},
+    {"rule": "DOMAIN-SUFFIX,url.cn", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · im.qq.com", "url": "https://im.qq.com/", "note": "QQ 与 QQ 空间图床 CDN、应用宝、短链、QQ 邮箱辅助域及核心非冲突 qq.com 主机（ns1.qq.com / DoH 核验）", "legacy": ["Surge/China/QQ.list:21"]},
+    {"rule": "DOMAIN,connect.qq.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · im.qq.com", "url": "https://im.qq.com/", "note": "QQ 与 QQ 空间图床 CDN、应用宝、短链、QQ 邮箱辅助域及核心非冲突 qq.com 主机（ns1.qq.com / DoH 核验）", "legacy": ["Surge/China/QQ.list:26"]},
+    {"rule": "DOMAIN,graph.qq.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · im.qq.com", "url": "https://im.qq.com/", "note": "QQ 与 QQ 空间图床 CDN、应用宝、短链、QQ 邮箱辅助域及核心非冲突 qq.com 主机（ns1.qq.com / DoH 核验）", "legacy": ["Surge/China/QQ.list:27"]},
+    {"rule": "DOMAIN,ptlogin2.qq.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · im.qq.com", "url": "https://im.qq.com/", "note": "QQ 与 QQ 空间图床 CDN、应用宝、短链、QQ 邮箱辅助域及核心非冲突 qq.com 主机（ns1.qq.com / DoH 核验）", "legacy": ["Surge/China/QQ.list:28"]},
+    {"rule": "DOMAIN,ssl.ptlogin2.qq.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · im.qq.com", "url": "https://im.qq.com/", "note": "QQ 与 QQ 空间图床 CDN、应用宝、短链、QQ 邮箱辅助域及核心非冲突 qq.com 主机（ns1.qq.com / DoH 核验）", "legacy": ["Surge/China/QQ.list:29"]},
+    {"rule": "DOMAIN,xui.ptlogin2.qq.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · im.qq.com", "url": "https://im.qq.com/", "note": "QQ 与 QQ 空间图床 CDN、应用宝、短链、QQ 邮箱辅助域及核心非冲突 qq.com 主机（ns1.qq.com / DoH 核验）", "legacy": ["Surge/China/QQ.list:30"]},
+    {"rule": "DOMAIN,imgcache.qq.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · im.qq.com", "url": "https://im.qq.com/", "note": "QQ 与 QQ 空间图床 CDN、应用宝、短链、QQ 邮箱辅助域及核心非冲突 qq.com 主机（ns1.qq.com / DoH 核验）", "legacy": ["Surge/China/QQ.list:31"]},
+    {"rule": "DOMAIN,cgi.connect.qq.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · im.qq.com", "url": "https://im.qq.com/", "note": "QQ 与 QQ 空间图床 CDN、应用宝、短链、QQ 邮箱辅助域及核心非冲突 qq.com 主机（ns1.qq.com / DoH 核验）", "legacy": ["Surge/China/QQ.list:32"]},
+    {"rule": "DOMAIN,dldir1.qq.com", "role": "业务主机", "source": "服务覆盖复查 · im.qq.com", "url": "https://im.qq.com/download", "note": "官网链接或资源引用", "legacy": ["Surge/China/Tencent.list:1"]},
+    {"rule": "DOMAIN,down.qq.com", "role": "业务主机", "source": "服务覆盖复查 · lol.qq.com", "url": "https://lol.qq.com/download.shtml", "note": "官网链接或资源引用", "legacy": ["Surge/China/Tencent.list:2"]},
+    {"rule": "DOMAIN,downv6.qq.com", "role": "业务主机", "source": "服务覆盖复查 · im.qq.com", "url": "https://im.qq.com/download", "note": "官网链接或资源引用", "legacy": ["Surge/China/Tencent.list:3"]}
+  ]
+}

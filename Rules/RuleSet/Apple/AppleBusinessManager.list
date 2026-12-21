@@ -1,0 +1,13 @@
+# FlowAtlas · Apple Business Manager（Apple/AppleBusinessManager） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,axm-servicediscovery.apple.com
+DOMAIN,axm-adm-enroll.apple.com
+DOMAIN,axm-adm-mdm.apple.com
+DOMAIN,axm-adm-scep.apple.com
+DOMAIN,identity.apple.com
+DOMAIN,icons.axm-usercontent-apple.com
+DOMAIN-SUFFIX,business.apple.com
+DOMAIN,api-business.apple.com
+DOMAIN,api.ent.apple.com
+DOMAIN,axm-app.apple.com
+DOMAIN,pg-bootstrap.itunes.apple.com
+DOMAIN,play.itunes.apple.com

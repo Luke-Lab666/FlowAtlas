@@ -1,0 +1,13 @@
+{
+  "id": "Game/Luna",
+  "name": "Luna",
+  "entry": "gaming.amazon.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": ["E-12 gaming.amazon.com（Prime Gaming）是否已并入 Luna"],
+  "rules": [
+    {"rule": "DOMAIN,gaming.amazon.com", "role": "入口", "source": "第四阶段 · gaming.amazon.com", "url": "https://gaming.amazon.com", "legacy": ["Surge/Game/Luna.list:1"]},
+    {"rule": "DOMAIN,luna.amazon.com", "role": "业务主机", "source": "第四阶段 · luna.amazon.com", "url": "https://luna.amazon.com", "legacy": ["Surge/Game/Luna.list:2"]}
+  ]
+}

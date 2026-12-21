@@ -1,0 +1,17 @@
+{
+  "id": "Google/Meet",
+  "name": "Meet",
+  "entry": "meet.google",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": ["E-16 会议类"],
+  "rules": [
+    {"rule": "DOMAIN,meet.google.com", "role": "业务主机", "source": "Google · Meet 网络要求", "url": "https://support.google.com/a/answer/1279090?hl=en", "legacy": ["Surge/Google/Meet.list:1"]},
+    {"rule": "DOMAIN,meetings.googleapis.com", "role": "业务主机", "source": "Google · Meet 网络要求", "url": "https://support.google.com/a/answer/1279090?hl=en", "legacy": ["Surge/Google/Meet.list:2", "Specific/Google/MeetMedia.list:1"]},
+    {"rule": "DOMAIN,stream.meet.google.com", "role": "业务主机", "source": "Google · Meet 网络要求", "url": "https://support.google.com/a/answer/1279090?hl=en", "legacy": ["Surge/Google/Meet.list:3", "Specific/Google/MeetMedia.list:2"]},
+    {"rule": "DOMAIN,hangouts.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · knowledge.workspace.google.com", "url": "https://knowledge.workspace.google.com/admin/meet/prepare-your-network-for-meet-meetings-and-live-streams?hl=en", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/Meet.list:4"]},
+    {"rule": "DOMAIN,meet.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/Meet.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,meet.google", "role": "入口", "source": "第十七阶段 · Google 全球官方域名清单与生态全家桶根后缀升格 · meet.google.com", "url": "https://meet.google.com/", "note": "Google Meet 官方品牌域补全（DoH / NS 核验）", "legacy": ["Surge/Google/Meet.list:6"]}
+  ]
+}

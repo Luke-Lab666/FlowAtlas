@@ -1,0 +1,12 @@
+{
+  "id": "Transit/Waymo",
+  "name": "Waymo",
+  "entry": "waymo.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,waymo.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · about.google", "url": "https://about.google/products/", "note": "Google 核心分发 CDN（gvt1/2/3、1e100、xn--ngstr-lra8j）、PKI/reCAPTCHA 与旗下官方产品域补全（不含广告追踪域，DoH / NS 核验）", "legacy": ["Surge/Google/SharedServices.list:44"]}
+  ]
+}

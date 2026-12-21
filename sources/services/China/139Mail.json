@@ -1,0 +1,12 @@
+{
+  "id": "China/139Mail",
+  "name": "139 邮箱",
+  "entry": "mail.10086.cn / 139.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,139.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.10086.cn", "url": "https://www.10086.cn/", "note": "中国移动官网与 139 邮箱官方域补全（mailns*.10086.cn，DoH 核验）", "legacy": ["Surge/China/ChinaMobile.list:4"]}
+  ]
+}

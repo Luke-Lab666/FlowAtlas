@@ -1,0 +1,12 @@
+{
+  "id": "Knowledge/Wikinews",
+  "name": "维基新闻",
+  "entry": "wikinews.org",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,wikinews.org", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.wikimedia.org", "url": "https://www.wikimedia.org/", "note": "维基媒体官方短链 w.wiki 与维基新闻补全（ns*.wikimedia.org，DoH 核验）", "legacy": ["Surge/Knowledge/Wikimedia.list:12"]}
+  ]
+}

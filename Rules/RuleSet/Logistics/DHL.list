@@ -1,0 +1,15 @@
+# FlowAtlas · DHL（Logistics/DHL） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,mydhl.express.dhl
+DOMAIN-SUFFIX,dhl.com
+DOMAIN-SUFFIX,dhl.de
+DOMAIN-SUFFIX,dhl.co.uk
+DOMAIN-SUFFIX,dhl.fr
+DOMAIN-SUFFIX,dhl.nl
+DOMAIN-SUFFIX,dhl.it
+DOMAIN-SUFFIX,dhl.es
+DOMAIN-SUFFIX,dhl.com.hk
+DOMAIN-SUFFIX,dhl.com.sg
+DOMAIN-SUFFIX,dhl.com.tw
+DOMAIN-SUFFIX,dhl.co.jp
+DOMAIN-SUFFIX,dhl.com.au
+DOMAIN-SUFFIX,dhl.ca

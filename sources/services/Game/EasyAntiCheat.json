@@ -1,0 +1,13 @@
+{
+  "id": "Game/EasyAntiCheat",
+  "name": "Easy Anti-Cheat",
+  "entry": "easy.ac",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,easy.ac", "role": "入口", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.epicgames.com", "url": "https://www.epicgames.com/", "note": "Epic Games 旗下 Fab、Quixel、Sketchfab、ArtStation 与 Easy Anti-Cheat 域（DoH 核验）", "legacy": ["Surge/Game/EpicGames.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,eac-cdn.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.epicgames.com", "url": "https://www.epicgames.com/", "note": "Epic Games 旗下 Fab、Quixel、Sketchfab、ArtStation 与 Easy Anti-Cheat 域（DoH 核验）", "legacy": ["Surge/Game/EpicGames.list:9"]}
+  ]
+}

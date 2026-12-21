@@ -1,0 +1,30 @@
+{
+  "id": "Social/Discord",
+  "name": "Discord",
+  "entry": "discord.com",
+  "region": "global",
+  "scene": "社交",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,discord.com", "role": "入口", "source": "第一阶段补充依据 · discord.com", "url": "https://discord.com", "note": "官方入口 discord.com", "legacy": ["Surge/Social/Discord.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,discord.gg", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · discord.gg", "url": "https://discord.gg", "note": "discord.gg → discord.com", "legacy": ["Surge/Social/Discord.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,discordapp.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · discordapp.com", "url": "https://discordapp.com", "note": "discordapp.com → discord.com", "legacy": ["Surge/Social/Discord.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,discordapp.net", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · docs.discord.com", "url": "https://docs.discord.com/developers/reference", "note": "资料或网页引用 media.discordapp.net", "legacy": ["Surge/Social/Discord.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,discord.media", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · docs.discord.com", "url": "https://docs.discord.com/developers/topics/voice-connections", "note": "资料或网页引用 sweetwater-12345.discord.media", "legacy": ["Surge/Social/Discord.list:5", "Specific/Social/DiscordVoice.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,discord.co", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · discord.com", "url": "https://discord.com/", "note": "Discord 官方应用域、状态页、短链、活动与 GCS 附件上传域（Cloudflare NS / DoH 核验）", "legacy": ["Surge/Social/Discord.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,discord.design", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · discord.com", "url": "https://discord.com/", "note": "Discord 官方应用域、状态页、短链、活动与 GCS 附件上传域（Cloudflare NS / DoH 核验）", "legacy": ["Surge/Social/Discord.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,discord.dev", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · discord.com", "url": "https://discord.com/", "note": "Discord 官方应用域、状态页、短链、活动与 GCS 附件上传域（Cloudflare NS / DoH 核验）", "legacy": ["Surge/Social/Discord.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,discord.gift", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · discord.com", "url": "https://discord.com/", "note": "Discord 官方应用域、状态页、短链、活动与 GCS 附件上传域（Cloudflare NS / DoH 核验）", "legacy": ["Surge/Social/Discord.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,discord.gifts", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · discord.com", "url": "https://discord.com/", "note": "Discord 官方应用域、状态页、短链、活动与 GCS 附件上传域（Cloudflare NS / DoH 核验）", "legacy": ["Surge/Social/Discord.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,discord.new", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · discord.com", "url": "https://discord.com/", "note": "Discord 官方应用域、状态页、短链、活动与 GCS 附件上传域（Cloudflare NS / DoH 核验）", "legacy": ["Surge/Social/Discord.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,discord.store", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · discord.com", "url": "https://discord.com/", "note": "Discord 官方应用域、状态页、短链、活动与 GCS 附件上传域（Cloudflare NS / DoH 核验）", "legacy": ["Surge/Social/Discord.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,discord.tools", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · discord.com", "url": "https://discord.com/", "note": "Discord 官方应用域、状态页、短链、活动与 GCS 附件上传域（Cloudflare NS / DoH 核验）", "legacy": ["Surge/Social/Discord.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,discordstatus.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · discord.com", "url": "https://discord.com/", "note": "Discord 官方应用域、状态页、短链、活动与 GCS 附件上传域（Cloudflare NS / DoH 核验）", "legacy": ["Surge/Social/Discord.list:14"]},
+    {"rule": "DOMAIN-SUFFIX,dis.gd", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · discord.com", "url": "https://discord.com/", "note": "Discord 官方应用域、状态页、短链、活动与 GCS 附件上传域（Cloudflare NS / DoH 核验）", "legacy": ["Surge/Social/Discord.list:15"]},
+    {"rule": "DOMAIN-SUFFIX,discordsays.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · discord.com", "url": "https://discord.com/", "note": "Discord 官方应用域、状态页、短链、活动与 GCS 附件上传域（Cloudflare NS / DoH 核验）", "legacy": ["Surge/Social/Discord.list:16"]},
+    {"rule": "DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com", "role": "第三方 CDN/托管：由Discord实际使用（2②）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · discord.com", "url": "https://discord.com/", "note": "Discord 官方应用域、状态页、短链、活动与 GCS 附件上传域（Cloudflare NS / DoH 核验）", "legacy": ["Surge/Social/Discord.list:17"]},
+    {"rule": "DOMAIN-SUFFIX,discord-activities.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · discord.com", "url": "https://discord.com/", "note": "Discord 官方 Activities 与同 NS 集群第一方域补全（sima/gabe.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/Social/Discord.list:18"]},
+    {"rule": "DOMAIN-SUFFIX,watchanimeattheoffice.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · discord.com", "url": "https://discord.com/", "note": "Discord 官方 Activities 与同 NS 集群第一方域补全（sima/gabe.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/Social/Discord.list:19"]}
+  ]
+}

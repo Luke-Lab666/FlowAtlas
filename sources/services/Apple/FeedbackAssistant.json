@@ -1,0 +1,12 @@
+{
+  "id": "Apple/FeedbackAssistant",
+  "name": "反馈助理 Feedback Assistant",
+  "entry": "feedbackassistant.apple.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,feedbackassistant.apple.com", "role": "入口", "source": "服务覆盖复查 · developer.apple.com", "url": "https://developer.apple.com/icloud/cloudkit/", "note": "官网链接或资源引用", "legacy": ["Surge/Apple/Developer.list:6"]}
+  ]
+}

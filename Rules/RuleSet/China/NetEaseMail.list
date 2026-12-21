@@ -1,0 +1,13 @@
+# FlowAtlas · 网易邮箱（China/NetEaseMail） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,mail.163.com
+DOMAIN,email.163.com
+DOMAIN,iplocator.mail.163.com
+DOMAIN,ir3.mail.163.com
+DOMAIN,mimg.127.net
+DOMAIN,r.mail.163.com
+DOMAIN,scanlogin.mail.163.com
+DOMAIN-SUFFIX,yeah.net
+DOMAIN-SUFFIX,126.com
+DOMAIN-SUFFIX,188.com
+DOMAIN,vip.163.com
+DOMAIN,ym.163.com

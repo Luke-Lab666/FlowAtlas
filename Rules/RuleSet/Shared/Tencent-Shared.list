@@ -1,0 +1,15 @@
+# FlowAtlas · 共享源 @Tencent-Shared · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN-SUFFIX,qlogo.cn
+DOMAIN-SUFFIX,gtimg.com
+DOMAIN-SUFFIX,idqqimg.com
+DOMAIN-SUFFIX,url.cn
+DOMAIN,connect.qq.com
+DOMAIN,graph.qq.com
+DOMAIN,ptlogin2.qq.com
+DOMAIN,ssl.ptlogin2.qq.com
+DOMAIN,xui.ptlogin2.qq.com
+DOMAIN,imgcache.qq.com
+DOMAIN,cgi.connect.qq.com
+DOMAIN,dldir1.qq.com
+DOMAIN,down.qq.com
+DOMAIN,downv6.qq.com

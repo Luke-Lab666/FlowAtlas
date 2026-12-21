@@ -1,0 +1,12 @@
+{
+  "id": "Logistics/SFCityRush",
+  "name": "顺丰同城",
+  "entry": "sf-cityrush.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,sf-cityrush.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.sf-express.com", "url": "https://www.sf-express.com/", "note": "顺丰速运国内接口、顺丰航空、同城急送与顺丰科技（保留香港站归属 Logistics/SFHK，DoH 核验）", "legacy": ["Surge/China/SFExpress.list:5"]}
+  ]
+}

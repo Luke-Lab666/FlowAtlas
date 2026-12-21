@@ -1,0 +1,18 @@
+# FlowAtlas · 虎牙直播（Media/Huya） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,www.huya.com
+DOMAIN,huya.com
+DOMAIN-SUFFIX,msstatic.com
+DOMAIN-SUFFIX,huyagame.cn
+DOMAIN,m.huya.com
+DOMAIN,api.huya.com
+DOMAIN,live.huya.com
+DOMAIN,v.huya.com
+DOMAIN-SUFFIX,huya.info
+DOMAIN-SUFFIX,huyakeji.com
+DOMAIN-SUFFIX,huyalive.com
+DOMAIN,al.flv.huya.com
+DOMAIN,al.hls.huya.com
+DOMAIN,hs.flv.huya.com
+DOMAIN,hs.hls.huya.com
+DOMAIN,tx.flv.huya.com
+DOMAIN,tx.hls.huya.com

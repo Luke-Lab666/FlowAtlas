@@ -1,0 +1,13 @@
+{
+  "id": "Music/Lizhi",
+  "name": "Lizhi",
+  "entry": "lizhi.fm",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,lizhi.fm", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · lizhi.fm", "url": "https://lizhi.fm/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Music/Lizhi.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,lizhifm.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.lizhi.fm", "url": "https://www.lizhi.fm/", "note": "荔枝 FM 官方主域补全（DoH 核验）", "legacy": ["Surge/Music/Lizhi.list:2"]}
+  ]
+}

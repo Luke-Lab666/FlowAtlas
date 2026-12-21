@@ -1,0 +1,16 @@
+{
+  "id": "Media/Plex",
+  "name": "Plex",
+  "entry": "plex.tv",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,plex.tv", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · plex.tv", "url": "https://plex.tv/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Media/Plex.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,plex.direct", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · plex.tv", "url": "https://plex.tv/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Media/Plex.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,plexapp.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.plex.tv", "url": "https://www.plex.tv/", "note": "Plex 官方服务端点与元数据域补全（DoH 核验）", "legacy": ["Surge/Media/Plex.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,plex.bz", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.plex.tv", "url": "https://www.plex.tv/", "note": "Plex 官方服务端点与元数据域补全（DoH 核验）", "legacy": ["Surge/Media/Plex.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,plex.services", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.plex.tv", "url": "https://www.plex.tv/", "note": "Plex 官方服务端点与元数据域补全（DoH 核验）", "legacy": ["Surge/Media/Plex.list:5"]}
+  ]
+}

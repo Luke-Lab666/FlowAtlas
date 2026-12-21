@@ -1,0 +1,14 @@
+{
+  "id": "Airlines/Lufthansa",
+  "name": "汉莎航空",
+  "entry": "lufthansa.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,lufthansa.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · lufthansa.com", "url": "https://lufthansa.com/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Airlines/Lufthansa.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,lufthansagroup.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.lufthansa.com", "url": "https://www.lufthansa.com/", "note": "汉莎航空集团与 Miles & More 常旅客官方域补全（DoH 核验）", "legacy": ["Surge/Airlines/Lufthansa.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,miles-and-more.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.lufthansa.com", "url": "https://www.lufthansa.com/", "note": "汉莎航空集团与 Miles & More 常旅客官方域补全（DoH 核验）", "legacy": ["Surge/Airlines/Lufthansa.list:3"]}
+  ]
+}

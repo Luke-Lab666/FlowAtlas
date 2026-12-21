@@ -1,0 +1,13 @@
+{
+  "id": "Microsoft/PowerApps",
+  "name": "Power Apps",
+  "entry": "powerapps.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Microsoft-Shared"],
+  "notes": ["E-12 api.admin.powerplatform.microsoft.com 为 Power Apps 与 Power Automate 共用管理接口", "api.admin.powerplatform.microsoft.com：E", "api.admin.powerplatform.microsoft.com：-", "api.admin.powerplatform.microsoft.com：1", "api.admin.powerplatform.microsoft.com：2", "api.admin.powerplatform.microsoft.com： ", "api.admin.powerplatform.microsoft.com：P", "api.admin.powerplatform.microsoft.com：o", "api.admin.powerplatform.microsoft.com：w", "api.admin.powerplatform.microsoft.com：e", "api.admin.powerplatform.microsoft.com：r", "api.admin.powerplatform.microsoft.com： ", "api.admin.powerplatform.microsoft.com：P", "api.admin.powerplatform.microsoft.com：l", "api.admin.powerplatform.microsoft.com：a", "api.admin.powerplatform.microsoft.com：t", "api.admin.powerplatform.microsoft.com：f", "api.admin.powerplatform.microsoft.com：o", "api.admin.powerplatform.microsoft.com：r", "api.admin.powerplatform.microsoft.com：m", "api.admin.powerplatform.microsoft.com： ", "api.admin.powerplatform.microsoft.com：共", "api.admin.powerplatform.microsoft.com：用", "api.admin.powerplatform.microsoft.com：管", "api.admin.powerplatform.microsoft.com：理", "api.admin.powerplatform.microsoft.com：接", "api.admin.powerplatform.microsoft.com：口"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,powerapps.com", "role": "入口", "source": "Microsoft 365 · 全球版服务端点", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311", "legacy": ["Surge/Microsoft/PowerPlatform.list:2"]},
+    {"rule": "DOMAIN,api.admin.powerplatform.microsoft.com", "role": "接口", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/power-platform/admin/online-requirements", "note": "官网链接或资源引用", "legacy": ["Surge/Microsoft/PowerPlatform.list:4"]}
+  ]
+}

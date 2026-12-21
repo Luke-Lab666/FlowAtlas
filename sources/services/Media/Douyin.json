@@ -1,0 +1,21 @@
+{
+  "id": "Media/Douyin",
+  "name": "抖音",
+  "entry": "douyin.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@ByteDance-CN-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,douyin.com", "role": "入口", "source": "第一阶段补充依据 · open.douyin.com", "url": "https://open.douyin.com/", "note": "官方入口 open.douyin.com", "legacy": ["Surge/Media/Douyin.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,douyincdn.com", "role": "静态资源/CDN", "source": "第五阶段复核 · 抖音直播", "url": "https://live.douyin.com/", "note": "、抖音开放平台 响应头 Content-Security-Policy 的 connect-src 明列允许访问的通配域。", "legacy": ["Surge/Media/Douyin.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,douyinvod.com", "role": "官方域名（含子域）", "source": "第五阶段复核 · 抖音直播", "url": "https://live.douyin.com/", "note": "、抖音开放平台 响应头 connect-src 明列该通配域，另有独立的 idouyinvod.com。许可范围不说明实际请求频率。", "legacy": ["Surge/Media/Douyin.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,douyinpic.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.douyin.com", "url": "https://www.douyin.com/", "note": "抖音图片/静态/直播/活动 CDN、西瓜视频与字节国内 SDK 接口（DoH 核验）", "legacy": ["Surge/Media/Douyin.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,douyinstatic.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.douyin.com", "url": "https://www.douyin.com/", "note": "抖音图片/静态/直播/活动 CDN、西瓜视频与字节国内 SDK 接口（DoH 核验）", "legacy": ["Surge/Media/Douyin.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,douyinliving.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.douyin.com", "url": "https://www.douyin.com/", "note": "抖音图片/静态/直播/活动 CDN、西瓜视频与字节国内 SDK 接口（DoH 核验）", "legacy": ["Surge/Media/Douyin.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,douyinact.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.douyin.com", "url": "https://www.douyin.com/", "note": "抖音图片/静态/直播/活动 CDN、西瓜视频与字节国内 SDK 接口（DoH 核验）", "legacy": ["Surge/Media/Douyin.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,amemv.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.douyin.com", "url": "https://www.douyin.com/", "note": "抖音图片/静态/直播/活动 CDN、西瓜视频与字节国内 SDK 接口（DoH 核验）", "legacy": ["Surge/Media/Douyin.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,iesdouyin.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.douyin.com", "url": "https://www.douyin.com/", "note": "抖音图片/静态/直播/活动 CDN、西瓜视频与字节国内 SDK 接口（DoH 核验）", "legacy": ["Surge/Media/Douyin.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,open-douyin.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · open-douyin.com", "url": "https://open-douyin.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Media/Douyin.list:14"]}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "Apple/Podcasts",
+  "name": "Apple Podcasts",
+  "entry": "podcasts.apple.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,podcasts.apple.com", "role": "入口", "source": "第一阶段补充依据 · podcasts.apple.com", "url": "https://podcasts.apple.com", "note": "官方入口 podcasts.apple.com", "legacy": ["Surge/Apple/AppleMusic.list:4", "Specific/Apple/Podcasts.list:1"]},
+    {"rule": "DOMAIN,podcastsconnect.apple.com", "role": "业务主机", "source": "第一阶段补充依据 · podcastsconnect.apple.com", "url": "https://podcastsconnect.apple.com", "note": "podcastsconnect.apple.com → idmsa.apple.com", "legacy": ["Surge/Apple/AppleMusic.list:5", "Specific/Apple/Podcasts.list:2"]},
+    {"rule": "DOMAIN,amp-api.podcasts.apple.com", "role": "接口", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · podcasts.apple.com", "url": "https://podcasts.apple.com/", "note": "Apple Podcasts AMP 接口（DoH 核验）", "legacy": ["Surge/Apple/AppleMusic.list:6", "Specific/Apple/Podcasts.list:3"]}
+  ]
+}

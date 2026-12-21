@@ -1,0 +1,14 @@
+{
+  "id": "China/TencentNews",
+  "name": "腾讯 QQ",
+  "entry": "qq.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,qq.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · im.qq.com", "url": "https://im.qq.com/", "note": "QQ 与 QQ 空间图床 CDN、应用宝、短链、QQ 邮箱辅助域及核心非冲突 qq.com 主机（ns1.qq.com / DoH 核验）", "legacy": ["Surge/China/QQ.list:24"]},
+    {"rule": "DOMAIN,news.qq.com", "role": "业务主机", "source": "第三阶段扩充 · apps.apple.com", "url": "https://apps.apple.com/cn/app/id399363156", "note": "开发者提供的链接", "legacy": ["Surge/China/TencentNews.list:1"]},
+    {"rule": "DOMAIN,www.qq.com", "role": "入口", "source": "服务覆盖复查 · qq.com", "url": "https://qq.com/", "note": "官网链接或资源引用", "legacy": ["Surge/China/TencentNews.list:2"]}
+  ]
+}

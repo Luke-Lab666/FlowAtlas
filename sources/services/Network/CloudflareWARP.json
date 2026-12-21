@@ -1,0 +1,14 @@
+{
+  "id": "Network/CloudflareWARP",
+  "name": "Cloudflare WARP",
+  "entry": "1.1.1.1 App",
+  "region": "global",
+  "scene": null,
+  "shared": [],
+  "notes": ["E-05 批复 B：不进任何场景聚合，只提供主库"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,cloudflareclient.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.cloudflare.com", "url": "https://www.cloudflare.com/", "note": "Cloudflare 官方基础设施、Zero Trust Access、WARP 客户端与状态页（不含第三方租户域，DoH 核验）", "legacy": ["Surge/Cloud/Cloudflare.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,warp.plus", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.cloudflare.com", "url": "https://www.cloudflare.com/", "note": "Cloudflare 官方基础设施、Zero Trust Access、WARP 客户端与状态页（不含第三方租户域，DoH 核验）", "legacy": ["Surge/Cloud/Cloudflare.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,cloudflarewarp.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.cloudflare.com", "url": "https://www.cloudflare.com/", "note": "Cloudflare CSP 实测及官方 WARP / Tunnel / Stream / Images 域补全（DoH / NS 核验）", "legacy": ["Surge/Cloud/Cloudflare.list:14"]}
+  ]
+}

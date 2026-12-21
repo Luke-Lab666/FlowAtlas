@@ -1,0 +1,17 @@
+{
+  "id": "Apple/AppleNews",
+  "name": "Apple News",
+  "entry": "news.apple.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,apple.news", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 官方网络清单（101555）及 *.ns.apple.com 权威域补全（DoH 核验）", "legacy": ["Surge/Apple/AppleCore.list:32", "Specific/Apple/AppleNews.list:1"]},
+    {"rule": "DOMAIN,news.apple.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 官方网络清单（101555）及 *.ns.apple.com 权威域补全（DoH 核验）", "legacy": ["Surge/Apple/AppleCore.list:42", "Specific/Apple/AppleNews.list:2"]},
+    {"rule": "DOMAIN,news-edge.apple.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 官方网络清单（101555）及 *.ns.apple.com 权威域补全（DoH 核验）", "legacy": ["Surge/Apple/AppleCore.list:43", "Specific/Apple/AppleNews.list:5"]},
+    {"rule": "DOMAIN,news-client.apple.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 官方网络清单（101555）及 *.ns.apple.com 权威域补全（DoH 核验）", "legacy": ["Surge/Apple/AppleCore.list:44", "Specific/Apple/AppleNews.list:4"]},
+    {"rule": "DOMAIN,news-events.apple.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 官方网络清单（101555）及 *.ns.apple.com 权威域补全（DoH 核验）", "legacy": ["Surge/Apple/AppleCore.list:45", "Specific/Apple/AppleNews.list:6"]},
+    {"rule": "DOMAIN,news-assets.apple.com", "role": "静态资源/CDN", "source": "Apple 服务补充 · 2026-12-21 · Apple", "url": "https://news-assets.apple.com/", "note": "Apple News 资源主机。Apple 域名、双 DoH 与 HTTPS 验证，仅匹配该主机，根路径返回 400。", "legacy": ["Surge/Apple/AppleCore.list:53", "Specific/Apple/AppleNews.list:3"]}
+  ]
+}

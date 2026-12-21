@@ -1,0 +1,22 @@
+{
+  "id": "Game/Xbox",
+  "name": "Xbox",
+  "entry": "xbox.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,xbox.com", "role": "入口", "source": "第一阶段补充依据 · www.xbox.com", "url": "https://www.xbox.com", "note": "官方入口 www.xbox.com", "legacy": ["Surge/Game/Xbox.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,xboxlive.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.minecraft.net", "url": "https://www.minecraft.net", "note": "资料或网页引用 sisu.xboxlive.com", "legacy": ["Surge/Game/Xbox.list:2", "Specific/Game/XboxLive.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,xboxservices.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.xbox.com", "url": "https://www.xbox.com", "note": "资料或网页引用 assets.xboxservices.com", "legacy": ["Surge/Game/Xbox.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,xboxab.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.xbox.com", "url": "https://www.xbox.com/", "note": "Xbox Game Pass、Xbox Game Studios、Bethesda、Forza 与 Halo 官方域（Azure DNS / DoH 核验）", "legacy": ["Surge/Game/Xbox.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,xboxab.net", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.xbox.com", "url": "https://www.xbox.com/", "note": "Xbox Game Pass、Xbox Game Studios、Bethesda、Forza 与 Halo 官方域（Azure DNS / DoH 核验）", "legacy": ["Surge/Game/Xbox.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,xboxgamepass.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.xbox.com", "url": "https://www.xbox.com/", "note": "Xbox Game Pass、Xbox Game Studios、Bethesda、Forza 与 Halo 官方域（Azure DNS / DoH 核验）", "legacy": ["Surge/Game/Xbox.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,xboxgamestudios.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.xbox.com", "url": "https://www.xbox.com/", "note": "Xbox Game Pass、Xbox Game Studios、Bethesda、Forza 与 Halo 官方域（Azure DNS / DoH 核验）", "legacy": ["Surge/Game/Xbox.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,xboxstudios.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.xbox.com", "url": "https://www.xbox.com/", "note": "Xbox Game Pass、Xbox Game Studios、Bethesda、Forza 与 Halo 官方域（Azure DNS / DoH 核验）", "legacy": ["Surge/Game/Xbox.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,gamepass.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.xbox.com", "url": "https://www.xbox.com/", "note": "Xbox Game Pass、Xbox Game Studios、Bethesda、Forza 与 Halo 官方域（Azure DNS / DoH 核验）", "legacy": ["Surge/Game/Xbox.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,xbox.co", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.xbox.com", "url": "https://www.xbox.com/", "note": "Xbox 官方短域及微软游戏旗下 Bethesda / Activision 第一方域补全（azure-dns / akam.net，DoH 核验）", "legacy": ["Surge/Game/Xbox.list:14"]},
+    {"rule": "DOMAIN-SUFFIX,xbox.org", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.xbox.com", "url": "https://www.xbox.com/", "note": "Xbox 官方短域及微软游戏旗下 Bethesda / Activision 第一方域补全（azure-dns / akam.net，DoH 核验）", "legacy": ["Surge/Game/Xbox.list:15"]}
+  ]
+}

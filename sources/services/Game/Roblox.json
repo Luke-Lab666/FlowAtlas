@@ -1,0 +1,17 @@
+{
+  "id": "Game/Roblox",
+  "name": "Roblox",
+  "entry": "roblox.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,roblox.com", "role": "入口", "source": "第一阶段补充依据 · www.roblox.com", "url": "https://www.roblox.com", "note": "官方入口 www.roblox.com", "legacy": ["Surge/Game/Roblox.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,rbxcdn.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · www.roblox.com", "url": "https://www.roblox.com", "note": "资料或网页引用 js.rbxcdn.com", "legacy": ["Surge/Game/Roblox.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,robloxlabs.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.roblox.com", "url": "https://www.roblox.com/", "note": "Roblox 基础设施、短域与实验室域（nspx1.roblox.com / DoH 核验）", "legacy": ["Surge/Game/Roblox.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,rbx.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.roblox.com", "url": "https://www.roblox.com/", "note": "Roblox 基础设施、短域与实验室域（nspx1.roblox.com / DoH 核验）", "legacy": ["Surge/Game/Roblox.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,rbxinfra.net", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.roblox.com", "url": "https://www.roblox.com/", "note": "Roblox 基础设施、短域与实验室域（nspx1.roblox.com / DoH 核验）", "legacy": ["Surge/Game/Roblox.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,robloxdev.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.roblox.com", "url": "https://www.roblox.com/", "note": "Roblox 开发者官方域补全（nspx*.roblox.net，DoH 核验）", "legacy": ["Surge/Game/Roblox.list:6"]}
+  ]
+}

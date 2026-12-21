@@ -1,0 +1,12 @@
+{
+  "id": "Developer/ComposeSpec",
+  "name": "Compose Specification",
+  "entry": "compose-spec.io",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,compose-spec.io", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.docker.com", "url": "https://www.docker.com/", "note": "Docker 生态 Compose 规范与 Moby 项目官方域补全（DoH 核验）", "legacy": ["Surge/Developer/Docker.list:6"]}
+  ]
+}

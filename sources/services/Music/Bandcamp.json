@@ -1,0 +1,13 @@
+{
+  "id": "Music/Bandcamp",
+  "name": "Bandcamp",
+  "entry": "bandcamp.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,bandcamp.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · bandcamp.com", "url": "https://bandcamp.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Music/Bandcamp.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,bcbits.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · bandcamp.com", "url": "https://bandcamp.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Music/Bandcamp.list:2"]}
+  ]
+}

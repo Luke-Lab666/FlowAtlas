@@ -1,0 +1,12 @@
+{
+  "id": "Knowledge/MediaWiki",
+  "name": "MediaWiki",
+  "entry": "mediawiki.org",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,mediawiki.org", "role": "入口", "source": "第一阶段补充依据 · www.mediawiki.org", "url": "https://www.mediawiki.org", "note": "官方入口 www.mediawiki.org", "legacy": ["Surge/Knowledge/Wikimedia.list:3"]}
+  ]
+}

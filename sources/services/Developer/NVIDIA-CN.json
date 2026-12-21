@@ -1,0 +1,12 @@
+{
+  "id": "Developer/NVIDIA-CN",
+  "name": "NVIDIA 开发者中国",
+  "entry": "developer.nvidia.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,developer.nvidia.cn", "role": "入口", "source": "服务覆盖复查 · developer.nvidia.com", "url": "https://developer.nvidia.com/cuda-downloads", "note": "官网链接或资源引用", "legacy": ["Surge/Developer/NVIDIA.list:1"]}
+  ]
+}

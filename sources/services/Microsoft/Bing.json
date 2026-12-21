@@ -1,0 +1,21 @@
+{
+  "id": "Microsoft/Bing",
+  "name": "Bing",
+  "entry": "bing.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Microsoft-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,bing.com", "role": "入口", "source": "第一阶段补充依据 · bing.com", "url": "https://bing.com", "note": "bing.com → www.bing.com", "legacy": ["Surge/Microsoft/Bing.list:1"]},
+    {"rule": "DOMAIN,www.bing.com", "role": "入口", "source": "第一阶段补充依据 · www.bing.com", "url": "https://www.bing.com", "note": "官方入口 www.bing.com", "legacy": ["Surge/Microsoft/Bing.list:2"]},
+    {"rule": "DOMAIN,images.bing.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · images.bing.com", "url": "https://images.bing.com", "note": "images.bing.com → www.bing.com", "legacy": ["Surge/Microsoft/Bing.list:4"]},
+    {"rule": "DOMAIN,business.bing.com", "role": "业务主机", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Bing.list:5"]},
+    {"rule": "DOMAIN,r.bing.com", "role": "业务主机", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Bing.list:6"]},
+    {"rule": "DOMAIN,th.bing.com", "role": "业务主机", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Bing.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,bing.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · www.bing.com", "url": "https://www.bing.com/", "note": "Bing 搜索接口、资源域与 Bing 地图 virtualearth.net 补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Bing.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,bingapis.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · www.bing.com", "url": "https://www.bing.com/", "note": "Bing 搜索接口、资源域与 Bing 地图 virtualearth.net 补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Bing.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,virtualearth.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · www.bing.com", "url": "https://www.bing.com/", "note": "Bing 搜索接口、资源域与 Bing 地图 virtualearth.net 补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Bing.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,appex.bing.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · www.bing.com", "url": "https://www.bing.com/", "note": "Bing 搜索接口、资源域与 Bing 地图 virtualearth.net 补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Bing.list:11"]}
+  ]
+}

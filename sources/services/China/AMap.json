@@ -1,0 +1,15 @@
+{
+  "id": "China/AMap",
+  "name": "高德地图",
+  "entry": "amap.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,amap.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.amap.com", "url": "https://www.amap.com/", "note": "高德地图主域、车机导航与 AutoNavi 官方域（DoH 核验）", "legacy": ["Surge/China/AMap.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,autonavi.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.amap.com", "url": "https://www.amap.com/", "note": "高德地图主域、车机导航与 AutoNavi 官方域（DoH 核验）", "legacy": ["Surge/China/AMap.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,amapauto.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.amap.com", "url": "https://www.amap.com/", "note": "高德地图主域、车机导航与 AutoNavi 官方域（DoH 核验）", "legacy": ["Surge/China/AMap.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,gaode.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.amap.com", "url": "https://www.amap.com/", "note": "高德地图主域、车机导航与 AutoNavi 官方域（DoH 核验）", "legacy": ["Surge/China/AMap.list:4"]}
+  ]
+}

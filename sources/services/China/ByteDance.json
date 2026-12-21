@@ -1,0 +1,12 @@
+{
+  "id": "China/ByteDance",
+  "name": "字节跳动公司站",
+  "entry": "bytedance.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [".bytedance.com：E", ".bytedance.com：-", ".bytedance.com：1", ".bytedance.com：2", ".bytedance.com： ", ".bytedance.com：公", ".bytedance.com：司", ".bytedance.com：站", ".bytedance.com：后", ".bytedance.com：缀", ".bytedance.com：同", ".bytedance.com：时", ".bytedance.com：覆", ".bytedance.com：盖", ".bytedance.com：产", ".bytedance.com：品", ".bytedance.com：接", ".bytedance.com：口"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,bytedance.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.toutiao.com", "url": "https://www.toutiao.com/", "note": "今日头条与字节跳动国内基础接口、图片与静态资源域（DoH 核验）", "legacy": ["Surge/China/Toutiao.list:10"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Productivity/Obsidian",
+  "name": "Obsidian",
+  "entry": "obsidian.md",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,obsidian.md", "role": "入口", "source": "第十三阶段 · obsidian.md", "url": "https://obsidian.md/", "note": "Obsidian 官网、Sync 与 Publish 官方域（DoH 已核验）", "legacy": ["Surge/Productivity/Obsidian.list:1"]}
+  ]
+}

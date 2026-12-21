@@ -1,0 +1,17 @@
+{
+  "id": "Transit/Hertz",
+  "name": "赫兹",
+  "entry": "hertz.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,hertz.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · hertz.com", "url": "https://hertz.com/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Transit/Hertz.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,hertz.co.uk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.hertz.com", "url": "https://www.hertz.com/", "note": "赫兹租车主要海外地区站补全（ns*.hertz.com，DoH 核验）", "legacy": ["Surge/Transit/Hertz.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,hertz.ca", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.hertz.com", "url": "https://www.hertz.com/", "note": "赫兹租车主要海外地区站补全（ns*.hertz.com，DoH 核验）", "legacy": ["Surge/Transit/Hertz.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,hertz.com.au", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.hertz.com", "url": "https://www.hertz.com/", "note": "赫兹租车主要海外地区站补全（ns*.hertz.com，DoH 核验）", "legacy": ["Surge/Transit/Hertz.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,hertz.de", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.hertz.com", "url": "https://www.hertz.com/", "note": "赫兹租车主要海外地区站补全（ns*.hertz.com，DoH 核验）", "legacy": ["Surge/Transit/Hertz.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,hertz.fr", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.hertz.com", "url": "https://www.hertz.com/", "note": "赫兹租车主要海外地区站补全（ns*.hertz.com，DoH 核验）", "legacy": ["Surge/Transit/Hertz.list:6"]}
+  ]
+}

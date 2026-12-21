@@ -1,0 +1,12 @@
+{
+  "id": "Game/LoLCN",
+  "name": "英雄联盟国服",
+  "entry": "lol.qq.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,lol.qq.com", "role": "入口", "source": "第四阶段 · lol.qq.com", "url": "https://lol.qq.com", "legacy": ["Surge/Game/LoLCN.list:1"]}
+  ]
+}

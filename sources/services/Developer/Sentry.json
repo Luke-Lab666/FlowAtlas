@@ -1,0 +1,15 @@
+{
+  "id": "Developer/Sentry",
+  "name": "Sentry",
+  "entry": "sentry.io",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,sentry.io", "role": "入口", "source": "第十三阶段 · sentry.io", "url": "https://sentry.io/", "note": "Sentry 监控平台官方域（DoH 已核验）", "legacy": ["Surge/Developer/Sentry.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,getsentry.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · sentry.io", "url": "https://sentry.io/", "note": "Sentry CSP 实测发现的 SDK CDN 与开发域补全（DoH 核验）", "legacy": ["Surge/Developer/Sentry.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,sentry.dev", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · sentry.io", "url": "https://sentry.io/", "note": "Sentry CSP 实测发现的 SDK CDN 与开发域补全（DoH 核验）", "legacy": ["Surge/Developer/Sentry.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,sentry-cdn.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · sentry.io", "url": "https://sentry.io/", "note": "Sentry CSP 实测发现的 SDK CDN 与开发域补全（DoH 核验）", "legacy": ["Surge/Developer/Sentry.list:4"]}
+  ]
+}

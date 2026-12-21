@@ -1,0 +1,16 @@
+{
+  "id": "Microsoft/Microsoft",
+  "name": "Microsoft 官网与支持",
+  "entry": "microsoft.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Microsoft-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,cdn-dynmedia-1.microsoft.com", "role": "静态资源/CDN", "source": "服务覆盖复查 · www.microsoft.com", "url": "https://www.microsoft.com/en-us/microsoft-365/", "note": "官网链接或资源引用", "legacy": ["Surge/Microsoft/SharedServices.list:3"]},
+    {"rule": "DOMAIN,uhf.microsoft.com", "role": "业务主机", "source": "服务覆盖复查 · account.microsoft.com", "url": "https://account.microsoft.com/", "note": "官网链接或资源引用", "legacy": ["Surge/Microsoft/SharedServices.list:9"]},
+    {"rule": "DOMAIN,wcpstatic.microsoft.com", "role": "业务主机", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/windows/deployment/update/windows-update-troubleshooting", "note": "官网链接或资源引用", "legacy": ["Surge/Microsoft/SharedServices.list:10"]},
+    {"rule": "DOMAIN,www.microsoft.com", "role": "入口", "source": "服务覆盖复查 · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/SharedServices.list:11"]},
+    {"rule": "DOMAIN,support.microsoft.com", "role": "业务主机", "source": "第六阶段 · support.microsoft.com", "url": "https://support.microsoft.com/en-us/office/pop-imap-and-smtp-settings-for-outlook-com-d088b986-291d-42b8-9564-9c414e2aa040", "note": "微软产品支持站点。", "legacy": ["Surge/Microsoft/Support.list:1"]}
+  ]
+}

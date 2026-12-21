@@ -1,0 +1,9 @@
+{
+  "id": "@StackBlitz-Shared",
+  "name": "Bolt.new 与 StackBlitz 共用 WebContainer 预览域",
+  "users": ["AI/Bolt", "Developer/StackBlitz"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,webcontainer.io", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · bolt.new", "url": "https://bolt.new/", "note": "Bolt.new / StackBlitz WebContainer 运行时官方域补全（同 zoe/igor.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/AI/Bolt.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,webcontainer-api.io", "role": "接口", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · bolt.new", "url": "https://bolt.new/", "note": "Bolt.new / StackBlitz WebContainer 运行时官方域补全（同 zoe/igor.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/AI/Bolt.list:4"]}
+  ]
+}

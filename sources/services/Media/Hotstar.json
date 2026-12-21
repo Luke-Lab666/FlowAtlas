@@ -1,0 +1,16 @@
+{
+  "id": "Media/Hotstar",
+  "name": "Hotstar",
+  "entry": "hotstar.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": ["E-12 JioCinema 已并入 JioHotstar，需核实 jiocinema.com 仅跳转"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,hotstar.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · hotstar.com", "url": "https://hotstar.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Media/Hotstar.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,hotstarext.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.hotstar.com", "url": "https://www.hotstar.com/", "note": "Hotstar 媒体 CDN 与扩展接口域补全（DoH 核验）", "legacy": ["Surge/Media/Hotstar.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,hotstar-cdn.net", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.hotstar.com", "url": "https://www.hotstar.com/", "note": "Hotstar 媒体 CDN 与扩展接口域补全（DoH 核验）", "legacy": ["Surge/Media/Hotstar.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,hotstar-labs.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.hotstar.com", "url": "https://www.hotstar.com/", "note": "Hotstar 媒体 CDN 与扩展接口域补全（DoH 核验）", "legacy": ["Surge/Media/Hotstar.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,jiocinema.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · jiocinema.com", "url": "https://jiocinema.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Media/JioCinema.list:1"]}
+  ]
+}

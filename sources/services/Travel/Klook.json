@@ -1,0 +1,14 @@
+{
+  "id": "Travel/Klook",
+  "name": "客路",
+  "entry": "klook.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,klook.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · klook.com", "url": "https://klook.com/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Travel/Klook.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,klook.io", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.klook.com", "url": "https://www.klook.com/", "note": "客路 Klook 静态/技术域补全（DoH 核验）", "legacy": ["Surge/Travel/Klook.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,klktech.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.klook.com", "url": "https://www.klook.com/", "note": "客路 Klook 静态/技术域补全（DoH 核验）", "legacy": ["Surge/Travel/Klook.list:3"]}
+  ]
+}

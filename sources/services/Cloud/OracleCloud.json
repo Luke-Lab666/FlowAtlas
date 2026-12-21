@@ -1,0 +1,12 @@
+{
+  "id": "Cloud/OracleCloud",
+  "name": "Oracle Cloud",
+  "entry": "oraclecloud.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,oraclecloud.com", "role": "入口", "source": "第十三阶段 · docs.oracle.com", "url": "https://docs.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm", "note": "OCI 官方区域域名文档及登录跳转", "legacy": ["Surge/Cloud/OracleCloud.list:1"]}
+  ]
+}

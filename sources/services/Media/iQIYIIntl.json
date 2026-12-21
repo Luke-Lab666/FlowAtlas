@@ -1,0 +1,12 @@
+{
+  "id": "Media/iQIYIIntl",
+  "name": "iQIYI 国际版",
+  "entry": "iq.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,iq.com", "role": "入口", "source": "第一阶段补充依据 · www.iq.com", "url": "https://www.iq.com", "note": "官方入口 www.iq.com", "legacy": ["Surge/Media/IQIYI.list:4"]}
+  ]
+}

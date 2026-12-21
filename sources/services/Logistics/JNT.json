@@ -1,0 +1,13 @@
+{
+  "id": "Logistics/JNT",
+  "name": "极兔速递",
+  "entry": "jtexpress.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,jtexpress.cn", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · jtexpress.cn", "url": "https://jtexpress.cn/", "note": "单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验）", "legacy": ["Surge/Logistics/JNT.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,jtexpress.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · jtexpress.cn", "url": "https://jtexpress.cn/", "note": "单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验）", "legacy": ["Surge/Logistics/JNT.list:2"]}
+  ]
+}

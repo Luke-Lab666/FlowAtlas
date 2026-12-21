@@ -1,0 +1,21 @@
+{
+  "id": "China/DiDi",
+  "name": "滴滴出行",
+  "entry": "didistatic.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,didistatic.com", "role": "入口", "source": "第十三阶段 · www.didiglobal.com", "url": "https://www.didiglobal.com/", "note": "官网页面直接引用静态资源域", "legacy": ["Surge/China/DiDi.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,didichuxing.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.didiglobal.com", "url": "https://www.didiglobal.com/", "note": "滴滴出行全系主域、静态资源、小桔科技与滴滴支付（ns1.didiwuxian.com / DoH 核验）", "legacy": ["Surge/China/DiDi.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,udache.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.didiglobal.com", "url": "https://www.didiglobal.com/", "note": "滴滴出行全系主域、静态资源、小桔科技与滴滴支付（ns1.didiwuxian.com / DoH 核验）", "legacy": ["Surge/China/DiDi.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,xiaojukeji.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.didiglobal.com", "url": "https://www.didiglobal.com/", "note": "滴滴出行全系主域、静态资源、小桔科技与滴滴支付（ns1.didiwuxian.com / DoH 核验）", "legacy": ["Surge/China/DiDi.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,didipay.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.didiglobal.com", "url": "https://www.didiglobal.com/", "note": "滴滴出行全系主域、静态资源、小桔科技与滴滴支付（ns1.didiwuxian.com / DoH 核验）", "legacy": ["Surge/China/DiDi.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,didi.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.didiglobal.com", "url": "https://www.didiglobal.com/", "note": "滴滴出行官方域补全（ns*.didiwuxian.com，DoH 核验）", "legacy": ["Surge/China/DiDi.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,didialift.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.didiglobal.com", "url": "https://www.didiglobal.com/", "note": "滴滴出行官方域补全（ns*.didiwuxian.com，DoH 核验）", "legacy": ["Surge/China/DiDi.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,didiauto.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.didiglobal.com", "url": "https://www.didiglobal.com/", "note": "滴滴出行官方域补全（ns*.didiwuxian.com，DoH 核验）", "legacy": ["Surge/China/DiDi.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,didiyun.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.didiglobal.com", "url": "https://www.didiglobal.com/", "note": "滴滴出行官方域补全（ns*.didiwuxian.com，DoH 核验）", "legacy": ["Surge/China/DiDi.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,kuaidadi.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.didiglobal.com", "url": "https://www.didiglobal.com/", "note": "滴滴出行官方域补全（ns*.didiwuxian.com，DoH 核验）", "legacy": ["Surge/China/DiDi.list:11"]}
+  ]
+}

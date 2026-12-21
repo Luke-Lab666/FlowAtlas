@@ -1,0 +1,23 @@
+# FlowAtlas · YouTube（Media/YouTube） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN-SUFFIX,youtube.com
+DOMAIN-SUFFIX,youtube-nocookie.com
+DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,ytimg.com
+DOMAIN-SUFFIX,googlevideo.com
+DOMAIN,youtubei.googleapis.com
+DOMAIN,youtube.googleapis.com
+DOMAIN,yt3.ggpht.com
+DOMAIN,yt3.googleusercontent.com
+DOMAIN,youtubeanalytics.googleapis.com
+DOMAIN,youtubereporting.googleapis.com
+DOMAIN-SUFFIX,yt.be
+DOMAIN-SUFFIX,youtubeeducation.com
+DOMAIN-SUFFIX,youtubegaming.com
+DOMAIN-SUFFIX,youtubego.com
+DOMAIN-SUFFIX,youtube-ui.l.google.com
+DOMAIN,yt4.ggpht.com
+DOMAIN,yt4.googleusercontent.com
+DOMAIN-SUFFIX,withyoutube.com
+DOMAIN-SUFFIX,youtubefanfest.com
+DOMAIN-SUFFIX,youtubemobilesupport.com
+DOMAIN,jnn-pa.googleapis.com

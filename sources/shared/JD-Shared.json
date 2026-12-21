@@ -1,0 +1,9 @@
+{
+  "id": "@JD-Shared",
+  "name": "京东系产品共用图片与 CDN",
+  "users": ["Food/7Fresh", "Logistics/JDL", "Shopping/JD", "Shopping/JDHealth", "Shopping/Jingxi"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,360buyimg.com", "role": "静态资源/CDN", "source": "第三阶段扩充 · www.jd.com", "url": "https://www.jd.com", "note": "官网页面引用多组 360buyimg 静态资源分片", "legacy": ["Surge/Shopping/JD.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,jdcdn.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.jd.com", "url": "https://www.jd.com/", "note": "京东主站、京东国际、360buy 图片 CDN、京东云、京喜与 3.cn 短链（DoH 核验）", "legacy": ["Surge/Shopping/JD.list:6"]}
+  ]
+}

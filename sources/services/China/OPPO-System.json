@@ -1,0 +1,18 @@
+{
+  "id": "China/OPPO-System",
+  "name": "OPPO 系统与欢太服务（待批 E-02）",
+  "entry": null,
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@OPPO-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,heytap.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · oppo.com", "url": "https://oppo.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/China/OPPO.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,heytapimage.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · oppo.com", "url": "https://oppo.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/China/OPPO.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,heytapdl.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · oppo.com", "url": "https://oppo.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/China/OPPO.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,coloros.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · oppo.com", "url": "https://oppo.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/China/OPPO.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,heytapmobi.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.oppo.com", "url": "https://www.oppo.com/", "note": "OPPO TLS SAN 实测欢太云（allawn* / heytap*）与同生态一加/真我官方域补全（DoH 核验）", "legacy": ["Surge/China/OPPO.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,heytapcs.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.oppo.com", "url": "https://www.oppo.com/", "note": "OPPO TLS SAN 实测欢太云（allawn* / heytap*）与同生态一加/真我官方域补全（DoH 核验）", "legacy": ["Surge/China/OPPO.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,heytapdownload.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.oppo.com", "url": "https://www.oppo.com/", "note": "OPPO TLS SAN 实测欢太云（allawn* / heytap*）与同生态一加/真我官方域补全（DoH 核验）", "legacy": ["Surge/China/OPPO.list:13"]}
+  ]
+}

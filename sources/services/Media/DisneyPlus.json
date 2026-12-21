@@ -1,0 +1,19 @@
+{
+  "id": "Media/DisneyPlus",
+  "name": "DisneyPlayback",
+  "entry": "bamgrid.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": ["@Disney-Shared"],
+  "notes": ["E-12 bamgrid.com / dssott.com 是否也被 ESPN+ 使用（若是应进 @Disney-Shared）"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,bamgrid.com", "role": "入口", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.disneyplus.com", "url": "https://www.disneyplus.com/", "note": "Disney Streaming 统一播放鉴权与媒体分发域（bamgrid / dssott，DoH 核验）", "legacy": ["Surge/Media/DisneyPlayback.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,dssott.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.disneyplus.com", "url": "https://www.disneyplus.com/", "note": "Disney Streaming 统一播放鉴权与媒体分发域（bamgrid / dssott，DoH 核验）", "legacy": ["Surge/Media/DisneyPlayback.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,disneyplus.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.disneyplus.com", "url": "https://www.disneyplus.com", "note": "官方入口 www.disneyplus.com", "legacy": ["Surge/Media/DisneyPlus.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,disney.io", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.disneyplus.com", "url": "https://www.disneyplus.com/", "note": "Disney+ 官方域名、流媒体边缘节点、Star+ 与账号注册 CDN（NS1 p09.nsone.net / DoH 核验）", "legacy": ["Surge/Media/DisneyPlus.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,disneystreaming.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.disneyplus.com", "url": "https://www.disneyplus.com/", "note": "Disney+ 官方域名、流媒体边缘节点、Star+ 与账号注册 CDN（NS1 p09.nsone.net / DoH 核验）", "legacy": ["Surge/Media/DisneyPlus.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,dssedge.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.disneyplus.com", "url": "https://www.disneyplus.com/", "note": "Disney+ 官方域名、流媒体边缘节点、Star+ 与账号注册 CDN（NS1 p09.nsone.net / DoH 核验）", "legacy": ["Surge/Media/DisneyPlus.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,starott.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.disneyplus.com", "url": "https://www.disneyplus.com/", "note": "Disney+ 官方域名、流媒体边缘节点、Star+ 与账号注册 CDN（NS1 p09.nsone.net / DoH 核验）", "legacy": ["Surge/Media/DisneyPlus.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,starplus.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.disneyplus.com", "url": "https://www.disneyplus.com/", "note": "Disney+ 官方域名、流媒体边缘节点、Star+ 与账号注册 CDN（NS1 p09.nsone.net / DoH 核验）", "legacy": ["Surge/Media/DisneyPlus.list:7"]}
+  ]
+}

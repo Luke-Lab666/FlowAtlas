@@ -1,0 +1,16 @@
+{
+  "id": "Apple/AppleMaps",
+  "name": "Apple 地图",
+  "entry": "apple-mapkit.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,maps.apple.com", "role": "业务主机", "source": "第一阶段补充依据 · maps.apple.com", "url": "https://maps.apple.com", "note": "官方入口 maps.apple.com", "legacy": ["Surge/Apple/AppleMaps.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,apple-mapkit.com", "role": "入口", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppleMaps.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,ls.apple.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 地图与位置服务官方后缀 ls.apple.com 及定位主机补全（DoH 核验）", "legacy": ["Surge/Apple/AppleMaps.list:3"]},
+    {"rule": "DOMAIN,gs-loc.apple.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 地图与位置服务官方后缀 ls.apple.com 及定位主机补全（DoH 核验）", "legacy": ["Surge/Apple/AppleMaps.list:4"]},
+    {"rule": "DOMAIN,gs-loc-cn.apple.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 地图与位置服务官方后缀 ls.apple.com 及定位主机补全（DoH 核验）", "legacy": ["Surge/Apple/AppleMaps.list:5"]}
+  ]
+}

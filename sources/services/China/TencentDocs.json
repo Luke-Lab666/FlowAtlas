@@ -1,0 +1,12 @@
+{
+  "id": "China/TencentDocs",
+  "name": "腾讯文档",
+  "entry": "docs.qq.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,docs.qq.com", "role": "入口", "source": "第三阶段扩充 · docs.qq.com", "url": "https://docs.qq.com/", "note": "官网入口", "legacy": ["Surge/China/TencentDocs.list:1"]}
+  ]
+}

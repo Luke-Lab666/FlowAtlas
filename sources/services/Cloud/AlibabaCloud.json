@@ -1,0 +1,13 @@
+{
+  "id": "Cloud/AlibabaCloud",
+  "name": "阿里云国际站",
+  "entry": "alibabacloud.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,dashscope-intl.aliyuncs.com", "role": "业务主机", "source": "第四阶段 · help.aliyun.com", "url": "https://help.aliyun.com/zh/model-studio/compatibility-of-openai-with-dashscope", "legacy": ["Surge/AI/Qwen-API.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,alibabacloud.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.aliyun.com", "url": "https://www.aliyun.com/", "note": "阿里云控制台后缀、核心主机、国际站与阿里云 CDN（保留通义千回归属 AI/Qwen，DoH 核验）", "legacy": ["Surge/Cloud/Aliyun.list:51"]}
+  ]
+}

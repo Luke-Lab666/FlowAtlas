@@ -1,0 +1,12 @@
+{
+  "id": "Developer/Astral",
+  "name": "Astral (uv/Ruff)",
+  "entry": "astral.sh",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,astral.sh", "role": "入口", "source": "第十三阶段 · astral.sh", "url": "https://astral.sh/", "note": "Astral (uv / Ruff) 官方域（DoH 已核验）", "legacy": ["Surge/Developer/Astral.list:1"]}
+  ]
+}

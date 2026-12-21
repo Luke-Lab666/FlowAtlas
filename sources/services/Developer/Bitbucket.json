@@ -1,0 +1,15 @@
+{
+  "id": "Developer/Bitbucket",
+  "name": "Bitbucket",
+  "entry": "bitbucket.org",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,bitbucket.org", "role": "入口", "source": "第一阶段补充依据 · bitbucket.org", "url": "https://bitbucket.org", "note": "官方入口 bitbucket.org", "legacy": ["Surge/Developer/Bitbucket.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,bitbucket.io", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · support.atlassian.com", "url": "https://support.atlassian.com/bitbucket-cloud/docs/publishing-a-website-on-bitbucket-cloud/", "note": "资料或网页引用 bitbucket.io", "legacy": ["Surge/Developer/Bitbucket.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,bytebucket.org", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · bitbucket.org", "url": "https://bitbucket.org/", "note": "Bitbucket CSP / TLS SAN 实测附件域 bytebucket.org 与 bitbucket.com 补全（DoH 核验）", "legacy": ["Surge/Developer/Bitbucket.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,bitbucket.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · bitbucket.org", "url": "https://bitbucket.org/", "note": "Bitbucket CSP / TLS SAN 实测附件域 bytebucket.org 与 bitbucket.com 补全（DoH 核验）", "legacy": ["Surge/Developer/Bitbucket.list:4"]}
+  ]
+}

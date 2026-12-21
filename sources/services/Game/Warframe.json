@@ -1,0 +1,16 @@
+{
+  "id": "Game/Warframe",
+  "name": "Warframe",
+  "entry": "digitalextremes.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.warframe.com", "role": "业务主机", "source": "第四阶段 · www.warframe.com", "url": "https://www.warframe.com/download", "legacy": ["Surge/Game/Warframe.list:1"]},
+    {"rule": "DOMAIN,store.warframe.com", "role": "业务主机", "source": "第四阶段 · www.warframe.com", "url": "https://www.warframe.com/download", "legacy": ["Surge/Game/Warframe.list:2"]},
+    {"rule": "DOMAIN,warframe.com", "role": "业务主机", "source": "第十三阶段 · warframe.com", "url": "https://warframe.com/", "note": "HTTPS 302 跳转至 www.warframe.com", "legacy": ["Surge/Game/Warframe.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,digitalextremes.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.warframe.com", "url": "https://www.warframe.com/", "note": "Warframe 开发商 Digital Extremes 官方域补全（DoH 核验）", "legacy": ["Surge/Game/Warframe.list:4"]},
+    {"rule": "DOMAIN,content.warframe.com", "role": "静态资源/CDN", "source": "第四阶段 · www.warframe.com", "url": "https://www.warframe.com/download", "legacy": ["Surge/Game/WarframeDownload.list:1"]}
+  ]
+}

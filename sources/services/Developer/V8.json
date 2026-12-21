@@ -1,0 +1,12 @@
+{
+  "id": "Developer/V8",
+  "name": "V8",
+  "entry": "v8.dev",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,v8.dev", "role": "入口", "source": "第十七阶段 · Google 全球官方域名清单与生态全家桶根后缀升格 · developers.google.com", "url": "https://developers.google.com/", "note": "Google 开发者品牌域与 V8 / Polymer / Lit 官方域补全（DoH / NS 核验）", "legacy": ["Surge/Google/Developers.list:21"]}
+  ]
+}

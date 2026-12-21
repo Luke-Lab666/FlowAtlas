@@ -1,0 +1,12 @@
+{
+  "id": "Game/TencentGames",
+  "name": "腾讯游戏",
+  "entry": "game.qq.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Tencent-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,game.qq.com", "role": "入口", "source": "第四阶段 · game.qq.com", "url": "https://game.qq.com", "legacy": ["Surge/Game/TencentGames.list:1"]}
+  ]
+}

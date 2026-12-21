@@ -1,0 +1,14 @@
+{
+  "id": "Cloud/Oracle",
+  "name": "Oracle 官网",
+  "entry": "oracle.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": ["E-13 Oracle Cloud 控制台 cloud.oracle.com 在 .oracle.com 后缀内"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,oracle.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · oracle.com", "url": "https://oracle.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Cloud/OracleCloud.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,oracleimg.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.oracle.com", "url": "https://www.oracle.com/", "note": "Oracle TLS SAN 实测资源域及旗下 Java / MySQL / VirtualBox 官方域补全（dns.oraclecloud.net，DoH 核验）", "legacy": ["Surge/Cloud/OracleCloud.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,ateam-oracle.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.oracle.com", "url": "https://www.oracle.com/", "note": "Oracle TLS SAN 实测资源域及旗下 Java / MySQL / VirtualBox 官方域补全（dns.oraclecloud.net，DoH 核验）", "legacy": ["Surge/Cloud/OracleCloud.list:4"]}
+  ]
+}

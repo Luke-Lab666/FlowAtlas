@@ -1,0 +1,13 @@
+{
+  "id": "Social/Messenger",
+  "name": "Messenger",
+  "entry": "messenger.com",
+  "region": "global",
+  "scene": "社交",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,messenger.com", "role": "入口", "source": "第一阶段补充依据 · www.messenger.com", "url": "https://www.messenger.com", "note": "官方入口 www.messenger.com", "legacy": ["Surge/Social/Messenger.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,m.me", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · m.me", "url": "https://m.me", "note": "m.me → www.messenger.com", "legacy": ["Surge/Social/Messenger.list:2"]}
+  ]
+}

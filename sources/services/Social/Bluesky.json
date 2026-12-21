@@ -1,0 +1,14 @@
+{
+  "id": "Social/Bluesky",
+  "name": "Bluesky",
+  "entry": "bsky.app",
+  "region": "global",
+  "scene": "社交",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,bsky.app", "role": "入口", "source": "第一阶段补充依据 · bsky.app", "url": "https://bsky.app", "note": "官方入口 bsky.app", "legacy": ["Surge/Social/Bluesky.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,bsky.social", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · bsky.social", "url": "https://bsky.social", "note": "官方入口 bsky.social", "legacy": ["Surge/Social/Bluesky.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,bsky.network", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · bsky.network", "url": "https://bsky.network/docs/api-directory", "note": "官方入口 bsky.network", "legacy": ["Surge/Social/Bluesky.list:3"]}
+  ]
+}

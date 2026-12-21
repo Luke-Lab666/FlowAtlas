@@ -1,0 +1,24 @@
+{
+  "id": "Media/TikTok",
+  "name": "TikTok",
+  "entry": "tiktok.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": ["@ByteDance-Intl-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,tiktok.com", "role": "入口", "source": "第一阶段补充依据 · www.tiktok.com", "url": "https://www.tiktok.com", "note": "官方入口 www.tiktok.com", "legacy": ["Surge/Media/TikTok.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,tiktokv.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · developers.tiktok.com", "url": "https://developers.tiktok.com/doc/display-api-overview/", "note": "开发者页面引用 mon-sg.tiktokv.com，未验证视频播放", "legacy": ["Surge/Media/TikTok.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,tiktokcdn.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · www.tiktok.com", "url": "https://www.tiktok.com", "note": "资料或网页引用 sf16-sg.tiktokcdn.com", "legacy": ["Surge/Media/TikTok.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,tiktokcdn-us.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · www.tiktok.com", "url": "https://www.tiktok.com", "note": "资料或网页引用 lf16-config.tiktokcdn-us.com", "legacy": ["Surge/Media/TikTok.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,tiktokv.us", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.tiktok.com", "url": "https://www.tiktok.com/", "note": "TikTok 海外版多区域 API、视频流 CDN、静态资源与 Musical.ly 历史域（DoH 核验）", "legacy": ["Surge/Media/TikTok.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,tiktokv.eu", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.tiktok.com", "url": "https://www.tiktok.com/", "note": "TikTok 海外版多区域 API、视频流 CDN、静态资源与 Musical.ly 历史域（DoH 核验）", "legacy": ["Surge/Media/TikTok.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,tiktokcdn-eu.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.tiktok.com", "url": "https://www.tiktok.com/", "note": "TikTok 海外版多区域 API、视频流 CDN、静态资源与 Musical.ly 历史域（DoH 核验）", "legacy": ["Surge/Media/TikTok.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,tiktokw.us", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.tiktok.com", "url": "https://www.tiktok.com/", "note": "TikTok 海外版多区域 API、视频流 CDN、静态资源与 Musical.ly 历史域（DoH 核验）", "legacy": ["Surge/Media/TikTok.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,tiktokw.eu", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.tiktok.com", "url": "https://www.tiktok.com/", "note": "TikTok 海外版多区域 API、视频流 CDN、静态资源与 Musical.ly 历史域（DoH 核验）", "legacy": ["Surge/Media/TikTok.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,tik-tokapi.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.tiktok.com", "url": "https://www.tiktok.com/", "note": "TikTok 海外版多区域 API、视频流 CDN、静态资源与 Musical.ly 历史域（DoH 核验）", "legacy": ["Surge/Media/TikTok.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,ttwstatic.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.tiktok.com", "url": "https://www.tiktok.com/", "note": "TikTok 海外版多区域 API、视频流 CDN、静态资源与 Musical.ly 历史域（DoH 核验）", "legacy": ["Surge/Media/TikTok.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,musical.ly", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.tiktok.com", "url": "https://www.tiktok.com/", "note": "TikTok 海外版多区域 API、视频流 CDN、静态资源与 Musical.ly 历史域（DoH 核验）", "legacy": ["Surge/Media/TikTok.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,ttlivecdn.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.tiktok.com", "url": "https://www.tiktok.com/", "note": "TikTok 页面 CSP 实测发现的海外字节 CDN / API / 直播与 TikTok Shop 第一方域补全（同 Akamai NS 集群，DoH 核验）", "legacy": ["Surge/Media/TikTok.list:28"]}
+  ]
+}

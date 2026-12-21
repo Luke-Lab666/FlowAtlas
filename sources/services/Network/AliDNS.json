@@ -1,0 +1,16 @@
+{
+  "id": "Network/AliDNS",
+  "name": "AliDNS",
+  "entry": "alidns.com",
+  "region": "cn",
+  "scene": null,
+  "shared": [],
+  "notes": ["E-05 批复 B：不进任何场景聚合，只提供主库"],
+  "rules": [
+    {"rule": "IP-CIDR,223.5.5.5/32,no-resolve", "role": "服务 IP", "source": "第十三阶段 · www.alidns.com", "url": "https://www.alidns.com/", "note": "阿里公共 DNS 官网", "legacy": ["Surge/Network/AliDNS.list:1"]},
+    {"rule": "IP-CIDR,223.6.6.6/32,no-resolve", "role": "服务 IP", "source": "第十三阶段 · www.alidns.com", "url": "https://www.alidns.com/", "note": "阿里公共 DNS 官网", "legacy": ["Surge/Network/AliDNS.list:2"]},
+    {"rule": "IP-CIDR6,2400:3200::1/128,no-resolve", "role": "服务 IP", "source": "第十三阶段 · www.alidns.com", "url": "https://www.alidns.com/", "note": "阿里公共 DNS 官网", "legacy": ["Surge/Network/AliDNS.list:3"]},
+    {"rule": "IP-CIDR6,2400:3200:baba::1/128,no-resolve", "role": "服务 IP", "source": "第十三阶段 · www.alidns.com", "url": "https://www.alidns.com/", "note": "阿里公共 DNS 官网", "legacy": ["Surge/Network/AliDNS.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,alidns.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · alidns.com", "url": "https://alidns.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Network/AliDNS.list:5"]}
+  ]
+}

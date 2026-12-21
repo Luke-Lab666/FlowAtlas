@@ -1,0 +1,12 @@
+{
+  "id": "Game/HaloWaypoint",
+  "name": "Halo Waypoint",
+  "entry": "halowaypoint.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,halowaypoint.com", "role": "入口", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.xbox.com", "url": "https://www.xbox.com/", "note": "Xbox Game Pass、Xbox Game Studios、Bethesda、Forza 与 Halo 官方域（Azure DNS / DoH 核验）", "legacy": ["Surge/Game/Xbox.list:13"]}
+  ]
+}

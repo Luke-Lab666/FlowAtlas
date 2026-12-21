@@ -1,0 +1,16 @@
+{
+  "id": "Media/HuluJP",
+  "name": "HuluJP",
+  "entry": "hulu.jp",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,hulu.jp", "role": "入口", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.hulu.jp", "url": "https://www.hulu.jp/", "note": "Hulu 日本（HJ Holdings）官网、媒体 CDN 与流媒体播放域（DoH 核验）", "legacy": ["Surge/Media/HuluJP.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,hjholdings.tv", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.hulu.jp", "url": "https://www.hulu.jp/", "note": "Hulu 日本（HJ Holdings）官网、媒体 CDN 与流媒体播放域（DoH 核验）", "legacy": ["Surge/Media/HuluJP.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,hjholdings.jp", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.hulu.jp", "url": "https://www.hulu.jp/", "note": "Hulu 日本（HJ Holdings）官网、媒体 CDN 与流媒体播放域（DoH 核验）", "legacy": ["Surge/Media/HuluJP.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,happyon.jp", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.hulu.jp", "url": "https://www.hulu.jp/", "note": "Hulu 日本（HJ Holdings）官网、媒体 CDN 与流媒体播放域（DoH 核验）", "legacy": ["Surge/Media/HuluJP.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,streaks.jp", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.hulu.jp", "url": "https://www.hulu.jp/", "note": "Hulu 日本（HJ Holdings）官网、媒体 CDN 与流媒体播放域（DoH 核验）", "legacy": ["Surge/Media/HuluJP.list:5"]}
+  ]
+}

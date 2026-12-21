@@ -1,0 +1,12 @@
+{
+  "id": "AI/Mistral",
+  "name": "Mistral",
+  "entry": "mistral.ai",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,mistral.ai", "role": "入口", "source": "第一阶段补充依据 · mistral.ai", "url": "https://mistral.ai", "note": "官方入口 mistral.ai", "legacy": ["Surge/AI/Mistral.list:1"]}
+  ]
+}

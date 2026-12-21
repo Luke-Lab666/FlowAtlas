@@ -1,0 +1,16 @@
+{
+  "id": "Food/Foodpanda",
+  "name": "Foodpanda",
+  "entry": "foodpanda.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,foodpanda.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · foodpanda.com", "url": "https://foodpanda.com/", "note": "单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验）", "legacy": ["Surge/Food/Foodpanda.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,foodpanda.com.tw", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · foodpanda.com", "url": "https://foodpanda.com/", "note": "单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验）", "legacy": ["Surge/Food/Foodpanda.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,foodpanda.hk", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · foodpanda.com", "url": "https://foodpanda.com/", "note": "单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验）", "legacy": ["Surge/Food/Foodpanda.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,foodpanda.my", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · foodpanda.com", "url": "https://foodpanda.com/", "note": "单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验）", "legacy": ["Surge/Food/Foodpanda.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,foodpanda.sg", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · foodpanda.com", "url": "https://foodpanda.com/", "note": "单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验）", "legacy": ["Surge/Food/Foodpanda.list:5"]}
+  ]
+}

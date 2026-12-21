@@ -1,0 +1,14 @@
+{
+  "id": "AI/Grok",
+  "name": "Grok",
+  "entry": "grok.com",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,grok.com", "role": "入口", "source": "第一阶段补充依据 · grok.com", "url": "https://grok.com", "note": "官方入口 grok.com", "legacy": ["Surge/AI/Grok.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,grokipedia.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · grok.com", "url": "https://grok.com/", "note": "xAI Grok 官方子产品域（grokipedia.com 与 grok.com 同 Cloudflare NS；grokbot.com 308 跳转至 https://x.ai/bot，DoH 核验）", "legacy": ["Surge/AI/Grok.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,grokbot.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · grok.com", "url": "https://grok.com/", "note": "xAI Grok 官方子产品域（grokipedia.com 与 grok.com 同 Cloudflare NS；grokbot.com 308 跳转至 https://x.ai/bot，DoH 核验）", "legacy": ["Surge/AI/Grok.list:3"]}
+  ]
+}

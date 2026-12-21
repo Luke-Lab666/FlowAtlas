@@ -1,0 +1,12 @@
+{
+  "id": "Finance/Duxiaoman",
+  "name": "度小满（原百度钱包）",
+  "entry": "baifubao.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Baidu-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,baifubao.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.baidu.com", "url": "https://www.baidu.com/", "note": "百度 TLS SAN 实测国内备用域、度小满/百付宝与 Apollo 域补全（ns*.baidu.com，DoH 核验）", "legacy": ["Surge/China/Baidu.list:30"]}
+  ]
+}

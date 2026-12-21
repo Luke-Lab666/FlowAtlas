@@ -1,0 +1,5 @@
+# FlowAtlas · Proton Mail（Productivity/ProtonMail） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,mail.proton.me
+DOMAIN-SUFFIX,protonmail.ch
+DOMAIN-SUFFIX,protonmail.com
+DOMAIN-SUFFIX,pm.me

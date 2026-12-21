@@ -1,0 +1,15 @@
+{
+  "id": "China/BaiduMaps",
+  "name": "百度地图",
+  "entry": "map.baidu.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Baidu-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,map.baidu.com", "role": "入口", "source": "第三阶段扩充 · map.baidu.com", "url": "https://map.baidu.com", "note": "官网入口", "legacy": ["Surge/China/BaiduMaps.list:1"]},
+    {"rule": "DOMAIN,lbsyun.baidu.com", "role": "业务主机", "source": "第三阶段扩充 · lbsyun.baidu.com", "url": "https://lbsyun.baidu.com", "note": "官网入口", "legacy": ["Surge/China/BaiduMaps.list:2"]},
+    {"rule": "DOMAIN,lbs.baidu.com", "role": "业务主机", "source": "服务覆盖复查 · lbsyun.baidu.com", "url": "https://lbsyun.baidu.com/index.php?title=jspopularGL", "note": "官网链接或资源引用", "legacy": ["Surge/China/BaiduMaps.list:3"]},
+    {"rule": "DOMAIN,mapauto.baidu.com", "role": "业务主机", "source": "服务覆盖复查 · lbsyun.baidu.com", "url": "https://lbsyun.baidu.com", "note": "官网链接或资源引用", "legacy": ["Surge/China/BaiduMaps.list:4"]}
+  ]
+}

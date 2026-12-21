@@ -1,0 +1,13 @@
+{
+  "id": "Google/Calendar",
+  "name": "Calendar",
+  "entry": "calendar.google.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,calendar.google.com", "role": "入口", "source": "第一阶段补充依据 · calendar.google.com", "url": "https://calendar.google.com", "note": "官方入口 calendar.google.com", "legacy": ["Surge/Google/Calendar.list:1"]},
+    {"rule": "DOMAIN,calendar-json.googleapis.com", "role": "业务主机", "source": "第一阶段补充依据 · calendar-json.googleapis.com", "url": "https://calendar-json.googleapis.com/$discovery/rest?version=v3", "note": "官方入口 calendar-json.googleapis.com", "legacy": ["Surge/Google/Calendar.list:2"]}
+  ]
+}

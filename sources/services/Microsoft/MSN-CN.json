@@ -1,0 +1,12 @@
+{
+  "id": "Microsoft/MSN-CN",
+  "name": "MSN 中国",
+  "entry": "msn.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Microsoft-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,msn.cn", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · www.msn.com", "url": "https://www.msn.com/", "note": "MSN 主域与静态资源域升级完整后缀（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/MSN.list:3"]}
+  ]
+}

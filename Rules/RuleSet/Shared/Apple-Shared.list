@@ -1,0 +1,11 @@
+# FlowAtlas · 共享源 @Apple-Shared · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN,itunes.apple.com
+DOMAIN-SUFFIX,apple.co
+DOMAIN-SUFFIX,aaplimg.com
+DOMAIN,metrics.apple.com
+DOMAIN,apple.com.akadns.net
+DOMAIN,vpp.itunes.apple.com
+DOMAIN-SUFFIX,ess.apple.com
+DOMAIN,init-kt.apple.com
+DOMAIN,apple-native-relay.apple.com

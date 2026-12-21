@@ -1,0 +1,13 @@
+{
+  "id": "Developer/AMP",
+  "name": "AMP",
+  "entry": "amp.dev",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,ampproject.org", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · about.google", "url": "https://about.google/products/", "note": "Google 核心分发 CDN（gvt1/2/3、1e100、xn--ngstr-lra8j）、PKI/reCAPTCHA 与旗下官方产品域补全（不含广告追踪域，DoH / NS 核验）", "legacy": ["Surge/Google/SharedServices.list:35"]},
+    {"rule": "DOMAIN-SUFFIX,ampproject.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · about.google", "url": "https://about.google/products/", "note": "Google 核心分发 CDN（gvt1/2/3、1e100、xn--ngstr-lra8j）、PKI/reCAPTCHA 与旗下官方产品域补全（不含广告追踪域，DoH / NS 核验）", "legacy": ["Surge/Google/SharedServices.list:36"]}
+  ]
+}

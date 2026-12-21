@@ -1,0 +1,19 @@
+{
+  "id": "AI/Claude",
+  "name": "Claude",
+  "entry": "claude.ai",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": ["@Anthropic-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,claude.ai", "role": "入口", "source": "第一阶段补充依据 · claude.ai", "url": "https://claude.ai", "note": "官方入口 claude.ai", "legacy": ["Surge/AI/Claude.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,claudeusercontent.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · docs.anthropic.com", "url": "https://docs.anthropic.com", "note": "资料或网页引用 www.claudeusercontent.com", "legacy": ["Surge/AI/Claude.list:2"]},
+    {"rule": "DOMAIN,claude.com", "role": "业务主机", "source": "第十三阶段 · code.claude.com", "url": "https://code.claude.com/docs/en/network-config", "note": "Claude Code 官方网络要求文档", "legacy": ["Surge/AI/Claude.list:3"]},
+    {"rule": "DOMAIN,www.claude.com", "role": "业务主机", "source": "第十三阶段 · code.claude.com", "url": "https://code.claude.com/docs/en/network-config", "note": "Claude Code 官方网络要求文档", "legacy": ["Surge/AI/Claude.list:4"]},
+    {"rule": "DOMAIN,mcp-proxy.anthropic.com", "role": "业务主机", "source": "Anthropic · Claude Code 网络要求", "url": "https://code.claude.com/docs/en/network-config", "legacy": ["Surge/AI/Claude.list:9"]},
+    {"rule": "DOMAIN,assets-proxy.anthropic.com", "role": "静态资源/CDN", "source": "Anthropic · Claude Code 网络要求", "url": "https://code.claude.com/docs/en/network-config", "legacy": ["Surge/AI/Claude.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,clau.de", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · claude.ai", "url": "https://claude.ai/", "note": "Anthropic Claude 官方短域与 MCP 内容域补全（同 randy/isla.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/AI/Claude.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,claudemcpcontent.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · claude.ai", "url": "https://claude.ai/", "note": "Anthropic Claude 官方短域与 MCP 内容域补全（同 randy/isla.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/AI/Claude.list:12"]}
+  ]
+}

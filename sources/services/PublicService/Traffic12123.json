@@ -1,0 +1,12 @@
+{
+  "id": "PublicService/Traffic12123",
+  "name": "北京交管服务",
+  "entry": "122.gov.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,122.gov.cn", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · gab.122.gov.cn", "url": "https://gab.122.gov.cn/", "note": "中国交管 12123 全国各省市平台完整后缀（DoH 核验）", "legacy": ["Surge/PublicService/Traffic12123.list:1"]}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "Transit/Bolt",
+  "name": "Bolt",
+  "entry": "bolt.eu",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,bolt.eu", "role": "入口", "source": "第七阶段 · bolt.eu", "url": "https://bolt.eu/", "note": "入口、引用", "legacy": ["Surge/Transit/Bolt.list:1"]},
+    {"rule": "DOMAIN,assets.homepage.bolt.eu", "role": "静态资源/CDN", "source": "第七阶段 · bolt.eu", "url": "https://bolt.eu/", "note": "入口、引用", "legacy": ["Surge/Transit/Bolt.list:2"]},
+    {"rule": "DOMAIN,www.bolt.eu", "role": "入口", "source": "第十三阶段 · www.bolt.eu", "url": "https://www.bolt.eu/", "note": "HTTPS 301 跳转至 bolt.eu", "legacy": ["Surge/Transit/Bolt.list:3"]}
+  ]
+}

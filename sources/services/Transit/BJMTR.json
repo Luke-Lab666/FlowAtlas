@@ -1,0 +1,12 @@
+{
+  "id": "Transit/BJMTR",
+  "name": "京港地铁",
+  "entry": "mtr.bj.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,mtr.bj.cn", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · mtr.bj.cn", "url": "https://www.mtr.bj.cn/", "note": "修正过宽公共二级后缀 bj.cn 为京港地铁独占域 mtr.bj.cn（DoH 核验）", "legacy": ["Surge/Transit/BJMTR.list:1"]}
+  ]
+}

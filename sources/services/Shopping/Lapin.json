@@ -1,0 +1,12 @@
+{
+  "id": "Shopping/Lapin",
+  "name": "辣品",
+  "entry": "lapin365.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,lapin365.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.ithome.com", "url": "https://www.ithome.com/", "note": "IT 之家母公司软媒与辣品官方域补全（DoH 核验）", "legacy": ["Surge/China/ITHome.list:3"]}
+  ]
+}

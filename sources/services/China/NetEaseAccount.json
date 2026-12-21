@@ -1,0 +1,16 @@
+{
+  "id": "China/NetEaseAccount",
+  "name": "网易账号",
+  "entry": "dl.reg.163.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,dl.reg.163.com", "role": "入口", "source": "服务覆盖复查 · email.163.com", "url": "https://email.163.com", "note": "官网链接或资源引用", "legacy": ["Surge/China/NetEaseAccount.list:1"]},
+    {"rule": "DOMAIN,q.reg.163.com", "role": "业务主机", "source": "服务覆盖复查 · email.163.com", "url": "https://email.163.com", "note": "官网链接或资源引用", "legacy": ["Surge/China/NetEaseAccount.list:2"]},
+    {"rule": "DOMAIN,reg.163.com", "role": "业务主机", "source": "服务覆盖复查 · email.163.com", "url": "https://email.163.com", "note": "官网链接或资源引用", "legacy": ["Surge/China/NetEaseAccount.list:3"]},
+    {"rule": "DOMAIN,urswebzj-v6.nosdn.127.net", "role": "业务主机", "source": "服务覆盖复查 · mail.yeah.net", "url": "https://mail.yeah.net", "note": "官网链接或资源引用", "legacy": ["Surge/China/NetEaseAccount.list:4"]},
+    {"rule": "DOMAIN,urswebzj.nosdn.127.net", "role": "业务主机", "source": "服务覆盖复查 · email.163.com", "url": "https://email.163.com", "note": "官网链接或资源引用", "legacy": ["Surge/China/NetEaseAccount.list:5"]}
+  ]
+}

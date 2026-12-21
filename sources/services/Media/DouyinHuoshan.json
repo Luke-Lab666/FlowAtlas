@@ -1,0 +1,13 @@
+{
+  "id": "Media/DouyinHuoshan",
+  "name": "抖音火山版",
+  "entry": "huoshan.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@ByteDance-CN-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,huoshan.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.douyin.com", "url": "https://www.douyin.com/", "note": "抖音 / 火山版与字节国内静态/资源域补全（vip*.alidns.com，DoH 核验）", "legacy": ["Surge/Media/Douyin.list:19"]},
+    {"rule": "DOMAIN-SUFFIX,huoshanzhibo.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.douyin.com", "url": "https://www.douyin.com/", "note": "抖音 / 火山版与字节国内静态/资源域补全（vip*.alidns.com，DoH 核验）", "legacy": ["Surge/Media/Douyin.list:20"]}
+  ]
+}

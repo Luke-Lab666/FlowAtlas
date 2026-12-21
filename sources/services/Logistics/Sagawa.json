@@ -1,0 +1,12 @@
+{
+  "id": "Logistics/Sagawa",
+  "name": "佐川急便",
+  "entry": "sagawa-exp.co.jp",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,sagawa-exp.co.jp", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · sagawa-exp.co.jp", "url": "https://sagawa-exp.co.jp/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Logistics/Sagawa.list:1"]}
+  ]
+}

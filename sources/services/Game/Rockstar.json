@@ -1,0 +1,14 @@
+{
+  "id": "Game/Rockstar",
+  "name": "Rockstar",
+  "entry": "rockstargames.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,rockstargames.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · rockstargames.com", "url": "https://rockstargames.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Game/Rockstar.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,rsg.sc", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · rockstargames.com", "url": "https://rockstargames.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Game/Rockstar.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,rockstarwarehouse.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.rockstargames.com", "url": "https://www.rockstargames.com/", "note": "Rockstar / Take-Two / 2K 同权威 NS 集群官方域补全（vandalay-industries.net，DoH 核验）", "legacy": ["Surge/Game/Rockstar.list:3"]}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "Social/Telegraph",
+  "name": "Telegraph",
+  "entry": "telegra.ph",
+  "region": "global",
+  "scene": "社交",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,telegra.ph", "role": "入口", "source": "第一阶段补充依据 · telegra.ph", "url": "https://telegra.ph", "note": "官方入口 telegra.ph", "legacy": ["Surge/Social/Telegram.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,graph.org", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · telegram.org", "url": "https://telegram.org/", "note": "Telegram 官方辅助域、Telegra.ph 镜像与竞赛站（解析至 Telegram 官方网段 149.154.160.0/20）", "legacy": ["Surge/Social/Telegram.list:28"]},
+    {"rule": "DOMAIN-SUFFIX,legra.ph", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · telegram.org", "url": "https://telegram.org/", "note": "Telegram 官方辅助域、Telegra.ph 镜像与竞赛站（解析至 Telegram 官方网段 149.154.160.0/20）", "legacy": ["Surge/Social/Telegram.list:29"]}
+  ]
+}

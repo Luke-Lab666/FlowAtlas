@@ -1,0 +1,12 @@
+{
+  "id": "Microsoft/ToDo",
+  "name": "Microsoft To Do",
+  "entry": "to-do.microsoft.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Microsoft-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,to-do.microsoft.com", "role": "入口", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Office.list:28"]}
+  ]
+}

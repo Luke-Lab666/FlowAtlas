@@ -1,0 +1,18 @@
+{
+  "id": "Productivity/Proton",
+  "name": "Proton 官网",
+  "entry": "proton.me",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Proton-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,status.proton.me", "role": "业务主机", "source": "服务覆盖复查 · proton.me", "url": "https://proton.me/support/what-is-difference-between-proton-domains", "note": "官网链接或资源引用", "legacy": ["Surge/Productivity/Proton.list:5"]},
+    {"rule": "DOMAIN,proton.me", "role": "入口", "source": "第十三阶段 · proton.me", "url": "https://proton.me/mail", "note": "Proton Mail 官网及登录入口", "legacy": ["Surge/Productivity/ProtonMail.list:1"]},
+    {"rule": "DOMAIN,www.proton.me", "role": "入口", "source": "第十三阶段 · www.proton.me", "url": "https://www.proton.me/", "note": "HTTPS 301 跳转至 proton.me", "legacy": ["Surge/Productivity/ProtonMail.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,protonstatus.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · protonmail.com", "url": "https://protonmail.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Productivity/ProtonMail.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,pr.tn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · proton.me", "url": "https://proton.me/", "note": "Proton TLS SAN / CSP 实测短链 pr.tn、Proton VPN 及旗下 SimpleLogin / Standard Notes 补全（DoH 核验）", "legacy": ["Surge/Productivity/ProtonMail.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,getproton.me", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · proton.me", "url": "https://proton.me/", "note": "Proton TLS SAN / CSP 实测短链 pr.tn、Proton VPN 及旗下 SimpleLogin / Standard Notes 补全（DoH 核验）", "legacy": ["Surge/Productivity/ProtonMail.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,protonweb.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · proton.me", "url": "https://proton.me/", "note": "Proton TLS SAN / CSP 实测短链 pr.tn、Proton VPN 及旗下 SimpleLogin / Standard Notes 补全（DoH 核验）", "legacy": ["Surge/Productivity/ProtonMail.list:11"]}
+  ]
+}

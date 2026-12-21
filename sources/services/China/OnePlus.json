@@ -1,0 +1,15 @@
+{
+  "id": "China/OnePlus",
+  "name": "一加",
+  "entry": "oneplus.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@OPPO-Shared"],
+  "notes": ["E-12 oneplus.com 海外站与 oneplus.cn 国内站的入口关系待核（E-06）"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,oneplus.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.oppo.com", "url": "https://www.oppo.com/", "note": "OPPO TLS SAN 实测欢太云（allawn* / heytap*）与同生态一加/真我官方域补全（DoH 核验）", "legacy": ["Surge/China/OPPO.list:15"]},
+    {"rule": "DOMAIN-SUFFIX,oneplus.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.oppo.com", "url": "https://www.oppo.com/", "note": "OPPO TLS SAN 实测欢太云（allawn* / heytap*）与同生态一加/真我官方域补全（DoH 核验）", "legacy": ["Surge/China/OPPO.list:16"]},
+    {"rule": "DOMAIN-SUFFIX,oneplus.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.oppo.com", "url": "https://www.oppo.com/", "note": "OPPO TLS SAN 实测欢太云（allawn* / heytap*）与同生态一加/真我官方域补全（DoH 核验）", "legacy": ["Surge/China/OPPO.list:17"]},
+    {"rule": "DOMAIN-SUFFIX,opstatics.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.oppo.com", "url": "https://www.oppo.com/", "note": "OPPO TLS SAN 实测欢太云（allawn* / heytap*）与同生态一加/真我官方域补全（DoH 核验）", "legacy": ["Surge/China/OPPO.list:18"]}
+  ]
+}

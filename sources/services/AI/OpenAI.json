@@ -1,0 +1,17 @@
+{
+  "id": "AI/OpenAI",
+  "name": "OpenAI 官网",
+  "entry": "openai.com",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": ["@OpenAI-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,openai.com", "role": "入口", "source": "第一阶段补充依据 · openai.com", "url": "https://openai.com", "note": "官方入口 openai.com", "legacy": ["Surge/AI/OpenAI.list:1"]},
+    {"rule": "DOMAIN,www.openai.com", "role": "入口", "source": "第一阶段补充依据 · www.openai.com", "url": "https://www.openai.com", "note": "www.openai.com → openai.com", "legacy": ["Surge/AI/OpenAI.list:2"]},
+    {"rule": "DOMAIN,help.openai.com", "role": "业务主机", "source": "第一阶段补充依据 · help.openai.com", "url": "https://help.openai.com", "note": "官方入口 help.openai.com", "legacy": ["Surge/AI/OpenAI.list:3"]},
+    {"rule": "DOMAIN,status.openai.com", "role": "业务主机", "source": "第一阶段补充依据 · status.openai.com", "url": "https://status.openai.com", "note": "官方入口 status.openai.com", "legacy": ["Surge/AI/OpenAI.list:4"]},
+    {"rule": "DOMAIN,academy.openai.com", "role": "业务主机", "source": "服务覆盖复查 · developers.openai.com", "url": "https://developers.openai.com/", "note": "官网链接或资源引用", "legacy": ["Surge/AI/OpenAI.list:7"]},
+    {"rule": "DOMAIN,labs.openai.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · openai.com", "url": "https://openai.com/", "note": "OpenAI 官方收购短域 chat.com（同 Cloudflare NS）及社区/文档主机补全（DoH 核验）", "legacy": ["Surge/AI/OpenAI.list:11"]}
+  ]
+}

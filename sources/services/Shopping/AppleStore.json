@@ -1,0 +1,16 @@
+{
+  "id": "Shopping/AppleStore",
+  "name": "AppleCore",
+  "entry": "locate.apple.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,locate.apple.com", "role": "入口", "source": "服务覆盖复查 · www.apple.com.cn", "url": "https://www.apple.com.cn/", "note": "官网链接或资源引用", "legacy": ["Surge/Apple/AppleCore.list:3"]},
+    {"rule": "DOMAIN,store.apple.com", "role": "业务主机", "source": "第三阶段扩充 · www.apple.com", "url": "https://www.apple.com/store", "note": "官网或文档列出的主机", "legacy": ["Surge/Shopping/AppleStore.list:1"]},
+    {"rule": "DOMAIN,secure.store.apple.com", "role": "业务主机", "source": "第三阶段扩充 · www.apple.com", "url": "https://www.apple.com/store", "note": "官网或文档列出的主机", "legacy": ["Surge/Shopping/AppleStore.list:2"]},
+    {"rule": "DOMAIN,store.storeimages.cdn-apple.com", "role": "静态资源/CDN", "source": "第三阶段扩充 · www.apple.com", "url": "https://www.apple.com/store", "note": "官网或文档列出的主机", "legacy": ["Surge/Shopping/AppleStore.list:3"]},
+    {"rule": "DOMAIN,store.storevideos.cdn-apple.com", "role": "静态资源/CDN", "source": "第三阶段扩充 · www.apple.com", "url": "https://www.apple.com/store", "note": "官网或文档列出的主机", "legacy": ["Surge/Shopping/AppleStore.list:4"]}
+  ]
+}

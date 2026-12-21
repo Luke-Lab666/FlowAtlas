@@ -1,0 +1,12 @@
+{
+  "id": "Developer/Gitee",
+  "name": "Gitee",
+  "entry": "gitee.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,gitee.com", "role": "入口", "source": "第一阶段补充依据 · gitee.com", "url": "https://gitee.com", "note": "官方入口 gitee.com", "legacy": ["Surge/Developer/Gitee.list:1"]}
+  ]
+}

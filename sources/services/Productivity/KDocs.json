@@ -1,0 +1,12 @@
+{
+  "id": "Productivity/KDocs",
+  "name": "金山文档",
+  "entry": "kdocs.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,kdocs.cn", "role": "入口", "source": "第十三阶段 · www.wps.cn", "url": "https://www.wps.cn/", "note": "WPS 国内版与金山文档官方域（DoH 已核验）", "legacy": ["Surge/Productivity/WPSCN.list:2"]}
+  ]
+}

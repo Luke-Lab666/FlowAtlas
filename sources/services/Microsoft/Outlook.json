@@ -1,0 +1,21 @@
+{
+  "id": "Microsoft/Outlook",
+  "name": "Outlook",
+  "entry": "outlook.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Microsoft-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,outlook.live.com", "role": "业务主机", "source": "第一阶段补充依据 · outlook.live.com", "url": "https://outlook.live.com", "note": "官方入口 outlook.live.com", "legacy": ["Surge/Microsoft/Outlook.list:1", "Specific/Microsoft/OutlookPersonal.list:3"]},
+    {"rule": "DOMAIN,outlook.office.com", "role": "业务主机", "source": "Microsoft 365 · 全球版服务端点", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311", "legacy": ["Surge/Microsoft/Outlook.list:2", "Specific/Microsoft/ExchangeOnline.list:1"]},
+    {"rule": "DOMAIN,outlook.office365.com", "role": "业务主机", "source": "Microsoft 365 · 全球版服务端点", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311", "legacy": ["Surge/Microsoft/Outlook.list:3", "Specific/Microsoft/ExchangeOnline.list:2"]},
+    {"rule": "DOMAIN,smtp.office365.com", "role": "业务主机", "source": "Microsoft 365 · 全球版服务端点", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311", "legacy": ["Surge/Microsoft/Outlook.list:4", "Specific/Microsoft/ExchangeOnline.list:4"]},
+    {"rule": "DOMAIN,outlook.cloud.microsoft", "role": "业务主机", "source": "Microsoft 365 · 全球版服务端点", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311", "legacy": ["Surge/Microsoft/Outlook.list:5", "Specific/Microsoft/ExchangeOnline.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,outlookmobile.com", "role": "官方域名（含子域）", "source": "Microsoft 365 · 全球版服务端点", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311", "legacy": ["Surge/Microsoft/Outlook.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,outlook.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7", "note": "Outlook / Hotmail / Outlook Mobile（acompli.net）官方域升级补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Outlook.list:7", "Specific/Microsoft/OutlookPersonal.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,hotmail.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7", "note": "Outlook / Hotmail / Outlook Mobile（acompli.net）官方域升级补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Outlook.list:8", "Specific/Microsoft/OutlookPersonal.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,acompli.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7", "note": "Outlook / Hotmail / Outlook Mobile（acompli.net）官方域升级补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Outlook.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,mx.microsoft", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7", "note": "Outlook / Hotmail / Outlook Mobile（acompli.net）官方域升级补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Outlook.list:10"]}
+  ]
+}

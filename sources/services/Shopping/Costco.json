@@ -1,0 +1,23 @@
+{
+  "id": "Shopping/Costco",
+  "name": "Costco",
+  "entry": "costco.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,costco.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · costco.com", "url": "https://costco.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Shopping/Costco.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,costco.ca", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.costco.com", "url": "https://www.costco.com/", "note": "Costco 全球各地区站点与商业配送/旅游官方域补全（DoH 核验）", "legacy": ["Surge/Shopping/Costco.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,costco.co.uk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.costco.com", "url": "https://www.costco.com/", "note": "Costco 全球各地区站点与商业配送/旅游官方域补全（DoH 核验）", "legacy": ["Surge/Shopping/Costco.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,costco.co.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.costco.com", "url": "https://www.costco.com/", "note": "Costco 全球各地区站点与商业配送/旅游官方域补全（DoH 核验）", "legacy": ["Surge/Shopping/Costco.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,costco.com.au", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.costco.com", "url": "https://www.costco.com/", "note": "Costco 全球各地区站点与商业配送/旅游官方域补全（DoH 核验）", "legacy": ["Surge/Shopping/Costco.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,costco.com.mx", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.costco.com", "url": "https://www.costco.com/", "note": "Costco 全球各地区站点与商业配送/旅游官方域补全（DoH 核验）", "legacy": ["Surge/Shopping/Costco.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,costco.com.tw", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.costco.com", "url": "https://www.costco.com/", "note": "Costco 全球各地区站点与商业配送/旅游官方域补全（DoH 核验）", "legacy": ["Surge/Shopping/Costco.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,costco.co.kr", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.costco.com", "url": "https://www.costco.com/", "note": "Costco 全球各地区站点与商业配送/旅游官方域补全（DoH 核验）", "legacy": ["Surge/Shopping/Costco.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,costco.fr", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.costco.com", "url": "https://www.costco.com/", "note": "Costco 全球各地区站点与商业配送/旅游官方域补全（DoH 核验）", "legacy": ["Surge/Shopping/Costco.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,costco.es", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.costco.com", "url": "https://www.costco.com/", "note": "Costco 全球各地区站点与商业配送/旅游官方域补全（DoH 核验）", "legacy": ["Surge/Shopping/Costco.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,costcotravel.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.costco.com", "url": "https://www.costco.com/", "note": "Costco 全球各地区站点与商业配送/旅游官方域补全（DoH 核验）", "legacy": ["Surge/Shopping/Costco.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,costcobusinessdelivery.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.costco.com", "url": "https://www.costco.com/", "note": "Costco 全球各地区站点与商业配送/旅游官方域补全（DoH 核验）", "legacy": ["Surge/Shopping/Costco.list:12"]}
+  ]
+}

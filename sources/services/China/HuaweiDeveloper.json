@@ -1,0 +1,12 @@
+{
+  "id": "China/HuaweiDeveloper",
+  "name": "华为开发者联盟",
+  "entry": "developer.huawei.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,developer.huawei.com", "role": "入口", "source": "服务覆盖复查 · www.huawei.com", "url": "https://www.huawei.com/cn/", "note": "官网链接或资源引用", "legacy": ["Surge/China/Huawei.list:2"]}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "Developer/Postman",
+  "name": "Postman",
+  "entry": "postman.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,postman.com", "role": "入口", "source": "第十三阶段 · www.postman.com", "url": "https://www.postman.com/", "note": "Postman 官方主域与认证服务域（DoH 已核验）", "legacy": ["Surge/Developer/Postman.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,getpostman.com", "role": "官方域名（含子域）", "source": "第十三阶段 · www.postman.com", "url": "https://www.postman.com/", "note": "Postman 官方主域与认证服务域（DoH 已核验）", "legacy": ["Surge/Developer/Postman.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,pstmn.io", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.postman.com", "url": "https://www.postman.com/", "note": "Postman 官方短域与云端服务域补全（DoH 核验）", "legacy": ["Surge/Developer/Postman.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,postman.co", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.postman.com", "url": "https://www.postman.com/", "note": "Postman 官方短域与云端服务域补全（DoH 核验）", "legacy": ["Surge/Developer/Postman.list:4"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Game/TheWitcher",
+  "name": "巫师",
+  "entry": "thewitcher.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,thewitcher.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.gog.com", "url": "https://www.gog.com/", "note": "GOG Galaxy 与母公司 CD PROJEKT RED 旗下游戏官方域补全（DoH 核验）", "legacy": ["Surge/Game/GOG.list:9"]}
+  ]
+}

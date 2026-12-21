@@ -1,0 +1,18 @@
+{
+  "id": "Food/Deliveroo",
+  "name": "Deliveroo",
+  "entry": "deliveroo.co.uk",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,deliveroo.co.uk", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · deliveroo.co.uk", "url": "https://deliveroo.co.uk/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Food/Deliveroo.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,deliveroo.fr", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · deliveroo.co.uk", "url": "https://deliveroo.co.uk/", "note": "Deliveroo 各地区站点与静态 CDN roocdn.com 补全（同 mona/phil.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/Food/Deliveroo.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,deliveroo.it", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · deliveroo.co.uk", "url": "https://deliveroo.co.uk/", "note": "Deliveroo 各地区站点与静态 CDN roocdn.com 补全（同 mona/phil.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/Food/Deliveroo.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,deliveroo.com.sg", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · deliveroo.co.uk", "url": "https://deliveroo.co.uk/", "note": "Deliveroo 各地区站点与静态 CDN roocdn.com 补全（同 mona/phil.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/Food/Deliveroo.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,deliveroo.hk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · deliveroo.co.uk", "url": "https://deliveroo.co.uk/", "note": "Deliveroo 各地区站点与静态 CDN roocdn.com 补全（同 mona/phil.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/Food/Deliveroo.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,deliveroo.ae", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · deliveroo.co.uk", "url": "https://deliveroo.co.uk/", "note": "Deliveroo 各地区站点与静态 CDN roocdn.com 补全（同 mona/phil.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/Food/Deliveroo.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,roocdn.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · deliveroo.co.uk", "url": "https://deliveroo.co.uk/", "note": "Deliveroo 各地区站点与静态 CDN roocdn.com 补全（同 mona/phil.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/Food/Deliveroo.list:7"]}
+  ]
+}

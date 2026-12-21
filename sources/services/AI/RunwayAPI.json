@@ -1,0 +1,12 @@
+{
+  "id": "AI/RunwayAPI",
+  "name": "Runway开发接口",
+  "entry": "api.dev.runwayml.com",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,api.dev.runwayml.com", "role": "入口", "source": "第八阶段 · docs.dev.runwayml.com", "url": "https://docs.dev.runwayml.com/api/", "legacy": ["Surge/AI/RunwayAPI.list:1"]}
+  ]
+}

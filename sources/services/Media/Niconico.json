@@ -1,0 +1,19 @@
+{
+  "id": "Media/Niconico",
+  "name": "Niconico",
+  "entry": "nicovideo.jp",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,nicovideo.jp", "role": "入口", "source": "第一阶段补充依据 · www.nicovideo.jp", "url": "https://www.nicovideo.jp", "note": "官方入口 www.nicovideo.jp", "legacy": ["Surge/Media/Niconico.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,nimg.jp", "role": "静态资源/CDN", "source": "第一阶段补充依据 · www.nicovideo.jp", "url": "https://www.nicovideo.jp", "note": "资料或网页引用 wktk.nimg.jp", "legacy": ["Surge/Media/Niconico.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,nicoseiga.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.nicovideo.jp", "url": "https://www.nicovideo.jp/", "note": "Niconico / Dwango 视频流（dmc.nico）、短链（nico.ms）及静画/漫画域补全（DoH 核验）", "legacy": ["Surge/Media/Niconico.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,nicomanga.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.nicovideo.jp", "url": "https://www.nicovideo.jp/", "note": "Niconico / Dwango 视频流（dmc.nico）、短链（nico.ms）及静画/漫画域补全（DoH 核验）", "legacy": ["Surge/Media/Niconico.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,dmc.nico", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.nicovideo.jp", "url": "https://www.nicovideo.jp/", "note": "Niconico / Dwango 视频流（dmc.nico）、短链（nico.ms）及静画/漫画域补全（DoH 核验）", "legacy": ["Surge/Media/Niconico.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,nico.ms", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.nicovideo.jp", "url": "https://www.nicovideo.jp/", "note": "Niconico / Dwango 视频流（dmc.nico）、短链（nico.ms）及静画/漫画域补全（DoH 核验）", "legacy": ["Surge/Media/Niconico.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,nicodic.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.nicovideo.jp", "url": "https://www.nicovideo.jp/", "note": "Niconico / Dwango 视频流（dmc.nico）、短链（nico.ms）及静画/漫画域补全（DoH 核验）", "legacy": ["Surge/Media/Niconico.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,dwango.co.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.nicovideo.jp", "url": "https://www.nicovideo.jp/", "note": "Niconico / Dwango 视频流（dmc.nico）、短链（nico.ms）及静画/漫画域补全（DoH 核验）", "legacy": ["Surge/Media/Niconico.list:8"]}
+  ]
+}

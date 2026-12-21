@@ -1,0 +1,12 @@
+{
+  "id": "Developer/ATProtocol",
+  "name": "AT Protocol",
+  "entry": "atproto.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,atproto.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · bsky.app", "url": "https://bsky.app/", "note": "Bluesky 官方 AT Protocol 协议域补全（bsky.app 页面引用，DoH 核验）", "legacy": ["Surge/Social/Bluesky.list:4"]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "AI/Midjourney",
+  "name": "Midjourney",
+  "entry": "midjourney.com",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,midjourney.com", "role": "入口", "source": "第一阶段补充依据 · www.midjourney.com", "url": "https://www.midjourney.com", "note": "官方入口 www.midjourney.com", "legacy": ["Surge/AI/Midjourney.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,mj.run", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.midjourney.com", "url": "https://www.midjourney.com/", "note": "Midjourney 官方短链域 mj.run 补全（DoH 核验）", "legacy": ["Surge/AI/Midjourney.list:2"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Game/Trackmania",
+  "name": "Trackmania",
+  "entry": "trackmania.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,trackmania.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.ubisoft.com", "url": "https://www.ubisoft.com/", "note": "Ubisoft 官方短链 ubi.li、ubisoft.org 及旗下旗舰游戏域补全（DoH 核验）", "legacy": ["Surge/Game/Ubisoft.list:9"]}
+  ]
+}

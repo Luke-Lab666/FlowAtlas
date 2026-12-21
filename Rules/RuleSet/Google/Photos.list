@@ -1,0 +1,6 @@
+# FlowAtlas · Photos（Google/Photos） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,photos.google.com
+DOMAIN,photos.app.goo.gl
+DOMAIN,photoslibrary.googleapis.com
+DOMAIN-SUFFIX,picasa.com
+DOMAIN-SUFFIX,picasaweb.com

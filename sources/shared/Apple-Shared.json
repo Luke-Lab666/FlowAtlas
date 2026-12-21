@@ -1,0 +1,17 @@
+{
+  "id": "@Apple-Shared",
+  "name": "Apple 多产品共用：mzstatic 资源、IDS 消息基础设施、短链、统计、VPP",
+  "users": ["Apple/AppStore", "Apple/AppStoreConnect", "Apple/Apple", "Apple/Apple-CN", "Apple/Apple-System", "Apple/AppleAccount", "Apple/AppleBusinessConnect", "Apple/AppleBusinessManager", "Apple/AppleMaps", "Apple/AppleMusic", "Apple/AppleMusicClassical", "Apple/AppleNews", "Apple/AppleSchoolManager", "Apple/AppleTV", "Apple/Beats", "Apple/Books", "Apple/Developer", "Apple/FaceTime", "Apple/FeedbackAssistant", "Apple/FindMy", "Apple/Fitness", "Apple/GameCenter", "Apple/MFi", "Apple/Messages", "Apple/Podcasts", "Apple/Schoolwork", "Apple/SwiftPlaygrounds", "Apple/TestFlight", "Apple/Wallet", "Apple/Weather", "Apple/iCloud", "Apple/iCloud-CN", "Apple/iWork"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,mzstatic.com", "role": "静态资源/CDN", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppStore.list:10", "Specific/Apple/AppStoreDownload.list:4"]},
+    {"rule": "DOMAIN,itunes.apple.com", "role": "业务主机", "source": "第十一阶段 · support.apple.com", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppleCore.list:22"]},
+    {"rule": "DOMAIN-SUFFIX,apple.co", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 官方网络清单（101555）及 *.ns.apple.com 权威域补全（DoH 核验）", "legacy": ["Surge/Apple/AppleCore.list:31"]},
+    {"rule": "DOMAIN-SUFFIX,aaplimg.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 官方网络清单（101555）及 *.ns.apple.com 权威域补全（DoH 核验）", "legacy": ["Surge/Apple/AppleCore.list:34"]},
+    {"rule": "DOMAIN,metrics.apple.com", "role": "统计遥测", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 官方网络清单（101555）及 *.ns.apple.com 权威域补全（DoH 核验）", "legacy": ["Surge/Apple/AppleCore.list:39"]},
+    {"rule": "DOMAIN,apple.com.akadns.net", "role": "第三方 CDN/托管：由共用产品实际使用（2②）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 官方网络清单（101555）及 *.ns.apple.com 权威域补全（DoH 核验）", "legacy": ["Surge/Apple/AppleCore.list:52"]},
+    {"rule": "DOMAIN,vpp.itunes.apple.com", "role": "业务主机", "source": "第十一阶段 · support.apple.com", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppleEnterprise.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,ess.apple.com", "role": "官方域名（含子域）", "source": "第十三阶段 · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple iMessage 与 FaceTime 激活、注册与 Contact Key Verification 官方主机（init.ess.apple.com、identity.ess.apple.com、init-kt.apple.com 均通过 DoH 核验）", "legacy": ["Surge/Apple/Messaging.list:1"]},
+    {"rule": "DOMAIN,init-kt.apple.com", "role": "业务主机", "source": "第十三阶段 · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple iMessage 与 FaceTime 激活、注册与 Contact Key Verification 官方主机（init.ess.apple.com、identity.ess.apple.com、init-kt.apple.com 均通过 DoH 核验）", "legacy": ["Surge/Apple/Messaging.list:2"]},
+    {"rule": "DOMAIN,apple-native-relay.apple.com", "role": "业务主机", "source": "第十一阶段 · support.apple.com", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/Messaging.list:3"]}
+  ]
+}

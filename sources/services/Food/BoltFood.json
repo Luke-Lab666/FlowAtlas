@@ -1,0 +1,12 @@
+{
+  "id": "Food/BoltFood",
+  "name": "Bolt 外卖",
+  "entry": "food.bolt.eu",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,food.bolt.eu", "role": "入口", "source": "第七阶段 · food.bolt.eu", "url": "https://food.bolt.eu/", "note": "入口", "legacy": ["Surge/Food/BoltFood.list:1"]}
+  ]
+}

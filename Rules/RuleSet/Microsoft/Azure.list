@@ -1,0 +1,11 @@
+# FlowAtlas · Azure（Microsoft/Azure） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,azure.microsoft.com
+DOMAIN,portal.azure.com
+DOMAIN,management.azure.com
+DOMAIN,adf.azure.com
+DOMAIN,cosmos.azure.com
+DOMAIN,functions.azure.com
+DOMAIN,shell.azure.com
+DOMAIN,ux.console.azure.com
+DOMAIN-SUFFIX,azure.net
+DOMAIN-SUFFIX,azure-apim.net

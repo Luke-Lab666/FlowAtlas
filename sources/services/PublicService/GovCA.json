@@ -1,0 +1,14 @@
+{
+  "id": "PublicService/GovCA",
+  "name": "加拿大政府",
+  "entry": "www.canada.ca",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.canada.ca", "role": "入口", "source": "第七阶段 · www.canada.ca", "url": "https://www.canada.ca/", "note": "入口", "legacy": ["Surge/PublicService/GovCA.list:1"]},
+    {"rule": "DOMAIN,canada.ca", "role": "业务主机", "source": "第十三阶段 · canada.ca", "url": "https://canada.ca/", "note": "HTTPS 302 跳转至 www.canada.ca", "legacy": ["Surge/PublicService/GovCA.list:2"]},
+    {"rule": "DOMAIN,open.canada.ca", "role": "业务主机", "source": "服务覆盖复查 · www.canada.ca", "url": "https://www.canada.ca/en.html", "note": "官网链接或资源引用", "legacy": ["Surge/PublicService/GovCA.list:3"]}
+  ]
+}

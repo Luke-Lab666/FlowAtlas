@@ -1,0 +1,19 @@
+{
+  "id": "Cloud/Volcengine",
+  "name": "火山引擎",
+  "entry": "volccdn.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,volccdn.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · volccdn.com", "url": "https://volccdn.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Cloud/Volcengine.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,volcengine.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · volccdn.com", "url": "https://volccdn.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Cloud/Volcengine.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,volces.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.volcengine.com", "url": "https://www.volcengine.com/", "note": "火山引擎官方 API（含火山方舟 volces.com）、ImageX 与点播/视频云域补全（DoH / NS 核验）", "legacy": ["Surge/Cloud/Volcengine.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,volcengineapi.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.volcengine.com", "url": "https://www.volcengine.com/", "note": "火山引擎官方 API（含火山方舟 volces.com）、ImageX 与点播/视频云域补全（DoH / NS 核验）", "legacy": ["Surge/Cloud/Volcengine.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,volcimagex.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.volcengine.com", "url": "https://www.volcengine.com/", "note": "火山引擎官方 API（含火山方舟 volces.com）、ImageX 与点播/视频云域补全（DoH / NS 核验）", "legacy": ["Surge/Cloud/Volcengine.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,volcvod.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.volcengine.com", "url": "https://www.volcengine.com/", "note": "火山引擎官方 API（含火山方舟 volces.com）、ImageX 与点播/视频云域补全（DoH / NS 核验）", "legacy": ["Surge/Cloud/Volcengine.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,volcvideo.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.volcengine.com", "url": "https://www.volcengine.com/", "note": "火山引擎官方 API（含火山方舟 volces.com）、ImageX 与点播/视频云域补全（DoH / NS 核验）", "legacy": ["Surge/Cloud/Volcengine.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,bytevcloudapi.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.volcengine.com", "url": "https://www.volcengine.com/", "note": "火山引擎官方 API（含火山方舟 volces.com）、ImageX 与点播/视频云域补全（DoH / NS 核验）", "legacy": ["Surge/Cloud/Volcengine.list:8"]}
+  ]
+}

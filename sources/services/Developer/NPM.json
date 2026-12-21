@@ -1,0 +1,14 @@
+{
+  "id": "Developer/NPM",
+  "name": "NPM",
+  "entry": "npmjs.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,npmjs.com", "role": "入口", "source": "第一阶段补充依据 · docs.npmjs.com", "url": "https://docs.npmjs.com/cli/v11/using-npm/registry", "note": "官方入口 docs.npmjs.com", "legacy": ["Surge/Developer/NPM.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,npmjs.org", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · docs.npmjs.com", "url": "https://docs.npmjs.com/cli/v11/using-npm/registry", "note": "资料或网页引用 registry.npmjs.org", "legacy": ["Surge/Developer/NPM.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,npm.community", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.npmjs.com", "url": "https://www.npmjs.com/", "note": "npm 官方社区域补全（nsone 同 GitHub/npm 集群，DoH 核验）", "legacy": ["Surge/Developer/NPM.list:3"]}
+  ]
+}

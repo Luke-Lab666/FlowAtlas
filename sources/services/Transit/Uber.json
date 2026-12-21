@@ -1,0 +1,19 @@
+{
+  "id": "Transit/Uber",
+  "name": "优步",
+  "entry": "uberinternal.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.uber.com", "role": "业务主机", "source": "第七阶段 · www.ubereats.com", "url": "https://www.ubereats.com/", "note": "Uber Eats 页面及账号配置引用，部分主机为多项业务共用", "legacy": ["Surge/Transit/Uber.list:1"]},
+    {"rule": "DOMAIN,auth.uber.com", "role": "账号登录", "source": "第七阶段 · www.ubereats.com", "url": "https://www.ubereats.com/", "note": "Uber Eats 页面及账号配置引用，部分主机为多项业务共用", "legacy": ["Surge/Transit/Uber.list:2"]},
+    {"rule": "DOMAIN,help.uber.com", "role": "业务主机", "source": "第七阶段 · www.ubereats.com", "url": "https://www.ubereats.com/", "note": "Uber Eats 页面及账号配置引用，部分主机为多项业务共用", "legacy": ["Surge/Transit/Uber.list:3"]},
+    {"rule": "DOMAIN,m.uber.com", "role": "业务主机", "source": "第七阶段 · www.ubereats.com", "url": "https://www.ubereats.com/", "note": "Uber Eats 页面及账号配置引用，部分主机为多项业务共用", "legacy": ["Surge/Transit/Uber.list:4"]},
+    {"rule": "DOMAIN,riders.uber.com", "role": "业务主机", "source": "第七阶段 · www.ubereats.com", "url": "https://www.ubereats.com/", "note": "Uber Eats 页面及账号配置引用，部分主机为多项业务共用", "legacy": ["Surge/Transit/Uber.list:5"]},
+    {"rule": "DOMAIN,uber.com", "role": "业务主机", "source": "第十三阶段 · uber.com", "url": "https://uber.com/", "note": "HTTPS 301 跳转至 www.uber.com", "legacy": ["Surge/Transit/Uber.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,uberinternal.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.uber.com", "url": "https://www.uber.com/", "note": "Uber 静态资源与接口域补全（与 UberEats 保持 uber.com 精确拆分，DoH 核验）", "legacy": ["Surge/Transit/Uber.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,uber-assets.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.uber.com", "url": "https://www.uber.com/", "note": "Uber 静态资源与接口域补全（与 UberEats 保持 uber.com 精确拆分，DoH 核验）", "legacy": ["Surge/Transit/Uber.list:8"]}
+  ]
+}

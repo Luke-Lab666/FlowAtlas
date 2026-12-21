@@ -1,0 +1,12 @@
+{
+  "id": "Food/WholeFoods",
+  "name": "Whole Foods Market",
+  "entry": "wholefoodsmarket.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,wholefoodsmarket.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.amazon.com", "url": "https://www.amazon.com/", "note": "Amazon 全球各站点、媒体资源 CDN（media-amazon/images-amazon）及旗下 IMDb/Goodreads/Whole Foods 补全（DoH 核验）", "legacy": ["Surge/Shopping/Amazon.list:32"]}
+  ]
+}

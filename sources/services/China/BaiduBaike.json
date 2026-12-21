@@ -1,0 +1,12 @@
+{
+  "id": "China/BaiduBaike",
+  "name": "百度百科",
+  "entry": "baike.baidu.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Baidu-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,baike.baidu.com", "role": "入口", "source": "第三阶段扩充 · baike.baidu.com", "url": "https://baike.baidu.com", "note": "官网入口", "legacy": ["Surge/China/Baidu.list:6"]}
+  ]
+}

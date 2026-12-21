@@ -1,0 +1,14 @@
+{
+  "id": "Developer/Tailscale",
+  "name": "Tailscale",
+  "entry": "tailscale.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,tailscale.com", "role": "入口", "source": "第十三阶段 · tailscale.com", "url": "https://tailscale.com/kb/1082/firewall-ports", "note": "Tailscale 官方控制平面、登录与日志域（DoH 已核验）", "legacy": ["Surge/Developer/Tailscale.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,tailscale.io", "role": "官方域名（含子域）", "source": "第十三阶段 · tailscale.com", "url": "https://tailscale.com/kb/1082/firewall-ports", "note": "Tailscale 官方控制平面、登录与日志域（DoH 已核验）", "legacy": ["Surge/Developer/Tailscale.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,tailscale.dev", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · tailscale.com", "url": "https://tailscale.com/", "note": "Tailscale 官方开发者域补全（DoH 核验）", "legacy": ["Surge/Developer/Tailscale.list:3"]}
+  ]
+}

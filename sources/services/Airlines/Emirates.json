@@ -1,0 +1,13 @@
+{
+  "id": "Airlines/Emirates",
+  "name": "阿联酋航空",
+  "entry": "emirates.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,emirates.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · emirates.com", "url": "https://emirates.com/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Airlines/Emirates.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,ek.ae", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.emirates.com", "url": "https://www.emirates.com/", "note": "阿联酋航空官方短域 ek.ae 补全（DoH 核验）", "legacy": ["Surge/Airlines/Emirates.list:2"]}
+  ]
+}

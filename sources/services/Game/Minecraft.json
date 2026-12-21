@@ -1,0 +1,17 @@
+{
+  "id": "Game/Minecraft",
+  "name": "Minecraft",
+  "entry": "minecraft.net",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,minecraft.net", "role": "入口", "source": "第一阶段补充依据 · www.minecraft.net", "url": "https://www.minecraft.net", "note": "官方入口 www.minecraft.net", "legacy": ["Surge/Game/Minecraft.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,minecraftservices.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.minecraft.net", "url": "https://www.minecraft.net/etc.clientlibs/minecraftnet/clientlibs/clientlib-site.min.10102820261204114323000096736291796712607346.js", "note": "官网客户端引用 api.minecraftservices.com", "legacy": ["Surge/Game/Minecraft.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,mojang.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · mojang.com", "url": "https://mojang.com", "note": "mojang.com → www.minecraft.net", "legacy": ["Surge/Game/Minecraft.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,minecraftshop.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.minecraft.net", "url": "https://www.minecraft.net/", "note": "Minecraft 官方商店与服务端点域补全（azure-dns，DoH 核验）", "legacy": ["Surge/Game/Minecraft.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,minecraft.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.minecraft.net", "url": "https://www.minecraft.net/", "note": "Minecraft 官方商店与服务端点域补全（azure-dns，DoH 核验）", "legacy": ["Surge/Game/Minecraft.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,minecraft-services.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.minecraft.net", "url": "https://www.minecraft.net/", "note": "Minecraft 官方商店与服务端点域补全（azure-dns，DoH 核验）", "legacy": ["Surge/Game/Minecraft.list:6"]}
+  ]
+}

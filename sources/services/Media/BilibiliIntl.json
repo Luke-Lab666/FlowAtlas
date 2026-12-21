@@ -1,0 +1,13 @@
+{
+  "id": "Media/BilibiliIntl",
+  "name": "哔哩哔哩国际版",
+  "entry": "bilibili.tv",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,bilibili.tv", "role": "入口", "source": "第一阶段补充依据 · www.bilibili.tv", "url": "https://www.bilibili.tv", "note": "官方入口 www.bilibili.tv", "legacy": ["Surge/Media/Bilibili.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,bstarstatic.com", "role": "静态资源/CDN", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · b23.tv", "url": "https://b23.tv/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Media/Bilibili.list:14"]}
+  ]
+}

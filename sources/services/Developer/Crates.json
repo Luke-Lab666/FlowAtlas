@@ -1,0 +1,12 @@
+{
+  "id": "Developer/Crates",
+  "name": "Crates",
+  "entry": "crates.io",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,crates.io", "role": "入口", "source": "第一阶段补充依据 · doc.rust-lang.org", "url": "https://doc.rust-lang.org/cargo/guide/dependencies.html", "note": "资料或网页引用 crates.io", "legacy": ["Surge/Developer/Crates.list:1"]}
+  ]
+}

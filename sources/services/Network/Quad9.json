@@ -1,0 +1,17 @@
+{
+  "id": "Network/Quad9",
+  "name": "Quad9",
+  "entry": "quad9.net",
+  "region": "global",
+  "scene": null,
+  "shared": [],
+  "notes": ["E-05 批复 B：不进任何场景聚合，只提供主库"],
+  "rules": [
+    {"rule": "IP-CIDR,9.9.9.9/32,no-resolve", "role": "服务 IP", "source": "第十三阶段 · www.quad9.net", "url": "https://www.quad9.net/service/service-addresses-and-features", "note": "Quad9 官方服务地址清单", "legacy": ["Surge/Network/Quad9.list:1"]},
+    {"rule": "IP-CIDR,149.112.112.112/32,no-resolve", "role": "服务 IP", "source": "第十三阶段 · www.quad9.net", "url": "https://www.quad9.net/service/service-addresses-and-features", "note": "Quad9 官方服务地址清单", "legacy": ["Surge/Network/Quad9.list:2"]},
+    {"rule": "IP-CIDR6,2620:fe::9/128,no-resolve", "role": "服务 IP", "source": "第十三阶段 · www.quad9.net", "url": "https://www.quad9.net/service/service-addresses-and-features", "note": "Quad9 官方服务地址清单", "legacy": ["Surge/Network/Quad9.list:3"]},
+    {"rule": "IP-CIDR6,2620:fe::fe/128,no-resolve", "role": "服务 IP", "source": "第十三阶段 · www.quad9.net", "url": "https://www.quad9.net/service/service-addresses-and-features", "note": "Quad9 官方服务地址清单", "legacy": ["Surge/Network/Quad9.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,quad9.net", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · quad9.net", "url": "https://quad9.net/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Network/Quad9.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,quad9.org", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.quad9.net", "url": "https://www.quad9.net/", "note": "Quad9 基金会官方 .org 域补全（同 PCH NS，DoH 核验）", "legacy": ["Surge/Network/Quad9.list:6"]}
+  ]
+}

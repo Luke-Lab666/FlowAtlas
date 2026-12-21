@@ -1,0 +1,18 @@
+{
+  "id": "Apple/AppleTV",
+  "name": "Apple TV",
+  "entry": "tv.apple.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,tv.apple.com", "role": "入口", "source": "第一阶段补充依据 · tv.apple.com", "url": "https://tv.apple.com", "note": "官方入口 tv.apple.com", "legacy": ["Surge/Apple/AppleTV.list:1"]},
+    {"rule": "DOMAIN,uts-api.itunes.apple.com", "role": "接口", "source": "第一阶段补充依据 · tv.apple.com", "url": "https://tv.apple.com", "note": "资料或网页引用 uts-api.itunes.apple.com", "legacy": ["Surge/Apple/AppleTV.list:2"]},
+    {"rule": "DOMAIN,play-edge.itunes.apple.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · tv.apple.com", "url": "https://tv.apple.com/", "note": "Apple TV+ 视频播放与边缘流媒体接口（DoH 核验）", "legacy": ["Surge/Apple/AppleTV.list:3"]},
+    {"rule": "DOMAIN,hls-amt.itunes.apple.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · tv.apple.com", "url": "https://tv.apple.com/", "note": "Apple TV+ 视频播放与边缘流媒体接口（DoH 核验）", "legacy": ["Surge/Apple/AppleTV.list:4"]},
+    {"rule": "DOMAIN,np-edge.itunes.apple.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · tv.apple.com", "url": "https://tv.apple.com/", "note": "Apple TV+ 视频播放与边缘流媒体接口（DoH 核验）", "legacy": ["Surge/Apple/AppleTV.list:5"]},
+    {"rule": "DOMAIN,hls.itunes.apple.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · tv.apple.com", "url": "https://tv.apple.com/", "note": "Apple TV+ 流媒体与配置接口补全（DoH 核验）", "legacy": ["Surge/Apple/AppleTV.list:6"]},
+    {"rule": "DOMAIN,utscf.apple.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · tv.apple.com", "url": "https://tv.apple.com/", "note": "Apple TV+ 流媒体与配置接口补全（DoH 核验）", "legacy": ["Surge/Apple/AppleTV.list:7"]}
+  ]
+}

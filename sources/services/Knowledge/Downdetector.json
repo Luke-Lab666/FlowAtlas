@@ -1,0 +1,13 @@
+{
+  "id": "Knowledge/Downdetector",
+  "name": "Downdetector",
+  "entry": "downdetector.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,downdetector.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.speedtest.net", "url": "https://www.speedtest.net/", "note": "Ookla Speedtest Custom 与旗下 Downdetector 官方域补全（DoH 核验）", "legacy": ["Surge/SpeedTest/Ookla.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,downdetector.co.uk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.speedtest.net", "url": "https://www.speedtest.net/", "note": "Ookla Speedtest Custom 与旗下 Downdetector 官方域补全（DoH 核验）", "legacy": ["Surge/SpeedTest/Ookla.list:7"]}
+  ]
+}

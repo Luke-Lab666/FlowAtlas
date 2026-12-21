@@ -1,0 +1,26 @@
+{
+  "id": "Media/Netflix",
+  "name": "网飞",
+  "entry": "netflix.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,netflix.com", "role": "入口", "source": "第一阶段补充依据 · www.netflix.com", "url": "https://www.netflix.com", "note": "官方入口 www.netflix.com", "legacy": ["Surge/Media/Netflix.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,netflix.net", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · partnerhelp.netflixstudios.com", "url": "https://partnerhelp.netflixstudios.com/hc/en-us", "note": "资料或网页引用 knowledge.netflix.net", "legacy": ["Surge/Media/Netflix.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,nflxvideo.net", "role": "官方域名（含子域）", "source": "第九阶段复核 · Netflix 首页", "url": "https://www.netflix.com/", "note": "与测试视频页面的 Via 响应头分别出现 c000.lax009.ix.nflxvideo.net 与 c000.lax001.ix.nflxvideo.net。可确认 Netflix 服务链路关联，不能据此区分播放器和网页请求。", "legacy": ["Surge/Media/Netflix.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,nflximg.net", "role": "静态资源/CDN", "source": "第一阶段补充依据 · www.netflix.com", "url": "https://www.netflix.com", "note": "页面引用 ae.nflximg.net，未验证全部子域用途", "legacy": ["Surge/Media/Netflix.list:4"]},
+    {"rule": "DOMAIN,cdn-0.nflximg.com", "role": "静态资源/CDN", "source": "第九阶段复核 · 官网图标", "url": "https://assets.nflxext.com/us/ffe/siteui/common/icons/nficon2023.ico", "note": "与 cdn-0、cdn-1、cdn-2 对应资源逐字节一致。", "legacy": ["Surge/Media/Netflix.list:5"]},
+    {"rule": "DOMAIN,cdn-1.nflximg.com", "role": "静态资源/CDN", "source": "第九阶段复核 · 官网图标", "url": "https://assets.nflxext.com/us/ffe/siteui/common/icons/nficon2023.ico", "note": "与 cdn-0、cdn-1、cdn-2 对应资源逐字节一致。", "legacy": ["Surge/Media/Netflix.list:6"]},
+    {"rule": "DOMAIN,cdn-2.nflximg.com", "role": "静态资源/CDN", "source": "第九阶段复核 · 官网图标", "url": "https://assets.nflxext.com/us/ffe/siteui/common/icons/nficon2023.ico", "note": "与 cdn-0、cdn-1、cdn-2 对应资源逐字节一致。", "legacy": ["Surge/Media/Netflix.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,nflxso.net", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.netflix.com", "url": "https://www.netflix.com", "note": "资料或网页引用 occ.a.nflxso.net", "legacy": ["Surge/Media/Netflix.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,nflxext.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.netflix.com", "url": "https://www.netflix.com", "note": "资料或网页引用 help.nflxext.com", "legacy": ["Surge/Media/Netflix.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,netflix.ca", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.netflix.com", "url": "https://www.netflix.com/", "note": "Netflix 地区站、制片厂、技术博客与投资者关系域（DoH 核验）", "legacy": ["Surge/Media/Netflix.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,netflix.com.au", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.netflix.com", "url": "https://www.netflix.com/", "note": "Netflix 地区站、制片厂、技术博客与投资者关系域（DoH 核验）", "legacy": ["Surge/Media/Netflix.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,netflixinvestor.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.netflix.com", "url": "https://www.netflix.com/", "note": "Netflix 地区站、制片厂、技术博客与投资者关系域（DoH 核验）", "legacy": ["Surge/Media/Netflix.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,netflixtechblog.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.netflix.com", "url": "https://www.netflix.com/", "note": "Netflix 地区站、制片厂、技术博客与投资者关系域（DoH 核验）", "legacy": ["Surge/Media/Netflix.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,netflixstudios.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.netflix.com", "url": "https://www.netflix.com/", "note": "Netflix 地区站、制片厂、技术博客与投资者关系域（DoH 核验）", "legacy": ["Surge/Media/Netflix.list:14"]},
+    {"rule": "DOMAIN-SUFFIX,netflix.com.sg", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.netflix.com", "url": "https://www.netflix.com/", "note": "Netflix 新加坡区域域补全（ns.netflix.net，DoH 核验）", "legacy": ["Surge/Media/Netflix.list:15"]}
+  ]
+}

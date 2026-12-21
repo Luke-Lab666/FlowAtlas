@@ -1,0 +1,12 @@
+{
+  "id": "Google/GoogleTV",
+  "name": "Google TV",
+  "entry": "tv.google",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,tv.google", "role": "入口", "source": "第十七阶段 · Google 全球官方域名清单与生态全家桶根后缀升格 · about.google", "url": "https://about.google/products/", "note": "Google 官方 .google 品牌域及经 ns*.google.com / zdns.google 核验的第一方产品与历史域补全（DoH 核验）", "legacy": ["Surge/Google/Search.list:219"]}
+  ]
+}

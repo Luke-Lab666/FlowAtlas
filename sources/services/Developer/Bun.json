@@ -1,0 +1,13 @@
+{
+  "id": "Developer/Bun",
+  "name": "Bun",
+  "entry": "bun.sh",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,bun.sh", "role": "入口", "source": "第十三阶段 · bun.sh", "url": "https://bun.sh/", "note": "Bun 运行时官方域（DoH 已核验）", "legacy": ["Surge/Developer/Bun.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,bun.com", "role": "官方域名（含子域）", "source": "第十三阶段 · bun.sh", "url": "https://bun.sh/", "note": "Bun 运行时官方域（DoH 已核验）", "legacy": ["Surge/Developer/Bun.list:2"]}
+  ]
+}

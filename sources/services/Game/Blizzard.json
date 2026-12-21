@@ -1,0 +1,16 @@
+{
+  "id": "Game/Blizzard",
+  "name": "暴雪 Battle.net",
+  "entry": "blizzard.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,blizzard.com", "role": "入口", "source": "第一阶段补充依据 · www.blizzard.com", "url": "https://www.blizzard.com", "note": "官方入口 www.blizzard.com", "legacy": ["Surge/Game/Blizzard.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,battle.net", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.blizzard.com", "url": "https://www.blizzard.com", "note": "资料或网页引用 battle.net", "legacy": ["Surge/Game/Blizzard.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,blzstatic.com", "role": "静态资源/CDN", "source": "第九阶段复核 · 战网导航脚本", "url": "https://navbar.blizzard.com/static/v1/nav-battlenet.js", "note": "的 _detectCDN 识别根域及带点边界的子域。账号页的响应头在 img-src 中允许 catalog.blzstatic.com。", "legacy": ["Surge/Game/Blizzard.list:3", "Specific/Game/BlizzardDownload.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,blz-contentstack.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.blizzard.com", "url": "https://www.blizzard.com/", "note": "暴雪娱乐旗下暗黑、炉石、守望先锋、星际、魔兽官网与内容分发域（DoH 核验）", "legacy": ["Surge/Game/Blizzard.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,blizzcon.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.blizzard.com", "url": "https://www.blizzard.com/", "note": "暴雪娱乐炉石/暗黑不朽/暴雪嘉年华官方域补全（DoH 核验）", "legacy": ["Surge/Game/Blizzard.list:16"]}
+  ]
+}

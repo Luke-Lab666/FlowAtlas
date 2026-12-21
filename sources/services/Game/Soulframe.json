@@ -1,0 +1,12 @@
+{
+  "id": "Game/Soulframe",
+  "name": "Soulframe",
+  "entry": "soulframe.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,soulframe.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.warframe.com", "url": "https://www.warframe.com/", "note": "Warframe 开发商 Digital Extremes 官方域补全（DoH 核验）", "legacy": ["Surge/Game/Warframe.list:5"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Game/ZZZCN",
+  "name": "绝区零（国服）",
+  "entry": "zzz.mihoyo.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,juequling.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.mihoyo.com", "url": "https://www.mihoyo.com/", "note": "米哈游国服绝区零/原神官方域补全（DoH 核验）", "legacy": ["Surge/Game/MiHoYo.list:6"]}
+  ]
+}

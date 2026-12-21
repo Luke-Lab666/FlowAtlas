@@ -1,0 +1,21 @@
+{
+  "id": "Game/GOG",
+  "name": "GOG",
+  "entry": "gogalaxy.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": ["E-15 GOG.com 与 GOG Galaxy 合并"],
+  "rules": [
+    {"rule": "DOMAIN,www.gog.com", "role": "业务主机", "source": "第四阶段 · www.gog.com", "url": "https://www.gog.com", "legacy": ["Surge/Game/GOG.list:1"]},
+    {"rule": "DOMAIN,login.gog.com", "role": "账号登录", "source": "第四阶段 · www.gog.com", "url": "https://www.gog.com", "legacy": ["Surge/Game/GOG.list:2"]},
+    {"rule": "DOMAIN,api.gog.com", "role": "接口", "source": "第四阶段 · www.gog.com", "url": "https://www.gog.com", "legacy": ["Surge/Game/GOG.list:3"]},
+    {"rule": "DOMAIN,images.gog.com", "role": "静态资源/CDN", "source": "第四阶段 · www.gog.com", "url": "https://www.gog.com", "legacy": ["Surge/Game/GOG.list:4"]},
+    {"rule": "DOMAIN,gog.com", "role": "业务主机", "source": "第十三阶段 · gog.com", "url": "https://gog.com/", "note": "HTTPS 301 跳转至 www.gog.com", "legacy": ["Surge/Game/GOG.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,gogalaxy.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.gog.com", "url": "https://www.gog.com/", "note": "GOG Galaxy 与母公司 CD PROJEKT RED 旗下游戏官方域补全（DoH 核验）", "legacy": ["Surge/Game/GOG.list:6"]},
+    {"rule": "DOMAIN,webinstallers.gog-statics.com", "role": "静态资源/CDN", "source": "第四阶段 · www.gog.com", "url": "https://www.gog.com", "legacy": ["Surge/Game/GOGDownload.list:1"]},
+    {"rule": "DOMAIN,auth.gog.com", "role": "账号登录", "source": "第四阶段 · www.gog.com", "url": "https://www.gog.com/galaxy", "legacy": ["Surge/Game/GOGGalaxy.list:1"]},
+    {"rule": "DOMAIN,content-system.gog.com", "role": "静态资源/CDN", "source": "第四阶段 · www.gog.com", "url": "https://www.gog.com/galaxy", "legacy": ["Surge/Game/GOGGalaxy.list:2"]},
+    {"rule": "DOMAIN,gogalaxy.gog-statics.com", "role": "静态资源/CDN", "source": "第四阶段 · www.gog.com", "url": "https://www.gog.com/galaxy", "legacy": ["Surge/Game/GOGGalaxy.list:3"]}
+  ]
+}

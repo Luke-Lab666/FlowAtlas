@@ -1,0 +1,12 @@
+{
+  "id": "Game/Valorant",
+  "name": "无畏契约（国际服）",
+  "entry": "playvalorant.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,playvalorant.com", "role": "入口", "source": "第一阶段补充依据 · playvalorant.com", "url": "https://playvalorant.com", "note": "官方入口 playvalorant.com", "legacy": ["Surge/Game/RiotGames.list:4"]}
+  ]
+}

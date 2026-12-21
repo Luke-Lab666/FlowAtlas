@@ -1,0 +1,13 @@
+{
+  "id": "Knowledge/Coursera",
+  "name": "Coursera",
+  "entry": "coursera.org",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,coursera.org", "role": "入口", "source": "第一阶段补充依据 · www.coursera.org", "url": "https://www.coursera.org", "note": "官方入口 www.coursera.org", "legacy": ["Surge/Knowledge/Coursera.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,coursera.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.coursera.org", "url": "https://www.coursera.org/", "note": "Coursera .com 官方跳转域补全（DoH 核验）", "legacy": ["Surge/Knowledge/Coursera.list:2"]}
+  ]
+}

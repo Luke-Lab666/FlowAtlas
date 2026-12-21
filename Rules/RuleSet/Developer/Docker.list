@@ -1,0 +1,6 @@
+# FlowAtlas · Docker（Developer/Docker） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN-SUFFIX,docker.com
+DOMAIN-SUFFIX,docker.io
+DOMAIN,docker-pinata-support.s3.amazonaws.com
+DOMAIN-SUFFIX,dhi.io
+DOMAIN-SUFFIX,dockerstatic.com

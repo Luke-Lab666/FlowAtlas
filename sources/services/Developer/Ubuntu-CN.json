@@ -1,0 +1,12 @@
+{
+  "id": "Developer/Ubuntu-CN",
+  "name": "Ubuntu 中国",
+  "entry": "cn.ubuntu.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,cn.ubuntu.com", "role": "入口", "source": "服务覆盖复查 · ubuntu.com", "url": "https://ubuntu.com/", "note": "官网链接或资源引用", "legacy": ["Surge/Developer/Ubuntu.list:2"]}
+  ]
+}

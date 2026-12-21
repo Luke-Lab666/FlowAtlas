@@ -1,0 +1,13 @@
+{
+  "id": "AI/NotebookLM",
+  "name": "NotebookLM",
+  "entry": "notebooklm.google.com",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,notebooklm.google.com", "role": "入口", "source": "第四阶段 · notebooklm.google.com", "url": "https://notebooklm.google.com", "legacy": ["Surge/AI/NotebookLM.list:1"]},
+    {"rule": "DOMAIN,notebook.google.com", "role": "业务主机", "source": "第四阶段 · notebooklm.google.com", "url": "https://notebooklm.google.com", "legacy": ["Surge/AI/NotebookLM.list:2"]}
+  ]
+}

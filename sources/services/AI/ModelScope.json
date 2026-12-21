@@ -1,0 +1,12 @@
+{
+  "id": "AI/ModelScope",
+  "name": "魔搭社区",
+  "entry": "modelscope.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,modelscope.cn", "role": "入口", "source": "第十三阶段 · modelscope.cn", "url": "https://modelscope.cn/", "note": "阿里魔搭社区与模型推理接口官方域（DoH 已核验）", "legacy": ["Surge/AI/ModelScope.list:1"]}
+  ]
+}

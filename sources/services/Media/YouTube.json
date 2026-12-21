@@ -1,0 +1,33 @@
+{
+  "id": "Media/YouTube",
+  "name": "YouTube",
+  "entry": "youtube.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": ["@Google-Shared"],
+  "notes": ["E-13 music.youtube.com / studio.youtube.com / tv.youtube.com 在 .youtube.com 后缀内"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,youtube.com", "role": "入口", "source": "第一阶段补充依据 · support.google.com", "url": "https://support.google.com/a/answer/6214622?hl=en", "note": "资料或网页引用 youtube.com", "legacy": ["Surge/Media/YouTube.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,youtube-nocookie.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · support.google.com", "url": "https://support.google.com/youtube/answer/171780?hl=en", "note": "资料或网页引用 youtube-nocookie.com", "legacy": ["Surge/Media/YouTube.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,youtu.be", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · support.google.com", "url": "https://support.google.com/a/answer/6214622?hl=en", "note": "资料或网页引用 youtu.be", "legacy": ["Surge/Media/YouTube.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,ytimg.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · support.google.com", "url": "https://support.google.com/youtube/answer/171780?hl=en", "note": "资料或网页引用 i.ytimg.com", "legacy": ["Surge/Media/YouTube.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,googlevideo.com", "role": "官方域名（含子域）", "source": "第五阶段复核 · YouTube 嵌入页", "url": "https://www.youtube-nocookie.com/embed/jNQXAC9IVRw", "note": "、官方播放器、官方博客 播放器明确匹配该后缀并使用 redirector.googlevideo.com。官方博客的内容安全策略也列出通配域。", "legacy": ["Surge/Media/YouTube.list:5", "Specific/Media/YouTubeVideoCDN.list:1"]},
+    {"rule": "DOMAIN,youtubei.googleapis.com", "role": "业务主机", "source": "第一阶段补充依据 · support.google.com", "url": "https://support.google.com/a/answer/6214622?hl=en", "note": "资料或网页引用 youtubei.googleapis.com", "legacy": ["Surge/Media/YouTube.list:6"]},
+    {"rule": "DOMAIN,youtube.googleapis.com", "role": "业务主机", "source": "第一阶段补充依据 · developers.google.com", "url": "https://developers.google.com/youtube/v3/docs/videos/list", "note": "资料或网页引用 youtube.googleapis.com", "legacy": ["Surge/Media/YouTube.list:7"]},
+    {"rule": "DOMAIN,yt3.ggpht.com", "role": "业务主机", "source": "第五阶段复核 · YouTube 官方播放器", "url": "https://www.youtube-nocookie.com/s/player/32ecd6ef/player_embed_tcl.vflset/en_US/base.js", "note": "图片地址匹配表达式包含 yt[3-4] 与 ggpht.com 的组合，仅确认已有的 yt3 主机。", "legacy": ["Surge/Media/YouTube.list:8"]},
+    {"rule": "DOMAIN,yt3.googleusercontent.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · youtube.com/@Google", "url": "https://www.youtube.com/@Google", "note": "YouTube 官方频道页加载的频道头像与横幅资源域（DoH 已核验）", "legacy": ["Surge/Media/YouTube.list:9"]},
+    {"rule": "DOMAIN,youtubeanalytics.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Media/YouTube.list:10"]},
+    {"rule": "DOMAIN,youtubereporting.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Media/YouTube.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,yt.be", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.youtube.com", "url": "https://www.youtube.com/", "note": "YouTube 短链、教育/游戏/Go 衍生域、UI 接口与头像 CDN（DoH 核验）", "legacy": ["Surge/Media/YouTube.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,youtubeeducation.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.youtube.com", "url": "https://www.youtube.com/", "note": "YouTube 短链、教育/游戏/Go 衍生域、UI 接口与头像 CDN（DoH 核验）", "legacy": ["Surge/Media/YouTube.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,youtubegaming.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.youtube.com", "url": "https://www.youtube.com/", "note": "YouTube 短链、教育/游戏/Go 衍生域、UI 接口与头像 CDN（DoH 核验）", "legacy": ["Surge/Media/YouTube.list:14"]},
+    {"rule": "DOMAIN-SUFFIX,youtubego.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.youtube.com", "url": "https://www.youtube.com/", "note": "YouTube 短链、教育/游戏/Go 衍生域、UI 接口与头像 CDN（DoH 核验）", "legacy": ["Surge/Media/YouTube.list:15"]},
+    {"rule": "DOMAIN-SUFFIX,youtube-ui.l.google.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.youtube.com", "url": "https://www.youtube.com/", "note": "YouTube 短链、教育/游戏/Go 衍生域、UI 接口与头像 CDN（DoH 核验）", "legacy": ["Surge/Media/YouTube.list:16"]},
+    {"rule": "DOMAIN,yt4.ggpht.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.youtube.com", "url": "https://www.youtube.com/", "note": "YouTube 短链、教育/游戏/Go 衍生域、UI 接口与头像 CDN（DoH 核验）", "legacy": ["Surge/Media/YouTube.list:17"]},
+    {"rule": "DOMAIN,yt4.googleusercontent.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.youtube.com", "url": "https://www.youtube.com/", "note": "YouTube 官方附属域、头像资源主机及播放反爬校验接口补全（ns*.google.com，DoH 核验）", "legacy": ["Surge/Media/YouTube.list:18"]},
+    {"rule": "DOMAIN-SUFFIX,withyoutube.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.youtube.com", "url": "https://www.youtube.com/", "note": "YouTube 官方附属域、头像资源主机及播放反爬校验接口补全（ns*.google.com，DoH 核验）", "legacy": ["Surge/Media/YouTube.list:19"]},
+    {"rule": "DOMAIN-SUFFIX,youtubefanfest.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.youtube.com", "url": "https://www.youtube.com/", "note": "YouTube 官方附属域、头像资源主机及播放反爬校验接口补全（ns*.google.com，DoH 核验）", "legacy": ["Surge/Media/YouTube.list:20"]},
+    {"rule": "DOMAIN-SUFFIX,youtubemobilesupport.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.youtube.com", "url": "https://www.youtube.com/", "note": "YouTube 官方附属域、头像资源主机及播放反爬校验接口补全（ns*.google.com，DoH 核验）", "legacy": ["Surge/Media/YouTube.list:21"]},
+    {"rule": "DOMAIN,jnn-pa.googleapis.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.youtube.com", "url": "https://www.youtube.com/", "note": "YouTube 官方附属域、头像资源主机及播放反爬校验接口补全（ns*.google.com，DoH 核验）", "legacy": ["Surge/Media/YouTube.list:22"]}
+  ]
+}

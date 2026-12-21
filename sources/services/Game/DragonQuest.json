@@ -1,0 +1,12 @@
+{
+  "id": "Game/DragonQuest",
+  "name": "勇者斗恶龙",
+  "entry": "dragonquest.jp",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,dragonquest.jp", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.square-enix.com", "url": "https://www.square-enix.com/", "note": "Square Enix 日本站、短链与旗下经典游戏官方域补全（DoH 核验）", "legacy": ["Surge/Game/SquareEnix.list:6"]}
+  ]
+}

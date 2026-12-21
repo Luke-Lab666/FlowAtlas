@@ -1,0 +1,15 @@
+{
+  "id": "Microsoft/Copilot",
+  "name": "Copilot",
+  "entry": "copilot.microsoft.com",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": ["@Microsoft-Shared"],
+  "notes": ["E-12 copilot.cloud.microsoft 属 Microsoft 365 Copilot 还是消费版 Copilot"],
+  "rules": [
+    {"rule": "DOMAIN,copilot.microsoft.com", "role": "入口", "source": "第一阶段补充依据 · copilot.microsoft.com", "url": "https://copilot.microsoft.com", "note": "copilot.microsoft.com → copilot.com", "legacy": ["Surge/Microsoft/Copilot.list:1"]},
+    {"rule": "DOMAIN,copilot.cloud.microsoft", "role": "业务主机", "source": "第一阶段补充依据 · copilot.cloud.microsoft", "url": "https://copilot.cloud.microsoft", "note": "官方入口 copilot.cloud.microsoft", "legacy": ["Surge/Microsoft/Copilot.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,copilot.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · copilot.microsoft.com", "url": "https://copilot.microsoft.com/", "note": "Microsoft Copilot 与 Cortana 官方后缀升级补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Copilot.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,cortana.ai", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · copilot.microsoft.com", "url": "https://copilot.microsoft.com/", "note": "Microsoft Copilot 与 Cortana 官方后缀升级补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Copilot.list:4"]}
+  ]
+}

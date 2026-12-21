@@ -1,0 +1,13 @@
+{
+  "id": "Media/Deezer",
+  "name": "Deezer",
+  "entry": "deezer.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,deezer.com", "role": "入口", "source": "第一阶段补充依据 · apps.apple.com", "url": "https://apps.apple.com/us/app/deezer-music-podcast-player/id292738169", "note": "应用商店内开发者提供的链接", "legacy": ["Surge/Media/Deezer.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,dzcdn.net", "role": "静态资源/CDN", "source": "第一阶段补充依据 · en.deezercommunity.com", "url": "https://en.deezercommunity.com/", "note": "资料或网页引用 cdn-files.dzcdn.net", "legacy": ["Surge/Media/Deezer.list:2"]}
+  ]
+}

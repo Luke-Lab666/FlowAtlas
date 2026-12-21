@@ -1,0 +1,9 @@
+# FlowAtlas · Grab（Transit/Grab） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,www.grab.com
+DOMAIN,assets.grab.com
+DOMAIN,grabmaps.grab.com
+DOMAIN,help.grab.com
+DOMAIN,grab.com
+DOMAIN-SUFFIX,grabtaxi.com
+DOMAIN-SUFFIX,myteksi.com
+DOMAIN-SUFFIX,grabpay.com

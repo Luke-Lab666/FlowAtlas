@@ -1,0 +1,14 @@
+{
+  "id": "Productivity/Bitwarden",
+  "name": "Bitwarden",
+  "entry": "bitwarden.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,bitwarden.com", "role": "入口", "source": "第十三阶段 · bitwarden.com", "url": "https://bitwarden.com/", "note": "Bitwarden 国际与欧洲区官方密码库域（DoH 已核验）", "legacy": ["Surge/Productivity/Bitwarden.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,bitwarden.eu", "role": "官方域名（含子域）", "source": "第十三阶段 · bitwarden.com", "url": "https://bitwarden.com/", "note": "Bitwarden 国际与欧洲区官方密码库域（DoH 已核验）", "legacy": ["Surge/Productivity/Bitwarden.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,bitwarden.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · bitwarden.com", "url": "https://bitwarden.com/", "note": "Bitwarden 官方基础设施域 bitwarden.net 补全（DoH 核验）", "legacy": ["Surge/Productivity/Bitwarden.list:3"]}
+  ]
+}

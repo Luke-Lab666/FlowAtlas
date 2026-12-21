@@ -1,0 +1,12 @@
+{
+  "id": "Game/Diablo4",
+  "name": "暗黑破坏神 IV",
+  "entry": "diablo4.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,diablo4.com", "role": "入口", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.blizzard.com", "url": "https://www.blizzard.com/", "note": "暴雪娱乐旗下暗黑、炉石、守望先锋、星际、魔兽官网与内容分发域（DoH 核验）", "legacy": ["Surge/Game/Blizzard.list:6"]}
+  ]
+}

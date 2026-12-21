@@ -1,0 +1,18 @@
+{
+  "id": "Network/UbuntuTime",
+  "name": "UbuntuTime",
+  "entry": "ntp.ubuntu.com",
+  "region": "global",
+  "scene": null,
+  "shared": [],
+  "notes": ["E-05 批复 B：不进任何场景聚合，只提供主库"],
+  "rules": [
+    {"rule": "DOMAIN,ntp.ubuntu.com", "role": "入口", "source": "第四阶段 · documentation.ubuntu.com", "url": "https://documentation.ubuntu.com/server/how-to/networking/chrony-client/", "legacy": ["Surge/Network/UbuntuTime.list:1"]},
+    {"rule": "DOMAIN,1.ntp.ubuntu.com", "role": "业务主机", "source": "第四阶段 · documentation.ubuntu.com", "url": "https://documentation.ubuntu.com/server/how-to/networking/chrony-client/", "legacy": ["Surge/Network/UbuntuTime.list:2"]},
+    {"rule": "DOMAIN,2.ntp.ubuntu.com", "role": "业务主机", "source": "第四阶段 · documentation.ubuntu.com", "url": "https://documentation.ubuntu.com/server/how-to/networking/chrony-client/", "legacy": ["Surge/Network/UbuntuTime.list:3"]},
+    {"rule": "DOMAIN,3.ntp.ubuntu.com", "role": "业务主机", "source": "第四阶段 · documentation.ubuntu.com", "url": "https://documentation.ubuntu.com/server/how-to/networking/chrony-client/", "legacy": ["Surge/Network/UbuntuTime.list:4"]},
+    {"rule": "DOMAIN,4.ntp.ubuntu.com", "role": "业务主机", "source": "第四阶段 · documentation.ubuntu.com", "url": "https://documentation.ubuntu.com/server/how-to/networking/chrony-client/", "legacy": ["Surge/Network/UbuntuTime.list:5"]},
+    {"rule": "DOMAIN,ntp-bootstrap.ubuntu.com", "role": "业务主机", "source": "第四阶段 · documentation.ubuntu.com", "url": "https://documentation.ubuntu.com/server/how-to/networking/chrony-client/", "legacy": ["Surge/Network/UbuntuTime.list:6"]},
+    {"rule": "DOMAIN,ipv6.ntp.ubuntu.com", "role": "业务主机", "source": "第四阶段 · documentation.ubuntu.com", "url": "https://documentation.ubuntu.com/server/how-to/networking/chrony-client/", "legacy": ["Surge/Network/UbuntuTime.list:7"]}
+  ]
+}

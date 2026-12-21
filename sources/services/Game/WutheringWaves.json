@@ -1,0 +1,13 @@
+{
+  "id": "Game/WutheringWaves",
+  "name": "鸣潮",
+  "entry": "aki-game.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,aki-game.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.kurogames.com", "url": "https://www.kurogames.com/", "note": "库洛游戏 / 鸣潮（Aki）官方服务与资源域补全（DoH 核验）", "legacy": ["Surge/Game/WutheringWaves.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,aki-game.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.kurogames.com", "url": "https://www.kurogames.com/", "note": "库洛游戏 / 鸣潮（Aki）官方服务与资源域补全（DoH 核验）", "legacy": ["Surge/Game/WutheringWaves.list:5"]}
+  ]
+}

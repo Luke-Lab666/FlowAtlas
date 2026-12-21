@@ -1,0 +1,12 @@
+{
+  "id": "China/Yingyongbao",
+  "name": "应用宝",
+  "entry": "sj.qq.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,myapp.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · im.qq.com", "url": "https://im.qq.com/", "note": "QQ 与 QQ 空间图床 CDN、应用宝、短链、QQ 邮箱辅助域及核心非冲突 qq.com 主机（ns1.qq.com / DoH 核验）", "legacy": ["Surge/China/QQ.list:20"]}
+  ]
+}

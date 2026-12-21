@@ -1,0 +1,24 @@
+{
+  "id": "Travel/Skyscanner",
+  "name": "天巡",
+  "entry": "skyscanner.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,skyscanner.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · skyscanner.com", "url": "https://skyscanner.com/", "note": "单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验）", "legacy": ["Surge/Travel/Skyscanner.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,skyscanner.net", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · skyscanner.com", "url": "https://skyscanner.com/", "note": "单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验）", "legacy": ["Surge/Travel/Skyscanner.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,skyscanner.co.uk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.skyscanner.com", "url": "https://www.skyscanner.com/", "note": "Skyscanner 全球各地区站与静态资源域 skyscnr.com 补全（DoH 核验）", "legacy": ["Surge/Travel/Skyscanner.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,skyscanner.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.skyscanner.com", "url": "https://www.skyscanner.com/", "note": "Skyscanner 全球各地区站与静态资源域 skyscnr.com 补全（DoH 核验）", "legacy": ["Surge/Travel/Skyscanner.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,skyscanner.com.hk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.skyscanner.com", "url": "https://www.skyscanner.com/", "note": "Skyscanner 全球各地区站与静态资源域 skyscnr.com 补全（DoH 核验）", "legacy": ["Surge/Travel/Skyscanner.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,skyscanner.com.sg", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.skyscanner.com", "url": "https://www.skyscanner.com/", "note": "Skyscanner 全球各地区站与静态资源域 skyscnr.com 补全（DoH 核验）", "legacy": ["Surge/Travel/Skyscanner.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,skyscanner.com.tw", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.skyscanner.com", "url": "https://www.skyscanner.com/", "note": "Skyscanner 全球各地区站与静态资源域 skyscnr.com 补全（DoH 核验）", "legacy": ["Surge/Travel/Skyscanner.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,skyscanner.de", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.skyscanner.com", "url": "https://www.skyscanner.com/", "note": "Skyscanner 全球各地区站与静态资源域 skyscnr.com 补全（DoH 核验）", "legacy": ["Surge/Travel/Skyscanner.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,skyscanner.fr", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.skyscanner.com", "url": "https://www.skyscanner.com/", "note": "Skyscanner 全球各地区站与静态资源域 skyscnr.com 补全（DoH 核验）", "legacy": ["Surge/Travel/Skyscanner.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,skyscanner.com.au", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.skyscanner.com", "url": "https://www.skyscanner.com/", "note": "Skyscanner 全球各地区站与静态资源域 skyscnr.com 补全（DoH 核验）", "legacy": ["Surge/Travel/Skyscanner.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,skyscanner.ca", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.skyscanner.com", "url": "https://www.skyscanner.com/", "note": "Skyscanner 全球各地区站与静态资源域 skyscnr.com 补全（DoH 核验）", "legacy": ["Surge/Travel/Skyscanner.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,skyscanner.co.kr", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.skyscanner.com", "url": "https://www.skyscanner.com/", "note": "Skyscanner 全球各地区站与静态资源域 skyscnr.com 补全（DoH 核验）", "legacy": ["Surge/Travel/Skyscanner.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,skyscnr.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.skyscanner.com", "url": "https://www.skyscanner.com/", "note": "Skyscanner 全球各地区站与静态资源域 skyscnr.com 补全（DoH 核验）", "legacy": ["Surge/Travel/Skyscanner.list:13"]}
+  ]
+}

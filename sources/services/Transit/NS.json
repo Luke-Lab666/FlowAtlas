@@ -1,0 +1,12 @@
+{
+  "id": "Transit/NS",
+  "name": "荷兰铁路",
+  "entry": "ns.nl",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,ns.nl", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · ns.nl", "url": "https://ns.nl/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Transit/NS.list:1"]}
+  ]
+}

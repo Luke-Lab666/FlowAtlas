@@ -1,0 +1,22 @@
+# FlowAtlas · Windows 系统服务（待批 E-02）（Microsoft/Windows-System） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,checkappexec.microsoft.com
+DOMAIN,data-edge.smartscreen.microsoft.com
+DOMAIN,definitionupdates.microsoft.com
+DOMAIN,nav-edge.smartscreen.microsoft.com
+DOMAIN,ping-edge.smartscreen.microsoft.com
+DOMAIN,wdcp.microsoft.com
+DOMAIN,adl.windows.com
+DOMAIN,fs.microsoft.com
+DOMAIN,inference.location.live.net
+DOMAIN-SUFFIX,msftconnecttest.com
+DOMAIN-SUFFIX,msftncsi.com
+DOMAIN-SUFFIX,wns.windows.com
+DOMAIN-SUFFIX,activity.windows.com
+DOMAIN-SUFFIX,gfx.ms
+DOMAIN-SUFFIX,windowsupdate.com
+DOMAIN-SUFFIX,windowsupdate.microsoft.com
+DOMAIN-SUFFIX,update.microsoft.com
+DOMAIN-SUFFIX,delivery.mp.microsoft.com
+DOMAIN,crl.microsoft.com
+DOMAIN,mscrl.microsoft.com
+DOMAIN,oneocsp.microsoft.com

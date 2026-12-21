@@ -1,0 +1,12 @@
+{
+  "id": "AI/Jules",
+  "name": "Jules",
+  "entry": "jules.google.com",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,jules.google.com", "role": "入口", "source": "第十三阶段 · aistudio.google.com", "url": "https://aistudio.google.com/", "note": "Google AI Studio 后端接口与 Jules 编码助手官方主机（DoH 已核验）", "legacy": ["Surge/AI/Gemini.list:6"]}
+  ]
+}

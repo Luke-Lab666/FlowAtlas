@@ -1,0 +1,13 @@
+{
+  "id": "Media/Tidal",
+  "name": "Tidal",
+  "entry": "tidal.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,tidal.com", "role": "入口", "source": "第一阶段补充依据 · tidal.com", "url": "https://tidal.com", "note": "官方入口 tidal.com", "legacy": ["Surge/Media/Tidal.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,tidalhifi.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · tidalhifi.com", "url": "https://tidalhifi.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Media/Tidal.list:2"]}
+  ]
+}

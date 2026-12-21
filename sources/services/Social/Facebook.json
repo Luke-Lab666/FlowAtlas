@@ -1,0 +1,24 @@
+{
+  "id": "Social/Facebook",
+  "name": "Facebook",
+  "entry": "facebook.com",
+  "region": "global",
+  "scene": "社交",
+  "shared": ["@Meta-Shared"],
+  "notes": ["E-12 Workplace 已于 2026 年停运，workplace.com 是否保留"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,facebook.com", "role": "入口", "source": "第一阶段补充依据 · www.facebook.com", "url": "https://www.facebook.com", "note": "官方入口 www.facebook.com", "legacy": ["Surge/Social/Facebook.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,facebook.net", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · connect.facebook.net", "url": "https://connect.facebook.net/en_US/sdk.js", "note": "官方 SDK 主机 connect.facebook.net", "legacy": ["Surge/Social/Facebook.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,fbcdn.net", "role": "静态资源/CDN", "source": "第一阶段补充依据 · www.facebook.com", "url": "https://www.facebook.com", "note": "资料或网页引用 static.xx.fbcdn.net", "legacy": ["Surge/Social/Facebook.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,fb.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · fb.com", "url": "https://fb.com", "note": "fb.com → www.facebook.com", "legacy": ["Surge/Social/Facebook.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,fb.me", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · fb.me", "url": "https://fb.me", "note": "fb.me → www.facebook.com", "legacy": ["Surge/Social/Facebook.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,fbsbx.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.facebook.com", "url": "https://www.facebook.com/", "note": "Meta / Facebook 官方短链、媒体 CDN、Oculus、Workplace 与主站入口（a.ns.facebook.com / DoH 核验）", "legacy": ["Surge/Social/Facebook.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,fb.watch", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.facebook.com", "url": "https://www.facebook.com/", "note": "Meta / Facebook 官方短链、媒体 CDN、Oculus、Workplace 与主站入口（a.ns.facebook.com / DoH 核验）", "legacy": ["Surge/Social/Facebook.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,fb.gg", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.facebook.com", "url": "https://www.facebook.com/", "note": "Meta / Facebook 官方短链、媒体 CDN、Oculus、Workplace 与主站入口（a.ns.facebook.com / DoH 核验）", "legacy": ["Surge/Social/Facebook.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,fbcdn.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.facebook.com", "url": "https://www.facebook.com/", "note": "Meta / Facebook 官方短链、媒体 CDN、Oculus、Workplace 与主站入口（a.ns.facebook.com / DoH 核验）", "legacy": ["Surge/Social/Facebook.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,workplace.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.facebook.com", "url": "https://www.facebook.com/", "note": "Meta / Facebook 官方短链、媒体 CDN、Oculus、Workplace 与主站入口（a.ns.facebook.com / DoH 核验）", "legacy": ["Surge/Social/Facebook.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,fb.audio", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.facebook.com", "url": "https://www.facebook.com/", "note": "Meta / Facebook 音频、短链与认证域补全（*.ns.facebook.com，DoH 核验）", "legacy": ["Surge/Social/Facebook.list:16"]},
+    {"rule": "DOMAIN-SUFFIX,fburl.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.facebook.com", "url": "https://www.facebook.com/", "note": "Meta / Facebook 音频、短链与认证域补全（*.ns.facebook.com，DoH 核验）", "legacy": ["Surge/Social/Facebook.list:17"]},
+    {"rule": "DOMAIN-SUFFIX,accountkit.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.facebook.com", "url": "https://www.facebook.com/", "note": "Meta / Facebook 音频、短链与认证域补全（*.ns.facebook.com，DoH 核验）", "legacy": ["Surge/Social/Facebook.list:18"]}
+  ]
+}

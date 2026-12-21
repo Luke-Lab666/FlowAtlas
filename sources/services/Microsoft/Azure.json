@@ -1,0 +1,21 @@
+{
+  "id": "Microsoft/Azure",
+  "name": "Azure",
+  "entry": "portal.azure.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": ["@Microsoft-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,azure.microsoft.com", "role": "业务主机", "source": "第一阶段补充依据 · azure.microsoft.com", "url": "https://azure.microsoft.com", "note": "官方入口 azure.microsoft.com", "legacy": ["Surge/Microsoft/Azure.list:1"]},
+    {"rule": "DOMAIN,portal.azure.com", "role": "入口", "source": "第一阶段补充依据 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/azure/azure-portal/azure-portal-overview", "note": "资料或网页引用 portal.azure.com", "legacy": ["Surge/Microsoft/Azure.list:2"]},
+    {"rule": "DOMAIN,management.azure.com", "role": "业务主机", "source": "第一阶段补充依据 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/rest/api/resources/subscriptions/list", "note": "资料或网页引用 management.azure.com", "legacy": ["Surge/Microsoft/Azure.list:3"]},
+    {"rule": "DOMAIN,adf.azure.com", "role": "业务主机", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/azure/azure-portal/azure-portal-safelist-urls", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Azure.list:4"]},
+    {"rule": "DOMAIN,cosmos.azure.com", "role": "业务主机", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/azure/azure-portal/azure-portal-safelist-urls", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Azure.list:9"]},
+    {"rule": "DOMAIN,functions.azure.com", "role": "业务主机", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/azure/azure-portal/azure-portal-safelist-urls", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Azure.list:12"]},
+    {"rule": "DOMAIN,shell.azure.com", "role": "业务主机", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/azure/azure-portal/azure-portal-safelist-urls", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Azure.list:14"]},
+    {"rule": "DOMAIN,ux.console.azure.com", "role": "业务主机", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/azure/azure-portal/azure-portal-safelist-urls", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Azure.list:15"]},
+    {"rule": "DOMAIN-SUFFIX,azure.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · azure.microsoft.com", "url": "https://azure.microsoft.com/", "note": "Azure 官方服务域与 M365 安全控制台补全（保留多租户边界，DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Azure.list:19"]},
+    {"rule": "DOMAIN-SUFFIX,azure-apim.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · azure.microsoft.com", "url": "https://azure.microsoft.com/", "note": "Azure 官方服务域与 M365 安全控制台补全（保留多租户边界，DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Azure.list:20"]}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "Media/Vimeo",
+  "name": "Vimeo",
+  "entry": "vimeo.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,vimeo.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · vimeo.com", "url": "https://vimeo.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Media/Vimeo.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,vimeocdn.com", "role": "静态资源/CDN", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · vimeo.com", "url": "https://vimeo.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Media/Vimeo.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,vhx.tv", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · vimeo.com", "url": "https://vimeo.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Media/Vimeo.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,livestream.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · vimeo.com", "url": "https://vimeo.com/", "note": "Vimeo 旗下 Livestream 与 Vimeo Pro 域补全（DoH 核验）", "legacy": ["Surge/Media/Vimeo.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,vimeopro.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · vimeo.com", "url": "https://vimeo.com/", "note": "Vimeo 旗下 Livestream 与 Vimeo Pro 域补全（DoH 核验）", "legacy": ["Surge/Media/Vimeo.list:5"]}
+  ]
+}

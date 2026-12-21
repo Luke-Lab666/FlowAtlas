@@ -1,0 +1,20 @@
+{
+  "id": "Media/TencentVideo",
+  "name": "腾讯视频",
+  "entry": "v.qq.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Tencent-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,v.qq.com", "role": "入口", "source": "第一阶段补充依据 · v.qq.com", "url": "https://v.qq.com", "note": "官方入口 v.qq.com", "legacy": ["Surge/Media/TencentVideo.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,video.qq.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · video.qq.com", "url": "https://video.qq.com", "note": "video.qq.com → v.qq.com", "legacy": ["Surge/Media/TencentVideo.list:2"]},
+    {"rule": "DOMAIN,film.qq.com", "role": "业务主机", "source": "服务覆盖复查 · v.qq.com", "url": "https://v.qq.com/channel/movie", "note": "官网链接或资源引用", "legacy": ["Surge/Media/TencentVideo.list:3"]},
+    {"rule": "DOMAIN,puui.qpic.cn", "role": "业务主机", "source": "服务覆盖复查 · v.qq.com", "url": "https://v.qq.com/channel/movie", "note": "官网链接或资源引用", "legacy": ["Surge/Media/TencentVideo.list:4"]},
+    {"rule": "DOMAIN,tv.puui.qpic.cn", "role": "业务主机", "source": "服务覆盖复查 · v.qq.com", "url": "https://v.qq.com/channel/movie", "note": "官网链接或资源引用", "legacy": ["Surge/Media/TencentVideo.list:5"]},
+    {"rule": "DOMAIN,vfiles.gtimg.cn", "role": "静态资源/CDN", "source": "服务覆盖复查 · v.qq.com", "url": "https://v.qq.com/channel/movie", "note": "官网链接或资源引用", "legacy": ["Surge/Media/TencentVideo.list:6"]},
+    {"rule": "DOMAIN,vm.gtimg.cn", "role": "静态资源/CDN", "source": "服务覆盖复查 · v.qq.com", "url": "https://v.qq.com/channel/movie", "note": "官网链接或资源引用", "legacy": ["Surge/Media/TencentVideo.list:7"]},
+    {"rule": "DOMAIN,vmmp.qpic.cn", "role": "业务主机", "source": "服务覆盖复查 · v.qq.com", "url": "https://v.qq.com/channel/movie", "note": "官网链接或资源引用", "legacy": ["Surge/Media/TencentVideo.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,vqq.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · v.qq.com", "url": "https://v.qq.com/", "note": "腾讯视频短域 vqq.com 补全（DoH 核验）", "legacy": ["Surge/Media/TencentVideo.list:9"]}
+  ]
+}

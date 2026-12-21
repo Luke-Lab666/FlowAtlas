@@ -1,0 +1,12 @@
+{
+  "id": "Developer/Opsgenie",
+  "name": "Opsgenie",
+  "entry": "opsgenie.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,opsgenie.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.atlassian.com", "url": "https://www.atlassian.com/", "note": "Atlassian TLS SAN / CSP 实测基础设施域及旗下 Jira / Trello CDN / Statuspage / Opsgenie / Loom 补全（DoH 核验）", "legacy": ["Surge/Productivity/Atlassian.list:12"]}
+  ]
+}

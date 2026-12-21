@@ -1,0 +1,10 @@
+# FlowAtlas · 腾讯视频（Media/TencentVideo） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN-SUFFIX,v.qq.com
+DOMAIN-SUFFIX,video.qq.com
+DOMAIN,film.qq.com
+DOMAIN,puui.qpic.cn
+DOMAIN,tv.puui.qpic.cn
+DOMAIN,vfiles.gtimg.cn
+DOMAIN,vm.gtimg.cn
+DOMAIN,vmmp.qpic.cn
+DOMAIN-SUFFIX,vqq.com

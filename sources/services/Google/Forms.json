@@ -1,0 +1,14 @@
+{
+  "id": "Google/Forms",
+  "name": "Google 表单",
+  "entry": "forms.google.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": ["E-13 见 Google/Docs"],
+  "rules": [
+    {"rule": "DOMAIN,forms.google.com", "role": "入口", "source": "第一阶段补充依据 · forms.google.com", "url": "https://forms.google.com", "note": "forms.google.com → accounts.google.com", "legacy": ["Surge/Google/Docs.list:3", "Specific/Google/WorkspaceEditors.list:3"]},
+    {"rule": "DOMAIN,forms.gle", "role": "业务主机", "source": "第一阶段补充依据 · gemini.google.com", "url": "https://gemini.google.com", "note": "Gemini 官网页面引用 Google 表单短链", "legacy": ["Surge/Google/Docs.list:7", "Specific/Google/WorkspaceEditors.list:6"]},
+    {"rule": "DOMAIN,forms.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/Docs.list:9"]}
+  ]
+}

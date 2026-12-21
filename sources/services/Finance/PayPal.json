@@ -1,0 +1,15 @@
+{
+  "id": "Finance/PayPal",
+  "name": "PayPal",
+  "entry": "paypal.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [".paypal-gifts.com：E", ".paypal-gifts.com：-", ".paypal-gifts.com：1", ".paypal-gifts.com：2", ".paypal-gifts.com： ", ".paypal-gifts.com：独", ".paypal-gifts.com：立", ".paypal-gifts.com：礼", ".paypal-gifts.com：品", ".paypal-gifts.com：卡", ".paypal-gifts.com：站", ".paypal-gifts.com：待", ".paypal-gifts.com：核"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,paypal.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · paypal.com", "url": "https://paypal.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Finance/PayPal.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,paypal.me", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · paypal.com", "url": "https://paypal.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Finance/PayPal.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,paypalobjects.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · paypal.com", "url": "https://paypal.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Finance/PayPal.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,paypal-gifts.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.paypal.com", "url": "https://www.paypal.com/", "note": "PayPal TLS SAN 实测发现的 Braintree / Venmo / Xoom / Hyperwallet / Honey / Zettle 生态域补全（paypal.com NS，DoH 核验）", "legacy": ["Surge/Finance/PayPal.list:9"]}
+  ]
+}

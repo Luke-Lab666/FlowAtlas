@@ -1,0 +1,15 @@
+{
+  "id": "PublicService/GovMO",
+  "name": "澳门政府入口",
+  "entry": "www.gov.mo",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.gov.mo", "role": "入口", "source": "第七阶段 · www.gov.mo", "url": "https://www.gov.mo/", "note": "入口、引用", "legacy": ["Surge/PublicService/GovMO.list:1"]},
+    {"rule": "DOMAIN,app.gov.mo", "role": "业务主机", "source": "第七阶段 · www.gov.mo", "url": "https://www.gov.mo/", "note": "入口、引用", "legacy": ["Surge/PublicService/GovMO.list:2"]},
+    {"rule": "DOMAIN,data.gov.mo", "role": "业务主机", "source": "第七阶段 · www.gov.mo", "url": "https://www.gov.mo/", "note": "入口、引用", "legacy": ["Surge/PublicService/GovMO.list:3"]},
+    {"rule": "DOMAIN,gov.mo", "role": "业务主机", "source": "第十三阶段 · gov.mo", "url": "https://gov.mo/", "note": "HTTPS 301 跳转至 www.gov.mo", "legacy": ["Surge/PublicService/GovMO.list:4"]}
+  ]
+}

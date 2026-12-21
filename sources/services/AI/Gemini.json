@@ -1,0 +1,12 @@
+{
+  "id": "AI/Gemini",
+  "name": "Gemini",
+  "entry": "gemini.google.com",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,gemini.google.com", "role": "入口", "source": "第一阶段补充依据 · gemini.google.com", "url": "https://gemini.google.com", "note": "官方入口 gemini.google.com", "legacy": ["Surge/AI/Gemini.list:1"]}
+  ]
+}

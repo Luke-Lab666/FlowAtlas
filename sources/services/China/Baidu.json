@@ -1,0 +1,23 @@
+{
+  "id": "China/Baidu",
+  "name": "百度搜索",
+  "entry": "baidu.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Baidu-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.baidu.com", "role": "业务主机", "source": "第三阶段扩充 · www.baidu.com", "url": "https://www.baidu.com", "note": "官网或文档列出的主机", "legacy": ["Surge/China/Baidu.list:1"]},
+    {"rule": "DOMAIN,m.baidu.com", "role": "业务主机", "source": "第三阶段扩充 · m.baidu.com", "url": "https://m.baidu.com", "note": "官网入口", "legacy": ["Surge/China/Baidu.list:2"]},
+    {"rule": "DOMAIN,image.baidu.com", "role": "静态资源/CDN", "source": "第三阶段扩充 · image.baidu.com", "url": "https://image.baidu.com", "note": "官网入口", "legacy": ["Surge/China/Baidu.list:3"]},
+    {"rule": "DOMAIN,news.baidu.com", "role": "业务主机", "source": "第三阶段扩充 · news.baidu.com", "url": "https://news.baidu.com", "note": "官网入口", "legacy": ["Surge/China/Baidu.list:4"]},
+    {"rule": "DOMAIN,baidu.com", "role": "业务主机", "source": "第十三阶段 · baidu.com", "url": "https://baidu.com/", "note": "HTTPS 301 跳转至 www.baidu.com", "legacy": ["Surge/China/Baidu.list:11"]},
+    {"rule": "DOMAIN,anquan.baidu.com", "role": "业务主机", "source": "服务覆盖复查 · developer.baidu.com", "url": "https://developer.baidu.com/", "note": "官网链接或资源引用", "legacy": ["Surge/China/Baidu.list:12"]},
+    {"rule": "DOMAIN,help.baidu.com", "role": "业务主机", "source": "服务覆盖复查 · news.baidu.com", "url": "https://news.baidu.com", "note": "官网链接或资源引用", "legacy": ["Surge/China/Baidu.list:14"]},
+    {"rule": "DOMAIN,sp0.baidu.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.baidu.com", "url": "https://www.baidu.com/", "note": "百度静态资源 CDN、BOS 对象存储、Hao123、Shifen 与核心登录/搜索建议主机（ns1.baidu.com / DoH 核验）", "legacy": ["Surge/China/Baidu.list:25"]},
+    {"rule": "DOMAIN,suggestion.baidu.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.baidu.com", "url": "https://www.baidu.com/", "note": "百度静态资源 CDN、BOS 对象存储、Hao123、Shifen 与核心登录/搜索建议主机（ns1.baidu.com / DoH 核验）", "legacy": ["Surge/China/Baidu.list:26"]},
+    {"rule": "DOMAIN,mbd.baidu.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.baidu.com", "url": "https://www.baidu.com/", "note": "百度静态资源 CDN、BOS 对象存储、Hao123、Shifen 与核心登录/搜索建议主机（ns1.baidu.com / DoH 核验）", "legacy": ["Surge/China/Baidu.list:27"]},
+    {"rule": "DOMAIN-SUFFIX,baidu.cn", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.baidu.com", "url": "https://www.baidu.com/", "note": "百度 TLS SAN 实测国内备用域、度小满/百付宝与 Apollo 域补全（ns*.baidu.com，DoH 核验）", "legacy": ["Surge/China/Baidu.list:28"]},
+    {"rule": "DOMAIN-SUFFIX,baidu.com.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.baidu.com", "url": "https://www.baidu.com/", "note": "百度 TLS SAN 实测国内备用域、度小满/百付宝与 Apollo 域补全（ns*.baidu.com，DoH 核验）", "legacy": ["Surge/China/Baidu.list:29"]}
+  ]
+}

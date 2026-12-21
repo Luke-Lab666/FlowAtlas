@@ -1,0 +1,15 @@
+{
+  "id": "Shopping/Suning",
+  "name": "苏宁易购",
+  "entry": "suning.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,suning.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · suning.com", "url": "https://suning.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Shopping/Suning.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,suning.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.suning.com", "url": "https://www.suning.com/", "note": "苏宁易购官方资源与备用域补全（zdnscloud 同集群，DoH 核验）", "legacy": ["Surge/Shopping/Suning.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,suningcloud.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.suning.com", "url": "https://www.suning.com/", "note": "苏宁易购官方资源与备用域补全（zdnscloud 同集群，DoH 核验）", "legacy": ["Surge/Shopping/Suning.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,cnsuning.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.suning.com", "url": "https://www.suning.com/", "note": "苏宁易购官方资源与备用域补全（zdnscloud 同集群，DoH 核验）", "legacy": ["Surge/Shopping/Suning.list:4"]}
+  ]
+}

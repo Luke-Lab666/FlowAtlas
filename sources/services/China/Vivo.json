@@ -1,0 +1,16 @@
+{
+  "id": "China/Vivo",
+  "name": "vivo手机",
+  "entry": "vivo.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": ["E-12 vivoglobal.com / vivoglobal.cn 是否为 vivo 海外站独立入口待核（E-06）"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,vivo.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · vivo.com", "url": "https://vivo.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/China/Vivo.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,vivo.com.cn", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · vivo.com", "url": "https://vivo.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/China/Vivo.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,vivoglobal.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · vivo.com", "url": "https://vivo.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/China/Vivo.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,vivoglobal.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.vivo.com", "url": "https://www.vivo.com/", "note": "vivo 官网实测引用子品牌 iQOO 与国内域补全（DoH 核验）", "legacy": ["Surge/China/Vivo.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,vivo.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.vivo.com", "url": "https://www.vivo.com/", "note": "vivo 官网实测引用子品牌 iQOO 与国内域补全（DoH 核验）", "legacy": ["Surge/China/Vivo.list:6"]}
+  ]
+}

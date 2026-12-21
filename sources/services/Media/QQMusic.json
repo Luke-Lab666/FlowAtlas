@@ -1,0 +1,19 @@
+{
+  "id": "Media/QQMusic",
+  "name": "QQ 音乐",
+  "entry": "y.qq.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Tencent-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,y.qq.com", "role": "入口", "source": "第一阶段补充依据 · y.qq.com", "url": "https://y.qq.com/portal/player.html", "note": "官方入口 y.qq.com", "legacy": ["Surge/Media/QQMusic.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,music.qq.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · music.qq.com", "url": "https://music.qq.com", "note": "页面跳转至 y.qq.com", "legacy": ["Surge/Media/QQMusic.list:2"]},
+    {"rule": "DOMAIN,qqmusic.qq.com", "role": "业务主机", "source": "第五阶段复核 · 腾讯域名的公开 CNAME 记录", "url": "https://dns.google/resolve?name=qqmusic.qq.com&type=CNAME", "note": "、QQ 音乐 该主机指向 common.y.qq.com。只保留这一别名，未推断其子域用途。", "legacy": ["Surge/Media/QQMusic.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,aqqmusic.tc.qq.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · y.qq.com", "url": "https://y.qq.com/", "note": "腾讯音乐集团与 QQ 音乐音频流分发域（DoH 核验）", "legacy": ["Surge/Media/QQMusic.list:6"]},
+    {"rule": "DOMAIN,y.gtimg.cn", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · y.qq.com", "url": "https://y.qq.com/", "note": "QQ 音乐音频流主机、静态资源与同属腾讯音乐（TME）的酷我音乐域补全（DoH 核验）", "legacy": ["Surge/Media/QQMusic.list:9"]},
+    {"rule": "DOMAIN,dl.stream.qqmusic.qq.com", "role": "下载更新", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · y.qq.com", "url": "https://y.qq.com/", "note": "QQ 音乐音频流主机、静态资源与同属腾讯音乐（TME）的酷我音乐域补全（DoH 核验）", "legacy": ["Surge/Media/QQMusic.list:10"]},
+    {"rule": "DOMAIN,ws.stream.qqmusic.qq.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · y.qq.com", "url": "https://y.qq.com/", "note": "QQ 音乐音频流主机、静态资源与同属腾讯音乐（TME）的酷我音乐域补全（DoH 核验）", "legacy": ["Surge/Media/QQMusic.list:11"]},
+    {"rule": "DOMAIN,isure.stream.qqmusic.qq.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · y.qq.com", "url": "https://y.qq.com/", "note": "QQ 音乐音频流主机、静态资源与同属腾讯音乐（TME）的酷我音乐域补全（DoH 核验）", "legacy": ["Surge/Media/QQMusic.list:12"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Finance/ICBCSingapore",
+  "name": "工银新加坡",
+  "entry": "icbc.com.sg",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,icbc.com.sg", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.icbc.com.cn", "url": "https://www.icbc.com.cn/", "note": "中国工商银行官方域与工银亚洲/新加坡域补全（严格排除非工行的 icbc.com，DoH 核验）", "legacy": ["Surge/Finance/ICBC.list:5"]}
+  ]
+}

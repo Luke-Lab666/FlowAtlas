@@ -1,0 +1,12 @@
+{
+  "id": "Food/GrabFood",
+  "name": "Grab 外卖",
+  "entry": "food.grab.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,food.grab.com", "role": "入口", "source": "第七阶段 · food.grab.com", "url": "https://food.grab.com/", "note": "入口", "legacy": ["Surge/Food/GrabFood.list:1"]}
+  ]
+}

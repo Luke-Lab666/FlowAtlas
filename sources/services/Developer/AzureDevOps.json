@@ -1,0 +1,12 @@
+{
+  "id": "Developer/AzureDevOps",
+  "name": "Azure DevOps",
+  "entry": "dev.azure.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": ["@Microsoft-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,dev.azure.com", "role": "入口", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/azure/azure-portal/azure-portal-safelist-urls", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Azure.list:10"]}
+  ]
+}

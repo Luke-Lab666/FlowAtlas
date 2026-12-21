@@ -1,0 +1,15 @@
+{
+  "id": "Productivity/Canva",
+  "name": "Canva",
+  "entry": "canva.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,canva.com", "role": "入口", "source": "第一阶段补充依据 · www.canva.com", "url": "https://www.canva.com", "note": "官方入口 www.canva.com", "legacy": ["Surge/Productivity/Canva.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,canva.site", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.canva.com", "url": "https://www.canva.com/newsroom/news/canva-websites/", "note": "资料或网页引用 public.canva.site", "legacy": ["Surge/Productivity/Canva.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,canva.dev", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.canva.com", "url": "https://www.canva.com/", "note": "Canva 官方开发者与短链域补全（DoH 核验）", "legacy": ["Surge/Productivity/Canva.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,canva.me", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.canva.com", "url": "https://www.canva.com/", "note": "Canva 官方开发者与短链域补全（DoH 核验）", "legacy": ["Surge/Productivity/Canva.list:4"]}
+  ]
+}

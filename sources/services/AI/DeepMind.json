@@ -1,0 +1,13 @@
+{
+  "id": "AI/DeepMind",
+  "name": "DeepMind",
+  "entry": "deepmind.google",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,deepmind.google", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · deepmind.google", "url": "https://deepmind.google/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/AI/DeepMind.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,deepmind.com", "role": "官方域名（含子域）", "source": "第十七阶段 · Google 全球官方域名清单与生态全家桶根后缀升格 · deepmind.google", "url": "https://deepmind.google/", "note": "Google DeepMind 官方 .com 域补全（DoH / NS 核验）", "legacy": ["Surge/AI/DeepMind.list:2"]}
+  ]
+}

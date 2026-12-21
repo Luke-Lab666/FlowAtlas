@@ -1,0 +1,14 @@
+{
+  "id": "Finance/Adyen",
+  "name": "Adyen",
+  "entry": "adyen.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,adyen.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · adyen.com", "url": "https://adyen.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Finance/Adyen.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,adyenpayments.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.adyen.com", "url": "https://www.adyen.com/", "note": "Adyen 支付网关域 adyenpayments.com 与 adyen.net 补全（DoH 核验）", "legacy": ["Surge/Finance/Adyen.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,adyen.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.adyen.com", "url": "https://www.adyen.com/", "note": "Adyen 支付网关域 adyenpayments.com 与 adyen.net 补全（DoH 核验）", "legacy": ["Surge/Finance/Adyen.list:3"]}
+  ]
+}

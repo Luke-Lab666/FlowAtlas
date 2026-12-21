@@ -1,0 +1,21 @@
+{
+  "id": "Productivity/Dropbox",
+  "name": "Dropbox",
+  "entry": "dropbox.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,dropbox.com", "role": "入口", "source": "第一阶段补充依据 · www.dropbox.com", "url": "https://www.dropbox.com", "note": "官方入口 www.dropbox.com", "legacy": ["Surge/Productivity/Dropbox.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,dropboxapi.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · help.dropbox.com", "url": "https://help.dropbox.com/security/official-domains", "note": "资料或网页引用 dropboxapi.com", "legacy": ["Surge/Productivity/Dropbox.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,dropboxusercontent.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · help.dropbox.com", "url": "https://help.dropbox.com/security/official-domains", "note": "资料或网页引用 dl.dropboxusercontent.com", "legacy": ["Surge/Productivity/Dropbox.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,dropboxstatic.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · help.dropbox.com", "url": "https://help.dropbox.com/security/official-domains", "note": "资料或网页引用 dropboxstatic.com", "legacy": ["Surge/Productivity/Dropbox.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,db.tt", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.dropbox.com", "url": "https://www.dropbox.com/", "note": "Dropbox 短链、企业版、社区与邮件通知域（DoH 核验）", "legacy": ["Surge/Productivity/Dropbox.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,dropboxbusiness.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.dropbox.com", "url": "https://www.dropbox.com/", "note": "Dropbox 短链、企业版、社区与邮件通知域（DoH 核验）", "legacy": ["Surge/Productivity/Dropbox.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,dropboxforum.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.dropbox.com", "url": "https://www.dropbox.com/", "note": "Dropbox 短链、企业版、社区与邮件通知域（DoH 核验）", "legacy": ["Surge/Productivity/Dropbox.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,dropboxmail.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.dropbox.com", "url": "https://www.dropbox.com/", "note": "Dropbox 短链、企业版、社区与邮件通知域（DoH 核验）", "legacy": ["Surge/Productivity/Dropbox.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,dropbox.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.dropbox.com", "url": "https://www.dropbox.com/", "note": "Dropbox CSP 实测旗下 DocSend / HelloSign (Dropbox Sign) / HelloFax 官方域补全（DoH 核验）", "legacy": ["Surge/Productivity/Dropbox.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,dropbox.tech", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.dropbox.com", "url": "https://www.dropbox.com/", "note": "Dropbox CSP 实测旗下 DocSend / HelloSign (Dropbox Sign) / HelloFax 官方域补全（DoH 核验）", "legacy": ["Surge/Productivity/Dropbox.list:13"]}
+  ]
+}

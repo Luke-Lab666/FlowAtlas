@@ -1,0 +1,17 @@
+{
+  "id": "Game/Ubisoft",
+  "name": "Ubisoft",
+  "entry": "ubisoft.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,ubisoft.com", "role": "入口", "source": "第一阶段补充依据 · www.ubisoft.com", "url": "https://www.ubisoft.com", "note": "官方入口 www.ubisoft.com", "legacy": ["Surge/Game/Ubisoft.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,ubi.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.ubi.com", "url": "https://www.ubi.com", "note": "www.ubi.com → www.ubisoft.com", "legacy": ["Surge/Game/Ubisoft.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,ubisoftconnect.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · ubisoftconnect.com", "url": "https://ubisoftconnect.com", "note": "ubisoftconnect.com → www.ubisoft.com", "legacy": ["Surge/Game/Ubisoft.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,uplay.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.ubisoft.com", "url": "https://www.ubisoft.com/", "note": "育碧 Uplay 官方域名（DoH 核验）", "legacy": ["Surge/Game/Ubisoft.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,ubi.li", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.ubisoft.com", "url": "https://www.ubisoft.com/", "note": "Ubisoft 官方短链 ubi.li、ubisoft.org 及旗下旗舰游戏域补全（DoH 核验）", "legacy": ["Surge/Game/Ubisoft.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,ubisoft.org", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.ubisoft.com", "url": "https://www.ubisoft.com/", "note": "Ubisoft 官方短链 ubi.li、ubisoft.org 及旗下旗舰游戏域补全（DoH 核验）", "legacy": ["Surge/Game/Ubisoft.list:6"]}
+  ]
+}

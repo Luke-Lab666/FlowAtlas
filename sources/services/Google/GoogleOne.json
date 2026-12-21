@@ -1,0 +1,12 @@
+{
+  "id": "Google/GoogleOne",
+  "name": "Google One",
+  "entry": "one.google.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,one.google.com", "role": "入口", "source": "服务覆盖复查 · one.google.com", "url": "https://one.google.com/", "note": "官网链接或资源引用", "legacy": ["Surge/Google/Drive.list:8"]}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "Google/Developers",
+  "name": "Developers",
+  "entry": "googlesource.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,developers.google.com", "role": "业务主机", "source": "第六阶段 · developers.google.com", "url": "https://developers.google.com/identity/protocols/oauth2/web-server", "note": "Google 开发者文档。", "legacy": ["Surge/Google/Developers.list:1"]},
+    {"rule": "DOMAIN,code.google.com", "role": "业务主机", "source": "服务覆盖复查 · developers.google.com", "url": "https://developers.google.com/identity/openid-connect/openid-connect", "note": "官网链接或资源引用", "legacy": ["Surge/Google/Developers.list:3"]},
+    {"rule": "DOMAIN,codelabs.developers.google.com", "role": "业务主机", "source": "服务覆盖复查 · developers.google.com", "url": "https://developers.google.com/workspace/drive/api/reference/rest/v3", "note": "官网链接或资源引用", "legacy": ["Surge/Google/Developers.list:4"]},
+    {"rule": "DOMAIN,console.developers.google.com", "role": "业务主机", "source": "服务覆盖复查 · developers.google.com", "url": "https://developers.google.com/identity/openid-connect/openid-connect", "note": "官网链接或资源引用", "legacy": ["Surge/Google/Developers.list:5"]},
+    {"rule": "DOMAIN,issuetracker.google.com", "role": "业务主机", "source": "服务覆盖复查 · developers.google.com", "url": "https://developers.google.com/youtube/iframe_api_reference", "note": "官网链接或资源引用", "legacy": ["Surge/Google/Developers.list:6"]},
+    {"rule": "DOMAIN,me.developers.google.com", "role": "业务主机", "source": "服务覆盖复查 · cloud.google.com", "url": "https://cloud.google.com/", "note": "官网链接或资源引用", "legacy": ["Surge/Google/Developers.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,googlesource.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · developers.google.com", "url": "https://developers.google.com/", "note": "Google 官方开源与开发者生态域补全（DoH / NS 核验）", "legacy": ["Surge/Google/Developers.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,opensource.google", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · developers.google.com", "url": "https://developers.google.com/", "note": "Google 官方开源与开发者生态域补全（DoH / NS 核验）", "legacy": ["Surge/Google/Developers.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,developers.google", "role": "官方域名（含子域）", "source": "第十七阶段 · Google 全球官方域名清单与生态全家桶根后缀升格 · developers.google.com", "url": "https://developers.google.com/", "note": "Google 开发者品牌域与 V8 / Polymer / Lit 官方域补全（DoH / NS 核验）", "legacy": ["Surge/Google/Developers.list:20"]}
+  ]
+}

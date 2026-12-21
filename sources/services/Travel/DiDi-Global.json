@@ -1,0 +1,12 @@
+{
+  "id": "Travel/DiDi-Global",
+  "name": "DiDi 海外版",
+  "entry": "didiglobal.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,didiglobal.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.didiglobal.com", "url": "https://www.didiglobal.com/", "note": "滴滴出行全系主域、静态资源、小桔科技与滴滴支付（ns1.didiwuxian.com / DoH 核验）", "legacy": ["Surge/China/DiDi.list:2"]}
+  ]
+}

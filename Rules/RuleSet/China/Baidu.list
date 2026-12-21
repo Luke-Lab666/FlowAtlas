@@ -1,0 +1,13 @@
+# FlowAtlas · 百度搜索（China/Baidu） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,www.baidu.com
+DOMAIN,m.baidu.com
+DOMAIN,image.baidu.com
+DOMAIN,news.baidu.com
+DOMAIN,baidu.com
+DOMAIN,anquan.baidu.com
+DOMAIN,help.baidu.com
+DOMAIN,sp0.baidu.com
+DOMAIN,suggestion.baidu.com
+DOMAIN,mbd.baidu.com
+DOMAIN-SUFFIX,baidu.cn
+DOMAIN-SUFFIX,baidu.com.cn

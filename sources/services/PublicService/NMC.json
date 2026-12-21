@@ -1,0 +1,12 @@
+{
+  "id": "PublicService/NMC",
+  "name": "中央气象台",
+  "entry": "nmc.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,nmc.cn", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · nmc.cn", "url": "https://nmc.cn/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/PublicService/NMC.list:1"]}
+  ]
+}

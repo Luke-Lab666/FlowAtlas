@@ -1,0 +1,18 @@
+{
+  "id": "Finance/Amex",
+  "name": "Amex",
+  "entry": "americanexpress.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,americanexpress.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · americanexpress.com", "url": "https://americanexpress.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Finance/Amex.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,aexp-static.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.americanexpress.com", "url": "https://www.americanexpress.com/", "note": "美国运通静态资源 CDN 与全球主要地区站补全（DoH 核验）", "legacy": ["Surge/Finance/Amex.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,amex.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.americanexpress.com", "url": "https://www.americanexpress.com/", "note": "美国运通静态资源 CDN 与全球主要地区站补全（DoH 核验）", "legacy": ["Surge/Finance/Amex.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,americanexpress.co.uk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.americanexpress.com", "url": "https://www.americanexpress.com/", "note": "美国运通静态资源 CDN 与全球主要地区站补全（DoH 核验）", "legacy": ["Surge/Finance/Amex.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,americanexpress.ca", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.americanexpress.com", "url": "https://www.americanexpress.com/", "note": "美国运通静态资源 CDN 与全球主要地区站补全（DoH 核验）", "legacy": ["Surge/Finance/Amex.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,americanexpress.com.au", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.americanexpress.com", "url": "https://www.americanexpress.com/", "note": "美国运通静态资源 CDN 与全球主要地区站补全（DoH 核验）", "legacy": ["Surge/Finance/Amex.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,americanexpress.co.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.americanexpress.com", "url": "https://www.americanexpress.com/", "note": "美国运通静态资源 CDN 与全球主要地区站补全（DoH 核验）", "legacy": ["Surge/Finance/Amex.list:7"]}
+  ]
+}

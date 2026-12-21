@@ -1,0 +1,5 @@
+# FlowAtlas · 京东支付（Finance/JDPay） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN-SUFFIX,jdpay.com
+DOMAIN-SUFFIX,wangyin.com
+DOMAIN-SUFFIX,baitiao.com
+DOMAIN-SUFFIX,chinabank.com.cn

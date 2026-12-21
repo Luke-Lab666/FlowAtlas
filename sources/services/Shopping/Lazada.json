@@ -1,0 +1,18 @@
+{
+  "id": "Shopping/Lazada",
+  "name": "Lazada",
+  "entry": "lazada.co.th",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,lazada.co.th", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · lazada.co.th", "url": "https://lazada.co.th/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Shopping/Lazada.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,lazada.sg", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · lazada.co.th", "url": "https://lazada.co.th/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Shopping/Lazada.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,lazada.com.my", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · lazada.co.th", "url": "https://lazada.co.th/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Shopping/Lazada.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,lazada.com.ph", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · lazada.co.th", "url": "https://lazada.co.th/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Shopping/Lazada.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,lazada.vn", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · lazada.co.th", "url": "https://lazada.co.th/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Shopping/Lazada.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,lazada.co.id", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · lazada.co.th", "url": "https://lazada.co.th/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Shopping/Lazada.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,lazcdn.com", "role": "静态资源/CDN", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · lazada.co.th", "url": "https://lazada.co.th/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Shopping/Lazada.list:7"]}
+  ]
+}

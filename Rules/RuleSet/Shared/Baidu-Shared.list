@@ -1,0 +1,9 @@
+# FlowAtlas · 共享源 @Baidu-Shared · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,openauth.baidu.com
+DOMAIN,passport.baidu.com
+DOMAIN-SUFFIX,bdstatic.com
+DOMAIN-SUFFIX,bdimg.com
+DOMAIN-SUFFIX,baidustatic.com
+DOMAIN-SUFFIX,bdurl.net
+DOMAIN-SUFFIX,baiducontent.com
+DOMAIN-SUFFIX,shifen.com

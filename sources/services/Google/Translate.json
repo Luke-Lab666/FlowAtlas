@@ -1,0 +1,14 @@
+{
+  "id": "Google/Translate",
+  "name": "Translate",
+  "entry": "translate.goog",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": ["E-16 翻译类"],
+  "rules": [
+    {"rule": "DOMAIN,translate.google.com", "role": "业务主机", "source": "第一阶段补充依据 · translate.google.com", "url": "https://translate.google.com", "note": "官方入口 translate.google.com", "legacy": ["Surge/Google/Translate.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,translate.goog", "role": "入口", "source": "第九阶段复核 · Apple 官网", "url": "https://translate.google.com/translate?sl=auto&tl=zh-CN&u=https%3A%2F%2Fwww.apple.com%2F", "note": "Google 网页翻译分别将 Apple 官网与 Google 开发者站转到 www-apple-com.translate.goog 和 developers-google-com.translate.goog。按翻译后的请求域归类，原站域名不受影响。", "legacy": ["Surge/Google/Translate.list:2"]},
+    {"rule": "DOMAIN,translate.googleapis.com", "role": "业务主机", "source": "第一阶段补充依据 · docs.cloud.google.com", "url": "https://docs.cloud.google.com/translate/docs/reference/rest", "note": "资料或网页引用 translate.googleapis.com", "legacy": ["Surge/Google/Translate.list:3"]}
+  ]
+}

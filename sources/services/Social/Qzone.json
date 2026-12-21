@@ -1,0 +1,18 @@
+{
+  "id": "Social/Qzone",
+  "name": "QQ 空间",
+  "entry": "qzone.qq.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Tencent-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,qzone.qq.com", "role": "入口", "source": "第三阶段扩充 · qzone.qq.com", "url": "https://qzone.qq.com", "note": "官网入口", "legacy": ["Surge/China/QQ.list:2"]},
+    {"rule": "DOMAIN,my.qzone.qq.com", "role": "业务主机", "source": "服务覆盖复查 · qzone.qq.com", "url": "https://qzone.qq.com/", "note": "官网链接或资源引用", "legacy": ["Surge/China/QQ.list:6"]},
+    {"rule": "DOMAIN,qzone.qzone.qq.com", "role": "业务主机", "source": "服务覆盖复查 · qzone.qq.com", "url": "https://qzone.qq.com/", "note": "官网链接或资源引用", "legacy": ["Surge/China/QQ.list:9"]},
+    {"rule": "DOMAIN,qzonestyle.gtimg.cn", "role": "静态资源/CDN", "source": "服务覆盖复查 · im.qq.com", "url": "https://im.qq.com/download", "note": "官网链接或资源引用", "legacy": ["Surge/China/QQ.list:10"]},
+    {"rule": "DOMAIN,user.qzone.qq.com", "role": "业务主机", "source": "服务覆盖复查 · qzone.qq.com", "url": "https://qzone.qq.com/", "note": "官网链接或资源引用", "legacy": ["Surge/China/QQ.list:14"]},
+    {"rule": "DOMAIN-SUFFIX,qzone.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · im.qq.com", "url": "https://im.qq.com/", "note": "QQ 与 QQ 空间图床 CDN、应用宝、短链、QQ 邮箱辅助域及核心非冲突 qq.com 主机（ns1.qq.com / DoH 核验）", "legacy": ["Surge/China/QQ.list:23"]},
+    {"rule": "DOMAIN,h5.qzone.qq.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · im.qq.com", "url": "https://im.qq.com/", "note": "QQ 与 QQ 空间图床 CDN、应用宝、短链、QQ 邮箱辅助域及核心非冲突 qq.com 主机（ns1.qq.com / DoH 核验）", "legacy": ["Surge/China/QQ.list:33"]}
+  ]
+}

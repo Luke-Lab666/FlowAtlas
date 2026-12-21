@@ -1,0 +1,12 @@
+{
+  "id": "Game/TakeTwo",
+  "name": "Take-Two 公司站",
+  "entry": "take2games.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,take2games.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.rockstargames.com", "url": "https://www.rockstargames.com/", "note": "Rockstar / Take-Two / 2K 同权威 NS 集群官方域补全（vandalay-industries.net，DoH 核验）", "legacy": ["Surge/Game/Rockstar.list:4"]}
+  ]
+}

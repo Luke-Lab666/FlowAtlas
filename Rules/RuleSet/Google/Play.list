@@ -1,0 +1,15 @@
+# FlowAtlas · Play（Google/Play） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,play.google.com
+DOMAIN,play.googleapis.com
+DOMAIN,play-lh.googleusercontent.com
+DOMAIN,android.clients.google.com
+DOMAIN,play-fe.googleapis.com
+DOMAIN,androidpublisher.googleapis.com
+DOMAIN,playcustomapp.googleapis.com
+DOMAIN,playdeveloperreporting.googleapis.com
+DOMAIN,playgrouping.googleapis.com
+DOMAIN,playintegrity.googleapis.com
+DOMAIN,play.app.goo.gl
+DOMAIN,playatoms-pa.googleapis.com
+DOMAIN-SUFFIX,play.google
+DOMAIN-SUFFIX,googleplay.com

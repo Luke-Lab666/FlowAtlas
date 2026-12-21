@@ -1,0 +1,12 @@
+{
+  "id": "Apple/Apple-CN",
+  "name": "Apple 中国官网",
+  "entry": "apple.com.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,apple.com.cn", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 官方网络清单（101555）及 *.ns.apple.com 权威域补全（DoH 核验）", "legacy": ["Surge/Apple/AppleCore.list:33"]}
+  ]
+}

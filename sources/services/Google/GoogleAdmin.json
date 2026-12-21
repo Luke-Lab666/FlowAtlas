@@ -1,0 +1,13 @@
+{
+  "id": "Google/GoogleAdmin",
+  "name": "Google 管理控制台",
+  "entry": "admin.google.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,admin.google.com", "role": "入口", "source": "第十一阶段 · support.google.com", "url": "https://support.google.com/a/answer/182076?hl=en", "legacy": ["Surge/Google/Accounts.list:7"]},
+    {"rule": "DOMAIN,admin.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/Accounts.list:8"]}
+  ]
+}

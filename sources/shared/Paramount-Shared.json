@@ -1,0 +1,10 @@
+{
+  "id": "@Paramount-Shared",
+  "name": "Paramount+、CBS、CBS News 共用视频基础设施",
+  "users": ["Media/CBS", "Media/CBSNews", "Media/ParamountPlus"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,cbsivideo.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · paramountplus.com", "url": "https://paramountplus.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Media/ParamountPlus.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,cbsaavideo.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · paramountplus.com", "url": "https://paramountplus.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Media/ParamountPlus.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,cbsi.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.paramountplus.com", "url": "https://www.paramountplus.com/", "note": "Paramount+ / CBS / Viacom 官方同 NS 集群域补全（p09.nsone.net，DoH 核验）", "legacy": ["Surge/Media/ParamountPlus.list:5"]}
+  ]
+}

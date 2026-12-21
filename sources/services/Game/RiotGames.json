@@ -1,0 +1,17 @@
+{
+  "id": "Game/RiotGames",
+  "name": "Riot Games 与 Riot Client",
+  "entry": "riotgames.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,riotgames.com", "role": "入口", "source": "第一阶段补充依据 · www.riotgames.com", "url": "https://www.riotgames.com", "note": "官方入口 www.riotgames.com", "legacy": ["Surge/Game/RiotGames.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,riotcdn.net", "role": "静态资源/CDN", "source": "第一阶段补充依据 · playvalorant.com", "url": "https://playvalorant.com/en-us/download/", "note": "资料或网页引用 valorant.secure.dyn.riotcdn.net", "legacy": ["Surge/Game/RiotGames.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,riotcdn.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.riotgames.com", "url": "https://www.riotgames.com/", "note": "Riot Games 官方 CDN、PvP 网络、电竞官网与符文之地域（DoH 核验）", "legacy": ["Surge/Game/RiotGames.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,pvp.net", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.riotgames.com", "url": "https://www.riotgames.com/", "note": "Riot Games 官方 CDN、PvP 网络、电竞官网与符文之地域（DoH 核验）", "legacy": ["Surge/Game/RiotGames.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,rgpub.io", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.riotgames.com", "url": "https://www.riotgames.com/", "note": "Riot Games 官方 CDN、PvP 网络、电竞官网与符文之地域（DoH 核验）", "legacy": ["Surge/Game/RiotGames.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,riotgames.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.riotgames.com", "url": "https://www.riotgames.com/", "note": "Riot Games TLS SAN 实测静态资源与日本站域补全（riotdns.com，DoH 核验）", "legacy": ["Surge/Game/RiotGames.list:15"]}
+  ]
+}

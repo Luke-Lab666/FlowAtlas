@@ -1,0 +1,12 @@
+{
+  "id": "China/TencentExmail",
+  "name": "腾讯企业邮",
+  "entry": "exmail.qq.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,exmail.qq.com", "role": "入口", "source": "第三阶段扩充 · exmail.qq.com", "url": "https://exmail.qq.com", "note": "官网入口", "legacy": ["Surge/China/QQMail.list:2"]}
+  ]
+}

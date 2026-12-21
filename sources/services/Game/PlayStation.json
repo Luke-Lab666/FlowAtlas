@@ -1,0 +1,19 @@
+{
+  "id": "Game/PlayStation",
+  "name": "索尼 PlayStation",
+  "entry": "playstation.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,playstation.com", "role": "入口", "source": "第一阶段补充依据 · www.playstation.com", "url": "https://www.playstation.com", "note": "官方入口 www.playstation.com", "legacy": ["Surge/Game/PlayStation.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,playstation.net", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.playstation.com", "url": "https://www.playstation.com", "note": "资料或网页引用 partners.playstation.net", "legacy": ["Surge/Game/PlayStation.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,sonyentertainmentnetwork.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.playstation.com", "url": "https://www.playstation.com/", "note": "Sony Interactive Entertainment 与 PSN 官方账户服务域（DoH 核验）", "legacy": ["Surge/Game/PlayStation.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,playstation.org", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.playstation.com", "url": "https://www.playstation.com/", "note": "Sony Interactive Entertainment 与 PSN 官方账户服务域（DoH 核验）", "legacy": ["Surge/Game/PlayStation.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,sie.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.playstation.com", "url": "https://www.playstation.com/", "note": "Sony Interactive Entertainment 与 PSN 官方账户服务域（DoH 核验）", "legacy": ["Surge/Game/PlayStation.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,gaikai.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.playstation.com", "url": "https://www.playstation.com/", "note": "PlayStation 云游戏底层域 gaikai.com 与港台官方站点补全（SIE NS，DoH 核验）", "legacy": ["Surge/Game/PlayStation.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,playstation.com.hk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.playstation.com", "url": "https://www.playstation.com/", "note": "PlayStation 云游戏底层域 gaikai.com 与港台官方站点补全（SIE NS，DoH 核验）", "legacy": ["Surge/Game/PlayStation.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,playstation.com.tw", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.playstation.com", "url": "https://www.playstation.com/", "note": "PlayStation 云游戏底层域 gaikai.com 与港台官方站点补全（SIE NS，DoH 核验）", "legacy": ["Surge/Game/PlayStation.list:8"]}
+  ]
+}

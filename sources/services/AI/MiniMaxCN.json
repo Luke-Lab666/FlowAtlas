@@ -1,0 +1,13 @@
+{
+  "id": "AI/MiniMaxCN",
+  "name": "MiniMax 国内",
+  "entry": "minimax.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,minimax.cn", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · minimax.cn", "url": "https://minimax.cn/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/AI/MiniMaxCN.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,minimaxi.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · minimax.cn", "url": "https://minimax.cn/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/AI/MiniMaxCN.list:2"]}
+  ]
+}

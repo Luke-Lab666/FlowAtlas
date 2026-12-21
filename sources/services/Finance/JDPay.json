@@ -1,0 +1,15 @@
+{
+  "id": "Finance/JDPay",
+  "name": "京东支付",
+  "entry": "jdpay.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,jdpay.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.jdpay.com", "url": "https://www.jdpay.com/", "note": "京东支付独立域名完整后缀（jr.jd.com 已由 Shopping/JD 的 jd.com 后缀覆盖，DoH 核验）", "legacy": ["Surge/Finance/JDPay.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,wangyin.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.jdpay.com", "url": "https://www.jdpay.com/", "note": "京东支付旗下网银在线官方域补全（ns*.jdcache.com，DoH 核验）", "legacy": ["Surge/Finance/JDPay.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,baitiao.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.jd.com", "url": "https://www.jd.com/", "note": "京东 TLS SAN 实测发现的白条/七鲜/京喜/京东健康/网银在线/物流官方域补全（ns*.jdcache.com / jd.com，DoH 核验）", "legacy": ["Surge/Shopping/JD.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,chinabank.com.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.jd.com", "url": "https://www.jd.com/", "note": "京东 TLS SAN 实测发现的白条/七鲜/京喜/京东健康/网银在线/物流官方域补全（ns*.jdcache.com / jd.com，DoH 核验）", "legacy": ["Surge/Shopping/JD.list:16"]}
+  ]
+}

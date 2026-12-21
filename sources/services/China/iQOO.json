@@ -1,0 +1,12 @@
+{
+  "id": "China/iQOO",
+  "name": "iQOO",
+  "entry": "iqoo.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,iqoo.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.vivo.com", "url": "https://www.vivo.com/", "note": "vivo 官网实测引用子品牌 iQOO 与国内域补全（DoH 核验）", "legacy": ["Surge/China/Vivo.list:4"]}
+  ]
+}

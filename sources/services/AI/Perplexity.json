@@ -1,0 +1,14 @@
+{
+  "id": "AI/Perplexity",
+  "name": "Perplexity",
+  "entry": "perplexity.ai",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,perplexity.ai", "role": "入口", "source": "第一阶段补充依据 · www.perplexity.ai", "url": "https://www.perplexity.ai", "note": "官方入口 www.perplexity.ai", "legacy": ["Surge/AI/Perplexity.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,pplx.ai", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.perplexity.ai", "url": "https://www.perplexity.ai/", "note": "Perplexity 官方短域 pplx.ai 与 .com 域补全（同 jessica/emerson.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/AI/Perplexity.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,perplexity.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.perplexity.ai", "url": "https://www.perplexity.ai/", "note": "Perplexity 官方短域 pplx.ai 与 .com 域补全（同 jessica/emerson.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/AI/Perplexity.list:3"]}
+  ]
+}

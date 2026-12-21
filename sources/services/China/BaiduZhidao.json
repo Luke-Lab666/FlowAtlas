@@ -1,0 +1,12 @@
+{
+  "id": "China/BaiduZhidao",
+  "name": "百度知道",
+  "entry": "zhidao.baidu.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Baidu-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,zhidao.baidu.com", "role": "入口", "source": "第三阶段扩充 · zhidao.baidu.com", "url": "https://zhidao.baidu.com", "note": "官网入口", "legacy": ["Surge/China/Baidu.list:5"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "China/BaiduWenku",
+  "name": "百度文库",
+  "entry": "wenku.baidu.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Baidu-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,wenku.baidu.com", "role": "入口", "source": "第三阶段扩充 · wenku.baidu.com", "url": "https://wenku.baidu.com", "note": "官网入口", "legacy": ["Surge/China/Baidu.list:7"]}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "Media/Disney",
+  "name": "Disney 官网",
+  "entry": "disney.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": ["E-12 .go.com 下 abc.go.com 等为 ABC 独立站点"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,disney.com", "role": "入口", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.disneyplus.com", "url": "https://www.disneyplus.com/", "note": "Disney+ 官方域名、流媒体边缘节点、Star+ 与账号注册 CDN（NS1 p09.nsone.net / DoH 核验）", "legacy": ["Surge/Media/DisneyPlus.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,disney.co.uk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.disneyplus.com", "url": "https://www.disneyplus.com/", "note": "Disney 官方地区域与集团主域 go.com 补全（twdcns.com / disneyinternational.net，DoH 核验）", "legacy": ["Surge/Media/DisneyPlus.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,disney.co.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.disneyplus.com", "url": "https://www.disneyplus.com/", "note": "Disney 官方地区域与集团主域 go.com 补全（twdcns.com / disneyinternational.net，DoH 核验）", "legacy": ["Surge/Media/DisneyPlus.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,disney.asia", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.disneyplus.com", "url": "https://www.disneyplus.com/", "note": "Disney 官方地区域与集团主域 go.com 补全（twdcns.com / disneyinternational.net，DoH 核验）", "legacy": ["Surge/Media/DisneyPlus.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,disney.my", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.disneyplus.com", "url": "https://www.disneyplus.com/", "note": "Disney 官方地区域与集团主域 go.com 补全（twdcns.com / disneyinternational.net，DoH 核验）", "legacy": ["Surge/Media/DisneyPlus.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,disney.sg", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.disneyplus.com", "url": "https://www.disneyplus.com/", "note": "Disney 官方地区域与集团主域 go.com 补全（twdcns.com / disneyinternational.net，DoH 核验）", "legacy": ["Surge/Media/DisneyPlus.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,go.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.disneyplus.com", "url": "https://www.disneyplus.com/", "note": "Disney 官方地区域与集团主域 go.com 补全（twdcns.com / disneyinternational.net，DoH 核验）", "legacy": ["Surge/Media/DisneyPlus.list:13"]}
+  ]
+}

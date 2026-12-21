@@ -1,0 +1,12 @@
+{
+  "id": "Shopping/Etao",
+  "name": "一淘",
+  "entry": "etao.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,etao.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.taobao.com", "url": "https://www.taobao.com/", "note": "淘宝全站主域、静态 CDN、短链、淘票票与一淘（DoH 核验）", "legacy": ["Surge/Shopping/Taobao.list:6"]}
+  ]
+}

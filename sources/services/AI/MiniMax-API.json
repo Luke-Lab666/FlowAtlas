@@ -1,0 +1,14 @@
+{
+  "id": "AI/MiniMax-API",
+  "name": "MiniMax-API",
+  "entry": "platform.minimax.io",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,api.minimax.io", "role": "接口", "source": "第四阶段 · platform.minimax.io", "url": "https://platform.minimax.io/docs/api-reference/text-openai-api", "legacy": ["Surge/AI/MiniMax-API.list:1"]},
+    {"rule": "DOMAIN,api-us.minimax.io", "role": "接口", "source": "第四阶段 · platform.minimax.io", "url": "https://platform.minimax.io/docs/api-reference/text-openai-api", "legacy": ["Surge/AI/MiniMax-API.list:2"]},
+    {"rule": "DOMAIN,platform.minimax.io", "role": "入口", "source": "第四阶段 · platform.minimax.io", "url": "https://platform.minimax.io/docs/api-reference/text-openai-api", "legacy": ["Surge/AI/MiniMax-API.list:3"]}
+  ]
+}

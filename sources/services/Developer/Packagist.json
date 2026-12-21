@@ -1,0 +1,13 @@
+{
+  "id": "Developer/Packagist",
+  "name": "PHP软件包",
+  "entry": "packagist.org",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,packagist.org", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · packagist.org", "url": "https://packagist.org/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Developer/Packagist.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,packagist.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · packagist.org", "url": "https://packagist.org/", "note": "Private Packagist 官方域补全（DoH 核验）", "legacy": ["Surge/Developer/Packagist.list:2"]}
+  ]
+}

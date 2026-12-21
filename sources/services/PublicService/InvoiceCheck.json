@@ -1,0 +1,12 @@
+{
+  "id": "PublicService/InvoiceCheck",
+  "name": "增值税发票查验",
+  "entry": "inv-veri.chinatax.gov.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,inv-veri.chinatax.gov.cn", "role": "入口", "source": "第七阶段 · inv-veri.chinatax.gov.cn", "url": "https://inv-veri.chinatax.gov.cn/", "note": "入口", "legacy": ["Surge/PublicService/InvoiceCheck.list:1"]}
+  ]
+}

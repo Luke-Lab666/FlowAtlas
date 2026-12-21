@@ -1,0 +1,21 @@
+{
+  "id": "Developer/Python",
+  "name": "Python语言",
+  "entry": "devguide.python.org",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,devguide.python.org", "role": "入口", "source": "服务覆盖复查 · www.python.org", "url": "https://www.python.org/", "note": "官网链接或资源引用", "legacy": ["Surge/Developer/Python.list:1"]},
+    {"rule": "DOMAIN,docs.python.org", "role": "业务主机", "source": "服务覆盖复查 · www.python.org", "url": "https://www.python.org/", "note": "官网链接或资源引用", "legacy": ["Surge/Developer/Python.list:2"]},
+    {"rule": "DOMAIN,packaging.python.org", "role": "业务主机", "source": "服务覆盖复查 · pypi.org", "url": "https://pypi.org", "note": "官网链接或资源引用", "legacy": ["Surge/Developer/Python.list:3"]},
+    {"rule": "DOMAIN,peps.python.org", "role": "业务主机", "source": "服务覆盖复查 · www.python.org", "url": "https://www.python.org/", "note": "官网链接或资源引用", "legacy": ["Surge/Developer/Python.list:4"]},
+    {"rule": "DOMAIN,status.python.org", "role": "业务主机", "source": "服务覆盖复查 · www.python.org", "url": "https://www.python.org/", "note": "官网链接或资源引用", "legacy": ["Surge/Developer/Python.list:5"]},
+    {"rule": "DOMAIN,wiki.python.org", "role": "业务主机", "source": "服务覆盖复查 · www.python.org", "url": "https://www.python.org/", "note": "官网链接或资源引用", "legacy": ["Surge/Developer/Python.list:6"]},
+    {"rule": "DOMAIN,www.python.org", "role": "业务主机", "source": "服务覆盖复查 · www.python.org", "url": "https://www.python.org/", "note": "官方站点", "legacy": ["Surge/Developer/Python.list:7"]},
+    {"rule": "DOMAIN,python.org", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.python.org", "url": "https://www.python.org/", "note": "Python 官网裸域、社区与缺陷追踪主机补全（与 PyPI 保持精确拆分，DoH 核验）", "legacy": ["Surge/Developer/Python.list:8"]},
+    {"rule": "DOMAIN,bugs.python.org", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.python.org", "url": "https://www.python.org/", "note": "Python 官网裸域、社区与缺陷追踪主机补全（与 PyPI 保持精确拆分，DoH 核验）", "legacy": ["Surge/Developer/Python.list:9"]},
+    {"rule": "DOMAIN,discuss.python.org", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.python.org", "url": "https://www.python.org/", "note": "Python 官网裸域、社区与缺陷追踪主机补全（与 PyPI 保持精确拆分，DoH 核验）", "legacy": ["Surge/Developer/Python.list:10"]}
+  ]
+}

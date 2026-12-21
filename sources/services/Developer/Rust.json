@@ -1,0 +1,13 @@
+{
+  "id": "Developer/Rust",
+  "name": "Rust",
+  "entry": "rust-lang.org",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,rust-lang.org", "role": "入口", "source": "第一阶段补充依据 · www.rust-lang.org", "url": "https://www.rust-lang.org", "note": "www.rust-lang.org → rust-lang.org", "legacy": ["Surge/Developer/Rust.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,rustup.rs", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · rustup.rs", "url": "https://rustup.rs", "note": "官方入口 rustup.rs", "legacy": ["Surge/Developer/Rust.list:2"]}
+  ]
+}

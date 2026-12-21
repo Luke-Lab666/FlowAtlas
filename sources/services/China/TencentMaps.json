@@ -1,0 +1,19 @@
+{
+  "id": "China/TencentMaps",
+  "name": "腾讯地图",
+  "entry": "map.qq.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,map.qq.com", "role": "入口", "source": "第三阶段扩充 · map.qq.com", "url": "https://map.qq.com", "note": "官网或文档列出的主机", "legacy": ["Surge/China/TencentMaps.list:1"]},
+    {"rule": "DOMAIN,lbs.qq.com", "role": "业务主机", "source": "第三阶段扩充 · lbs.qq.com", "url": "https://lbs.qq.com", "note": "官网入口", "legacy": ["Surge/China/TencentMaps.list:2"]},
+    {"rule": "DOMAIN,apis.map.qq.com", "role": "接口", "source": "第三阶段扩充 · map.qq.com", "url": "https://map.qq.com", "note": "官网或文档列出的主机", "legacy": ["Surge/China/TencentMaps.list:3"]},
+    {"rule": "DOMAIN,mapapi.qq.com", "role": "业务主机", "source": "第三阶段扩充 · lbs.qq.com", "url": "https://lbs.qq.com/webApi/javascriptGL/glGuide/glBasic", "note": "官网或文档列出的主机", "legacy": ["Surge/China/TencentMaps.list:4"]},
+    {"rule": "DOMAIN,5gimg.map.qq.com", "role": "业务主机", "source": "服务覆盖复查 · map.qq.com", "url": "https://map.qq.com", "note": "官网链接或资源引用", "legacy": ["Surge/China/TencentMaps.list:5"]},
+    {"rule": "DOMAIN,industry.map.qq.com", "role": "业务主机", "source": "服务覆盖复查 · lbs.qq.com", "url": "https://lbs.qq.com/service/webService/webServiceGuide/webServiceSearch", "note": "官网链接或资源引用", "legacy": ["Surge/China/TencentMaps.list:6"]},
+    {"rule": "DOMAIN,map.wap.qq.com", "role": "业务主机", "source": "服务覆盖复查 · map.qq.com", "url": "https://map.qq.com", "note": "官网链接或资源引用", "legacy": ["Surge/China/TencentMaps.list:7"]},
+    {"rule": "DOMAIN,wemap.qq.com", "role": "业务主机", "source": "服务覆盖复查 · lbs.qq.com", "url": "https://lbs.qq.com", "note": "官网链接或资源引用", "legacy": ["Surge/China/TencentMaps.list:8"]}
+  ]
+}

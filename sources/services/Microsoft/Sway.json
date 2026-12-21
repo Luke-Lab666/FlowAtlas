@@ -1,0 +1,14 @@
+{
+  "id": "Microsoft/Sway",
+  "name": "Sway",
+  "entry": "sway.cloud.microsoft",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Microsoft-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,sway.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7", "note": "Microsoft 365 官方端点清单中的 Office/Sway/Yammer/静态资源完整后缀补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Office.list:33"]},
+    {"rule": "DOMAIN-SUFFIX,sway-cdn.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7", "note": "Microsoft 365 官方端点清单中的 Office/Sway/Yammer/静态资源完整后缀补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Office.list:34"]},
+    {"rule": "DOMAIN-SUFFIX,sway-extensions.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7", "note": "Microsoft 365 官方端点清单中的 Office/Sway/Yammer/静态资源完整后缀补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Office.list:35"]}
+  ]
+}

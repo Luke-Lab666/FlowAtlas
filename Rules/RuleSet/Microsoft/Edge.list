@@ -1,0 +1,7 @@
+# FlowAtlas · Edge（Microsoft/Edge） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,edge.microsoft.com
+DOMAIN,edgepasskeysenclave.microsoft.com
+DOMAIN,edgeservices.bing.com
+DOMAIN,msedge.api.cdp.microsoft.com
+DOMAIN-SUFFIX,microsoftedge.com
+DOMAIN-SUFFIX,microsoftedgeinsider.com

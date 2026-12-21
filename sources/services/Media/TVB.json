@@ -1,0 +1,14 @@
+{
+  "id": "Media/TVB",
+  "name": "TVB",
+  "entry": "tvb.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,tvb.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.mytvsuper.com", "url": "https://www.mytvsuper.com/", "note": "TVB / myTV SUPER 官方域补全（DoH 核验）", "legacy": ["Surge/Media/MyTVSuper.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,tvbusa.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.mytvsuper.com", "url": "https://www.mytvsuper.com/", "note": "TVB / myTV SUPER 官方域补全（DoH 核验）", "legacy": ["Surge/Media/MyTVSuper.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,bigbigchannel.com.hk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.mytvsuper.com", "url": "https://www.mytvsuper.com/", "note": "TVB / myTV SUPER 官方域补全（DoH 核验）", "legacy": ["Surge/Media/MyTVSuper.list:5"]}
+  ]
+}

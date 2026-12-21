@@ -1,0 +1,16 @@
+{
+  "id": "Social/Instagram",
+  "name": "Instagram",
+  "entry": "instagram.com",
+  "region": "global",
+  "scene": "社交",
+  "shared": ["@Meta-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,instagram.com", "role": "入口", "source": "第一阶段补充依据 · www.instagram.com", "url": "https://www.instagram.com", "note": "官方入口 www.instagram.com", "legacy": ["Surge/Social/Instagram.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,cdninstagram.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · www.instagram.com", "url": "https://www.instagram.com", "note": "资料或网页引用 static.cdninstagram.com", "legacy": ["Surge/Social/Instagram.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,instagr.am", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · instagr.am", "url": "https://instagr.am", "note": "instagr.am → www.instagram.com", "legacy": ["Surge/Social/Instagram.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,ig.me", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.instagram.com", "url": "https://www.instagram.com/", "note": "Instagram 短链与媒体诊断域（a.ns.instagram.com / a.ns.facebook.com 核验）", "legacy": ["Surge/Social/Instagram.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,igsonar.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.instagram.com", "url": "https://www.instagram.com/", "note": "Instagram 短链与媒体诊断域（a.ns.instagram.com / a.ns.facebook.com 核验）", "legacy": ["Surge/Social/Instagram.list:5"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Developer/Homebrew",
+  "name": "Homebrew",
+  "entry": "brew.sh",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,brew.sh", "role": "入口", "source": "第一阶段补充依据 · brew.sh", "url": "https://brew.sh", "note": "官方入口 brew.sh", "legacy": ["Surge/Developer/Homebrew.list:1"]}
+  ]
+}

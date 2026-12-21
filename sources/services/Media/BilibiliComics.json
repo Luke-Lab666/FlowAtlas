@@ -1,0 +1,13 @@
+{
+  "id": "Media/BilibiliComics",
+  "name": "哔哩哔哩漫画",
+  "entry": "manga.bilibili.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,bilicomic.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.bilibili.com", "url": "https://www.bilibili.com/", "note": "B站 TLS SAN 实测 bilibili.cn 及官方短域/漫画域补全（DoH 核验）", "legacy": ["Surge/Media/Bilibili.list:20"]},
+    {"rule": "DOMAIN-SUFFIX,bilicomics.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.bilibili.com", "url": "https://www.bilibili.com/", "note": "B站 TLS SAN 实测 bilibili.cn 及官方短域/漫画域补全（DoH 核验）", "legacy": ["Surge/Media/Bilibili.list:21"]}
+  ]
+}

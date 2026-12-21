@@ -1,0 +1,21 @@
+{
+  "id": "Media/Hulu",
+  "name": "Hulu",
+  "entry": "hulu.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": ["@Disney-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,hulu.com", "role": "入口", "source": "第一阶段补充依据 · help.hulu.com", "url": "https://help.hulu.com/", "note": "官方入口 help.hulu.com", "legacy": ["Surge/Media/Hulu.list:1"]},
+    {"rule": "DOMAIN,assets.huluim.com", "role": "静态资源/CDN", "source": "第九阶段复核 · 登录页", "url": "https://auth.hulu.com/web/login", "note": "引用的图标、资源主机图标和官网图标逐字节一致。", "legacy": ["Surge/Media/Hulu.list:2"]},
+    {"rule": "DOMAIN,assetshuluimcom-a.akamaihd.net", "role": "第三方 CDN/托管：由Hulu实际使用（2②）", "source": "第九阶段复核 · 登录页", "url": "https://auth.hulu.com/web/login", "note": "引用的图标、资源主机图标和官网图标逐字节一致。", "legacy": ["Surge/Media/Hulu.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,hulu.tv", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.hulu.com", "url": "https://www.hulu.com/", "note": "Hulu 美区视频流分发与短域（DoH 核验）", "legacy": ["Surge/Media/Hulu.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,hulustream.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.hulu.com", "url": "https://www.hulu.com/", "note": "Hulu 美区视频流分发与短域（DoH 核验）", "legacy": ["Surge/Media/Hulu.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,huluqa.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.hulu.com", "url": "https://www.hulu.com/", "note": "Hulu 官方应用与跳转域补全（cscdns / akam.net，DoH 核验）", "legacy": ["Surge/Media/Hulu.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,huluaction.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.hulu.com", "url": "https://www.hulu.com/", "note": "Hulu 官方应用与跳转域补全（cscdns / akam.net，DoH 核验）", "legacy": ["Surge/Media/Hulu.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,huluapp.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.hulu.com", "url": "https://www.hulu.com/", "note": "Hulu 官方应用与跳转域补全（cscdns / akam.net，DoH 核验）", "legacy": ["Surge/Media/Hulu.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,hulugo.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.hulu.com", "url": "https://www.hulu.com/", "note": "Hulu 官方应用与跳转域补全（cscdns / akam.net，DoH 核验）", "legacy": ["Surge/Media/Hulu.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,myhulu.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.hulu.com", "url": "https://www.hulu.com/", "note": "Hulu 官方应用与跳转域补全（cscdns / akam.net，DoH 核验）", "legacy": ["Surge/Media/Hulu.list:10"]}
+  ]
+}

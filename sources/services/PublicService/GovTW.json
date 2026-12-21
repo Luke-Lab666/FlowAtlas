@@ -1,0 +1,15 @@
+{
+  "id": "PublicService/GovTW",
+  "name": "我的E政府",
+  "entry": "www.gov.tw",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.gov.tw", "role": "入口", "source": "第七阶段 · www.gov.tw", "url": "https://www.gov.tw/", "note": "入口、引用", "legacy": ["Surge/PublicService/GovTW.list:1"]},
+    {"rule": "DOMAIN,api.www.gov.tw", "role": "接口", "source": "第七阶段 · www.gov.tw", "url": "https://www.gov.tw/", "note": "入口、引用", "legacy": ["Surge/PublicService/GovTW.list:2"]},
+    {"rule": "DOMAIN,gov.tw", "role": "业务主机", "source": "第十三阶段 · gov.tw", "url": "https://gov.tw/", "note": "HTTPS 302 跳转至 www.gov.tw", "legacy": ["Surge/PublicService/GovTW.list:3"]},
+    {"rule": "DOMAIN,ws.www.gov.tw", "role": "业务主机", "source": "服务覆盖复查 · www.gov.tw", "url": "https://www.gov.tw/", "note": "官网链接或资源引用", "legacy": ["Surge/PublicService/GovTW.list:4"]}
+  ]
+}

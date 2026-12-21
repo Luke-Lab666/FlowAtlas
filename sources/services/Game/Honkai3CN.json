@@ -1,0 +1,12 @@
+{
+  "id": "Game/Honkai3CN",
+  "name": "崩坏3（国服）",
+  "entry": "bh3.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,bh3.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.mihoyo.com", "url": "https://www.mihoyo.com/", "note": "米哈游国服、米游社、原神、崩坏3与崩坏：星穹铁道国服完整后缀（DoH 核验）", "legacy": ["Surge/Game/MiHoYo.list:4"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Productivity/WPS",
+  "name": "WPS 国际版",
+  "entry": "wps.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,wps.com", "role": "入口", "source": "第十三阶段 · www.wps.com", "url": "https://www.wps.com/", "note": "WPS Office 国际版官方域（DoH 已核验）", "legacy": ["Surge/Productivity/WPS.list:1"]}
+  ]
+}

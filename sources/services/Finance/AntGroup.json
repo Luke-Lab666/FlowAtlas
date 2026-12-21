@@ -1,0 +1,14 @@
+{
+  "id": "Finance/AntGroup",
+  "name": "蚂蚁集团公司站",
+  "entry": "antgroup.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,antgroup.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.alipay.com", "url": "https://www.alipay.com/", "note": "支付宝与蚂蚁集团官方域名及静态资源域（ns1.alipay.com / DoH 核验）", "legacy": ["Surge/Finance/Alipay.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,antfin.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.alipay.com", "url": "https://www.alipay.com/", "note": "支付宝与蚂蚁集团官方域名及静态资源域（ns1.alipay.com / DoH 核验）", "legacy": ["Surge/Finance/Alipay.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,antfin-inc.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.alipay.com", "url": "https://www.alipay.com/", "note": "支付宝与蚂蚁集团官方域名及静态资源域（ns1.alipay.com / DoH 核验）", "legacy": ["Surge/Finance/Alipay.list:7"]}
+  ]
+}

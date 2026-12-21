@@ -1,0 +1,15 @@
+{
+  "id": "PublicService/TaxCN",
+  "name": "国家税务总局",
+  "entry": "www.chinatax.gov.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.chinatax.gov.cn", "role": "入口", "source": "第七阶段 · www.chinatax.gov.cn", "url": "https://www.chinatax.gov.cn/", "note": "入口、引用", "legacy": ["Surge/PublicService/TaxCN.list:1"]},
+    {"rule": "DOMAIN,etax.chinatax.gov.cn", "role": "业务主机", "source": "第七阶段 · www.chinatax.gov.cn", "url": "https://www.chinatax.gov.cn/", "note": "入口、引用", "legacy": ["Surge/PublicService/TaxCN.list:2"]},
+    {"rule": "DOMAIN,12366.chinatax.gov.cn", "role": "业务主机", "source": "第七阶段 · www.chinatax.gov.cn", "url": "https://www.chinatax.gov.cn/", "note": "入口、引用", "legacy": ["Surge/PublicService/TaxCN.list:3"]},
+    {"rule": "DOMAIN,fgk.chinatax.gov.cn", "role": "业务主机", "source": "第七阶段 · www.chinatax.gov.cn", "url": "https://www.chinatax.gov.cn/", "note": "入口、引用", "legacy": ["Surge/PublicService/TaxCN.list:4"]}
+  ]
+}

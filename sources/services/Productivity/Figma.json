@@ -1,0 +1,15 @@
+{
+  "id": "Productivity/Figma",
+  "name": "Figma",
+  "entry": "figma.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,figma.com", "role": "入口", "source": "第一阶段补充依据 · apps.apple.com", "url": "https://apps.apple.com/us/app/figma/id1152747299", "note": "应用商店内开发者提供的链接", "legacy": ["Surge/Productivity/Figma.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,fig.ma", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.figma.com", "url": "https://www.figma.com/", "note": "Figma 短链与 Figma Sites 官方域（DoH 核验）", "legacy": ["Surge/Productivity/Figma.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,figma.site", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.figma.com", "url": "https://www.figma.com/", "note": "Figma 短链与 Figma Sites 官方域（DoH 核验）", "legacy": ["Surge/Productivity/Figma.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,fig.design", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.figma.com", "url": "https://www.figma.com/", "note": "Figma 官方短域 fig.design 补全（DoH 核验）", "legacy": ["Surge/Productivity/Figma.list:4"]}
+  ]
+}

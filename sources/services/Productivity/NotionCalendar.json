@@ -1,0 +1,12 @@
+{
+  "id": "Productivity/NotionCalendar",
+  "name": "Notion Calendar",
+  "entry": "cron.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,cron.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.notion.so", "url": "https://www.notion.so/", "note": "Notion 快捷创建域与旗下 Notion Calendar (Cron) 域补全（DoH 核验）", "legacy": ["Surge/Productivity/Notion.list:6"]}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "Cloud/DNSPod",
+  "name": "DNSPod",
+  "entry": "dnspod.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,dnspod.cn", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · cloud.tencent.com", "url": "https://cloud.tencent.com/", "note": "腾讯云主域、CDN、COS、API、DNSPod 与云解析完整后缀（DoH 核验）", "legacy": ["Surge/Cloud/TencentCloud.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,dnspod.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · cloud.tencent.com", "url": "https://cloud.tencent.com/", "note": "腾讯云主域、CDN、COS、API、DNSPod 与云解析完整后缀（DoH 核验）", "legacy": ["Surge/Cloud/TencentCloud.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,dnspod.net", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · cloud.tencent.com", "url": "https://cloud.tencent.com/", "note": "腾讯云主域、CDN、COS、API、DNSPod 与云解析完整后缀（DoH 核验）", "legacy": ["Surge/Cloud/TencentCloud.list:12"]}
+  ]
+}

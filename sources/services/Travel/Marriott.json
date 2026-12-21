@@ -1,0 +1,17 @@
+{
+  "id": "Travel/Marriott",
+  "name": "万豪",
+  "entry": "marriott.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [".ritzcarlton.com：E", ".ritzcarlton.com：-", ".ritzcarlton.com：1", ".ritzcarlton.com：2", ".ritzcarlton.com： ", ".ritzcarlton.com：酒", ".ritzcarlton.com：店", ".ritzcarlton.com：子", ".ritzcarlton.com：品", ".ritzcarlton.com：牌", ".ritzcarlton.com：站", ".ritzcarlton.com：是", ".ritzcarlton.com：否", ".ritzcarlton.com：仍", ".ritzcarlton.com：独", ".ritzcarlton.com：立"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,marriott.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · marriott.com", "url": "https://marriott.com/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Travel/Marriott.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,marriott.co.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.marriott.com", "url": "https://www.marriott.com/", "note": "万豪旅享家与丽思卡尔顿官方域补全（DoH 核验）", "legacy": ["Surge/Travel/Marriott.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,marriott.co.uk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.marriott.com", "url": "https://www.marriott.com/", "note": "万豪旅享家与丽思卡尔顿官方域补全（DoH 核验）", "legacy": ["Surge/Travel/Marriott.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,marriott.de", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.marriott.com", "url": "https://www.marriott.com/", "note": "万豪旅享家与丽思卡尔顿官方域补全（DoH 核验）", "legacy": ["Surge/Travel/Marriott.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,marriottbonvoy.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.marriott.com", "url": "https://www.marriott.com/", "note": "万豪旅享家与丽思卡尔顿官方域补全（DoH 核验）", "legacy": ["Surge/Travel/Marriott.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,ritzcarlton.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.marriott.com", "url": "https://www.marriott.com/", "note": "万豪旅享家与丽思卡尔顿官方域补全（DoH 核验）", "legacy": ["Surge/Travel/Marriott.list:6"]}
+  ]
+}

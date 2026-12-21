@@ -1,0 +1,23 @@
+{
+  "id": "Media/PrimeVideo",
+  "name": "PrimeVideo",
+  "entry": "primevideo.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": ["@Amazon-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,primevideo.com", "role": "入口", "source": "第一阶段补充依据 · www.primevideo.com", "url": "https://www.primevideo.com", "note": "官方入口 www.primevideo.com", "legacy": ["Surge/Media/PrimeVideo.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,aiv-cdn.net", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.primevideo.com", "url": "https://www.primevideo.com/", "note": "Amazon Prime Video 视频流 CDN、分发节点与多区播放接口（DoH 核验）", "legacy": ["Surge/Media/PrimeVideo.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,aiv-delivery.net", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.primevideo.com", "url": "https://www.primevideo.com/", "note": "Amazon Prime Video 视频流 CDN、分发节点与多区播放接口（DoH 核验）", "legacy": ["Surge/Media/PrimeVideo.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,pv-cdn.net", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.primevideo.com", "url": "https://www.primevideo.com/", "note": "Amazon Prime Video 视频流 CDN、分发节点与多区播放接口（DoH 核验）", "legacy": ["Surge/Media/PrimeVideo.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,amazonvideo.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.primevideo.com", "url": "https://www.primevideo.com/", "note": "Amazon Prime Video 视频流 CDN、分发节点与多区播放接口（DoH 核验）", "legacy": ["Surge/Media/PrimeVideo.list:5"]},
+    {"rule": "DOMAIN,atv-ps.amazon.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.primevideo.com", "url": "https://www.primevideo.com/", "note": "Amazon Prime Video 视频流 CDN、分发节点与多区播放接口（DoH 核验）", "legacy": ["Surge/Media/PrimeVideo.list:6"]},
+    {"rule": "DOMAIN,atv-ps-eu.amazon.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.primevideo.com", "url": "https://www.primevideo.com/", "note": "Amazon Prime Video 视频流 CDN、分发节点与多区播放接口（DoH 核验）", "legacy": ["Surge/Media/PrimeVideo.list:7"]},
+    {"rule": "DOMAIN,atv-ps-fe.amazon.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.primevideo.com", "url": "https://www.primevideo.com/", "note": "Amazon Prime Video 视频流 CDN、分发节点与多区播放接口（DoH 核验）", "legacy": ["Surge/Media/PrimeVideo.list:8"]},
+    {"rule": "DOMAIN,atv-ext.amazon.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.primevideo.com", "url": "https://www.primevideo.com/", "note": "Amazon Prime Video 视频流 CDN、分发节点与多区播放接口（DoH 核验）", "legacy": ["Surge/Media/PrimeVideo.list:9"]},
+    {"rule": "DOMAIN,atv-ext-eu.amazon.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.primevideo.com", "url": "https://www.primevideo.com/", "note": "Amazon Prime Video 视频流 CDN、分发节点与多区播放接口（DoH 核验）", "legacy": ["Surge/Media/PrimeVideo.list:10"]},
+    {"rule": "DOMAIN,atv-ext-fe.amazon.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.primevideo.com", "url": "https://www.primevideo.com/", "note": "Amazon Prime Video 视频流 CDN、分发节点与多区播放接口（DoH 核验）", "legacy": ["Surge/Media/PrimeVideo.list:11"]},
+    {"rule": "DOMAIN,avodmp4s3ww-a.akamaihd.net", "role": "第三方 CDN/托管：由PrimeVideo实际使用（2②）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.primevideo.com", "url": "https://www.primevideo.com/", "note": "Amazon Prime Video 视频流 CDN、分发节点与多区播放接口（DoH 核验）", "legacy": ["Surge/Media/PrimeVideo.list:12"]}
+  ]
+}

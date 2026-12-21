@@ -1,0 +1,12 @@
+{
+  "id": "Finance/Link",
+  "name": "Link（Stripe）",
+  "entry": "link.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,link.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · stripe.com", "url": "https://stripe.com/", "note": "Stripe CSP / 页面实测资源域与 Stripe Link 快捷结账域 link.com 补全（DoH 核验）", "legacy": ["Surge/Finance/Stripe.list:8"]}
+  ]
+}

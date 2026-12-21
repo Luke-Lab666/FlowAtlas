@@ -1,0 +1,19 @@
+{
+  "id": "Apple/Wallet",
+  "name": "Wallet 与 Apple Pay",
+  "entry": "wallet.apple.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,smp-device-content.apple.com", "role": "静态资源/CDN", "source": "第十一阶段 · support.apple.com", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppleAccount.list:7"]},
+    {"rule": "DOMAIN,pos-device.apple.com", "role": "业务主机", "source": "第十一阶段 · support.apple.com", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppleAccount.list:10"]},
+    {"rule": "DOMAIN,card.apple.com", "role": "业务主机", "source": "服务覆盖复查 · www.apple.com", "url": "https://www.apple.com/", "note": "官网链接或资源引用", "legacy": ["Surge/Apple/AppleAccount.list:11"]},
+    {"rule": "DOMAIN,wallet.apple.com", "role": "入口", "source": "服务覆盖复查 · www.apple.com", "url": "https://www.apple.com/apple-pay/", "note": "官网链接或资源引用", "legacy": ["Surge/Apple/AppleAccount.list:12"]},
+    {"rule": "DOMAIN,apple-pay-gateway.apple.com", "role": "接口", "source": "Apple 服务补充 · 2026-12-21 · Apple", "url": "https://developer.apple.com/documentation/applepayontheweb/requesting-an-apple-pay-payment-session", "note": "Apple Pay 官方支付会话网关，区分全球与中国大陆入口。", "legacy": ["Surge/Apple/AppleAccount.list:13", "Specific/Apple/ApplePay.list:1"]},
+    {"rule": "DOMAIN,cn-apple-pay-gateway.apple.com", "role": "接口", "source": "Apple 服务补充 · 2026-12-21 · Apple", "url": "https://developer.apple.com/documentation/applepayontheweb/requesting-an-apple-pay-payment-session", "note": "Apple Pay 官方支付会话网关，区分全球与中国大陆入口。", "legacy": ["Surge/Apple/AppleAccount.list:14", "Specific/Apple/ApplePay.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,apple-pay.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 官方网络清单（101555）及 *.ns.apple.com 权威域补全（DoH 核验）", "legacy": ["Surge/Apple/AppleCore.list:36"]},
+    {"rule": "DOMAIN,applepay.cdn-apple.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 官方网络清单（101555）及 *.ns.apple.com 权威域补全（DoH 核验）", "legacy": ["Surge/Apple/AppleCore.list:46"]}
+  ]
+}

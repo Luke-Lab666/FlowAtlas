@@ -1,0 +1,12 @@
+{
+  "id": "Productivity/Kingsoft",
+  "name": "金山办公公司站",
+  "entry": "kingsoft.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,kingsoft.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.wps.cn", "url": "https://www.wps.cn/", "note": "金山办公 WPS 国内静态 CDN、在线文档与母公司官方域补全（kingsoft/kingclouddns，DoH 核验）", "legacy": ["Surge/Productivity/WPSCN.list:5"]}
+  ]
+}

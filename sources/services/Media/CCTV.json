@@ -1,0 +1,17 @@
+{
+  "id": "Media/CCTV",
+  "name": "央视网",
+  "entry": "cctv.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,cctv.cn", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · cctv.cn", "url": "https://cctv.cn/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Media/CCTV.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,cctv.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · cctv.cn", "url": "https://cctv.cn/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Media/CCTV.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,cctvpic.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · cctv.cn", "url": "https://cctv.cn/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Media/CCTV.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,cntv.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.cctv.com", "url": "https://www.cctv.com/", "note": "央视网 / CNTV / 央广网官方域补全（DoH 核验）", "legacy": ["Surge/Media/CCTV.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,cntv.com.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.cctv.com", "url": "https://www.cctv.com/", "note": "央视网 / CNTV / 央广网官方域补全（DoH 核验）", "legacy": ["Surge/Media/CCTV.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,cctv.com.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.cctv.com", "url": "https://www.cctv.com/", "note": "央视网 / CNTV / 央广网官方域补全（DoH 核验）", "legacy": ["Surge/Media/CCTV.list:7"]}
+  ]
+}

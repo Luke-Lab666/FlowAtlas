@@ -1,0 +1,19 @@
+{
+  "id": "Shopping/Walmart",
+  "name": "Walmart",
+  "entry": "walmart.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,walmart.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · walmart.com", "url": "https://walmart.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Shopping/Walmart.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,walmartimages.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · walmart.com", "url": "https://walmart.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Shopping/Walmart.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,wal-mart.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.walmart.com", "url": "https://www.walmart.com/", "note": "Walmart TLS SAN / CSP 实测及山姆会员店、北美站官方域补全（pdnswm*.ultradns，DoH 核验）", "legacy": ["Surge/Shopping/Walmart.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,wal.co", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.walmart.com", "url": "https://www.walmart.com/", "note": "Walmart TLS SAN / CSP 实测及山姆会员店、北美站官方域补全（pdnswm*.ultradns，DoH 核验）", "legacy": ["Surge/Shopping/Walmart.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,walmart.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.walmart.com", "url": "https://www.walmart.com/", "note": "Walmart TLS SAN / CSP 实测及山姆会员店、北美站官方域补全（pdnswm*.ultradns，DoH 核验）", "legacy": ["Surge/Shopping/Walmart.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,walmart.ca", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.walmart.com", "url": "https://www.walmart.com/", "note": "Walmart TLS SAN / CSP 实测及山姆会员店、北美站官方域补全（pdnswm*.ultradns，DoH 核验）", "legacy": ["Surge/Shopping/Walmart.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,walmart.com.mx", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.walmart.com", "url": "https://www.walmart.com/", "note": "Walmart TLS SAN / CSP 实测及山姆会员店、北美站官方域补全（pdnswm*.ultradns，DoH 核验）", "legacy": ["Surge/Shopping/Walmart.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,walmart.pharmacy", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.walmart.com", "url": "https://www.walmart.com/", "note": "Walmart TLS SAN / CSP 实测及山姆会员店、北美站官方域补全（pdnswm*.ultradns，DoH 核验）", "legacy": ["Surge/Shopping/Walmart.list:9"]}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "Microsoft/Account",
+  "name": "Microsoft 账户",
+  "entry": "account.microsoft.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Microsoft-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,login.live.com", "role": "账号登录", "source": "Microsoft 365 · 全球版服务端点", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311", "legacy": ["Surge/Microsoft/Account.list:1", "Specific/Microsoft/PersonalAccount.list:3"]},
+    {"rule": "DOMAIN,account.live.com", "role": "账号登录", "source": "Microsoft 365 · 全球版服务端点", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311", "legacy": ["Surge/Microsoft/Account.list:2", "Specific/Microsoft/PersonalAccount.list:2"]},
+    {"rule": "DOMAIN,account.microsoft.com", "role": "入口", "source": "第一阶段补充依据 · account.microsoft.com", "url": "https://account.microsoft.com", "note": "官方入口 account.microsoft.com", "legacy": ["Surge/Microsoft/Account.list:3", "Specific/Microsoft/PersonalAccount.list:1"]},
+    {"rule": "DOMAIN,signup.live.com", "role": "业务主机", "source": "服务覆盖复查 · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Account.list:17"]},
+    {"rule": "DOMAIN-SUFFIX,hip.live.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7", "note": "Microsoft 365 官方端点清单与 Entra ID 认证域升级补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Account.list:25"]}
+  ]
+}

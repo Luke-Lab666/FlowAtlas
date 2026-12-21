@@ -1,0 +1,12 @@
+{
+  "id": "Social/Gitter",
+  "name": "Gitter",
+  "entry": "gitter.im",
+  "region": "global",
+  "scene": "社交",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,gitter.im", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · gitlab.com", "url": "https://gitlab.com/", "note": "GitLab 基础设施/源码域与 Gitter 官方域补全（同 Cloudflare NS，DoH 核验）", "legacy": ["Surge/Developer/GitLab.list:5"]}
+  ]
+}

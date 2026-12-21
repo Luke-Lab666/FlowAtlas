@@ -1,0 +1,17 @@
+{
+  "id": "Shopping/Rakuten",
+  "name": "Rakuten",
+  "entry": "r10s.jp",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.rakuten.co.jp", "role": "业务主机", "source": "第三阶段扩充 · www.rakuten.co.jp", "url": "https://www.rakuten.co.jp", "note": "官网入口", "legacy": ["Surge/Shopping/Rakuten.list:1"]},
+    {"rule": "DOMAIN,rakuten.co.jp", "role": "业务主机", "source": "第十三阶段 · rakuten.co.jp", "url": "https://rakuten.co.jp/", "note": "HTTPS 301 跳转至 www.rakuten.co.jp", "legacy": ["Surge/Shopping/Rakuten.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,r10s.jp", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.rakuten.co.jp", "url": "https://www.rakuten.co.jp/", "note": "日本乐天静态资源 CDN（r10s.jp / rakuten-static.com）与官方域补全（ns*.rakuten.co.jp，DoH 核验）", "legacy": ["Surge/Shopping/Rakuten.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,rakuten-static.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.rakuten.co.jp", "url": "https://www.rakuten.co.jp/", "note": "日本乐天静态资源 CDN（r10s.jp / rakuten-static.com）与官方域补全（ns*.rakuten.co.jp，DoH 核验）", "legacy": ["Surge/Shopping/Rakuten.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,rakuten.ne.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.rakuten.co.jp", "url": "https://www.rakuten.co.jp/", "note": "日本乐天静态资源 CDN（r10s.jp / rakuten-static.com）与官方域补全（ns*.rakuten.co.jp，DoH 核验）", "legacy": ["Surge/Shopping/Rakuten.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,rakuten.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.rakuten.co.jp", "url": "https://www.rakuten.co.jp/", "note": "日本乐天静态资源 CDN（r10s.jp / rakuten-static.com）与官方域补全（ns*.rakuten.co.jp，DoH 核验）", "legacy": ["Surge/Shopping/Rakuten.list:6"]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "Google/AppsScript",
+  "name": "Apps Script",
+  "entry": "script.google.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,script.google.com", "role": "入口", "source": "Google · 云端硬盘和协作平台网络要求", "url": "https://support.google.com/a/answer/2589954?hl=en", "legacy": ["Surge/Google/Docs.list:10"]},
+    {"rule": "DOMAIN,script.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/Docs.list:11"]}
+  ]
+}

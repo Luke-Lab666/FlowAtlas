@@ -1,0 +1,23 @@
+{
+  "id": "Microsoft/Teams",
+  "name": "Teams",
+  "entry": "teams.microsoft.com",
+  "region": "global",
+  "scene": "社交",
+  "shared": ["@Microsoft-Shared"],
+  "notes": ["E-16 会议类"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,teams.live.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints", "note": "资料或网页引用 teams.live.com", "legacy": ["Surge/Microsoft/Teams.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,teams.microsoft.com", "role": "入口", "source": "Microsoft 365 · 全球版服务端点", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311", "legacy": ["Surge/Microsoft/Teams.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,teams.cloud.microsoft", "role": "官方域名（含子域）", "source": "Microsoft 365 · 全球版服务端点", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311", "legacy": ["Surge/Microsoft/Teams.list:3"]},
+    {"rule": "DOMAIN,statics.teams.cdn.live.net", "role": "业务主机", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/windows/privacy/manage-windows-11-endpoints", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Teams.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,skypeassets.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7", "note": "Microsoft Teams / Skype / Lync 官方通信域补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Teams.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,lync.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7", "note": "Microsoft Teams / Skype / Lync 官方通信域补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Teams.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,sfbassets.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7", "note": "Microsoft Teams / Skype / Lync 官方通信域补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Teams.list:7"]},
+    {"rule": "DOMAIN,skype.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7", "note": "Microsoft Teams / Skype / Lync 官方通信域补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Teams.list:8"]},
+    {"rule": "DOMAIN,www.skype.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7", "note": "Microsoft Teams / Skype / Lync 官方通信域补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Teams.list:9"]},
+    {"rule": "DOMAIN,login.skype.com", "role": "账号登录", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7", "note": "Microsoft Teams / Skype / Lync 官方通信域补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Teams.list:10"]},
+    {"rule": "DOMAIN,go.skype.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7", "note": "Microsoft Teams / Skype / Lync 官方通信域补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Teams.list:11"]},
+    {"rule": "DOMAIN,web.skype.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7", "note": "Microsoft Teams / Skype / Lync 官方通信域补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Teams.list:12"]}
+  ]
+}

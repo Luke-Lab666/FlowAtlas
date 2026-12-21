@@ -1,0 +1,12 @@
+{
+  "id": "AI/DeepSeek",
+  "name": "深度求索",
+  "entry": "deepseek.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,deepseek.com", "role": "入口", "source": "第一阶段补充依据 · deepseek.com", "url": "https://deepseek.com", "note": "官方入口 deepseek.com", "legacy": ["Surge/AI/DeepSeek.list:1"]}
+  ]
+}

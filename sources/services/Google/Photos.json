@@ -1,0 +1,16 @@
+{
+  "id": "Google/Photos",
+  "name": "Photos",
+  "entry": "picasa.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,photos.google.com", "role": "业务主机", "source": "第一阶段补充依据 · photos.google.com", "url": "https://photos.google.com", "note": "photos.google.com → www.google.com", "legacy": ["Surge/Google/Photos.list:1"]},
+    {"rule": "DOMAIN,photos.app.goo.gl", "role": "业务主机", "source": "第一阶段补充依据 · photos.google.com", "url": "https://photos.google.com", "note": "资料或网页引用 photos.app.goo.gl", "legacy": ["Surge/Google/Photos.list:2"]},
+    {"rule": "DOMAIN,photoslibrary.googleapis.com", "role": "业务主机", "source": "第一阶段补充依据 · developers.google.com", "url": "https://developers.google.com/photos/library/reference/rest", "note": "资料或网页引用 photoslibrary.googleapis.com", "legacy": ["Surge/Google/Photos.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,picasa.com", "role": "入口", "source": "第十七阶段 · Google 全球官方域名清单与生态全家桶根后缀升格 · about.google", "url": "https://about.google/products/", "note": "Google 官方 .google 品牌域及经 ns*.google.com / zdns.google 核验的第一方产品与历史域补全（DoH 核验）", "legacy": ["Surge/Google/Search.list:241"]},
+    {"rule": "DOMAIN-SUFFIX,picasaweb.com", "role": "官方域名（含子域）", "source": "第十七阶段 · Google 全球官方域名清单与生态全家桶根后缀升格 · about.google", "url": "https://about.google/products/", "note": "Google 官方 .google 品牌域及经 ns*.google.com / zdns.google 核验的第一方产品与历史域补全（DoH 核验）", "legacy": ["Surge/Google/Search.list:242"]}
+  ]
+}

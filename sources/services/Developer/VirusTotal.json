@@ -1,0 +1,12 @@
+{
+  "id": "Developer/VirusTotal",
+  "name": "VirusTotal",
+  "entry": "virustotal.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,virustotal.com", "role": "入口", "source": "第十七阶段 · Google 全球官方域名清单与生态全家桶根后缀升格 · about.google", "url": "https://about.google/products/", "note": "Google CDN（gvt5/6/7/9）、Widevine DRM、reCAPTCHA、VirusTotal 等第一方域补全（不含广告域，DoH / NS 核验）", "legacy": ["Surge/Google/SharedServices.list:54"]}
+  ]
+}

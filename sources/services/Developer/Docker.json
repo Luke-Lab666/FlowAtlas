@@ -1,0 +1,16 @@
+{
+  "id": "Developer/Docker",
+  "name": "Docker",
+  "entry": "docker.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,docker.com", "role": "入口", "source": "第一阶段补充依据 · www.docker.com", "url": "https://www.docker.com", "note": "官方入口 www.docker.com", "legacy": ["Surge/Developer/Docker.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,docker.io", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · docs.docker.com", "url": "https://docs.docker.com/desktop/setup/allow-list/", "note": "资料或网页引用 auth.docker.io", "legacy": ["Surge/Developer/Docker.list:2"]},
+    {"rule": "DOMAIN,docker-pinata-support.s3.amazonaws.com", "role": "第三方 CDN/托管：由Docker实际使用（2②）", "source": "Docker · Desktop 网络端点", "url": "https://docs.docker.com/desktop/setup/allow-list/", "legacy": ["Surge/Developer/Docker.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,dhi.io", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · dhi.io", "url": "https://dhi.io/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Developer/Docker.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,dockerstatic.com", "role": "静态资源/CDN", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · dhi.io", "url": "https://dhi.io/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Developer/Docker.list:5"]}
+  ]
+}

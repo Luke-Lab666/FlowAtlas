@@ -1,0 +1,12 @@
+{
+  "id": "Finance/CNCBI",
+  "name": "信银国际",
+  "entry": "cncbinternational.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,cncbinternational.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.citicbank.com", "url": "https://www.citicbank.com/", "note": "中信银行官方主域 ecitic.com 与中信银行（国际）域补全（ns*.ecitic.com，DoH 核验）", "legacy": ["Surge/Finance/CITIC.list:3"]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "Music/Kuwo",
+  "name": "酷我音乐",
+  "entry": "kuwo.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,kuwo.cn", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · y.qq.com", "url": "https://y.qq.com/", "note": "QQ 音乐音频流主机、静态资源与同属腾讯音乐（TME）的酷我音乐域补全（DoH 核验）", "legacy": ["Surge/Media/QQMusic.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,koowo.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · y.qq.com", "url": "https://y.qq.com/", "note": "QQ 音乐音频流主机、静态资源与同属腾讯音乐（TME）的酷我音乐域补全（DoH 核验）", "legacy": ["Surge/Media/QQMusic.list:8"]}
+  ]
+}

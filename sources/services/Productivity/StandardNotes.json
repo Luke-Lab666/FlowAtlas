@@ -1,0 +1,12 @@
+{
+  "id": "Productivity/StandardNotes",
+  "name": "Standard Notes",
+  "entry": "standardnotes.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,standardnotes.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · proton.me", "url": "https://proton.me/", "note": "Proton TLS SAN / CSP 实测短链 pr.tn、Proton VPN 及旗下 SimpleLogin / Standard Notes 补全（DoH 核验）", "legacy": ["Surge/Productivity/ProtonMail.list:17"]}
+  ]
+}

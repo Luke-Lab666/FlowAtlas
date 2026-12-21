@@ -1,0 +1,13 @@
+{
+  "id": "Developer/VisualStudio",
+  "name": "Visual Studio",
+  "entry": "visualstudio.microsoft.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": ["@Microsoft-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,visualstudio.microsoft.com", "role": "入口", "source": "服务覆盖复查 · support.microsoft.com", "url": "https://support.microsoft.com/en-us/onedrive", "note": "官网链接或资源引用", "legacy": ["Surge/Microsoft/Azure.list:18"]},
+    {"rule": "DOMAIN,download.visualstudio.microsoft.com", "role": "下载更新", "source": "服务覆盖复查 · code.visualstudio.com", "url": "https://code.visualstudio.com/docs/setup/network", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/SharedServices.list:5"]}
+  ]
+}

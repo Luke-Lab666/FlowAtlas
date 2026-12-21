@@ -1,0 +1,12 @@
+{
+  "id": "Logistics/ChinaPost",
+  "name": "中国邮政",
+  "entry": "chinapost.com.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,chinapost.com.cn", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · chinapost.com.cn", "url": "https://chinapost.com.cn/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Logistics/ChinaPost.list:1"]}
+  ]
+}

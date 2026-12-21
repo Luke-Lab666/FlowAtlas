@@ -1,0 +1,16 @@
+{
+  "id": "Google/Wallet",
+  "name": "Wallet",
+  "entry": "wallet.google.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,pay.google.com", "role": "业务主机", "source": "第十一阶段 · pay.google.com", "url": "https://pay.google.com/", "legacy": ["Surge/Google/Wallet.list:1"]},
+    {"rule": "DOMAIN,wallet.google.com", "role": "入口", "source": "第十一阶段 · pay.google.com", "url": "https://pay.google.com/", "legacy": ["Surge/Google/Wallet.list:2"]},
+    {"rule": "DOMAIN,payments.google.com", "role": "业务主机", "source": "服务覆盖复查 · support.google.com", "url": "https://support.google.com/work/android/answer/10513641", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/Wallet.list:3"]},
+    {"rule": "DOMAIN,walletobjects.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/Wallet.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,pay.google", "role": "官方域名（含子域）", "source": "第十七阶段 · Google 全球官方域名清单与生态全家桶根后缀升格 · pay.google.com", "url": "https://pay.google.com/", "note": "Google Pay 官方品牌域补全（DoH / NS 核验）", "legacy": ["Surge/Google/Wallet.list:5"]}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "Transit/Enterprise",
+  "name": "Enterprise",
+  "entry": "enterprise.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,enterprise.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · enterprise.com", "url": "https://enterprise.com/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Transit/Enterprise.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,enterprise.co.uk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.enterprise.com", "url": "https://www.enterprise.com/", "note": "Enterprise Holdings 及旗下 Alamo / National 租车官方域补全（ns*.enterprise.com，DoH 核验）", "legacy": ["Surge/Transit/Enterprise.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,enterprise.ca", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.enterprise.com", "url": "https://www.enterprise.com/", "note": "Enterprise Holdings 及旗下 Alamo / National 租车官方域补全（ns*.enterprise.com，DoH 核验）", "legacy": ["Surge/Transit/Enterprise.list:3"]}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "Developer/GitLab",
+  "name": "GitLab",
+  "entry": "gitlab.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,gitlab.com", "role": "入口", "source": "第一阶段补充依据 · www.gitlab.com", "url": "https://www.gitlab.com", "note": "www.gitlab.com → about.gitlab.com", "legacy": ["Surge/Developer/GitLab.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,gitlab-static.net", "role": "静态资源/CDN", "source": "第一阶段补充依据 · docs.gitlab.com", "url": "https://docs.gitlab.com/user/gitlab_com/", "note": "资料或网页引用 cdn.registry.gitlab-static.net", "legacy": ["Surge/Developer/GitLab.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,gitlab.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · gitlab.com", "url": "https://gitlab.com/", "note": "GitLab 基础设施/源码域与 Gitter 官方域补全（同 Cloudflare NS，DoH 核验）", "legacy": ["Surge/Developer/GitLab.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,gitlab.org", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · gitlab.com", "url": "https://gitlab.com/", "note": "GitLab 基础设施/源码域与 Gitter 官方域补全（同 Cloudflare NS，DoH 核验）", "legacy": ["Surge/Developer/GitLab.list:4"]}
+  ]
+}

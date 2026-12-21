@@ -1,0 +1,30 @@
+{
+  "id": "China/SinaNews",
+  "name": "新浪网",
+  "entry": "sina.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Sina-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,news.sina.com.cn", "role": "业务主机", "source": "第三阶段扩充 · news.sina.com.cn", "url": "https://news.sina.com.cn", "note": "官网入口", "legacy": ["Surge/China/SinaNews.list:1"]},
+    {"rule": "DOMAIN,finance.sina.com.cn", "role": "业务主机", "source": "第三阶段扩充 · finance.sina.com.cn", "url": "https://finance.sina.com.cn", "note": "官网入口", "legacy": ["Surge/China/SinaNews.list:2"]},
+    {"rule": "DOMAIN,sports.sina.com.cn", "role": "业务主机", "source": "第三阶段扩充 · sports.sina.com.cn", "url": "https://sports.sina.com.cn", "note": "官网入口", "legacy": ["Surge/China/SinaNews.list:3"]},
+    {"rule": "DOMAIN,biz.finance.sina.com.cn", "role": "业务主机", "source": "服务覆盖复查 · finance.sina.com.cn", "url": "https://finance.sina.com.cn", "note": "官网链接或资源引用", "legacy": ["Surge/China/SinaNews.list:4"]},
+    {"rule": "DOMAIN,book.sina.com.cn", "role": "业务主机", "source": "服务覆盖复查 · news.sina.com.cn", "url": "https://news.sina.com.cn", "note": "官网链接或资源引用", "legacy": ["Surge/China/SinaNews.list:5"]},
+    {"rule": "DOMAIN,edu.sina.com.cn", "role": "业务主机", "source": "服务覆盖复查 · news.sina.com.cn", "url": "https://news.sina.com.cn", "note": "官网链接或资源引用", "legacy": ["Surge/China/SinaNews.list:6"]},
+    {"rule": "DOMAIN,ent.sina.com.cn", "role": "业务主机", "source": "服务覆盖复查 · finance.sina.com.cn", "url": "https://finance.sina.com.cn", "note": "官网链接或资源引用", "legacy": ["Surge/China/SinaNews.list:7"]},
+    {"rule": "DOMAIN,help.sina.com.cn", "role": "业务主机", "source": "服务覆盖复查 · news.sina.com.cn", "url": "https://news.sina.com.cn", "note": "官网链接或资源引用", "legacy": ["Surge/China/SinaNews.list:8"]},
+    {"rule": "DOMAIN,i.finance.sina.com.cn", "role": "业务主机", "source": "服务覆盖复查 · finance.sina.com.cn", "url": "https://finance.sina.com.cn", "note": "官网链接或资源引用", "legacy": ["Surge/China/SinaNews.list:9"]},
+    {"rule": "DOMAIN,live.finance.sina.com.cn", "role": "业务主机", "source": "服务覆盖复查 · finance.sina.com.cn", "url": "https://finance.sina.com.cn", "note": "官网链接或资源引用", "legacy": ["Surge/China/SinaNews.list:10"]},
+    {"rule": "DOMAIN,m.sina.com.cn", "role": "业务主机", "source": "服务覆盖复查 · news.sina.com.cn", "url": "https://news.sina.com.cn", "note": "官网链接或资源引用", "legacy": ["Surge/China/SinaNews.list:11"]},
+    {"rule": "DOMAIN,mobile.sina.com.cn", "role": "业务主机", "source": "服务覆盖复查 · news.sina.com.cn", "url": "https://news.sina.com.cn", "note": "官网链接或资源引用", "legacy": ["Surge/China/SinaNews.list:12"]},
+    {"rule": "DOMAIN,search.sina.com.cn", "role": "业务主机", "source": "服务覆盖复查 · finance.sina.com.cn", "url": "https://finance.sina.com.cn", "note": "官网链接或资源引用", "legacy": ["Surge/China/SinaNews.list:13"]},
+    {"rule": "DOMAIN,tech.sina.com.cn", "role": "业务主机", "source": "服务覆盖复查 · finance.sina.com.cn", "url": "https://finance.sina.com.cn", "note": "官网链接或资源引用", "legacy": ["Surge/China/SinaNews.list:14"]},
+    {"rule": "DOMAIN,top.finance.sina.com.cn", "role": "业务主机", "source": "服务覆盖复查 · finance.sina.com.cn", "url": "https://finance.sina.com.cn", "note": "官网链接或资源引用", "legacy": ["Surge/China/SinaNews.list:15"]},
+    {"rule": "DOMAIN,video.sina.com.cn", "role": "静态资源/CDN", "source": "服务覆盖复查 · finance.sina.com.cn", "url": "https://finance.sina.com.cn", "note": "官网链接或资源引用", "legacy": ["Surge/China/SinaNews.list:16"]},
+    {"rule": "DOMAIN,vip.stock.finance.sina.com.cn", "role": "业务主机", "source": "服务覆盖复查 · finance.sina.com.cn", "url": "https://finance.sina.com.cn", "note": "官网链接或资源引用", "legacy": ["Surge/China/SinaNews.list:17"]},
+    {"rule": "DOMAIN,www.sina.com.cn", "role": "业务主机", "source": "服务覆盖复查 · finance.sina.com.cn", "url": "https://finance.sina.com.cn", "note": "官网链接或资源引用", "legacy": ["Surge/China/SinaNews.list:18"]},
+    {"rule": "DOMAIN-SUFFIX,sina.cn", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · weibo.com", "url": "https://weibo.com/", "note": "微博图床、静态脚本、CDN、t.cn 短链与手机新浪域（DoH 核验）", "legacy": ["Surge/Social/Weibo.list:7"]}
+  ]
+}

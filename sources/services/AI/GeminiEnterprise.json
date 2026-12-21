@@ -1,0 +1,12 @@
+{
+  "id": "AI/GeminiEnterprise",
+  "name": "GeminiEnterprise",
+  "entry": "enterprise.gemini.google.com",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,enterprise.gemini.google.com", "role": "入口", "source": "第十一阶段 · cloud.google.com", "url": "https://cloud.google.com/", "legacy": ["Surge/AI/GeminiEnterprise.list:1"]}
+  ]
+}

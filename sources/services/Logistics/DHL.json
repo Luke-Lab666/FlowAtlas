@@ -1,0 +1,25 @@
+{
+  "id": "Logistics/DHL",
+  "name": "DHL",
+  "entry": "dhl.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,mydhl.express.dhl", "role": "业务主机", "source": "第七阶段 · mydhl.express.dhl", "url": "https://mydhl.express.dhl/", "note": "入口", "legacy": ["Surge/Logistics/DHL.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,dhl.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · dhl.com", "url": "https://dhl.com/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Logistics/DHL.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,dhl.de", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.dhl.com", "url": "https://www.dhl.com/", "note": "DHL 全球主要地区官方站点补全（f5clouddns，DoH 核验）", "legacy": ["Surge/Logistics/DHL.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,dhl.co.uk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.dhl.com", "url": "https://www.dhl.com/", "note": "DHL 全球主要地区官方站点补全（f5clouddns，DoH 核验）", "legacy": ["Surge/Logistics/DHL.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,dhl.fr", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.dhl.com", "url": "https://www.dhl.com/", "note": "DHL 全球主要地区官方站点补全（f5clouddns，DoH 核验）", "legacy": ["Surge/Logistics/DHL.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,dhl.nl", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.dhl.com", "url": "https://www.dhl.com/", "note": "DHL 全球主要地区官方站点补全（f5clouddns，DoH 核验）", "legacy": ["Surge/Logistics/DHL.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,dhl.it", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.dhl.com", "url": "https://www.dhl.com/", "note": "DHL 全球主要地区官方站点补全（f5clouddns，DoH 核验）", "legacy": ["Surge/Logistics/DHL.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,dhl.es", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.dhl.com", "url": "https://www.dhl.com/", "note": "DHL 全球主要地区官方站点补全（f5clouddns，DoH 核验）", "legacy": ["Surge/Logistics/DHL.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,dhl.com.hk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.dhl.com", "url": "https://www.dhl.com/", "note": "DHL 全球主要地区官方站点补全（f5clouddns，DoH 核验）", "legacy": ["Surge/Logistics/DHL.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,dhl.com.sg", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.dhl.com", "url": "https://www.dhl.com/", "note": "DHL 全球主要地区官方站点补全（f5clouddns，DoH 核验）", "legacy": ["Surge/Logistics/DHL.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,dhl.com.tw", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.dhl.com", "url": "https://www.dhl.com/", "note": "DHL 全球主要地区官方站点补全（f5clouddns，DoH 核验）", "legacy": ["Surge/Logistics/DHL.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,dhl.co.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.dhl.com", "url": "https://www.dhl.com/", "note": "DHL 全球主要地区官方站点补全（f5clouddns，DoH 核验）", "legacy": ["Surge/Logistics/DHL.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,dhl.com.au", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.dhl.com", "url": "https://www.dhl.com/", "note": "DHL 全球主要地区官方站点补全（f5clouddns，DoH 核验）", "legacy": ["Surge/Logistics/DHL.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,dhl.ca", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.dhl.com", "url": "https://www.dhl.com/", "note": "DHL 全球主要地区官方站点补全（f5clouddns，DoH 核验）", "legacy": ["Surge/Logistics/DHL.list:14"]}
+  ]
+}

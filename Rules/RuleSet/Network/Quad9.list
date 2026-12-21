@@ -1,0 +1,7 @@
+# FlowAtlas · Quad9（Network/Quad9） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+IP-CIDR,9.9.9.9/32,no-resolve
+IP-CIDR,149.112.112.112/32,no-resolve
+IP-CIDR6,2620:fe::9/128,no-resolve
+IP-CIDR6,2620:fe::fe/128,no-resolve
+DOMAIN-SUFFIX,quad9.net
+DOMAIN-SUFFIX,quad9.org

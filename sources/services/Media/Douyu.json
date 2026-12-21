@@ -1,0 +1,17 @@
+{
+  "id": "Media/Douyu",
+  "name": "斗鱼直播",
+  "entry": "douyu.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,douyu.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.douyu.com", "url": "https://www.douyu.com/", "note": "斗鱼直播主域与视频/图片分发 CDN（DoH 核验）", "legacy": ["Surge/Media/Douyu.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,douyucdn.cn", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.douyu.com", "url": "https://www.douyu.com/", "note": "斗鱼直播主域与视频/图片分发 CDN（DoH 核验）", "legacy": ["Surge/Media/Douyu.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,douyucdn2.cn", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.douyu.com", "url": "https://www.douyu.com/", "note": "斗鱼直播主域与视频/图片分发 CDN（DoH 核验）", "legacy": ["Surge/Media/Douyu.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,douyuscdn.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.douyu.com", "url": "https://www.douyu.com/", "note": "斗鱼直播主域与视频/图片分发 CDN（DoH 核验）", "legacy": ["Surge/Media/Douyu.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,douyutv.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.douyu.com", "url": "https://www.douyu.com/", "note": "斗鱼直播主域与视频/图片分发 CDN（DoH 核验）", "legacy": ["Surge/Media/Douyu.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,edgesrv.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.douyu.com", "url": "https://www.douyu.com/", "note": "斗鱼直播主域与视频/图片分发 CDN（DoH 核验）", "legacy": ["Surge/Media/Douyu.list:6"]}
+  ]
+}

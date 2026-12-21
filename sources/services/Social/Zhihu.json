@@ -1,0 +1,14 @@
+{
+  "id": "Social/Zhihu",
+  "name": "知乎",
+  "entry": "zhihu.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,zhihu.com", "role": "入口", "source": "第一阶段补充依据 · www.zhihu.com", "url": "https://www.zhihu.com", "note": "官方入口 www.zhihu.com", "legacy": ["Surge/Social/Zhihu.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,zhimg.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · www.zhihu.com", "url": "https://www.zhihu.com", "note": "资料或网页引用 pic1.zhimg.com", "legacy": ["Surge/Social/Zhihu.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,zhihu.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.zhihu.com", "url": "https://www.zhihu.com/", "note": "知乎国内短域 zhihu.cn 补全（DoH 核验）", "legacy": ["Surge/Social/Zhihu.list:3"]}
+  ]
+}

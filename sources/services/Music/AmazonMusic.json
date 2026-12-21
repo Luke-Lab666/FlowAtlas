@@ -1,0 +1,12 @@
+{
+  "id": "Music/AmazonMusic",
+  "name": "AmazonMusic",
+  "entry": "music.amazon.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": ["@Amazon-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,music.amazon.com", "role": "入口", "source": "第四阶段 · music.amazon.com", "url": "https://music.amazon.com", "legacy": ["Surge/Music/AmazonMusic.list:1"]}
+  ]
+}

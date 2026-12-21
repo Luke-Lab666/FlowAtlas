@@ -1,0 +1,12 @@
+{
+  "id": "Media/Fanxing",
+  "name": "酷狗繁星直播",
+  "entry": "fanxing.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,fanxing.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.kugou.com", "url": "https://www.kugou.com/", "note": "酷狗音乐与繁星直播第一方域补全（*.kugou.net NS，DoH 核验）", "legacy": ["Surge/Music/Kugou.list:4"]}
+  ]
+}

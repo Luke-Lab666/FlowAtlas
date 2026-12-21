@@ -1,0 +1,20 @@
+{
+  "id": "Google/Workspace",
+  "name": "谷歌办公套件",
+  "entry": "workspace.google.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,apps.google.com", "role": "业务主机", "source": "服务覆盖复查 · knowledge.workspace.google.com", "url": "https://knowledge.workspace.google.com/admin/meet/prepare-your-network-for-meet-meetings-and-live-streams?hl=en", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/Workspace.list:1"]},
+    {"rule": "DOMAIN,cloudsearch.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/Workspace.list:3"]},
+    {"rule": "DOMAIN,edu.google.com", "role": "业务主机", "source": "服务覆盖复查 · www.google.com", "url": "https://www.google.com/chromebook/", "note": "官网链接或资源引用", "legacy": ["Surge/Google/Workspace.list:4"]},
+    {"rule": "DOMAIN,knowledge.workspace.google.com", "role": "业务主机", "source": "服务覆盖复查 · developers.google.com", "url": "https://developers.google.com/workspace/drive/api/guides/limits", "note": "官网链接或资源引用", "legacy": ["Surge/Google/Workspace.list:7"]},
+    {"rule": "DOMAIN,workspace.google.com", "role": "入口", "source": "服务覆盖复查 · cloud.google.com", "url": "https://cloud.google.com/", "note": "官网链接或资源引用", "legacy": ["Surge/Google/Workspace.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,workspace.google", "role": "官方域名（含子域）", "source": "第十七阶段 · Google 全球官方域名清单与生态全家桶根后缀升格 · workspace.google.com", "url": "https://workspace.google.com/", "note": "Google Workspace / G Suite 官方域补全（DoH / NS 核验）", "legacy": ["Surge/Google/Workspace.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,googleworkspace.com", "role": "官方域名（含子域）", "source": "第十七阶段 · Google 全球官方域名清单与生态全家桶根后缀升格 · workspace.google.com", "url": "https://workspace.google.com/", "note": "Google Workspace / G Suite 官方域补全（DoH / NS 核验）", "legacy": ["Surge/Google/Workspace.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,gsuite.com", "role": "官方域名（含子域）", "source": "第十七阶段 · Google 全球官方域名清单与生态全家桶根后缀升格 · workspace.google.com", "url": "https://workspace.google.com/", "note": "Google Workspace / G Suite 官方域补全（DoH / NS 核验）", "legacy": ["Surge/Google/Workspace.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,googleapps.com", "role": "官方域名（含子域）", "source": "第十七阶段 · Google 全球官方域名清单与生态全家桶根后缀升格 · workspace.google.com", "url": "https://workspace.google.com/", "note": "Google Workspace / G Suite 官方域补全（DoH / NS 核验）", "legacy": ["Surge/Google/Workspace.list:13"]}
+  ]
+}

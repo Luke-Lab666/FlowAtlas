@@ -1,0 +1,12 @@
+{
+  "id": "Game/Runeterra",
+  "name": "符文之地传说",
+  "entry": "playruneterra.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,playruneterra.com", "role": "入口", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.riotgames.com", "url": "https://www.riotgames.com/", "note": "Riot Games 官方 CDN、PvP 网络、电竞官网与符文之地域（DoH 核验）", "legacy": ["Surge/Game/RiotGames.list:10"]}
+  ]
+}

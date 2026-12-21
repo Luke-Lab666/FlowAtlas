@@ -1,0 +1,18 @@
+{
+  "id": "China/Meituan",
+  "name": "美团",
+  "entry": "meituan.net",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [".mtyun.com：E", ".mtyun.com：-", ".mtyun.com：1", ".mtyun.com：2", ".mtyun.com： ", ".mtyun.com：美", ".mtyun.com：团", ".mtyun.com：云", ".mtyun.com：已", ".mtyun.com：停", ".mtyun.com：服", ".mtyun.com：，", ".mtyun.com：解", ".mtyun.com：析", ".mtyun.com：不", ".mtyun.com：一", ".mtyun.com：致", ".neixin.cn：E", ".neixin.cn：-", ".neixin.cn：1", ".neixin.cn：2", ".neixin.cn： ", ".neixin.cn：用", ".neixin.cn：途", ".neixin.cn：待", ".neixin.cn：核"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,meituan.net", "role": "入口", "source": "第十三阶段 · www.meituan.com", "url": "https://www.meituan.com/", "note": "官网首页直接引用多组 meituan.net 静态资源主机", "legacy": ["Surge/China/Meituan.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,meituan.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.meituan.com", "url": "https://www.meituan.com/", "note": "美团全系域名、静态 CDN、三快科技、猫眼与美团云（dns1.sankuai.com / DoH 核验）", "legacy": ["Surge/China/Meituan.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,meituan.cn", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.meituan.com", "url": "https://www.meituan.com/", "note": "美团全系域名、静态 CDN、三快科技、猫眼与美团云（dns1.sankuai.com / DoH 核验）", "legacy": ["Surge/China/Meituan.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,sankuai.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.meituan.com", "url": "https://www.meituan.com/", "note": "美团全系域名、静态 CDN、三快科技、猫眼与美团云（dns1.sankuai.com / DoH 核验）", "legacy": ["Surge/China/Meituan.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,mtyun.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.meituan.com", "url": "https://www.meituan.com/", "note": "美团全系域名、静态 CDN、三快科技、猫眼与美团云（dns1.sankuai.com / DoH 核验）", "legacy": ["Surge/China/Meituan.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,meituan.org.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.meituan.com", "url": "https://www.meituan.com/", "note": "美团官方附属域补全（DoH 核验）", "legacy": ["Surge/China/Meituan.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,neixin.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.meituan.com", "url": "https://www.meituan.com/", "note": "美团官方附属域补全（DoH 核验）", "legacy": ["Surge/China/Meituan.list:8"]}
+  ]
+}

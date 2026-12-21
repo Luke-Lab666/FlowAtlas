@@ -1,0 +1,13 @@
+{
+  "id": "Food/Hema",
+  "name": "盒马",
+  "entry": "freshippo.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,freshippo.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · freshippo.com", "url": "https://freshippo.com/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Food/Hema.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,freshhema.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.freshippo.com", "url": "https://www.freshippo.com/", "note": "盒马鲜生官方主域 freshhema.com 补全（ns*.taobao.com，DoH 核验）", "legacy": ["Surge/Food/Hema.list:2"]}
+  ]
+}

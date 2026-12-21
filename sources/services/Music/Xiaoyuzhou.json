@@ -1,0 +1,13 @@
+{
+  "id": "Music/Xiaoyuzhou",
+  "name": "Xiaoyuzhou",
+  "entry": "xiaoyuzhoufm.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,xiaoyuzhoufm.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · xiaoyuzhoufm.com", "url": "https://xiaoyuzhoufm.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Music/Xiaoyuzhou.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,xyzcdn.net", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.xiaoyuzhoufm.com", "url": "https://www.xiaoyuzhoufm.com/", "note": "小宇宙播客静态资源 CDN 补全（DoH 核验）", "legacy": ["Surge/Music/Xiaoyuzhou.list:2"]}
+  ]
+}

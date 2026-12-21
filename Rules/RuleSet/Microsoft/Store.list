@@ -1,0 +1,8 @@
+# FlowAtlas · 微软共享服务（Microsoft/Store） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN-SUFFIX,getmicrosoftkey.com
+DOMAIN,apps.microsoft.com
+DOMAIN,displaycatalog.mp.microsoft.com
+DOMAIN,licensing.mp.microsoft.com
+DOMAIN,livetileedge.dsx.mp.microsoft.com
+DOMAIN,storecatalogrevocation.storequality.microsoft.com
+DOMAIN,storeedgefd.dsx.mp.microsoft.com

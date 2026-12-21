@@ -1,0 +1,9 @@
+# FlowAtlas · VSCode（Developer/VSCode） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN-SUFFIX,vscode-cdn.net
+DOMAIN,vscode-sync-insiders.trafficmanager.net
+DOMAIN,vscode-sync.trafficmanager.net
+DOMAIN,vscode.download.prss.microsoft.com
+DOMAIN-SUFFIX,visualstudio.com
+DOMAIN-SUFFIX,vscode.dev
+DOMAIN-SUFFIX,vsmarketplacebadges.dev
+DOMAIN,vscode.blob.core.windows.net

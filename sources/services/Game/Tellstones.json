@@ -1,0 +1,13 @@
+{
+  "id": "Game/Tellstones",
+  "name": "Tellstones",
+  "entry": "playtellstones.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,tellstones.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.riotgames.com", "url": "https://www.riotgames.com/", "note": "Riot Games TLS SAN 实测静态资源与日本站域补全（riotdns.com，DoH 核验）", "legacy": ["Surge/Game/RiotGames.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,playtellstones.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.riotgames.com", "url": "https://www.riotgames.com/", "note": "Riot Games TLS SAN 实测静态资源与日本站域补全（riotdns.com，DoH 核验）", "legacy": ["Surge/Game/RiotGames.list:14"]}
+  ]
+}

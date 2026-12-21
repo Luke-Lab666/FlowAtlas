@@ -1,0 +1,13 @@
+{
+  "id": "Microsoft/MSN",
+  "name": "微软资讯",
+  "entry": "msn.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Microsoft-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,msn.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · www.msn.com", "url": "https://www.msn.com/", "note": "MSN 主域与静态资源域升级完整后缀（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/MSN.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,s-msn.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · www.msn.com", "url": "https://www.msn.com/", "note": "MSN 主域与静态资源域升级完整后缀（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/MSN.list:2"]}
+  ]
+}

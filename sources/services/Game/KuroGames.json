@@ -1,0 +1,15 @@
+{
+  "id": "Game/KuroGames",
+  "name": "库洛游戏",
+  "entry": "kurogames.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,kurogames.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · wutheringwaves.kurogames.com", "url": "https://wutheringwaves.kurogames.com/", "note": "库洛游戏鸣潮官方主域（DoH 核验）", "legacy": ["Surge/Game/WutheringWaves.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,kurogame.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.kurogames.com", "url": "https://www.kurogames.com/", "note": "库洛游戏 / 鸣潮（Aki）官方服务与资源域补全（DoH 核验）", "legacy": ["Surge/Game/WutheringWaves.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,kurogame.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.kurogames.com", "url": "https://www.kurogames.com/", "note": "库洛游戏 / 鸣潮（Aki）官方服务与资源域补全（DoH 核验）", "legacy": ["Surge/Game/WutheringWaves.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,kurogames.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.kurogames.com", "url": "https://www.kurogames.com/", "note": "库洛游戏 / 鸣潮（Aki）官方服务与资源域补全（DoH 核验）", "legacy": ["Surge/Game/WutheringWaves.list:6"]}
+  ]
+}

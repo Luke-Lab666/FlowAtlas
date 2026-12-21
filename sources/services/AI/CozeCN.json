@@ -1,0 +1,12 @@
+{
+  "id": "AI/CozeCN",
+  "name": "扣子国内版",
+  "entry": "coze.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,coze.cn", "role": "入口", "source": "第十三阶段 · www.coze.cn", "url": "https://www.coze.cn/", "note": "字节跳动扣子国内版官方域（DoH 已核验）", "legacy": ["Surge/AI/CozeCN.list:1"]}
+  ]
+}

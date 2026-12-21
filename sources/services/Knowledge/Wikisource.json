@@ -1,0 +1,12 @@
+{
+  "id": "Knowledge/Wikisource",
+  "name": "Wikisource",
+  "entry": "wikisource.org",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,wikisource.org", "role": "入口", "source": "第一阶段补充依据 · www.wikisource.org", "url": "https://www.wikisource.org", "note": "www.wikisource.org → wikisource.org", "legacy": ["Surge/Knowledge/Wikisource.list:1"]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "AI/Wenxin",
+  "name": "文心一言",
+  "entry": "yiyan.baidu.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,yiyan.baidu.com", "role": "入口", "source": "第四阶段 · yiyan.baidu.com", "url": "https://yiyan.baidu.com", "legacy": ["Surge/AI/Wenxin.list:1"]},
+    {"rule": "DOMAIN,wenxin.baidu.com", "role": "业务主机", "source": "第四阶段 · yiyan.baidu.com", "url": "https://yiyan.baidu.com", "legacy": ["Surge/AI/Wenxin.list:2"]}
+  ]
+}

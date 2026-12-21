@@ -1,0 +1,19 @@
+{
+  "id": "Developer/VSCode",
+  "name": "VSCode",
+  "entry": "code.visualstudio.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": ["@Microsoft-Shared"],
+  "notes": ["E-12 .visualstudio.com 覆盖 VS Marketplace 与 Azure DevOps 旧组织地址"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,vscode-cdn.net", "role": "静态资源/CDN", "source": "第一阶段补充依据 · vscode.dev", "url": "https://vscode.dev", "note": "资料或网页引用 main.vscode-cdn.net", "legacy": ["Surge/Developer/VSCode.list:1"]},
+    {"rule": "DOMAIN,vscode-sync-insiders.trafficmanager.net", "role": "第三方 CDN/托管：由VSCode实际使用（2②）", "source": "服务覆盖复查 · code.visualstudio.com", "url": "https://code.visualstudio.com/docs/setup/network", "note": "官方网络清单或接口文档", "legacy": ["Surge/Developer/VSCode.list:2"]},
+    {"rule": "DOMAIN,vscode-sync.trafficmanager.net", "role": "第三方 CDN/托管：由VSCode实际使用（2②）", "source": "服务覆盖复查 · code.visualstudio.com", "url": "https://code.visualstudio.com/docs/setup/network", "note": "官方网络清单或接口文档", "legacy": ["Surge/Developer/VSCode.list:3"]},
+    {"rule": "DOMAIN,vscode.download.prss.microsoft.com", "role": "业务主机", "source": "服务覆盖复查 · code.visualstudio.com", "url": "https://code.visualstudio.com/docs/setup/network", "note": "官方网络清单或接口文档", "legacy": ["Surge/Developer/VSCode.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,visualstudio.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · visualstudio.com", "url": "https://visualstudio.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Developer/VSCode.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,vscode.dev", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · visualstudio.com", "url": "https://visualstudio.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Developer/VSCode.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,vsmarketplacebadges.dev", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · visualstudio.com", "url": "https://visualstudio.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Developer/VSCode.list:7"]},
+    {"rule": "DOMAIN,vscode.blob.core.windows.net", "role": "第三方 CDN/托管：由VSCode实际使用（2②）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · code.visualstudio.com", "url": "https://code.visualstudio.com/docs/setup/network", "note": "VS Code 官方网络文档中的安装包存储主机补全（DoH 核验）", "legacy": ["Surge/Developer/VSCode.list:8"]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "Apple/TestFlight",
+  "name": "TestFlight",
+  "entry": "testflight.apple.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,testflight.apple.com", "role": "入口", "source": "第一阶段补充依据 · testflight.apple.com", "url": "https://testflight.apple.com", "note": "官方入口 testflight.apple.com", "legacy": ["Surge/Apple/AppStore.list:11", "Specific/Apple/TestFlight.list:1"]},
+    {"rule": "DOMAIN,beta.itunes.apple.com", "role": "业务主机", "source": "Apple 服务补充 · 2026-12-21 · Apple", "url": "https://beta.itunes.apple.com/", "note": "Apple 官方 TestFlight 入口，HTTPS 页面标题及描述明确标注 TestFlight。", "legacy": ["Surge/Apple/AppStore.list:20", "Specific/Apple/TestFlight.list:2"]}
+  ]
+}

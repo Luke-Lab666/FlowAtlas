@@ -1,0 +1,12 @@
+{
+  "id": "Apple/GameCenter",
+  "name": "Game Center",
+  "entry": "Game Center / 游戏 App",
+  "region": "global",
+  "scene": "游戏",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,gc.apple.com", "role": "官方域名（含子域）", "source": "服务覆盖复查 · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "iCloud 服务", "legacy": ["Surge/Apple/iCloud.list:9"]}
+  ]
+}

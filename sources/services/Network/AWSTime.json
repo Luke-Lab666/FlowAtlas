@@ -1,0 +1,12 @@
+{
+  "id": "Network/AWSTime",
+  "name": "AWSTime",
+  "entry": "time.aws.com",
+  "region": "global",
+  "scene": null,
+  "shared": [],
+  "notes": ["E-05 批复 B：不进任何场景聚合，只提供主库"],
+  "rules": [
+    {"rule": "DOMAIN,time.aws.com", "role": "入口", "source": "第四阶段 · docs.aws.amazon.com", "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/set-time.html", "legacy": ["Surge/Network/AWSTime.list:1"]}
+  ]
+}

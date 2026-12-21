@@ -1,0 +1,20 @@
+{
+  "id": "Productivity/Atlassian",
+  "name": "Atlassian 与 Trello",
+  "entry": "atlassian.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": ["E-13 Jira、Confluence 共用多租户 atlassian.net", ".jira.com：E", ".jira.com：-", ".jira.com：1", ".jira.com：2", ".jira.com： ", ".jira.com：j", ".jira.com：i", ".jira.com：r", ".jira.com：a", ".jira.com：.", ".jira.com：c", ".jira.com：o", ".jira.com：m", ".jira.com： ", ".jira.com：若", ".jira.com：仅", ".jira.com：跳", ".jira.com：转", ".jira.com： ", ".jira.com：a", ".jira.com：t", ".jira.com：l", ".jira.com：a", ".jira.com：s", ".jira.com：s", ".jira.com：i", ".jira.com：a", ".jira.com：n", ".jira.com：.", ".jira.com：c", ".jira.com：o", ".jira.com：m", ".jira.com： ", ".jira.com：则", ".jira.com：保", ".jira.com：留", ".jira.com：在", ".jira.com： ", ".jira.com：A", ".jira.com：t", ".jira.com：l", ".jira.com：a", ".jira.com：s", ".jira.com：s", ".jira.com：i", ".jira.com：a", ".jira.com：n"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,atlassian.com", "role": "入口", "source": "第十三阶段 · www.atlassian.com", "url": "https://www.atlassian.com/", "note": "Atlassian Jira/Confluence 与 Trello 官方域（atlassian.net 含云租户站点，DoH 已核验）", "legacy": ["Surge/Productivity/Atlassian.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,atlassian.net", "role": "官方域名（含子域）", "source": "第十三阶段 · www.atlassian.com", "url": "https://www.atlassian.com/", "note": "Atlassian Jira/Confluence 与 Trello 官方域（atlassian.net 含云租户站点，DoH 已核验）", "legacy": ["Surge/Productivity/Atlassian.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,atl-paas.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.atlassian.com", "url": "https://www.atlassian.com/", "note": "Atlassian TLS SAN / CSP 实测基础设施域及旗下 Jira / Trello CDN / Statuspage / Opsgenie / Loom 补全（DoH 核验）", "legacy": ["Surge/Productivity/Atlassian.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,atlassian-isolated.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.atlassian.com", "url": "https://www.atlassian.com/", "note": "Atlassian TLS SAN / CSP 实测基础设施域及旗下 Jira / Trello CDN / Statuspage / Opsgenie / Loom 补全（DoH 核验）", "legacy": ["Surge/Productivity/Atlassian.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,atlassian.co.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.atlassian.com", "url": "https://www.atlassian.com/", "note": "Atlassian TLS SAN / CSP 实测基础设施域及旗下 Jira / Trello CDN / Statuspage / Opsgenie / Loom 补全（DoH 核验）", "legacy": ["Surge/Productivity/Atlassian.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,atlassian.com.au", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.atlassian.com", "url": "https://www.atlassian.com/", "note": "Atlassian TLS SAN / CSP 实测基础设施域及旗下 Jira / Trello CDN / Statuspage / Opsgenie / Loom 补全（DoH 核验）", "legacy": ["Surge/Productivity/Atlassian.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,atlassian.io", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.atlassian.com", "url": "https://www.atlassian.com/", "note": "Atlassian TLS SAN / CSP 实测基础设施域及旗下 Jira / Trello CDN / Statuspage / Opsgenie / Loom 补全（DoH 核验）", "legacy": ["Surge/Productivity/Atlassian.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,atlassian.site", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.atlassian.com", "url": "https://www.atlassian.com/", "note": "Atlassian TLS SAN / CSP 实测基础设施域及旗下 Jira / Trello CDN / Statuspage / Opsgenie / Loom 补全（DoH 核验）", "legacy": ["Surge/Productivity/Atlassian.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,jira.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.atlassian.com", "url": "https://www.atlassian.com/", "note": "Atlassian TLS SAN / CSP 实测基础设施域及旗下 Jira / Trello CDN / Statuspage / Opsgenie / Loom 补全（DoH 核验）", "legacy": ["Surge/Productivity/Atlassian.list:10"]}
+  ]
+}

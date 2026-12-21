@@ -1,0 +1,12 @@
+{
+  "id": "Apple/MFi",
+  "name": "MFi 计划",
+  "entry": "mfi.apple.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,mfi.apple.com", "role": "入口", "source": "服务覆盖复查 · developer.apple.com", "url": "https://developer.apple.com/icloud/cloudkit/", "note": "官网链接或资源引用", "legacy": ["Surge/Apple/Developer.list:7"]}
+  ]
+}

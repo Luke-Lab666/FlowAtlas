@@ -1,0 +1,12 @@
+{
+  "id": "Developer/StackBlitz",
+  "name": "StackBlitz",
+  "entry": "stackblitz.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": ["@StackBlitz-Shared"],
+  "notes": ["E-16 在线 IDE"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,stackblitz.com", "role": "入口", "source": "第十三阶段 · bolt.new", "url": "https://bolt.new/", "note": "StackBlitz Bolt.new 官方域（DoH 已核验）", "legacy": ["Surge/AI/Bolt.list:2"]}
+  ]
+}

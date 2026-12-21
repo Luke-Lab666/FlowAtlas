@@ -1,0 +1,12 @@
+{
+  "id": "Shopping/Honey",
+  "name": "Honey",
+  "entry": "joinhoney.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,joinhoney.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.paypal.com", "url": "https://www.paypal.com/", "note": "PayPal TLS SAN 实测发现的 Braintree / Venmo / Xoom / Hyperwallet / Honey / Zettle 生态域补全（paypal.com NS，DoH 核验）", "legacy": ["Surge/Finance/PayPal.list:8"]}
+  ]
+}

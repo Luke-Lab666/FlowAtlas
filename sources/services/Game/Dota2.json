@@ -1,0 +1,12 @@
+{
+  "id": "Game/Dota2",
+  "name": "Dota 2",
+  "entry": "dota2.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,dota2.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · store.steampowered.com", "url": "https://store.steampowered.com/", "note": "Steam CSP 实测及 Valve 第一方核心域（steamserver.net / steam-chat / steamusercontent / s.team / Akamai 镜像，同 Valve Akamai NS，DoH 核验）", "legacy": ["Surge/Game/SteamShared.list:16"]}
+  ]
+}

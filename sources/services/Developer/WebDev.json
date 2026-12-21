@@ -1,0 +1,12 @@
+{
+  "id": "Developer/WebDev",
+  "name": "web.dev",
+  "entry": "web.dev",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,web.dev", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · developers.google.com", "url": "https://developers.google.com/", "note": "Google 官方开源与开发者生态域补全（DoH / NS 核验）", "legacy": ["Surge/Google/Developers.list:16"]}
+  ]
+}

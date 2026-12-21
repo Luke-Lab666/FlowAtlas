@@ -1,0 +1,18 @@
+{
+  "id": "China/Toutiao",
+  "name": "今日头条",
+  "entry": "toutiao.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@ByteDance-CN-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,toutiao.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.toutiao.com", "url": "https://www.toutiao.com/", "note": "今日头条与字节跳动国内基础接口、图片与静态资源域（DoH 核验）", "legacy": ["Surge/China/Toutiao.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,toutiaoapi.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.toutiao.com", "url": "https://www.toutiao.com/", "note": "今日头条与字节跳动国内基础接口、图片与静态资源域（DoH 核验）", "legacy": ["Surge/China/Toutiao.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,toutiaocdn.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.toutiao.com", "url": "https://www.toutiao.com/", "note": "今日头条与字节跳动国内基础接口、图片与静态资源域（DoH 核验）", "legacy": ["Surge/China/Toutiao.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,toutiaocdn.net", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.toutiao.com", "url": "https://www.toutiao.com/", "note": "今日头条与字节跳动国内基础接口、图片与静态资源域（DoH 核验）", "legacy": ["Surge/China/Toutiao.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,toutiaoimg.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.toutiao.com", "url": "https://www.toutiao.com/", "note": "今日头条与字节跳动国内基础接口、图片与静态资源域（DoH 核验）", "legacy": ["Surge/China/Toutiao.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,toutiaostatic.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.toutiao.com", "url": "https://www.toutiao.com/", "note": "今日头条与字节跳动国内基础接口、图片与静态资源域（DoH 核验）", "legacy": ["Surge/China/Toutiao.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,toutiaovod.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.toutiao.com", "url": "https://www.toutiao.com/", "note": "今日头条与字节跳动国内基础接口、图片与静态资源域（DoH 核验）", "legacy": ["Surge/China/Toutiao.list:7"]}
+  ]
+}

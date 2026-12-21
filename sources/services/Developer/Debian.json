@@ -1,0 +1,13 @@
+{
+  "id": "Developer/Debian",
+  "name": "Debian系统",
+  "entry": "debian.org",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,debian.org", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · debian.org", "url": "https://debian.org/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Developer/Debian.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,debian.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.debian.org", "url": "https://www.debian.org/", "note": "Debian 项目社区与镜像基础设施域 debian.net 补全（DoH 核验）", "legacy": ["Surge/Developer/Debian.list:2"]}
+  ]
+}

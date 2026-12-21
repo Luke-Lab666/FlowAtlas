@@ -1,0 +1,24 @@
+{
+  "id": "Social/Reddit",
+  "name": "Reddit",
+  "entry": "reddit.com",
+  "region": "global",
+  "scene": "社交",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,reddit.com", "role": "入口", "source": "第一阶段补充依据 · www.reddit.com", "url": "https://www.reddit.com", "note": "官方入口 www.reddit.com", "legacy": ["Surge/Social/Reddit.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,redd.it", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · redd.it", "url": "https://redd.it", "note": "redd.it → www.reddit.com", "legacy": ["Surge/Social/Reddit.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,redditmedia.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · www.reddit.com", "url": "https://www.reddit.com/dev/api/", "note": "资料或网页引用 www.redditmedia.com", "legacy": ["Surge/Social/Reddit.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,redditstatic.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · www.reddit.com", "url": "https://www.reddit.com", "note": "资料或网页引用 www.redditstatic.com", "legacy": ["Surge/Social/Reddit.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,redditinc.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.reddit.com", "url": "https://www.reddit.com/", "note": "Reddit 官方公司站、博客、状态页、上传与 App 深度链接（DoH 核验）", "legacy": ["Surge/Social/Reddit.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,redditblog.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.reddit.com", "url": "https://www.reddit.com/", "note": "Reddit 官方公司站、博客、状态页、上传与 App 深度链接（DoH 核验）", "legacy": ["Surge/Social/Reddit.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,redditstatus.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.reddit.com", "url": "https://www.reddit.com/", "note": "Reddit 官方公司站、博客、状态页、上传与 App 深度链接（DoH 核验）", "legacy": ["Surge/Social/Reddit.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,reddituploads.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.reddit.com", "url": "https://www.reddit.com/", "note": "Reddit 官方公司站、博客、状态页、上传与 App 深度链接（DoH 核验）", "legacy": ["Surge/Social/Reddit.list:8"]},
+    {"rule": "DOMAIN,reddit.app.link", "role": "业务主机", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.reddit.com", "url": "https://www.reddit.com/", "note": "Reddit 官方公司站、博客、状态页、上传与 App 深度链接（DoH 核验）", "legacy": ["Surge/Social/Reddit.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,redditmail.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.reddit.com", "url": "https://www.reddit.com/", "note": "Reddit 官方帮助、商业、邮件与活动域补全（DoH 核验）", "legacy": ["Surge/Social/Reddit.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,reddithelp.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.reddit.com", "url": "https://www.reddit.com/", "note": "Reddit 官方帮助、商业、邮件与活动域补全（DoH 核验）", "legacy": ["Surge/Social/Reddit.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,redditforbusiness.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.reddit.com", "url": "https://www.reddit.com/", "note": "Reddit 官方帮助、商业、邮件与活动域补全（DoH 核验）", "legacy": ["Surge/Social/Reddit.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,redditspace.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.reddit.com", "url": "https://www.reddit.com/", "note": "Reddit 官方帮助、商业、邮件与活动域补全（DoH 核验）", "legacy": ["Surge/Social/Reddit.list:13"]}
+  ]
+}

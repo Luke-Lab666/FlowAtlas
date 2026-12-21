@@ -1,0 +1,15 @@
+{
+  "id": "Developer/MicrosoftLearn",
+  "name": "Microsoft Learn",
+  "entry": "learn.microsoft.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,learn.microsoft.com", "role": "入口", "source": "第六阶段 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/rest/api/resources/subscriptions/list", "note": "Microsoft Learn 产品文档。", "legacy": ["Surge/Microsoft/Support.list:2"]},
+    {"rule": "DOMAIN,docs.microsoft.com", "role": "业务主机", "source": "服务覆盖复查 · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Support.list:3"]},
+    {"rule": "DOMAIN,msdn.microsoft.com", "role": "业务主机", "source": "服务覆盖复查 · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Support.list:4"]},
+    {"rule": "DOMAIN,technet.microsoft.com", "role": "业务主机", "source": "服务覆盖复查 · endpoints.office.com", "url": "https://endpoints.office.com/endpoints/worldwide?clientrequestid=88c53538-3fd9-4be0-8793-445f9811d311", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Support.list:5"]}
+  ]
+}

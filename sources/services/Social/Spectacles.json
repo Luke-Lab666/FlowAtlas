@@ -1,0 +1,12 @@
+{
+  "id": "Social/Spectacles",
+  "name": "Spectacles",
+  "entry": "spectacles.com",
+  "region": "global",
+  "scene": "社交",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,spectacles.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.snapchat.com", "url": "https://www.snapchat.com/", "note": "Snapchat TLS SAN 与 CSP 实测发现的 Bitmoji / Lens Studio / Snap AR / Snap Map 域补全（DoH 核验）", "legacy": ["Surge/Social/Snapchat.list:14"]}
+  ]
+}

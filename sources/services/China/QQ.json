@@ -1,0 +1,24 @@
+{
+  "id": "China/QQ",
+  "name": "腾讯 QQ",
+  "entry": "im.qq.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Tencent-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,im.qq.com", "role": "入口", "source": "第三阶段扩充 · im.qq.com", "url": "https://im.qq.com/index", "note": "官网入口", "legacy": ["Surge/China/QQ.list:1"]},
+    {"rule": "DOMAIN,aq.qq.com", "role": "业务主机", "source": "服务覆盖复查 · im.qq.com", "url": "https://im.qq.com/download", "note": "官网链接或资源引用", "legacy": ["Surge/China/QQ.list:3"]},
+    {"rule": "DOMAIN,i.qq.com", "role": "业务主机", "source": "服务覆盖复查 · qzone.qq.com", "url": "https://qzone.qq.com/", "note": "官网链接或资源引用", "legacy": ["Surge/China/QQ.list:4"]},
+    {"rule": "DOMAIN,js.aq.qq.com", "role": "业务主机", "source": "服务覆盖复查 · lol.qq.com", "url": "https://lol.qq.com/download.shtml", "note": "官网链接或资源引用", "legacy": ["Surge/China/QQ.list:5"]},
+    {"rule": "DOMAIN,qq-web.cdn-go.cn", "role": "静态资源/CDN", "source": "服务覆盖复查 · im.qq.com", "url": "https://im.qq.com/index", "note": "官网链接或资源引用", "legacy": ["Surge/China/QQ.list:7"]},
+    {"rule": "DOMAIN,qun.qq.com", "role": "业务主机", "source": "服务覆盖复查 · im.qq.com", "url": "https://im.qq.com/download", "note": "官网链接或资源引用", "legacy": ["Surge/China/QQ.list:8"]},
+    {"rule": "DOMAIN,sqimg.qq.com", "role": "业务主机", "source": "服务覆盖复查 · im.qq.com", "url": "https://im.qq.com/download", "note": "官网链接或资源引用", "legacy": ["Surge/China/QQ.list:11"]},
+    {"rule": "DOMAIN,static-res.qq.com", "role": "静态资源/CDN", "source": "服务覆盖复查 · im.qq.com", "url": "https://im.qq.com/index", "note": "官网链接或资源引用", "legacy": ["Surge/China/QQ.list:12"]},
+    {"rule": "DOMAIN,staticfile.qq.com", "role": "业务主机", "source": "服务覆盖复查 · im.qq.com", "url": "https://im.qq.com/pcqq/index.shtml", "note": "官网链接或资源引用", "legacy": ["Surge/China/QQ.list:13"]},
+    {"rule": "DOMAIN,vip.qq.com", "role": "业务主机", "source": "服务覆盖复查 · im.qq.com", "url": "https://im.qq.com/download", "note": "官网链接或资源引用", "legacy": ["Surge/China/QQ.list:15"]},
+    {"rule": "DOMAIN,zc.qq.com", "role": "业务主机", "source": "服务覆盖复查 · im.qq.com", "url": "https://im.qq.com/download", "note": "官网链接或资源引用", "legacy": ["Surge/China/QQ.list:16"]},
+    {"rule": "DOMAIN,ti.qq.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · im.qq.com", "url": "https://im.qq.com/", "note": "QQ 与 QQ 空间图床 CDN、应用宝、短链、QQ 邮箱辅助域及核心非冲突 qq.com 主机（ns1.qq.com / DoH 核验）", "legacy": ["Surge/China/QQ.list:25"]},
+    {"rule": "DOMAIN,mobile.qq.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · im.qq.com", "url": "https://im.qq.com/", "note": "QQ 与 QQ 空间图床 CDN、应用宝、短链、QQ 邮箱辅助域及核心非冲突 qq.com 主机（ns1.qq.com / DoH 核验）", "legacy": ["Surge/China/QQ.list:34"]}
+  ]
+}

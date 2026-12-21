@@ -1,0 +1,12 @@
+{
+  "id": "China/HuaweiCloudDrive",
+  "name": "华为云空间",
+  "entry": "cloud.huawei.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Huawei-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,cloud.huawei.com", "role": "入口", "source": "第三阶段扩充 · cloud.huawei.com", "url": "https://cloud.huawei.com", "note": "官网入口", "legacy": ["Surge/China/HuaweiCloudDrive.list:1"]}
+  ]
+}

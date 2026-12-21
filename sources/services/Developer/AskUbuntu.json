@@ -1,0 +1,12 @@
+{
+  "id": "Developer/AskUbuntu",
+  "name": "Ask Ubuntu",
+  "entry": "askubuntu.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": ["@StackExchange-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,askubuntu.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · stackoverflow.com", "url": "https://stackoverflow.com/", "note": "Stack Exchange 全系站点与静态资源域 sstatic.net 补全（同 damian/sureena.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/Developer/StackOverflow.list:7"]}
+  ]
+}

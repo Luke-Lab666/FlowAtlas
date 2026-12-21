@@ -1,0 +1,19 @@
+{
+  "id": "Social/WhatsApp",
+  "name": "WhatsApp",
+  "entry": "whatsapp.com",
+  "region": "global",
+  "scene": "社交",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,whatsapp.com", "role": "入口", "source": "第一阶段补充依据 · www.whatsapp.com", "url": "https://www.whatsapp.com", "note": "官方入口 www.whatsapp.com", "legacy": ["Surge/Social/WhatsApp.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,whatsapp.net", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.whatsapp.com", "url": "https://www.whatsapp.com", "note": "资料或网页引用 static.whatsapp.net", "legacy": ["Surge/Social/WhatsApp.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,wa.me", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · wa.me", "url": "https://wa.me", "note": "wa.me → api.whatsapp.com", "legacy": ["Surge/Social/WhatsApp.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,whatsapp.biz", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.whatsapp.com", "url": "https://www.whatsapp.com/", "note": "WhatsApp 商业与官方辅助域（a.ns.whatsapp.net / a.ns.facebook.com 核验）", "legacy": ["Surge/Social/WhatsApp.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,whatsapp.org", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.whatsapp.com", "url": "https://www.whatsapp.com/", "note": "WhatsApp 商业与官方辅助域（a.ns.whatsapp.net / a.ns.facebook.com 核验）", "legacy": ["Surge/Social/WhatsApp.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,whatsapp.tv", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.whatsapp.com", "url": "https://www.whatsapp.com/", "note": "WhatsApp 商业与官方辅助域（a.ns.whatsapp.net / a.ns.facebook.com 核验）", "legacy": ["Surge/Social/WhatsApp.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,whatsapp.cc", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.whatsapp.com", "url": "https://www.whatsapp.com/", "note": "WhatsApp 官方附属域补全（*.ns.facebook.com / MarkMonitor，DoH 核验）", "legacy": ["Surge/Social/WhatsApp.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,whatsapp.info", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.whatsapp.com", "url": "https://www.whatsapp.com/", "note": "WhatsApp 官方附属域补全（*.ns.facebook.com / MarkMonitor，DoH 核验）", "legacy": ["Surge/Social/WhatsApp.list:8"]}
+  ]
+}

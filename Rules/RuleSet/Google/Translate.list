@@ -1,0 +1,4 @@
+# FlowAtlas · Translate（Google/Translate） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,translate.google.com
+DOMAIN-SUFFIX,translate.goog
+DOMAIN,translate.googleapis.com

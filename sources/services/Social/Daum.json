@@ -1,0 +1,13 @@
+{
+  "id": "Social/Daum",
+  "name": "Daum",
+  "entry": "daum.net",
+  "region": "global",
+  "scene": "社交",
+  "shared": ["@Kakao-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,daum.net", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · kakao.com", "url": "https://kakao.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Social/Kakao.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,daumcdn.net", "role": "静态资源/CDN", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · kakao.com", "url": "https://kakao.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Social/Kakao.list:5"]}
+  ]
+}

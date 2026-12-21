@@ -1,0 +1,17 @@
+{
+  "id": "Google/Gmail",
+  "name": "Gmail",
+  "entry": "gmail.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,mail.google.com", "role": "业务主机", "source": "第一阶段补充依据 · mail.google.com", "url": "https://mail.google.com", "note": "mail.google.com → accounts.google.com", "legacy": ["Surge/Google/Gmail.list:1"]},
+    {"rule": "DOMAIN,gmail.googleapis.com", "role": "业务主机", "source": "第一阶段补充依据 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "资料或网页引用 gmail.googleapis.com", "legacy": ["Surge/Google/Gmail.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,gmail.com", "role": "入口", "source": "第一阶段补充依据 · gmail.com", "url": "https://gmail.com", "note": "gmail.com → accounts.google.com", "legacy": ["Surge/Google/Gmail.list:3"]},
+    {"rule": "DOMAIN,gmailpostmastertools.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/Gmail.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,googlemail.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · mail.google.com", "url": "https://mail.google.com/", "note": "Gmail 官方备用域 googlemail.com 与入口补全（DoH / NS 核验）", "legacy": ["Surge/Google/Gmail.list:5"]},
+    {"rule": "DOMAIN,inbox.google.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · mail.google.com", "url": "https://mail.google.com/", "note": "Gmail 官方备用域 googlemail.com 与入口补全（DoH / NS 核验）", "legacy": ["Surge/Google/Gmail.list:6"]}
+  ]
+}

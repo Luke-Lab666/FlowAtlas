@@ -1,0 +1,26 @@
+{
+  "id": "Media/IQIYI",
+  "name": "爱奇艺",
+  "entry": "iqiyi.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,iqiyi.com", "role": "入口", "source": "第一阶段补充依据 · www.iqiyi.com", "url": "https://www.iqiyi.com", "note": "官方入口 www.iqiyi.com", "legacy": ["Surge/Media/IQIYI.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,iqiyipic.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.iq.com", "url": "https://www.iq.com", "note": "资料或网页引用 u0.iqiyipic.com", "legacy": ["Surge/Media/IQIYI.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,qiyi.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.qiyi.com", "url": "https://www.qiyi.com/", "note": "仅确认跳转目标 www.iqiyi.com", "legacy": ["Surge/Media/IQIYI.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,71.am", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.iqiyi.com", "url": "https://www.iqiyi.com/", "note": "爱奇艺 71.am 边缘分发、qy.net、PPS 与图片 CDN（ns1.iqiyi.com / ns1.iq.com 核验）", "legacy": ["Surge/Media/IQIYI.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,71edge.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.iqiyi.com", "url": "https://www.iqiyi.com/", "note": "爱奇艺 71.am 边缘分发、qy.net、PPS 与图片 CDN（ns1.iqiyi.com / ns1.iq.com 核验）", "legacy": ["Surge/Media/IQIYI.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,qy.net", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.iqiyi.com", "url": "https://www.iqiyi.com/", "note": "爱奇艺 71.am 边缘分发、qy.net、PPS 与图片 CDN（ns1.iqiyi.com / ns1.iq.com 核验）", "legacy": ["Surge/Media/IQIYI.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,pps.tv", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.iqiyi.com", "url": "https://www.iqiyi.com/", "note": "爱奇艺 71.am 边缘分发、qy.net、PPS 与图片 CDN（ns1.iqiyi.com / ns1.iq.com 核验）", "legacy": ["Surge/Media/IQIYI.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,ppsimg.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.iqiyi.com", "url": "https://www.iqiyi.com/", "note": "爱奇艺 71.am 边缘分发、qy.net、PPS 与图片 CDN（ns1.iqiyi.com / ns1.iq.com 核验）", "legacy": ["Surge/Media/IQIYI.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,qiyipic.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.iqiyi.com", "url": "https://www.iqiyi.com/", "note": "爱奇艺 71.am 边缘分发、qy.net、PPS 与图片 CDN（ns1.iqiyi.com / ns1.iq.com 核验）", "legacy": ["Surge/Media/IQIYI.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,iqiyiedge.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.iqiyi.com", "url": "https://www.iqiyi.com/", "note": "爱奇艺 71.am 边缘分发、qy.net、PPS 与图片 CDN（ns1.iqiyi.com / ns1.iq.com 核验）", "legacy": ["Surge/Media/IQIYI.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,71edge.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.iqiyi.com", "url": "https://www.iqiyi.com/", "note": "爱奇艺边缘 CDN、随刻及银河奇异果（GITV）官方域补全（DoH 核验）", "legacy": ["Surge/Media/IQIYI.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,iqiyiedge.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.iqiyi.com", "url": "https://www.iqiyi.com/", "note": "爱奇艺边缘 CDN、随刻及银河奇异果（GITV）官方域补全（DoH 核验）", "legacy": ["Surge/Media/IQIYI.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,suike.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.iqiyi.com", "url": "https://www.iqiyi.com/", "note": "爱奇艺边缘 CDN、随刻及银河奇异果（GITV）官方域补全（DoH 核验）", "legacy": ["Surge/Media/IQIYI.list:14"]},
+    {"rule": "DOMAIN-SUFFIX,gitv.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.iqiyi.com", "url": "https://www.iqiyi.com/", "note": "爱奇艺边缘 CDN、随刻及银河奇异果（GITV）官方域补全（DoH 核验）", "legacy": ["Surge/Media/IQIYI.list:15"]},
+    {"rule": "DOMAIN-SUFFIX,gitv.tv", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.iqiyi.com", "url": "https://www.iqiyi.com/", "note": "爱奇艺边缘 CDN、随刻及银河奇异果（GITV）官方域补全（DoH 核验）", "legacy": ["Surge/Media/IQIYI.list:16"]}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "@Baidu-Shared",
+  "name": "百度系产品共用静态资源与账号",
+  "users": ["China/Baidu", "China/BaiduBaike", "China/BaiduDeveloper", "China/BaiduFanyi", "China/BaiduMaps", "China/BaiduTieba", "China/BaiduWenku", "China/BaiduZhidao", "China/Hao123", "Finance/Duxiaoman", "Productivity/BaiduPan"],
+  "rules": [
+    {"rule": "DOMAIN,openauth.baidu.com", "role": "业务主机", "source": "服务覆盖复查 · developer.baidu.com", "url": "https://developer.baidu.com/", "note": "官网链接或资源引用", "legacy": ["Surge/China/Baidu.list:15"]},
+    {"rule": "DOMAIN,passport.baidu.com", "role": "账号登录", "source": "服务覆盖复查 · zhidao.baidu.com", "url": "https://zhidao.baidu.com", "note": "官网链接或资源引用", "legacy": ["Surge/China/Baidu.list:16"]},
+    {"rule": "DOMAIN-SUFFIX,bdstatic.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.baidu.com", "url": "https://www.baidu.com/", "note": "百度静态资源 CDN、BOS 对象存储、Hao123、Shifen 与核心登录/搜索建议主机（ns1.baidu.com / DoH 核验）", "legacy": ["Surge/China/Baidu.list:17"]},
+    {"rule": "DOMAIN-SUFFIX,bdimg.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.baidu.com", "url": "https://www.baidu.com/", "note": "百度静态资源 CDN、BOS 对象存储、Hao123、Shifen 与核心登录/搜索建议主机（ns1.baidu.com / DoH 核验）", "legacy": ["Surge/China/Baidu.list:18"]},
+    {"rule": "DOMAIN-SUFFIX,baidustatic.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.baidu.com", "url": "https://www.baidu.com/", "note": "百度静态资源 CDN、BOS 对象存储、Hao123、Shifen 与核心登录/搜索建议主机（ns1.baidu.com / DoH 核验）", "legacy": ["Surge/China/Baidu.list:19"]},
+    {"rule": "DOMAIN-SUFFIX,bdurl.net", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.baidu.com", "url": "https://www.baidu.com/", "note": "百度静态资源 CDN、BOS 对象存储、Hao123、Shifen 与核心登录/搜索建议主机（ns1.baidu.com / DoH 核验）", "legacy": ["Surge/China/Baidu.list:20"]},
+    {"rule": "DOMAIN-SUFFIX,baiducontent.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.baidu.com", "url": "https://www.baidu.com/", "note": "百度静态资源 CDN、BOS 对象存储、Hao123、Shifen 与核心登录/搜索建议主机（ns1.baidu.com / DoH 核验）", "legacy": ["Surge/China/Baidu.list:23"]},
+    {"rule": "DOMAIN-SUFFIX,shifen.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.baidu.com", "url": "https://www.baidu.com/", "note": "百度静态资源 CDN、BOS 对象存储、Hao123、Shifen 与核心登录/搜索建议主机（ns1.baidu.com / DoH 核验）", "legacy": ["Surge/China/Baidu.list:24"]}
+  ]
+}

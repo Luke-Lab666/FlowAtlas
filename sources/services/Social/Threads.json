@@ -1,0 +1,13 @@
+{
+  "id": "Social/Threads",
+  "name": "Threads",
+  "entry": "threads.net",
+  "region": "global",
+  "scene": "社交",
+  "shared": ["@Meta-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,threads.net", "role": "入口", "source": "第一阶段补充依据 · www.threads.net", "url": "https://www.threads.net", "note": "www.threads.net → www.threads.com", "legacy": ["Surge/Social/Threads.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,threads.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.threads.com", "url": "https://www.threads.com", "note": "官方入口 www.threads.com", "legacy": ["Surge/Social/Threads.list:2"]}
+  ]
+}

@@ -1,0 +1,18 @@
+# FlowAtlas · Ubuntu系统（Developer/Ubuntu） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,assets.ubuntu.com
+DOMAIN,documentation.ubuntu.com
+DOMAIN,releases.ubuntu.com
+DOMAIN,ubuntu.com
+DOMAIN,archive.ubuntu.com
+DOMAIN,security.ubuntu.com
+DOMAIN,packages.ubuntu.com
+DOMAIN,changelogs.ubuntu.com
+DOMAIN,discourse.ubuntu.com
+DOMAIN,wiki.ubuntu.com
+DOMAIN,www.ubuntu.com
+DOMAIN,cdimage.ubuntu.com
+DOMAIN,cloud-images.ubuntu.com
+DOMAIN,old-releases.ubuntu.com
+DOMAIN,ports.ubuntu.com
+DOMAIN,esm.ubuntu.com
+DOMAIN,motd.ubuntu.com

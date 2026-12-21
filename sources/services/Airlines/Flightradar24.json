@@ -1,0 +1,12 @@
+{
+  "id": "Airlines/Flightradar24",
+  "name": "Flightradar24",
+  "entry": "flightradar24.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,flightradar24.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · flightradar24.com", "url": "https://flightradar24.com/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Airlines/Flightradar24.list:1"]}
+  ]
+}

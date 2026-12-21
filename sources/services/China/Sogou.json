@@ -1,0 +1,14 @@
+{
+  "id": "China/Sogou",
+  "name": "搜狗",
+  "entry": "sogou.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,sogou.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.tencent.com", "url": "https://www.tencent.com/", "note": "腾讯国内官网域及旗下搜狗/搜搜官方域补全（DoH 核验）", "legacy": ["Surge/China/Tencent.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,sogoucdn.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.tencent.com", "url": "https://www.tencent.com/", "note": "腾讯国内官网域及旗下搜狗/搜搜官方域补全（DoH 核验）", "legacy": ["Surge/China/Tencent.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,soso.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.tencent.com", "url": "https://www.tencent.com/", "note": "腾讯国内官网域及旗下搜狗/搜搜官方域补全（DoH 核验）", "legacy": ["Surge/China/Tencent.list:11"]}
+  ]
+}

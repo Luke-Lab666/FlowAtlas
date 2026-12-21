@@ -1,0 +1,12 @@
+{
+  "id": "Game/ApexLegends",
+  "name": "Apex 英雄",
+  "entry": "apexlegends.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,apexlegends.com", "role": "入口", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.ea.com", "url": "https://www.ea.com/", "note": "EA 旗下 Origin、EA Play、EA Sports、BioWare、DICE、Respawn、PopCap 与核心游戏官网（DoH 核验）", "legacy": ["Surge/Game/EA.list:12"]}
+  ]
+}

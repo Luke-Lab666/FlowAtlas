@@ -1,0 +1,12 @@
+{
+  "id": "Network/NTPPool",
+  "name": "NTPPool",
+  "entry": "pool.ntp.org",
+  "region": "global",
+  "scene": null,
+  "shared": [],
+  "notes": ["E-05 批复 B：不进任何场景聚合，只提供主库"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,pool.ntp.org", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · www.ntppool.org", "url": "https://www.ntppool.org/", "note": "NTP Pool 全球区域授时池后缀（a.ntpns.org / DoH 核验）", "legacy": ["Surge/Network/NTPPool.list:1"]}
+  ]
+}

@@ -1,0 +1,11 @@
+# FlowAtlas · 抖音（Media/Douyin） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,douyincdn.com
+DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,douyinstatic.com
+DOMAIN-SUFFIX,douyinliving.com
+DOMAIN-SUFFIX,douyinact.com
+DOMAIN-SUFFIX,amemv.com
+DOMAIN-SUFFIX,iesdouyin.com
+DOMAIN-SUFFIX,open-douyin.com

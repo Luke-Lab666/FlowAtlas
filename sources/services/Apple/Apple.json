@@ -1,0 +1,26 @@
+{
+  "id": "Apple/Apple",
+  "name": "Apple 官网",
+  "entry": "apple.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.apple.com", "role": "入口", "source": "第六阶段 · www.apple.com", "url": "https://www.apple.com/store", "note": "Apple 官网，多个产品和商店共用。", "legacy": ["Surge/Apple/AppleCore.list:1"]},
+    {"rule": "DOMAIN,apple.com", "role": "入口", "source": "第十三阶段 · apple.com", "url": "https://apple.com/", "note": "HTTPS 301 跳转至 www.apple.com", "legacy": ["Surge/Apple/AppleCore.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,support.apple.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · support.apple.com", "url": "https://support.apple.com", "note": "官方入口 support.apple.com", "legacy": ["Surge/Apple/AppleCore.list:4"]},
+    {"rule": "DOMAIN,getsupport.apple.com", "role": "业务主机", "source": "第一阶段补充依据 · getsupport.apple.com", "url": "https://getsupport.apple.com", "note": "官方入口 getsupport.apple.com", "legacy": ["Surge/Apple/AppleCore.list:5"]},
+    {"rule": "DOMAIN,checkcoverage.apple.com", "role": "业务主机", "source": "第一阶段补充依据 · checkcoverage.apple.com", "url": "https://checkcoverage.apple.com", "note": "官方入口 checkcoverage.apple.com", "legacy": ["Surge/Apple/AppleCore.list:6"]},
+    {"rule": "DOMAIN,cdsassets.apple.com", "role": "业务主机", "source": "服务覆盖复查 · support.apple.com", "url": "https://support.apple.com/en-us/102515", "note": "官网链接或资源引用", "legacy": ["Surge/Apple/AppleCore.list:7"]},
+    {"rule": "DOMAIN,discussions.apple.com", "role": "业务主机", "source": "服务覆盖复查 · www.apple.com", "url": "https://www.apple.com/legal/privacy/data/en/apple-maps/", "note": "官网链接或资源引用", "legacy": ["Surge/Apple/AppleCore.list:8"]},
+    {"rule": "DOMAIN,help.apple.com", "role": "业务主机", "source": "服务覆盖复查 · support.apple.com", "url": "https://support.apple.com/guide/icloud/add-a-domain-you-own-mma75578f02a/icloud", "note": "官网链接或资源引用", "legacy": ["Surge/Apple/AppleCore.list:9"]},
+    {"rule": "DOMAIN,diagassets.apple.com", "role": "业务主机", "source": "第十一阶段 · support.apple.com", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppleCore.list:28"]},
+    {"rule": "DOMAIN,supportmetrics.apple.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 官方网络清单（101555）及 *.ns.apple.com 权威域补全（DoH 核验）", "legacy": ["Surge/Apple/AppleCore.list:38"]},
+    {"rule": "DOMAIN,research.apple.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 官方网络清单（101555）及 *.ns.apple.com 权威域补全（DoH 核验）", "legacy": ["Surge/Apple/AppleCore.list:47"]},
+    {"rule": "DOMAIN,machinelearning.apple.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 官方网络清单（101555）及 *.ns.apple.com 权威域补全（DoH 核验）", "legacy": ["Surge/Apple/AppleCore.list:48"]},
+    {"rule": "DOMAIN,privacy.apple.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 官方网络清单（101555）及 *.ns.apple.com 权威域补全（DoH 核验）", "legacy": ["Surge/Apple/AppleCore.list:49"]},
+    {"rule": "DOMAIN,security.apple.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 官方网络清单（101555）及 *.ns.apple.com 权威域补全（DoH 核验）", "legacy": ["Surge/Apple/AppleCore.list:50"]},
+    {"rule": "DOMAIN,beta.apple.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "Apple 官方网络清单（101555）及 *.ns.apple.com 权威域补全（DoH 核验）", "legacy": ["Surge/Apple/AppleCore.list:51"]}
+  ]
+}

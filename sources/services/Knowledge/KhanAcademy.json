@@ -1,0 +1,13 @@
+{
+  "id": "Knowledge/KhanAcademy",
+  "name": "KhanAcademy",
+  "entry": "khanacademy.org",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,khanacademy.org", "role": "入口", "source": "第一阶段补充依据 · support.khanacademy.org", "url": "https://support.khanacademy.org/hc/en-us", "note": "官方入口 support.khanacademy.org", "legacy": ["Surge/Knowledge/KhanAcademy.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,kastatic.org", "role": "静态资源/CDN", "source": "第一阶段补充依据 · support.khanacademy.org", "url": "https://support.khanacademy.org/hc/en-us", "note": "资料或网页引用 cdn.kastatic.org", "legacy": ["Surge/Knowledge/KhanAcademy.list:2"]}
+  ]
+}

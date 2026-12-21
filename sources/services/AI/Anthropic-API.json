@@ -1,0 +1,15 @@
+{
+  "id": "AI/Anthropic-API",
+  "name": "Claude 开发者平台",
+  "entry": "console.anthropic.com",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": ["@Anthropic-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,api.anthropic.com", "role": "接口", "source": "Anthropic · Claude Code 网络要求", "url": "https://code.claude.com/docs/en/network-config", "legacy": ["Surge/AI/Anthropic-API.list:1", "Specific/AI/ClaudeAPI.list:1"]},
+    {"rule": "DOMAIN,console.anthropic.com", "role": "入口", "source": "第一阶段补充依据 · console.anthropic.com", "url": "https://console.anthropic.com", "note": "console.anthropic.com → platform.claude.com", "legacy": ["Surge/AI/Anthropic-API.list:2", "Specific/AI/ClaudeConsole.list:1"]},
+    {"rule": "DOMAIN,platform.claude.com", "role": "业务主机", "source": "Anthropic · Claude Code 网络要求", "url": "https://code.claude.com/docs/en/network-config", "legacy": ["Surge/AI/Anthropic-API.list:3", "Specific/AI/ClaudeConsole.list:2"]},
+    {"rule": "DOMAIN,docs.anthropic.com", "role": "业务主机", "source": "第一阶段补充依据 · docs.anthropic.com", "url": "https://docs.anthropic.com", "note": "docs.anthropic.com → platform.claude.com", "legacy": ["Surge/AI/Anthropic.list:3"]}
+  ]
+}

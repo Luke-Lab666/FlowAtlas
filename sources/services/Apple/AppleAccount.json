@@ -1,0 +1,19 @@
+{
+  "id": "Apple/AppleAccount",
+  "name": "Apple 账户",
+  "entry": "account.apple.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,account.apple.com", "role": "入口", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppleAccount.list:1"]},
+    {"rule": "DOMAIN,appleid.apple.com", "role": "业务主机", "source": "第一阶段补充依据 · developer.apple.com", "url": "https://developer.apple.com/tutorials/data/documentation/signinwithapplerestapi/generate-and-validate-tokens.json", "note": "资料或网页引用 appleid.apple.com", "legacy": ["Surge/Apple/AppleAccount.list:2", "Specific/Apple/AccountLogin.list:1"]},
+    {"rule": "DOMAIN,idmsa.apple.com", "role": "账号登录", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppleAccount.list:3", "Specific/Apple/AccountLogin.list:2"]},
+    {"rule": "DOMAIN,appleid.cdn-apple.com", "role": "静态资源/CDN", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppleAccount.list:4"]},
+    {"rule": "DOMAIN,gsa.apple.com", "role": "业务主机", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppleAccount.list:5", "Specific/Apple/AccountLogin.list:3"]},
+    {"rule": "DOMAIN,iforgot.apple.com", "role": "业务主机", "source": "服务覆盖复查 · support.apple.com", "url": "https://support.apple.com", "note": "官网链接或资源引用", "legacy": ["Surge/Apple/AppleAccount.list:6"]},
+    {"rule": "DOMAIN,idv.cdn-apple.com", "role": "静态资源/CDN", "source": "第十一阶段 · support.apple.com", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppleAccount.list:8"]},
+    {"rule": "DOMAIN,idv-prod1.apple.com", "role": "业务主机", "source": "第十一阶段 · support.apple.com", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppleAccount.list:9"]}
+  ]
+}

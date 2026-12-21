@@ -1,0 +1,13 @@
+{
+  "id": "Shopping/JDHealth",
+  "name": "京东健康",
+  "entry": "jdhealth.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@JD-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,yiyaojd.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.jd.com", "url": "https://www.jd.com/", "note": "京东 TLS SAN 实测发现的白条/七鲜/京喜/京东健康/网银在线/物流官方域补全（ns*.jdcache.com / jd.com，DoH 核验）", "legacy": ["Surge/Shopping/JD.list:19"]},
+    {"rule": "DOMAIN-SUFFIX,jdhealth.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.jd.com", "url": "https://www.jd.com/", "note": "京东 TLS SAN 实测发现的白条/七鲜/京喜/京东健康/网银在线/物流官方域补全（ns*.jdcache.com / jd.com，DoH 核验）", "legacy": ["Surge/Shopping/JD.list:20"]}
+  ]
+}

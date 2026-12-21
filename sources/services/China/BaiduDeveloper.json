@@ -1,0 +1,12 @@
+{
+  "id": "China/BaiduDeveloper",
+  "name": "百度开发者中心",
+  "entry": "developer.baidu.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Baidu-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,developer.baidu.com", "role": "入口", "source": "服务覆盖复查 · cloud.baidu.com", "url": "https://cloud.baidu.com/doc/index.html", "note": "官网链接或资源引用", "legacy": ["Surge/China/Baidu.list:13"]}
+  ]
+}

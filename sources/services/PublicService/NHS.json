@@ -1,0 +1,12 @@
+{
+  "id": "PublicService/NHS",
+  "name": "英国国家医疗服务",
+  "entry": "nhs.uk",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,nhs.uk", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · www.nhs.uk", "url": "https://www.nhs.uk/", "note": "英国国家医疗服务体系 NHS 官方全站后缀（ns1.nhs.uk / DoH 核验）", "legacy": ["Surge/PublicService/NHS.list:1"]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "Developer/Fab",
+  "name": "Fab",
+  "entry": "fab.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,fab.com", "role": "入口", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.epicgames.com", "url": "https://www.epicgames.com/", "note": "Epic Games 旗下 Fab、Quixel、Sketchfab、ArtStation 与 Easy Anti-Cheat 域（DoH 核验）", "legacy": ["Surge/Game/EpicGames.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,quixel.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.epicgames.com", "url": "https://www.epicgames.com/", "note": "Epic Games 旗下 Fab、Quixel、Sketchfab、ArtStation 与 Easy Anti-Cheat 域（DoH 核验）", "legacy": ["Surge/Game/EpicGames.list:5"]}
+  ]
+}

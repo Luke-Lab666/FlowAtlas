@@ -1,0 +1,12 @@
+{
+  "id": "Game/PUBGCN",
+  "name": "绝地求生国服",
+  "entry": "pubg.qq.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,pubg.qq.com", "role": "入口", "source": "第四阶段 · pubg.qq.com", "url": "https://pubg.qq.com", "legacy": ["Surge/Game/PUBGCN.list:1"]}
+  ]
+}

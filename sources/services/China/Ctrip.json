@@ -1,0 +1,24 @@
+{
+  "id": "China/Ctrip",
+  "name": "携程",
+  "entry": "ctrip.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,ctrip.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.ctrip.com", "url": "https://www.ctrip.com/", "note": "携程国内全业务主域、静态资源 CDN 与保险域（DoH 核验）", "legacy": ["Surge/China/Ctrip.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,c-ctrip.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.ctrip.com", "url": "https://www.ctrip.com/", "note": "携程国内全业务主域、静态资源 CDN 与保险域（DoH 核验）", "legacy": ["Surge/China/Ctrip.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,ctrip.cn", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.ctrip.com", "url": "https://www.ctrip.com/", "note": "携程国内全业务主域、静态资源 CDN 与保险域（DoH 核验）", "legacy": ["Surge/China/Ctrip.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,ctripbuy.hk", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.ctrip.com", "url": "https://www.ctrip.com/", "note": "携程国内全业务主域、静态资源 CDN 与保险域（DoH 核验）", "legacy": ["Surge/China/Ctrip.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,ctripins.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.ctrip.com", "url": "https://www.ctrip.com/", "note": "携程国内全业务主域、静态资源 CDN 与保险域（DoH 核验）", "legacy": ["Surge/China/Ctrip.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,ctrip.com.hk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.ctrip.com", "url": "https://www.ctrip.com/", "note": "携程 TLS SAN 实测区域域与国内静态 CDN tripcdn.cn 补全（ns*.xiecheng.com，DoH 核验）", "legacy": ["Surge/China/Ctrip.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,ctrip.sg", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.ctrip.com", "url": "https://www.ctrip.com/", "note": "携程 TLS SAN 实测区域域与国内静态 CDN tripcdn.cn 补全（ns*.xiecheng.com，DoH 核验）", "legacy": ["Surge/China/Ctrip.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,ctrip.my", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.ctrip.com", "url": "https://www.ctrip.com/", "note": "携程 TLS SAN 实测区域域与国内静态 CDN tripcdn.cn 补全（ns*.xiecheng.com，DoH 核验）", "legacy": ["Surge/China/Ctrip.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,ctrip.co.kr", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.ctrip.com", "url": "https://www.ctrip.com/", "note": "携程 TLS SAN 实测区域域与国内静态 CDN tripcdn.cn 补全（ns*.xiecheng.com，DoH 核验）", "legacy": ["Surge/China/Ctrip.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,ctrip.co.id", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.ctrip.com", "url": "https://www.ctrip.com/", "note": "携程 TLS SAN 实测区域域与国内静态 CDN tripcdn.cn 补全（ns*.xiecheng.com，DoH 核验）", "legacy": ["Surge/China/Ctrip.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,ctrip.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.ctrip.com", "url": "https://www.ctrip.com/", "note": "携程 TLS SAN 实测区域域与国内静态 CDN tripcdn.cn 补全（ns*.xiecheng.com，DoH 核验）", "legacy": ["Surge/China/Ctrip.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,tripcdn.cn", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.ctrip.com", "url": "https://www.ctrip.com/", "note": "携程 TLS SAN 实测区域域与国内静态 CDN tripcdn.cn 补全（ns*.xiecheng.com，DoH 核验）", "legacy": ["Surge/China/Ctrip.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,ctrip-ttd.hk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.ctrip.com", "url": "https://www.ctrip.com/", "note": "携程 TLS SAN 实测区域域与国内静态 CDN tripcdn.cn 补全（ns*.xiecheng.com，DoH 核验）", "legacy": ["Surge/China/Ctrip.list:13"]}
+  ]
+}

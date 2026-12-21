@@ -1,0 +1,14 @@
+{
+  "id": "Social/Ameba",
+  "name": "Ameba",
+  "entry": "ameba.jp",
+  "region": "global",
+  "scene": "社交",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,ameba.jp", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · abema-tv.com", "url": "https://abema-tv.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Media/Abema.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,amebame.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · abema.tv", "url": "https://abema.tv/", "note": "Abema / CyberAgent Ameba 官方域与 Akamai 播放主机补全（DoH 核验）", "legacy": ["Surge/Media/Abema.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,ameblo.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · abema.tv", "url": "https://abema.tv/", "note": "Abema / CyberAgent Ameba 官方域与 Akamai 播放主机补全（DoH 核验）", "legacy": ["Surge/Media/Abema.list:6"]}
+  ]
+}

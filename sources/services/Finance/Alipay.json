@@ -1,0 +1,19 @@
+{
+  "id": "Finance/Alipay",
+  "name": "支付宝",
+  "entry": "alipay.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [".koubei.com：E", ".koubei.com：-", ".koubei.com：1", ".koubei.com：2", ".koubei.com： ", ".koubei.com：口", ".koubei.com：碑", ".koubei.com：是", ".koubei.com：否", ".koubei.com：仍", ".koubei.com：有", ".koubei.com：独", ".koubei.com：立", ".koubei.com：入", ".koubei.com：口"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,alipay.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.alipay.com", "url": "https://www.alipay.com/", "note": "支付宝与蚂蚁集团官方域名及静态资源域（ns1.alipay.com / DoH 核验）", "legacy": ["Surge/Finance/Alipay.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,alipay.cn", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.alipay.com", "url": "https://www.alipay.com/", "note": "支付宝与蚂蚁集团官方域名及静态资源域（ns1.alipay.com / DoH 核验）", "legacy": ["Surge/Finance/Alipay.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,alipayobjects.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.alipay.com", "url": "https://www.alipay.com/", "note": "支付宝与蚂蚁集团官方域名及静态资源域（ns1.alipay.com / DoH 核验）", "legacy": ["Surge/Finance/Alipay.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,alipay-eco.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.alipay.com", "url": "https://www.alipay.com/", "note": "支付宝与蚂蚁集团官方域名及静态资源域（ns1.alipay.com / DoH 核验）", "legacy": ["Surge/Finance/Alipay.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,alipaydev.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.alipay.com", "url": "https://www.alipay.com/", "note": "蚂蚁集团网商银行、芝麻信用、口碑与支付宝开发/DNS 域补全（ns*.alipay.com / taobao.com，DoH 核验）", "legacy": ["Surge/Finance/Alipay.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,alipaydns.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.alipay.com", "url": "https://www.alipay.com/", "note": "蚂蚁集团网商银行、芝麻信用、口碑与支付宝开发/DNS 域补全（ns*.alipay.com / taobao.com，DoH 核验）", "legacy": ["Surge/Finance/Alipay.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,koubei.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.alipay.com", "url": "https://www.alipay.com/", "note": "蚂蚁集团网商银行、芝麻信用、口碑与支付宝开发/DNS 域补全（ns*.alipay.com / taobao.com，DoH 核验）", "legacy": ["Surge/Finance/Alipay.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,zmxy.com.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.alipay.com", "url": "https://www.alipay.com/", "note": "蚂蚁集团网商银行、芝麻信用、口碑与支付宝开发/DNS 域补全（ns*.alipay.com / taobao.com，DoH 核验）", "legacy": ["Surge/Finance/Alipay.list:12"]}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "China/SFExpress",
+  "name": "顺丰速运",
+  "entry": "sf-tech.com.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.sf-express.com", "role": "业务主机", "source": "第三阶段扩充 · www.sf-express.com", "url": "https://www.sf-express.com/chn/sc", "note": "官网入口", "legacy": ["Surge/China/SFExpress.list:1"]},
+    {"rule": "DOMAIN,open.sf-express.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.sf-express.com", "url": "https://www.sf-express.com/", "note": "顺丰速运国内接口、顺丰航空、同城急送与顺丰科技（保留香港站归属 Logistics/SFHK，DoH 核验）", "legacy": ["Surge/China/SFExpress.list:2"]},
+    {"rule": "DOMAIN,ucmp.sf-express.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.sf-express.com", "url": "https://www.sf-express.com/", "note": "顺丰速运国内接口、顺丰航空、同城急送与顺丰科技（保留香港站归属 Logistics/SFHK，DoH 核验）", "legacy": ["Surge/China/SFExpress.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,sf-tech.com.cn", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.sf-express.com", "url": "https://www.sf-express.com/", "note": "顺丰速运国内接口、顺丰航空、同城急送与顺丰科技（保留香港站归属 Logistics/SFHK，DoH 核验）", "legacy": ["Surge/China/SFExpress.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,sf-express.com.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.sf-express.com", "url": "https://www.sf-express.com/", "note": "顺丰国内备用域与顺丰金融官方域补全（DoH 核验）", "legacy": ["Surge/China/SFExpress.list:7"]}
+  ]
+}

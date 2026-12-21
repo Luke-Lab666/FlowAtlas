@@ -1,0 +1,14 @@
+{
+  "id": "Game/Steamworks",
+  "name": "Steamworks",
+  "entry": "partner.steamgames.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,partner.steam-api.com", "role": "业务主机", "source": "第八阶段 · partner.steamgames.com", "url": "https://partner.steamgames.com/doc/webapi_overview", "legacy": ["Surge/Game/Steamworks.list:1"]},
+    {"rule": "DOMAIN,partner.steamgames.com", "role": "入口", "source": "第八阶段 · partner.steamgames.com", "url": "https://partner.steamgames.com/doc/webapi_overview", "legacy": ["Surge/Game/Steamworks.list:2"]},
+    {"rule": "DOMAIN,partner.steampowered.com", "role": "业务主机", "source": "第八阶段 · partner.steamgames.com", "url": "https://partner.steamgames.com/doc/webapi_overview", "legacy": ["Surge/Game/Steamworks.list:3"]}
+  ]
+}

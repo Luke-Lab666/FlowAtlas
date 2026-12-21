@@ -1,0 +1,17 @@
+{
+  "id": "China/ChinaTelecom",
+  "name": "中国电信",
+  "entry": "189.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [".21cn.com：E", ".21cn.com：-", ".21cn.com：1", ".21cn.com：2", ".21cn.com： ", ".21cn.com：2", ".21cn.com：1", ".21cn.com：C", ".21cn.com：N", ".21cn.com： ", ".21cn.com：门", ".21cn.com：户", ".21cn.com：是", ".21cn.com：否", ".21cn.com：独", ".21cn.com：立", ".21cn.com：入", ".21cn.com：口"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,189.cn", "role": "入口", "source": "第十三阶段 · www.189.cn", "url": "https://www.189.cn/", "note": "中国电信官方营业厅与集团官网域（DoH 已核验）", "legacy": ["Surge/China/ChinaTelecom.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,chinatelecom.com.cn", "role": "官方域名（含子域）", "source": "第十三阶段 · www.189.cn", "url": "https://www.189.cn/", "note": "中国电信官方营业厅与集团官网域（DoH 已核验）", "legacy": ["Surge/China/ChinaTelecom.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,chinatelecom.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.189.cn", "url": "https://www.189.cn/", "note": "中国电信官网、天翼 21CN 与 10000 客服官方域补全（DoH 核验）", "legacy": ["Surge/China/ChinaTelecom.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,chinatelecom-h.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.189.cn", "url": "https://www.189.cn/", "note": "中国电信官网、天翼 21CN 与 10000 客服官方域补全（DoH 核验）", "legacy": ["Surge/China/ChinaTelecom.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,21cn.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.189.cn", "url": "https://www.189.cn/", "note": "中国电信官网、天翼 21CN 与 10000 客服官方域补全（DoH 核验）", "legacy": ["Surge/China/ChinaTelecom.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,ct10000.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.189.cn", "url": "https://www.189.cn/", "note": "中国电信官网、天翼 21CN 与 10000 客服官方域补全（DoH 核验）", "legacy": ["Surge/China/ChinaTelecom.list:6"]}
+  ]
+}

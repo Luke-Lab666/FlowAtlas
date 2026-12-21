@@ -1,0 +1,12 @@
+{
+  "id": "Shopping/SamsClub",
+  "name": "Sam's Club",
+  "entry": "samsclub.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,samsclub.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.walmart.com", "url": "https://www.walmart.com/", "note": "Walmart TLS SAN / CSP 实测及山姆会员店、北美站官方域补全（pdnswm*.ultradns，DoH 核验）", "legacy": ["Surge/Shopping/Walmart.list:4"]}
+  ]
+}

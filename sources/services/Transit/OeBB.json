@@ -1,0 +1,13 @@
+{
+  "id": "Transit/OeBB",
+  "name": "奥地利联邦铁路",
+  "entry": "oebb.at",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,oebb.at", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · oebb.at", "url": "https://oebb.at/", "note": "单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验）", "legacy": ["Surge/Transit/OeBB.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,oebbtickets.at", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · oebb.at", "url": "https://oebb.at/", "note": "单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验）", "legacy": ["Surge/Transit/OeBB.list:2"]}
+  ]
+}

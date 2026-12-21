@@ -1,0 +1,16 @@
+{
+  "id": "AI/Cursor",
+  "name": "Cursor",
+  "entry": "cursor.com",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,cursor.com", "role": "入口", "source": "第一阶段补充依据 · cursor.com", "url": "https://cursor.com", "note": "官方入口 cursor.com", "legacy": ["Surge/AI/Cursor.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,cursor.sh", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · cursor.sh", "url": "https://cursor.sh", "note": "cursor.sh → cursor.com", "legacy": ["Surge/AI/Cursor.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,anysphere.co", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.cursor.com", "url": "https://www.cursor.com/", "note": "Cursor 母公司 Anysphere 与资源 CDN 域补全（DoH 核验）", "legacy": ["Surge/AI/Cursor.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,anysphere.inc", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.cursor.com", "url": "https://www.cursor.com/", "note": "Cursor 母公司 Anysphere 与资源 CDN 域补全（DoH 核验）", "legacy": ["Surge/AI/Cursor.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,cursor-cdn.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.cursor.com", "url": "https://www.cursor.com/", "note": "Cursor 母公司 Anysphere 与资源 CDN 域补全（DoH 核验）", "legacy": ["Surge/AI/Cursor.list:5"]}
+  ]
+}

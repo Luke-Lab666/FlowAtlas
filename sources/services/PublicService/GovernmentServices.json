@@ -1,0 +1,13 @@
+{
+  "id": "PublicService/GovernmentServices",
+  "name": "国家政务服务平台",
+  "entry": "gjzwfw.gov.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,gjzwfw.www.gov.cn", "role": "业务主机", "source": "第七阶段 · gjzwfw.www.gov.cn", "url": "https://gjzwfw.www.gov.cn/", "note": "入口、引用", "legacy": ["Surge/PublicService/GovernmentServices.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,gjzwfw.gov.cn", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · gjzwfw.gov.cn", "url": "https://gjzwfw.gov.cn/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/PublicService/GovernmentServices.list:2"]}
+  ]
+}

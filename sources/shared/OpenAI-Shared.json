@@ -1,0 +1,10 @@
+{
+  "id": "@OpenAI-Shared",
+  "name": "ChatGPT、Sora 与开发者平台共用的登录和 CDN",
+  "users": ["AI/ChatGPT", "AI/OpenAI", "AI/OpenAI-API", "AI/Sora"],
+  "rules": [
+    {"rule": "DOMAIN,auth0.openai.com", "role": "账号登录", "source": "OpenAI · ChatGPT 网络要求", "url": "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps", "legacy": ["Surge/AI/OpenAI-Auth.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,auth.openai.com", "role": "账号登录", "source": "OpenAI · ChatGPT 网络要求", "url": "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps", "legacy": ["Surge/AI/OpenAI-Auth.list:2"]},
+    {"rule": "DOMAIN,cdn.openai.com", "role": "静态资源/CDN", "source": "第十一阶段 · help.openai.com", "url": "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps", "legacy": ["Surge/AI/OpenAI.list:5"]}
+  ]
+}

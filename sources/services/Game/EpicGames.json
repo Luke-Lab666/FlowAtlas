@@ -1,0 +1,16 @@
+{
+  "id": "Game/EpicGames",
+  "name": "EpicGames",
+  "entry": "epicgames.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,epicgames.com", "role": "入口", "source": "第一阶段补充依据 · www.epicgames.com", "url": "https://www.epicgames.com", "note": "www.epicgames.com → store.epicgames.com", "legacy": ["Surge/Game/EpicGames.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,epicgames.dev", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · dev.epicgames.com", "url": "https://dev.epicgames.com/docs/web-api-ref/authentication", "note": "资料或网页引用 api.epicgames.dev", "legacy": ["Surge/Game/EpicGames.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,epicgames.net", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.epicgames.com", "url": "https://www.epicgames.com/", "note": "Epic Games 旗下 Fab、Quixel、Sketchfab、ArtStation 与 Easy Anti-Cheat 域（DoH 核验）", "legacy": ["Surge/Game/EpicGames.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,psyonix.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.epicgames.com", "url": "https://www.epicgames.com/", "note": "Epic Games 旗下 Psyonix / Harmonix 官方域补全（DoH 核验）", "legacy": ["Surge/Game/EpicGames.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,harmonixmusic.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.epicgames.com", "url": "https://www.epicgames.com/", "note": "Epic Games 旗下 Psyonix / Harmonix 官方域补全（DoH 核验）", "legacy": ["Surge/Game/EpicGames.list:11"]}
+  ]
+}

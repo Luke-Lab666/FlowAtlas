@@ -1,0 +1,14 @@
+{
+  "id": "Game/WorldOfTanks",
+  "name": "坦克世界",
+  "entry": "worldoftanks.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,worldoftanks.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · wargaming.net", "url": "https://wargaming.net/", "note": "Wargaming 官方平台、CDN（wgcdn.co）与坦克世界域补全（ns*.wargaming.net，DoH 核验）", "legacy": ["Surge/Game/WorldOfWarships.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,worldoftanks.eu", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · wargaming.net", "url": "https://wargaming.net/", "note": "Wargaming 官方平台、CDN（wgcdn.co）与坦克世界域补全（ns*.wargaming.net，DoH 核验）", "legacy": ["Surge/Game/WorldOfWarships.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,worldoftanks.asia", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · wargaming.net", "url": "https://wargaming.net/", "note": "Wargaming 官方平台、CDN（wgcdn.co）与坦克世界域补全（ns*.wargaming.net，DoH 核验）", "legacy": ["Surge/Game/WorldOfWarships.list:8"]}
+  ]
+}

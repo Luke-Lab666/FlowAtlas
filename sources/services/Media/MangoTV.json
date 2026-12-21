@@ -1,0 +1,17 @@
+{
+  "id": "Media/MangoTV",
+  "name": "芒果 TV",
+  "entry": "mgtv.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,mgtv.com", "role": "入口", "source": "第一阶段补充依据 · www.mgtv.com", "url": "https://www.mgtv.com", "note": "官方入口 www.mgtv.com", "legacy": ["Surge/Media/MangoTV.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,hitv.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.mgtv.com", "url": "https://www.mgtv.com", "note": "资料或网页引用 s1.hitv.com", "legacy": ["Surge/Media/MangoTV.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,hunantv.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.mgtv.com", "url": "https://www.mgtv.com/", "note": "芒果 TV TLS SAN 实测发现的湖南卫视/快乐阳光/IMGO 官方域补全（DoH 核验）", "legacy": ["Surge/Media/MangoTV.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,imgo.tv", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.mgtv.com", "url": "https://www.mgtv.com/", "note": "芒果 TV TLS SAN 实测发现的湖南卫视/快乐阳光/IMGO 官方域补全（DoH 核验）", "legacy": ["Surge/Media/MangoTV.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,hifuntv.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.mgtv.com", "url": "https://www.mgtv.com/", "note": "芒果 TV TLS SAN 实测发现的湖南卫视/快乐阳光/IMGO 官方域补全（DoH 核验）", "legacy": ["Surge/Media/MangoTV.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,mgtv.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.mgtv.com", "url": "https://www.mgtv.com/", "note": "芒果 TV TLS SAN 实测发现的湖南卫视/快乐阳光/IMGO 官方域补全（DoH 核验）", "legacy": ["Surge/Media/MangoTV.list:6"]}
+  ]
+}

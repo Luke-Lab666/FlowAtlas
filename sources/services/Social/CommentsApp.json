@@ -1,0 +1,12 @@
+{
+  "id": "Social/CommentsApp",
+  "name": "Comments.app",
+  "entry": "comments.app",
+  "region": "global",
+  "scene": "社交",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,comments.app", "role": "入口", "source": "第一阶段补充依据 · comments.app", "url": "https://comments.app/", "note": "Telegram 官方 DiscussBot 评论平台（解析至官方 DC 网段）", "legacy": ["Surge/Social/Telegram.list:10"]}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "AI/Windsurf",
+  "name": "Windsurf",
+  "entry": "windsurf.com",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,windsurf.com", "role": "入口", "source": "第八阶段 · docs.windsurf.com", "url": "https://docs.windsurf.com/troubleshooting/windsurf-common-issues", "legacy": ["Surge/AI/Windsurf.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,codeium.com", "role": "官方域名（含子域）", "source": "第八阶段 · docs.windsurf.com", "url": "https://docs.windsurf.com/troubleshooting/windsurf-common-issues", "legacy": ["Surge/AI/Windsurf.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,codeiumdata.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · windsurf.com", "url": "https://windsurf.com/", "note": "Windsurf / Codeium 官方数据与母公司域补全（DoH 核验）", "legacy": ["Surge/AI/Windsurf.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,exafunction.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · windsurf.com", "url": "https://windsurf.com/", "note": "Windsurf / Codeium 官方数据与母公司域补全（DoH 核验）", "legacy": ["Surge/AI/Windsurf.list:4"]}
+  ]
+}

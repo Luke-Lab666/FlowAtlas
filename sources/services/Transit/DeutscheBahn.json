@@ -1,0 +1,15 @@
+{
+  "id": "Transit/DeutscheBahn",
+  "name": "德铁",
+  "entry": "bahn.de",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,bahn.de", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · bahn.de", "url": "https://bahn.de/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Transit/DeutscheBahn.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,deutschebahn.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.bahn.de", "url": "https://www.bahn.de/", "note": "德国铁路 Deutsche Bahn 官方主域与短域补全（DoH 核验）", "legacy": ["Surge/Transit/DeutscheBahn.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,db.de", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.bahn.de", "url": "https://www.bahn.de/", "note": "德国铁路 Deutsche Bahn 官方主域与短域补全（DoH 核验）", "legacy": ["Surge/Transit/DeutscheBahn.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,bahn.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.bahn.de", "url": "https://www.bahn.de/", "note": "德国铁路 Deutsche Bahn 官方主域与短域补全（DoH 核验）", "legacy": ["Surge/Transit/DeutscheBahn.list:4"]}
+  ]
+}

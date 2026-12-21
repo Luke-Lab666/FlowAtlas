@@ -1,0 +1,6 @@
+# FlowAtlas · Microsoft 账户（Microsoft/Account） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,login.live.com
+DOMAIN,account.live.com
+DOMAIN,account.microsoft.com
+DOMAIN,signup.live.com
+DOMAIN-SUFFIX,hip.live.com

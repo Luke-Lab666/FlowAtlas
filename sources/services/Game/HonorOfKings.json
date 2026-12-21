@@ -1,0 +1,12 @@
+{
+  "id": "Game/HonorOfKings",
+  "name": "王者荣耀",
+  "entry": "pvp.qq.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,pvp.qq.com", "role": "入口", "source": "第四阶段 · pvp.qq.com", "url": "https://pvp.qq.com", "legacy": ["Surge/Game/HonorOfKings.list:1"]}
+  ]
+}

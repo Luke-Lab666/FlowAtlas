@@ -1,0 +1,14 @@
+{
+  "id": "PublicService/BeijingGov",
+  "name": "首都之窗",
+  "entry": "www.beijing.gov.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.beijing.gov.cn", "role": "入口", "source": "第七阶段 · www.beijing.gov.cn", "url": "https://www.beijing.gov.cn/", "note": "入口、引用", "legacy": ["Surge/PublicService/BeijingGov.list:1"]},
+    {"rule": "DOMAIN,banshi.beijing.gov.cn", "role": "业务主机", "source": "第七阶段 · www.beijing.gov.cn", "url": "https://www.beijing.gov.cn/", "note": "入口、引用", "legacy": ["Surge/PublicService/BeijingGov.list:2"]},
+    {"rule": "DOMAIN,zhengce.beijing.gov.cn", "role": "业务主机", "source": "第七阶段 · www.beijing.gov.cn", "url": "https://www.beijing.gov.cn/", "note": "入口、引用", "legacy": ["Surge/PublicService/BeijingGov.list:3"]}
+  ]
+}

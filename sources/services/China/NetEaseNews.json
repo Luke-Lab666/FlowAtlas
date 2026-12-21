@@ -1,0 +1,14 @@
+{
+  "id": "China/NetEaseNews",
+  "name": "网易新闻",
+  "entry": "m.163.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,m.163.com", "role": "入口", "source": "第三阶段扩充 · m.163.com", "url": "https://m.163.com/", "note": "官网或文档列出的主机", "legacy": ["Surge/China/NetEaseNews.list:1"]},
+    {"rule": "DOMAIN,3g.163.com", "role": "业务主机", "source": "第三阶段扩充 · m.163.com", "url": "https://m.163.com/", "note": "官网或文档列出的主机", "legacy": ["Surge/China/NetEaseNews.list:2"]},
+    {"rule": "DOMAIN,channel.m.163.com", "role": "业务主机", "source": "第三阶段扩充 · m.163.com", "url": "https://m.163.com/", "note": "官网或文档列出的主机", "legacy": ["Surge/China/NetEaseNews.list:3"]}
+  ]
+}

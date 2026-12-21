@@ -1,0 +1,13 @@
+{
+  "id": "AI/Qwen",
+  "name": "通义千问",
+  "entry": "qwen.ai",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,qwen.ai", "role": "入口", "source": "第一阶段补充依据 · qwen.ai", "url": "https://qwen.ai", "note": "官方入口 qwen.ai", "legacy": ["Surge/AI/Qwen.list:1"]},
+    {"rule": "DOMAIN,tongyi.aliyun.com", "role": "业务主机", "source": "第一阶段补充依据 · tongyi.aliyun.com", "url": "https://tongyi.aliyun.com", "note": "仅确认跳转目标 qianwen.aliyun.com", "legacy": ["Surge/AI/Qwen.list:2"]}
+  ]
+}

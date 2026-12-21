@@ -1,0 +1,13 @@
+{
+  "id": "Knowledge/Wikimedia",
+  "name": "Wikimedia",
+  "entry": "wikimedia.org",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": ["E-13 Commons 与全站图片 upload.wikimedia.org 同在 .wikimedia.org"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,wikimedia.org", "role": "入口", "source": "第一阶段补充依据 · www.wikimedia.org", "url": "https://www.wikimedia.org", "note": "官方入口 www.wikimedia.org", "legacy": ["Surge/Knowledge/Wikimedia.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,w.wiki", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.wikimedia.org", "url": "https://www.wikimedia.org/", "note": "维基媒体官方短链 w.wiki 与维基新闻补全（ns*.wikimedia.org，DoH 核验）", "legacy": ["Surge/Knowledge/Wikimedia.list:11"]}
+  ]
+}

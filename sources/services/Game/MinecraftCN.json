@@ -1,0 +1,13 @@
+{
+  "id": "Game/MinecraftCN",
+  "name": "我的世界中国版",
+  "entry": "mc.163.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,mc.163.com", "role": "入口", "source": "第八阶段 · mc.163.com", "url": "https://mc.163.com/", "legacy": ["Surge/Game/MinecraftCN.list:1"]},
+    {"rule": "DOMAIN,mc.res.netease.com", "role": "业务主机", "source": "第八阶段 · mc.163.com", "url": "https://mc.163.com/", "legacy": ["Surge/Game/MinecraftCN.list:2"]}
+  ]
+}

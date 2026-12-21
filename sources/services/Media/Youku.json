@@ -1,0 +1,20 @@
+{
+  "id": "Media/Youku",
+  "name": "优酷",
+  "entry": "youku.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [".soku.com：E", ".soku.com：-", ".soku.com：1", ".soku.com：2", ".soku.com： ", ".soku.com：搜", ".soku.com：库", ".soku.com：现", ".soku.com：状", ".soku.com：待", ".soku.com：核", ".cibntv.net：E", ".cibntv.net：-", ".cibntv.net：1", ".cibntv.net：2", ".cibntv.net： ", ".cibntv.net：C", ".cibntv.net：I", ".cibntv.net：B", ".cibntv.net：N", ".cibntv.net： ", ".cibntv.net：为", ".cibntv.net：独", ".cibntv.net：立", ".cibntv.net：广", ".cibntv.net：电", ".cibntv.net：机", ".cibntv.net：构", ".alibaba-dme.com：E", ".alibaba-dme.com：-", ".alibaba-dme.com：1", ".alibaba-dme.com：2", ".alibaba-dme.com： ", ".alibaba-dme.com：阿", ".alibaba-dme.com：里", ".alibaba-dme.com：数", ".alibaba-dme.com：字", ".alibaba-dme.com：媒", ".alibaba-dme.com：体", ".alibaba-dme.com： ", ".alibaba-dme.com：C", ".alibaba-dme.com：D", ".alibaba-dme.com：N", ".alibaba-dme.com：，", ".alibaba-dme.com：可", ".alibaba-dme.com：能", ".alibaba-dme.com：为", ".alibaba-dme.com：阿", ".alibaba-dme.com：里", ".alibaba-dme.com：共", ".alibaba-dme.com：享", ".alibaba-dme.com：域", ".hujing-dme.com：E", ".hujing-dme.com：-", ".hujing-dme.com：1", ".hujing-dme.com：2", ".hujing-dme.com： ", ".hujing-dme.com：阿", ".hujing-dme.com：里", ".hujing-dme.com：数", ".hujing-dme.com：字", ".hujing-dme.com：媒", ".hujing-dme.com：体", ".hujing-dme.com： ", ".hujing-dme.com：C", ".hujing-dme.com：D", ".hujing-dme.com：N", ".hujing-dme.com：，", ".hujing-dme.com：可", ".hujing-dme.com：能", ".hujing-dme.com：为", ".hujing-dme.com：阿", ".hujing-dme.com：里", ".hujing-dme.com：共", ".hujing-dme.com：享", ".hujing-dme.com：域"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,youku.com", "role": "入口", "source": "第一阶段补充依据 · www.youku.com", "url": "https://www.youku.com", "note": "官方入口 www.youku.com", "legacy": ["Surge/Media/Youku.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,ykimg.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · www.youku.com", "url": "https://www.youku.com", "note": "资料或网页引用 m.ykimg.com", "legacy": ["Surge/Media/Youku.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,soku.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.youku.com", "url": "https://www.youku.com/", "note": "优酷搜库、酷喵 TV 与 CIBN 播放域（dns1.youku.com / DoH 核验）", "legacy": ["Surge/Media/Youku.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,cibntv.net", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.youku.com", "url": "https://www.youku.com/", "note": "优酷搜库、酷喵 TV 与 CIBN 播放域（dns1.youku.com / DoH 核验）", "legacy": ["Surge/Media/Youku.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,kumiao.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.youku.com", "url": "https://www.youku.com/", "note": "优酷搜库、酷喵 TV 与 CIBN 播放域（dns1.youku.com / DoH 核验）", "legacy": ["Surge/Media/Youku.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,youku.tv", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.youku.com", "url": "https://www.youku.com/", "note": "优酷搜库、酷喵 TV 与 CIBN 播放域（dns1.youku.com / DoH 核验）", "legacy": ["Surge/Media/Youku.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,alibaba-dme.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.youku.com", "url": "https://www.youku.com/", "note": "优酷 TLS SAN 实测发现的阿里大文娱/虎鲸文娱与播放 CDN 域补全（alibabadns，DoH 核验）", "legacy": ["Surge/Media/Youku.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,hujing-dme.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.youku.com", "url": "https://www.youku.com/", "note": "优酷 TLS SAN 实测发现的阿里大文娱/虎鲸文娱与播放 CDN 域补全（alibabadns，DoH 核验）", "legacy": ["Surge/Media/Youku.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,iytcdn.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.youku.com", "url": "https://www.youku.com/", "note": "优酷 TLS SAN 实测发现的阿里大文娱/虎鲸文娱与播放 CDN 域补全（alibabadns，DoH 核验）", "legacy": ["Surge/Media/Youku.list:9"]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "Cloud/JDCloud",
+  "name": "京东云",
+  "entry": "jdcloud.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,jcloudcs.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.jd.com", "url": "https://www.jd.com/", "note": "京东主站、京东国际、360buy 图片 CDN、京东云、京喜与 3.cn 短链（DoH 核验）", "legacy": ["Surge/Shopping/JD.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,jdcloud.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.jd.com", "url": "https://www.jd.com/", "note": "京东主站、京东国际、360buy 图片 CDN、京东云、京喜与 3.cn 短链（DoH 核验）", "legacy": ["Surge/Shopping/JD.list:7"]}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "Social/X",
+  "name": "X",
+  "entry": "x.com",
+  "region": "global",
+  "scene": "社交",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,x.com", "role": "入口", "source": "第一阶段补充依据 · about.x.com", "url": "https://about.x.com/en", "note": "官方入口 about.x.com", "legacy": ["Surge/Social/X.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,twitter.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · about.x.com", "url": "https://about.x.com/en", "note": "X 官网引用 careers.twitter.com，旧入口也指向 x.com", "legacy": ["Surge/Social/X.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,twimg.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · help.x.com", "url": "https://help.x.com/en/using-x/url-shortener", "note": "资料或网页引用 ton.twimg.com", "legacy": ["Surge/Social/X.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,t.co", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · t.co", "url": "https://t.co", "note": "官方入口 t.co", "legacy": ["Surge/Social/X.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,twttr.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · x.com", "url": "https://x.com/", "note": "X / Twitter 官方主域、短链、Periscope、TweetDeck、Vine 与静态资源域（NS twtrdns.net / DoH 核验）", "legacy": ["Surge/Social/X.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,twttr.net", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · x.com", "url": "https://x.com/", "note": "X / Twitter 官方主域、短链、Periscope、TweetDeck、Vine 与静态资源域（NS twtrdns.net / DoH 核验）", "legacy": ["Surge/Social/X.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,pscp.tv", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · x.com", "url": "https://x.com/", "note": "X / Twitter 官方主域、短链、Periscope、TweetDeck、Vine 与静态资源域（NS twtrdns.net / DoH 核验）", "legacy": ["Surge/Social/X.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,periscope.tv", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · x.com", "url": "https://x.com/", "note": "X / Twitter 官方主域、短链、Periscope、TweetDeck、Vine 与静态资源域（NS twtrdns.net / DoH 核验）", "legacy": ["Surge/Social/X.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,twitter.jp", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · x.com", "url": "https://x.com/", "note": "X / Twitter 官方主域、短链、Periscope、TweetDeck、Vine 与静态资源域（NS twtrdns.net / DoH 核验）", "legacy": ["Surge/Social/X.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,twitterinc.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · x.com", "url": "https://x.com/", "note": "X / Twitter 官方主域、短链、Periscope、TweetDeck、Vine 与静态资源域（NS twtrdns.net / DoH 核验）", "legacy": ["Surge/Social/X.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,twitterstat.us", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · x.com", "url": "https://x.com/", "note": "X / Twitter 官方主域、短链、Periscope、TweetDeck、Vine 与静态资源域（NS twtrdns.net / DoH 核验）", "legacy": ["Surge/Social/X.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,tweetdeck.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · x.com", "url": "https://x.com/", "note": "X / Twitter 官方主域、短链、Periscope、TweetDeck、Vine 与静态资源域（NS twtrdns.net / DoH 核验）", "legacy": ["Surge/Social/X.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,vine.co", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · x.com", "url": "https://x.com/", "note": "X / Twitter 官方主域、短链、Periscope、TweetDeck、Vine 与静态资源域（NS twtrdns.net / DoH 核验）", "legacy": ["Surge/Social/X.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,cms-twdigitalassets.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · x.com", "url": "https://x.com/", "note": "X / Twitter 官方主域、短链、Periscope、TweetDeck、Vine 与静态资源域（NS twtrdns.net / DoH 核验）", "legacy": ["Surge/Social/X.list:14"]},
+    {"rule": "DOMAIN-SUFFIX,twitter.biz", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · x.com", "url": "https://x.com/", "note": "X / Twitter 官方主域、短链、Periscope、TweetDeck、Vine 与静态资源域（NS twtrdns.net / DoH 核验）", "legacy": ["Surge/Social/X.list:15"]},
+    {"rule": "DOMAIN-SUFFIX,twittercommunity.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · x.com", "url": "https://x.com/", "note": "X / Twitter 开发者社区、历史图床、广告学院及权威 DNS 域补全（DoH / HTTP 跳转 / NS 核验）", "legacy": ["Surge/Social/X.list:16"]},
+    {"rule": "DOMAIN-SUFFIX,twitpic.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · x.com", "url": "https://x.com/", "note": "X / Twitter 开发者社区、历史图床、广告学院及权威 DNS 域补全（DoH / HTTP 跳转 / NS 核验）", "legacy": ["Surge/Social/X.list:17"]},
+    {"rule": "DOMAIN-SUFFIX,twitterflightschool.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · x.com", "url": "https://x.com/", "note": "X / Twitter 开发者社区、历史图床、广告学院及权威 DNS 域补全（DoH / HTTP 跳转 / NS 核验）", "legacy": ["Surge/Social/X.list:18"]},
+    {"rule": "DOMAIN-SUFFIX,xadsacademy.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · x.com", "url": "https://x.com/", "note": "X / Twitter 开发者社区、历史图床、广告学院及权威 DNS 域补全（DoH / HTTP 跳转 / NS 核验）", "legacy": ["Surge/Social/X.list:19"]},
+    {"rule": "DOMAIN-SUFFIX,twtrdns.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · x.com", "url": "https://x.com/", "note": "X / Twitter 开发者社区、历史图床、广告学院及权威 DNS 域补全（DoH / HTTP 跳转 / NS 核验）", "legacy": ["Surge/Social/X.list:20"]}
+  ]
+}

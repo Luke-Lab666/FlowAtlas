@@ -1,0 +1,12 @@
+{
+  "id": "Airlines/TurkishAirlines",
+  "name": "土耳其航空",
+  "entry": "turkishairlines.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,turkishairlines.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · turkishairlines.com", "url": "https://turkishairlines.com/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Airlines/TurkishAirlines.list:1"]}
+  ]
+}

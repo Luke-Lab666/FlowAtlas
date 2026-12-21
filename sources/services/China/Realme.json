@@ -1,0 +1,13 @@
+{
+  "id": "China/Realme",
+  "name": "真我 realme",
+  "entry": "realme.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@OPPO-Shared"],
+  "notes": ["E-12 realme.com 海外站与国内站的入口关系待核（E-06）"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,realme.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.oppo.com", "url": "https://www.oppo.com/", "note": "OPPO TLS SAN 实测欢太云（allawn* / heytap*）与同生态一加/真我官方域补全（DoH 核验）", "legacy": ["Surge/China/OPPO.list:19"]},
+    {"rule": "DOMAIN-SUFFIX,realmemobile.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.oppo.com", "url": "https://www.oppo.com/", "note": "OPPO TLS SAN 实测欢太云（allawn* / heytap*）与同生态一加/真我官方域补全（DoH 核验）", "legacy": ["Surge/China/OPPO.list:20"]}
+  ]
+}

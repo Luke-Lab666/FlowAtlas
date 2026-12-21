@@ -1,0 +1,15 @@
+{
+  "id": "Developer/Maven",
+  "name": "Maven",
+  "entry": "maven.org",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,repo.maven.apache.org", "role": "业务主机", "source": "第一阶段补充依据 · repo.maven.apache.org", "url": "https://repo.maven.apache.org/maven2/", "note": "官方入口 repo.maven.apache.org", "legacy": ["Surge/Developer/Maven.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,maven.org", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · maven.org", "url": "https://maven.org/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Developer/Maven.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,sonatype.org", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · central.sonatype.com", "url": "https://central.sonatype.com/", "note": "Maven Central 运营方 Sonatype 官方域补全（DoH 核验）", "legacy": ["Surge/Developer/Maven.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,sonatype.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · central.sonatype.com", "url": "https://central.sonatype.com/", "note": "Maven Central 运营方 Sonatype 官方域补全（DoH 核验）", "legacy": ["Surge/Developer/Maven.list:4"]}
+  ]
+}

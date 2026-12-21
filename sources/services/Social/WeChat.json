@@ -1,0 +1,21 @@
+{
+  "id": "Social/WeChat",
+  "name": "微信",
+  "entry": "wechat.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Tencent-Shared"],
+  "notes": ["E-13 企业微信 work.weixin.qq.com、微信支付商户 pay.weixin.qq.com 在 .weixin.qq.com 后缀内"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,wechat.com", "role": "入口", "source": "第一阶段补充依据 · apps.apple.com", "url": "https://apps.apple.com/us/app/wechat/id414478124", "note": "应用商店内开发者提供的链接", "legacy": ["Surge/Social/WeChat.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,weixin.qq.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · meeting.tencent.com", "url": "https://meeting.tencent.com", "note": "资料或网页引用 doc.weixin.qq.com", "legacy": ["Surge/Social/WeChat.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,wx.qq.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.feishu.cn", "url": "https://www.feishu.cn/hc/zh-CN/", "note": "飞书帮助页使用微信 JS SDK，引用 res.wx.qq.com", "legacy": ["Surge/Social/WeChat.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,weixin.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · weixin.com", "url": "https://weixin.com", "note": "仅确认跳转目标 weixin.qq.com", "legacy": ["Surge/Social/WeChat.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,servicewechat.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · weixin.qq.com", "url": "https://weixin.qq.com/", "note": "微信小程序服务域、微信桥接与腾讯视频号资源域（ns1.qq.com / DoH 核验）", "legacy": ["Surge/Social/WeChat.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,weixinbridge.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · weixin.qq.com", "url": "https://weixin.qq.com/", "note": "微信小程序服务域、微信桥接与腾讯视频号资源域（ns1.qq.com / DoH 核验）", "legacy": ["Surge/Social/WeChat.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,weixinsxy.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · weixin.qq.com", "url": "https://weixin.qq.com/", "note": "微信小程序服务域、微信桥接与腾讯视频号资源域（ns1.qq.com / DoH 核验）", "legacy": ["Surge/Social/WeChat.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,wxapp.tc.qq.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · weixin.qq.com", "url": "https://weixin.qq.com/", "note": "微信小程序服务域、微信桥接与腾讯视频号资源域（ns1.qq.com / DoH 核验）", "legacy": ["Surge/Social/WeChat.list:8"]},
+    {"rule": "DOMAIN,weixin110.qq.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · weixin.qq.com", "url": "https://weixin.qq.com/", "note": "微信安全中心（weixin110.qq.com）与公众号图片 CDN（mmbiz.qpic.cn）补全（DoH 核验）", "legacy": ["Surge/Social/WeChat.list:9"]},
+    {"rule": "DOMAIN,mmbiz.qpic.cn", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · weixin.qq.com", "url": "https://weixin.qq.com/", "note": "微信安全中心（weixin110.qq.com）与公众号图片 CDN（mmbiz.qpic.cn）补全（DoH 核验）", "legacy": ["Surge/Social/WeChat.list:10"]}
+  ]
+}

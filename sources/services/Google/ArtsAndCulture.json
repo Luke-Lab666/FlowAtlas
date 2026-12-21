@@ -1,0 +1,13 @@
+{
+  "id": "Google/ArtsAndCulture",
+  "name": "Google 艺术与文化",
+  "entry": "artsandculture.google.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,artsandculture.google.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · www.google.com", "url": "https://www.google.com/", "note": "Google 各地区搜索 ccTLD 升级完整后缀，并补全官方短链与核心入口（DoH / NS 核验）", "legacy": ["Surge/Google/Search.list:72"]},
+    {"rule": "DOMAIN-SUFFIX,googleartproject.com", "role": "官方域名（含子域）", "source": "第十七阶段 · Google 全球官方域名清单与生态全家桶根后缀升格 · about.google", "url": "https://about.google/products/", "note": "Google 官方 .google 品牌域及经 ns*.google.com / zdns.google 核验的第一方产品与历史域补全（DoH 核验）", "legacy": ["Surge/Google/Search.list:234"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Apple/AppleMusicClassical",
+  "name": "Apple Music Classical",
+  "entry": "classical.music.apple.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,classical.music.apple.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · music.apple.com", "url": "https://music.apple.com/", "note": "Apple Music / Classical / 音频流官方接口与媒体主机补全（DoH 核验）", "legacy": ["Surge/Apple/AppleMusic.list:14"]}
+  ]
+}

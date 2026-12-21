@@ -1,0 +1,15 @@
+{
+  "id": "@Amazon-Shared",
+  "name": "Amazon 系产品共用图片 CDN 与短链（Amazon、Prime Video、IMDb、Audible 等）",
+  "users": ["Media/IMDb", "Media/PrimeVideo", "Music/AmazonMusic", "Music/Audible", "Shopping/Amazon"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,ssl-images-amazon.com", "role": "静态资源/CDN", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · amazon.ca", "url": "https://amazon.ca/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Shopping/Amazon.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,amzn.to", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · amazon.ca", "url": "https://amazon.ca/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Shopping/Amazon.list:14"]},
+    {"rule": "DOMAIN-SUFFIX,amzn.eu", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · amazon.ca", "url": "https://amazon.ca/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Shopping/Amazon.list:15"]},
+    {"rule": "DOMAIN-SUFFIX,a.co", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · amazon.ca", "url": "https://amazon.ca/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Shopping/Amazon.list:16"]},
+    {"rule": "DOMAIN-SUFFIX,amzn.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.amazon.com", "url": "https://www.amazon.com/", "note": "Amazon 全球各站点、媒体资源 CDN（media-amazon/images-amazon）及旗下 IMDb/Goodreads/Whole Foods 补全（DoH 核验）", "legacy": ["Surge/Shopping/Amazon.list:17"]},
+    {"rule": "DOMAIN-SUFFIX,amzn.asia", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.amazon.com", "url": "https://www.amazon.com/", "note": "Amazon 全球各站点、媒体资源 CDN（media-amazon/images-amazon）及旗下 IMDb/Goodreads/Whole Foods 补全（DoH 核验）", "legacy": ["Surge/Shopping/Amazon.list:18"]},
+    {"rule": "DOMAIN-SUFFIX,media-amazon.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.amazon.com", "url": "https://www.amazon.com/", "note": "Amazon 全球各站点、媒体资源 CDN（media-amazon/images-amazon）及旗下 IMDb/Goodreads/Whole Foods 补全（DoH 核验）", "legacy": ["Surge/Shopping/Amazon.list:29"]},
+    {"rule": "DOMAIN-SUFFIX,images-amazon.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.amazon.com", "url": "https://www.amazon.com/", "note": "Amazon 全球各站点、媒体资源 CDN（media-amazon/images-amazon）及旗下 IMDb/Goodreads/Whole Foods 补全（DoH 核验）", "legacy": ["Surge/Shopping/Amazon.list:30"]}
+  ]
+}

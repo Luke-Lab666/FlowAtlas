@@ -1,0 +1,17 @@
+{
+  "id": "Microsoft/Edge",
+  "name": "Edge",
+  "entry": "microsoft.com/edge",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Microsoft-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,edge.microsoft.com", "role": "业务主机", "source": "第一阶段补充依据 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-security-endpoints", "note": "资料或网页引用 edge.microsoft.com", "legacy": ["Surge/Microsoft/Edge.list:1"]},
+    {"rule": "DOMAIN,edgepasskeysenclave.microsoft.com", "role": "业务主机", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-security-endpoints", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Edge.list:3"]},
+    {"rule": "DOMAIN,edgeservices.bing.com", "role": "业务主机", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-security-endpoints", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Edge.list:4"]},
+    {"rule": "DOMAIN,msedge.api.cdp.microsoft.com", "role": "业务主机", "source": "服务覆盖复查 · learn.microsoft.com", "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-security-endpoints", "note": "官方网络清单或接口文档", "legacy": ["Surge/Microsoft/Edge.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,microsoftedge.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.microsoft.com", "url": "https://www.microsoft.com/edge", "note": "Microsoft Edge 浏览器核心边缘节点、官网与 Insider 预览版（ns1.msedge.net / DoH 核验）", "legacy": ["Surge/Microsoft/Edge.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,microsoftedgeinsider.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.microsoft.com", "url": "https://www.microsoft.com/edge", "note": "Microsoft Edge 浏览器核心边缘节点、官网与 Insider 预览版（ns1.msedge.net / DoH 核验）", "legacy": ["Surge/Microsoft/Edge.list:8"]}
+  ]
+}

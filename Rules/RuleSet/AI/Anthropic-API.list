@@ -1,0 +1,5 @@
+# FlowAtlas · Claude 开发者平台（AI/Anthropic-API） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,api.anthropic.com
+DOMAIN,console.anthropic.com
+DOMAIN,platform.claude.com
+DOMAIN,docs.anthropic.com

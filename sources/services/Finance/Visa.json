@@ -1,0 +1,22 @@
+{
+  "id": "Finance/Visa",
+  "name": "Visa",
+  "entry": "visa.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,visa.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · visa.com", "url": "https://visa.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Finance/Visa.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,visa.co.uk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.visa.com", "url": "https://www.visa.com/", "note": "Visa 全球各地区官方站点补全（ns*.dnsvisa.com，DoH 核验）", "legacy": ["Surge/Finance/Visa.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,visa.ca", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.visa.com", "url": "https://www.visa.com/", "note": "Visa 全球各地区官方站点补全（ns*.dnsvisa.com，DoH 核验）", "legacy": ["Surge/Finance/Visa.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,visa.com.au", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.visa.com", "url": "https://www.visa.com/", "note": "Visa 全球各地区官方站点补全（ns*.dnsvisa.com，DoH 核验）", "legacy": ["Surge/Finance/Visa.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,visa.co.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.visa.com", "url": "https://www.visa.com/", "note": "Visa 全球各地区官方站点补全（ns*.dnsvisa.com，DoH 核验）", "legacy": ["Surge/Finance/Visa.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,visa.com.hk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.visa.com", "url": "https://www.visa.com/", "note": "Visa 全球各地区官方站点补全（ns*.dnsvisa.com，DoH 核验）", "legacy": ["Surge/Finance/Visa.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,visa.com.sg", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.visa.com", "url": "https://www.visa.com/", "note": "Visa 全球各地区官方站点补全（ns*.dnsvisa.com，DoH 核验）", "legacy": ["Surge/Finance/Visa.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,visa.com.tw", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.visa.com", "url": "https://www.visa.com/", "note": "Visa 全球各地区官方站点补全（ns*.dnsvisa.com，DoH 核验）", "legacy": ["Surge/Finance/Visa.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,visa.de", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.visa.com", "url": "https://www.visa.com/", "note": "Visa 全球各地区官方站点补全（ns*.dnsvisa.com，DoH 核验）", "legacy": ["Surge/Finance/Visa.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,visa.fr", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.visa.com", "url": "https://www.visa.com/", "note": "Visa 全球各地区官方站点补全（ns*.dnsvisa.com，DoH 核验）", "legacy": ["Surge/Finance/Visa.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,visa.eu", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.visa.com", "url": "https://www.visa.com/", "note": "Visa 全球各地区官方站点补全（ns*.dnsvisa.com，DoH 核验）", "legacy": ["Surge/Finance/Visa.list:11"]}
+  ]
+}

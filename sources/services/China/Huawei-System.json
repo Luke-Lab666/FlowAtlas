@@ -1,0 +1,13 @@
+{
+  "id": "China/Huawei-System",
+  "name": "华为终端系统服务（待批 E-02）",
+  "entry": null,
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Huawei-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,hicloud.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · consumer.huawei.com", "url": "https://consumer.huawei.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/China/Huawei.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,harmonyos.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · consumer.huawei.com", "url": "https://consumer.huawei.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/China/Huawei.list:9"]}
+  ]
+}

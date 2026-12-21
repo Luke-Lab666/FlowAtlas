@@ -1,0 +1,13 @@
+{
+  "id": "Transit/Caocao",
+  "name": "曹操出行",
+  "entry": "caocao.com.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,caocao.com.cn", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · caocao.com.cn", "url": "https://caocao.com.cn/", "note": "单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验）", "legacy": ["Surge/Transit/Caocao.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,caocaokeji.cn", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · caocao.com.cn", "url": "https://caocao.com.cn/", "note": "单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验）", "legacy": ["Surge/Transit/Caocao.list:2"]}
+  ]
+}

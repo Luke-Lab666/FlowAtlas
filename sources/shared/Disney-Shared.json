@@ -1,0 +1,8 @@
+{
+  "id": "@Disney-Shared",
+  "name": "Disney+ 与 Hulu 共用",
+  "users": ["Media/DisneyPlus", "Media/Hulu"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,disney-plus.net", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · help.hulu.com", "url": "https://help.hulu.com/", "note": "Hulu 引用 prod-static.disney-plus.net，跨服务共享", "legacy": ["Surge/Media/DisneyShared.list:1"]}
+  ]
+}

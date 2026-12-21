@@ -1,0 +1,12 @@
+{
+  "id": "Developer/Colab",
+  "name": "Google Colab",
+  "entry": "colab.research.google.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,colab.research.google.com", "role": "入口", "source": "服务覆盖复查 · www.tensorflow.org", "url": "https://www.tensorflow.org/", "note": "官网链接或资源引用", "legacy": ["Surge/Google/Developers.list:8"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Food/KFCChina",
+  "name": "肯德基中国",
+  "entry": "kfc.com.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,kfc.com.cn", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · kfc.com.cn", "url": "https://kfc.com.cn/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Food/KFCChina.list:1"]}
+  ]
+}

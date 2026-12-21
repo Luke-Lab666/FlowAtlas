@@ -1,0 +1,12 @@
+{
+  "id": "Cloud/SoYouStart",
+  "name": "So you Start",
+  "entry": "soyoustart.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,soyoustart.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.ovhcloud.com", "url": "https://www.ovhcloud.com/", "note": "OVHcloud 全地区主域及旗下 Kimsufi / SoYouStart 域补全（*.ovh.net，DoH 核验）", "legacy": ["Surge/Cloud/OVH.list:9"]}
+  ]
+}

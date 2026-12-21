@@ -1,0 +1,12 @@
+{
+  "id": "Transit/Budget",
+  "name": "Budget",
+  "entry": "budget.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,budget.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.avis.com", "url": "https://www.avis.com/", "note": "Avis Budget Group 官方域补全（DoH 核验）", "legacy": ["Surge/Transit/Avis.list:5"]}
+  ]
+}

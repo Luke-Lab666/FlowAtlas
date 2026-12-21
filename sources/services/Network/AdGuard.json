@@ -1,0 +1,15 @@
+{
+  "id": "Network/AdGuard",
+  "name": "AdGuard",
+  "entry": "adguard.com",
+  "region": "global",
+  "scene": null,
+  "shared": [],
+  "notes": ["E-05 批复 B：不进任何场景聚合，只提供主库"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,adguard.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · adguard-dns.io", "url": "https://adguard-dns.io/", "note": "AdGuard 官方服务与短链域补全（同 kim/todd.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/Network/AdGuardDNS.list:15"]},
+    {"rule": "DOMAIN-SUFFIX,adguard.org", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · adguard-dns.io", "url": "https://adguard-dns.io/", "note": "AdGuard 官方服务与短链域补全（同 kim/todd.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/Network/AdGuardDNS.list:16"]},
+    {"rule": "DOMAIN-SUFFIX,adguard.io", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · adguard-dns.io", "url": "https://adguard-dns.io/", "note": "AdGuard 官方服务与短链域补全（同 kim/todd.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/Network/AdGuardDNS.list:17"]},
+    {"rule": "DOMAIN-SUFFIX,agrd.io", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · adguard-dns.io", "url": "https://adguard-dns.io/", "note": "AdGuard 官方服务与短链域补全（同 kim/todd.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/Network/AdGuardDNS.list:19"]}
+  ]
+}

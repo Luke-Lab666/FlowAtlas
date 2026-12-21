@@ -1,0 +1,16 @@
+{
+  "id": "Google/Accounts",
+  "name": "Google 账号",
+  "entry": "myaccount.google.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,accounts.google.com", "role": "账号登录", "source": "Google · Meet 网络要求", "url": "https://support.google.com/a/answer/1279090?hl=en", "legacy": ["Surge/Google/Accounts.list:1"]},
+    {"rule": "DOMAIN,oauth2.googleapis.com", "role": "账号登录", "source": "第一阶段补充依据 · developers.google.com", "url": "https://developers.google.com/identity/protocols/oauth2/web-server", "note": "资料或网页引用 oauth2.googleapis.com", "legacy": ["Surge/Google/Accounts.list:2"]},
+    {"rule": "DOMAIN,myaccount.google.com", "role": "入口", "source": "第十一阶段 · myaccount.google.com", "url": "https://myaccount.google.com/", "legacy": ["Surge/Google/Accounts.list:3"]},
+    {"rule": "DOMAIN,myactivity.google.com", "role": "业务主机", "source": "服务覆盖复查 · support.google.com", "url": "https://support.google.com/youtube/answer/2524549", "note": "官网链接或资源引用", "legacy": ["Surge/Google/Accounts.list:4"]},
+    {"rule": "DOMAIN,people.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/Accounts.list:5"]}
+  ]
+}

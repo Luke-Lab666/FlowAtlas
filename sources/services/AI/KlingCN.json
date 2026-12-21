@@ -1,0 +1,12 @@
+{
+  "id": "AI/KlingCN",
+  "name": "可灵国内",
+  "entry": "klingai.kuaishou.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,klingai.kuaishou.com", "role": "入口", "source": "第八阶段 · klingai.kuaishou.com", "url": "https://klingai.kuaishou.com/", "legacy": ["Surge/AI/KlingCN.list:1"]}
+  ]
+}

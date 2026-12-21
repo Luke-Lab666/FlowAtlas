@@ -1,0 +1,12 @@
+{
+  "id": "Shopping/Xianyu",
+  "name": "闲鱼",
+  "entry": "goofish.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Alibaba-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,goofish.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.goofish.com", "url": "https://www.goofish.com/", "note": "闲鱼全站完整后缀（DoH 核验）", "legacy": ["Surge/Shopping/Xianyu.list:1"]}
+  ]
+}

@@ -1,0 +1,11 @@
+# FlowAtlas · 微博（Social/Weibo） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN-SUFFIX,weibo.com
+DOMAIN-SUFFIX,weibo.cn
+DOMAIN-SUFFIX,sinaimg.cn
+DOMAIN-SUFFIX,sinajs.cn
+DOMAIN-SUFFIX,weibocdn.com
+DOMAIN-SUFFIX,t.cn
+DOMAIN-SUFFIX,krcom.cn
+DOMAIN-SUFFIX,wbimg.cn
+DOMAIN-SUFFIX,wcdn.cn
+DOMAIN-SUFFIX,weibo.com.cn

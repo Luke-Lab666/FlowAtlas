@@ -1,0 +1,12 @@
+# FlowAtlas · 腾讯云（Cloud/TencentCloud） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN-SUFFIX,cloud.tencent.com
+DOMAIN-SUFFIX,qcloud.com
+DOMAIN-SUFFIX,qcloudcdn.com
+DOMAIN-SUFFIX,qcloudimg.com
+DOMAIN-SUFFIX,qcloudcos.com
+DOMAIN-SUFFIX,tencentcloud.com
+DOMAIN-SUFFIX,tencentcloudapi.com
+DOMAIN-SUFFIX,tencent-cloud.net
+DOMAIN-SUFFIX,tencent-cloud.com
+DOMAIN-SUFFIX,tencentyun.com
+DOMAIN-SUFFIX,tencentcloud.com.cn

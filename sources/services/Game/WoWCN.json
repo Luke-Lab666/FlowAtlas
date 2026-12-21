@@ -1,0 +1,13 @@
+{
+  "id": "Game/WoWCN",
+  "name": "魔兽世界国服",
+  "entry": "wow.blizzard.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,wow.blizzard.cn", "role": "入口", "source": "第八阶段 · wow.blizzard.cn", "url": "https://wow.blizzard.cn/", "legacy": ["Surge/Game/WoWCN.list:1"]},
+    {"rule": "DOMAIN,wow.res.netease.com", "role": "业务主机", "source": "第八阶段 · wow.blizzard.cn", "url": "https://wow.blizzard.cn/", "legacy": ["Surge/Game/WoWCN.list:2"]}
+  ]
+}

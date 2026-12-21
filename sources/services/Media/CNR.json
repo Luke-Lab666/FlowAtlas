@@ -1,0 +1,12 @@
+{
+  "id": "Media/CNR",
+  "name": "央广网",
+  "entry": "cnr.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,cnr.cn", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.cctv.com", "url": "https://www.cctv.com/", "note": "央视网 / CNTV / 央广网官方域补全（DoH 核验）", "legacy": ["Surge/Media/CCTV.list:6"]}
+  ]
+}

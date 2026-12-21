@@ -1,0 +1,9 @@
+# FlowAtlas · 优步（Transit/Uber） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,www.uber.com
+DOMAIN,auth.uber.com
+DOMAIN,help.uber.com
+DOMAIN,m.uber.com
+DOMAIN,riders.uber.com
+DOMAIN,uber.com
+DOMAIN-SUFFIX,uberinternal.com
+DOMAIN-SUFFIX,uber-assets.com

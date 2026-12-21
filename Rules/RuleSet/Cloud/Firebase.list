@@ -1,0 +1,22 @@
+# FlowAtlas · Firebase（Cloud/Firebase） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,firebase.google.com
+DOMAIN,console.firebase.google.com
+DOMAIN,firebase.googleapis.com
+DOMAIN,firebaseappcheck.googleapis.com
+DOMAIN,firebaseappdistribution.googleapis.com
+DOMAIN,firebaseapphosting.googleapis.com
+DOMAIN,firebasedatabase.googleapis.com
+DOMAIN,firebasedataconnect.googleapis.com
+DOMAIN,firebasehosting.googleapis.com
+DOMAIN,firebaseinstallations.googleapis.com
+DOMAIN,firebaseml.googleapis.com
+DOMAIN,firebaserules.googleapis.com
+DOMAIN,firebasestorage.googleapis.com
+DOMAIN,identitytoolkit.googleapis.com
+DOMAIN,status.firebase.google.com
+DOMAIN-SUFFIX,firebase.com
+DOMAIN-SUFFIX,crashlytics.com
+DOMAIN,fcm.googleapis.com
+DOMAIN,fcmregistrations.googleapis.com
+DOMAIN,fcmconnection.googleapis.com
+DOMAIN,fcmdata.googleapis.com

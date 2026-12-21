@@ -1,0 +1,13 @@
+{
+  "id": "Developer/Unity",
+  "name": "Unity",
+  "entry": "unity.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,unity.com", "role": "入口", "source": "第一阶段补充依据 · unity.com", "url": "https://unity.com", "note": "官方入口 unity.com", "legacy": ["Surge/Developer/Unity.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,unity3d.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · unity3d.com", "url": "https://unity3d.com", "note": "unity3d.com → unity.com", "legacy": ["Surge/Developer/Unity.list:2"]}
+  ]
+}

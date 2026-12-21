@@ -1,0 +1,16 @@
+{
+  "id": "China/Tencent",
+  "name": "腾讯公司站与客服",
+  "entry": "tencent.com.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Tencent-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,kf.qq.com", "role": "业务主机", "source": "服务覆盖复查 · im.qq.com", "url": "https://im.qq.com/download", "note": "官网链接或资源引用", "legacy": ["Surge/China/Tencent.list:4"]},
+    {"rule": "DOMAIN,support.qq.com", "role": "业务主机", "source": "服务覆盖复查 · im.qq.com", "url": "https://im.qq.com/download", "note": "官网链接或资源引用", "legacy": ["Surge/China/Tencent.list:5"]},
+    {"rule": "DOMAIN,www.tencent.com", "role": "业务主机", "source": "服务覆盖复查 · exmail.qq.com", "url": "https://exmail.qq.com", "note": "官网链接或资源引用", "legacy": ["Surge/China/Tencent.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,tencent.com.cn", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.tencent.com", "url": "https://www.tencent.com/", "note": "腾讯国内官网域及旗下搜狗/搜搜官方域补全（DoH 核验）", "legacy": ["Surge/China/Tencent.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,tencent.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.tencent.com", "url": "https://www.tencent.com/", "note": "腾讯国内官网域及旗下搜狗/搜搜官方域补全（DoH 核验）", "legacy": ["Surge/China/Tencent.list:8"]}
+  ]
+}

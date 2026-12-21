@@ -1,0 +1,15 @@
+{
+  "id": "China/Cainiao",
+  "name": "菜鸟",
+  "entry": "cainiao.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,cainiao.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.cainiao.com", "url": "https://www.cainiao.com/", "note": "菜鸟主域、菜鸟裹裹与官方基础设施域（ns4.taobao.com / DoH 核验）", "legacy": ["Surge/China/Cainiao.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,cainiao.com.cn", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.cainiao.com", "url": "https://www.cainiao.com/", "note": "菜鸟主域、菜鸟裹裹与官方基础设施域（ns4.taobao.com / DoH 核验）", "legacy": ["Surge/China/Cainiao.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,cainiao-inc.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.cainiao.com", "url": "https://www.cainiao.com/", "note": "菜鸟主域、菜鸟裹裹与官方基础设施域（ns4.taobao.com / DoH 核验）", "legacy": ["Surge/China/Cainiao.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,guoguo-app.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.cainiao.com", "url": "https://www.cainiao.com/", "note": "菜鸟主域、菜鸟裹裹与官方基础设施域（ns4.taobao.com / DoH 核验）", "legacy": ["Surge/China/Cainiao.list:4"]}
+  ]
+}

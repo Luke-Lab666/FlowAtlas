@@ -1,0 +1,12 @@
+{
+  "id": "AI/TraeCN",
+  "name": "Trae 国内版",
+  "entry": "trae.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,trae.cn", "role": "入口", "source": "第十三阶段 · www.trae.cn", "url": "https://www.trae.cn/", "note": "Trae 国内版 AI IDE 官方域（DoH 已核验）", "legacy": ["Surge/AI/TraeCN.list:1"]}
+  ]
+}

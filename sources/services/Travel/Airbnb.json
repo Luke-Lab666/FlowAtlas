@@ -1,0 +1,26 @@
+{
+  "id": "Travel/Airbnb",
+  "name": "爱彼迎",
+  "entry": "airbnb.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,airbnb.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · airbnb.com", "url": "https://airbnb.com/", "note": "单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验）", "legacy": ["Surge/Travel/Airbnb.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,muscache.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · airbnb.com", "url": "https://airbnb.com/", "note": "单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验）", "legacy": ["Surge/Travel/Airbnb.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,airbnb.co.uk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.airbnb.com", "url": "https://www.airbnb.com/", "note": "Airbnb 全球主要地区站点与短链 abnb.me 补全（DoH 核验）", "legacy": ["Surge/Travel/Airbnb.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,airbnb.ca", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.airbnb.com", "url": "https://www.airbnb.com/", "note": "Airbnb 全球主要地区站点与短链 abnb.me 补全（DoH 核验）", "legacy": ["Surge/Travel/Airbnb.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,airbnb.com.au", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.airbnb.com", "url": "https://www.airbnb.com/", "note": "Airbnb 全球主要地区站点与短链 abnb.me 补全（DoH 核验）", "legacy": ["Surge/Travel/Airbnb.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,airbnb.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.airbnb.com", "url": "https://www.airbnb.com/", "note": "Airbnb 全球主要地区站点与短链 abnb.me 补全（DoH 核验）", "legacy": ["Surge/Travel/Airbnb.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,airbnb.de", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.airbnb.com", "url": "https://www.airbnb.com/", "note": "Airbnb 全球主要地区站点与短链 abnb.me 补全（DoH 核验）", "legacy": ["Surge/Travel/Airbnb.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,airbnb.fr", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.airbnb.com", "url": "https://www.airbnb.com/", "note": "Airbnb 全球主要地区站点与短链 abnb.me 补全（DoH 核验）", "legacy": ["Surge/Travel/Airbnb.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,airbnb.es", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.airbnb.com", "url": "https://www.airbnb.com/", "note": "Airbnb 全球主要地区站点与短链 abnb.me 补全（DoH 核验）", "legacy": ["Surge/Travel/Airbnb.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,airbnb.it", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.airbnb.com", "url": "https://www.airbnb.com/", "note": "Airbnb 全球主要地区站点与短链 abnb.me 补全（DoH 核验）", "legacy": ["Surge/Travel/Airbnb.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,airbnb.co.kr", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.airbnb.com", "url": "https://www.airbnb.com/", "note": "Airbnb 全球主要地区站点与短链 abnb.me 补全（DoH 核验）", "legacy": ["Surge/Travel/Airbnb.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,airbnb.com.tw", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.airbnb.com", "url": "https://www.airbnb.com/", "note": "Airbnb 全球主要地区站点与短链 abnb.me 补全（DoH 核验）", "legacy": ["Surge/Travel/Airbnb.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,airbnb.com.hk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.airbnb.com", "url": "https://www.airbnb.com/", "note": "Airbnb 全球主要地区站点与短链 abnb.me 补全（DoH 核验）", "legacy": ["Surge/Travel/Airbnb.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,airbnb.com.sg", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.airbnb.com", "url": "https://www.airbnb.com/", "note": "Airbnb 全球主要地区站点与短链 abnb.me 补全（DoH 核验）", "legacy": ["Surge/Travel/Airbnb.list:14"]},
+    {"rule": "DOMAIN-SUFFIX,abnb.me", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.airbnb.com", "url": "https://www.airbnb.com/", "note": "Airbnb 全球主要地区站点与短链 abnb.me 补全（DoH 核验）", "legacy": ["Surge/Travel/Airbnb.list:15"]}
+  ]
+}

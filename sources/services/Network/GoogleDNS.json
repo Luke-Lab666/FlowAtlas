@@ -1,0 +1,19 @@
+{
+  "id": "Network/GoogleDNS",
+  "name": "GoogleDNS",
+  "entry": "dns.google",
+  "region": "global",
+  "scene": null,
+  "shared": [],
+  "notes": ["E-05 批复 B：不进任何场景聚合，只提供主库"],
+  "rules": [
+    {"rule": "IP-CIDR,8.8.4.4/32,no-resolve", "role": "服务 IP", "source": "第十三阶段 · developers.google.com", "url": "https://developers.google.com/speed/public-dns/docs/using", "note": "Google Public DNS 官方文档", "legacy": ["Surge/Network/GoogleDNS.list:1"]},
+    {"rule": "IP-CIDR,8.8.8.8/32,no-resolve", "role": "服务 IP", "source": "第十三阶段 · developers.google.com", "url": "https://developers.google.com/speed/public-dns/docs/using", "note": "Google Public DNS 官方文档", "legacy": ["Surge/Network/GoogleDNS.list:2"]},
+    {"rule": "IP-CIDR6,2001:4860:4860::8844/128,no-resolve", "role": "服务 IP", "source": "第十三阶段 · developers.google.com", "url": "https://developers.google.com/speed/public-dns/docs/using", "note": "Google Public DNS 官方文档", "legacy": ["Surge/Network/GoogleDNS.list:3"]},
+    {"rule": "IP-CIDR6,2001:4860:4860::8888/128,no-resolve", "role": "服务 IP", "source": "第十三阶段 · developers.google.com", "url": "https://developers.google.com/speed/public-dns/docs/using", "note": "Google Public DNS 官方文档", "legacy": ["Surge/Network/GoogleDNS.list:4"]},
+    {"rule": "DOMAIN,dns.google.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · developers.google.com", "url": "https://developers.google.com/speed/public-dns", "note": "Google Public DNS 备用域名与 DNS64 官方 IPv6 地址", "legacy": ["Surge/Network/GoogleDNS.list:5"]},
+    {"rule": "IP-CIDR6,2001:4860:4860::64/128,no-resolve", "role": "服务 IP", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · developers.google.com", "url": "https://developers.google.com/speed/public-dns", "note": "Google Public DNS 备用域名与 DNS64 官方 IPv6 地址", "legacy": ["Surge/Network/GoogleDNS.list:6"]},
+    {"rule": "IP-CIDR6,2001:4860:4860::6464/128,no-resolve", "role": "服务 IP", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · developers.google.com", "url": "https://developers.google.com/speed/public-dns", "note": "Google Public DNS 备用域名与 DNS64 官方 IPv6 地址", "legacy": ["Surge/Network/GoogleDNS.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,dns.google", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · dns.google", "url": "https://dns.google/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Network/GoogleDNS.list:8"]}
+  ]
+}

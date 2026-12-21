@@ -1,0 +1,12 @@
+{
+  "id": "Microsoft/Azure-CN",
+  "name": "Azure 中国（世纪互联）",
+  "entry": "azure.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Microsoft-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,azure.cn", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · azure.microsoft.com", "url": "https://azure.microsoft.com/", "note": "Azure 官方服务域与 M365 安全控制台补全（保留多租户边界，DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/Azure.list:21"]}
+  ]
+}

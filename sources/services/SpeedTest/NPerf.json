@@ -1,0 +1,12 @@
+{
+  "id": "SpeedTest/NPerf",
+  "name": "NPerf",
+  "entry": "nperf.com",
+  "region": "global",
+  "scene": null,
+  "shared": [],
+  "notes": ["E-05 批复 B：不进任何场景聚合，只提供主库"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,nperf.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · nperf.com", "url": "https://nperf.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/SpeedTest/NPerf.list:1"]}
+  ]
+}

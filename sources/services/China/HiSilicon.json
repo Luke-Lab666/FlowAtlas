@@ -1,0 +1,12 @@
+{
+  "id": "China/HiSilicon",
+  "name": "海思",
+  "entry": "hisilicon.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,hisilicon.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.huawei.com", "url": "https://www.huawei.com/", "note": "华为终端云服务（dbankcloud/dbankedge）、海思与国内域补全（huawei/huaweicloud-dns，DoH 核验）", "legacy": ["Surge/China/Huawei.list:10"]}
+  ]
+}

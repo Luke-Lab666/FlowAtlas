@@ -1,0 +1,13 @@
+{
+  "id": "Media/MiguVideo",
+  "name": "咪咕视频",
+  "entry": "miguvideo.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,cmvideo.cn", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · migu.cn", "url": "https://migu.cn/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Music/Migu.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,miguvideo.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.migu.cn", "url": "https://www.migu.cn/", "note": "咪咕视频与咪咕云官方域补全（DoH 核验）", "legacy": ["Surge/Music/Migu.list:3"]}
+  ]
+}

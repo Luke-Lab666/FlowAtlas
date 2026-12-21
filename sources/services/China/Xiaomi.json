@@ -1,0 +1,25 @@
+{
+  "id": "China/Xiaomi",
+  "name": "小米",
+  "entry": "mi.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": ["E-13 小米云服务 i.mi.com 在 .mi.com 后缀内", "E-02 .miui.com 为系统服务"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,mi.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · mi.com", "url": "https://mi.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/China/XiaomiCloud.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,xiaomi.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · mi.com", "url": "https://mi.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/China/XiaomiCloud.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,xiaomi.net", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · mi.com", "url": "https://mi.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/China/XiaomiCloud.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,mi-img.com", "role": "静态资源/CDN", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · mi.com", "url": "https://mi.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/China/XiaomiCloud.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,miui.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · mi.com", "url": "https://mi.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/China/XiaomiCloud.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,miwifi.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · mi.com", "url": "https://mi.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/China/XiaomiCloud.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,xiaomi.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.mi.com", "url": "https://www.mi.com/", "note": "小米生态（米家/小米汽车/小米有品/小米电视/小米钱包/多看/云服务）官方域补全（DoH 核验）", "legacy": ["Surge/China/XiaomiCloud.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,mi-idc.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.mi.com", "url": "https://www.mi.com/", "note": "小米生态（米家/小米汽车/小米有品/小米电视/小米钱包/多看/云服务）官方域补全（DoH 核验）", "legacy": ["Surge/China/XiaomiCloud.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,mi.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.mi.com", "url": "https://www.mi.com/", "note": "小米生态（米家/小米汽车/小米有品/小米电视/小米钱包/多看/云服务）官方域补全（DoH 核验）", "legacy": ["Surge/China/XiaomiCloud.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,mifile.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.mi.com", "url": "https://www.mi.com/", "note": "小米生态（米家/小米汽车/小米有品/小米电视/小米钱包/多看/云服务）官方域补全（DoH 核验）", "legacy": ["Surge/China/XiaomiCloud.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,mioffice.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.mi.com", "url": "https://www.mi.com/", "note": "小米生态（米家/小米汽车/小米有品/小米电视/小米钱包/多看/云服务）官方域补全（DoH 核验）", "legacy": ["Surge/China/XiaomiCloud.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,mipay.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.mi.com", "url": "https://www.mi.com/", "note": "小米生态（米家/小米汽车/小米有品/小米电视/小米钱包/多看/云服务）官方域补全（DoH 核验）", "legacy": ["Surge/China/XiaomiCloud.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,mitvos.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.mi.com", "url": "https://www.mi.com/", "note": "小米生态（米家/小米汽车/小米有品/小米电视/小米钱包/多看/云服务）官方域补全（DoH 核验）", "legacy": ["Surge/China/XiaomiCloud.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,xiaomicp.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.mi.com", "url": "https://www.mi.com/", "note": "小米生态（米家/小米汽车/小米有品/小米电视/小米钱包/多看/云服务）官方域补全（DoH 核验）", "legacy": ["Surge/China/XiaomiCloud.list:14"]}
+  ]
+}

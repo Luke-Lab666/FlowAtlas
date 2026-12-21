@@ -1,0 +1,12 @@
+{
+  "id": "Google/Sites",
+  "name": "Google 协作平台",
+  "entry": "sites.google.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,sites.google.com", "role": "入口", "source": "Google · 云端硬盘和协作平台网络要求", "url": "https://support.google.com/a/answer/2589954?hl=en", "legacy": ["Surge/Google/Docs.list:12"]}
+  ]
+}

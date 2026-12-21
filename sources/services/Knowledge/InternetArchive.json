@@ -1,0 +1,13 @@
+{
+  "id": "Knowledge/InternetArchive",
+  "name": "InternetArchive",
+  "entry": "archive.org",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,archive.org", "role": "入口", "source": "第一阶段补充依据 · archive.org", "url": "https://archive.org", "note": "官方入口 archive.org", "legacy": ["Surge/Knowledge/InternetArchive.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,waybackmachine.org", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · archive.org", "url": "https://archive.org/", "note": "Internet Archive 旗下 Open Library / Wayback Machine / Archive-It 官方域补全（ns*.archive.org，DoH 核验）", "legacy": ["Surge/Knowledge/InternetArchive.list:3"]}
+  ]
+}

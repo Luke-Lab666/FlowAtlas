@@ -1,0 +1,28 @@
+{
+  "id": "Media/Huya",
+  "name": "虎牙直播",
+  "entry": "msstatic.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.huya.com", "role": "业务主机", "source": "第四阶段 · www.huya.com", "url": "https://www.huya.com", "legacy": ["Surge/Media/Huya.list:1"]},
+    {"rule": "DOMAIN,huya.com", "role": "业务主机", "source": "第十三阶段 · huya.com", "url": "https://huya.com/", "note": "HTTPS 302 跳转至 www.huya.com", "legacy": ["Surge/Media/Huya.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,msstatic.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.huya.com", "url": "https://www.huya.com/", "note": "虎牙直播静态 CDN、游戏中心与核心网页/API 主机（保留推流节点归属 HuyaLive，ns1.huyatvns.com / DoH 核验）", "legacy": ["Surge/Media/Huya.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,huyagame.cn", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.huya.com", "url": "https://www.huya.com/", "note": "虎牙直播静态 CDN、游戏中心与核心网页/API 主机（保留推流节点归属 HuyaLive，ns1.huyatvns.com / DoH 核验）", "legacy": ["Surge/Media/Huya.list:4"]},
+    {"rule": "DOMAIN,m.huya.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.huya.com", "url": "https://www.huya.com/", "note": "虎牙直播静态 CDN、游戏中心与核心网页/API 主机（保留推流节点归属 HuyaLive，ns1.huyatvns.com / DoH 核验）", "legacy": ["Surge/Media/Huya.list:5"]},
+    {"rule": "DOMAIN,api.huya.com", "role": "接口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.huya.com", "url": "https://www.huya.com/", "note": "虎牙直播静态 CDN、游戏中心与核心网页/API 主机（保留推流节点归属 HuyaLive，ns1.huyatvns.com / DoH 核验）", "legacy": ["Surge/Media/Huya.list:6"]},
+    {"rule": "DOMAIN,live.huya.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.huya.com", "url": "https://www.huya.com/", "note": "虎牙直播静态 CDN、游戏中心与核心网页/API 主机（保留推流节点归属 HuyaLive，ns1.huyatvns.com / DoH 核验）", "legacy": ["Surge/Media/Huya.list:7"]},
+    {"rule": "DOMAIN,v.huya.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.huya.com", "url": "https://www.huya.com/", "note": "虎牙直播静态 CDN、游戏中心与核心网页/API 主机（保留推流节点归属 HuyaLive，ns1.huyatvns.com / DoH 核验）", "legacy": ["Surge/Media/Huya.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,huya.info", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.huya.com", "url": "https://www.huya.com/", "note": "虎牙 TLS SAN / CSP 实测发现的虎牙与 YY/多玩国内关联域补全（DoH 核验）", "legacy": ["Surge/Media/Huya.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,huyakeji.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.huya.com", "url": "https://www.huya.com/", "note": "虎牙 TLS SAN / CSP 实测发现的虎牙与 YY/多玩国内关联域补全（DoH 核验）", "legacy": ["Surge/Media/Huya.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,huyalive.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.huya.com", "url": "https://www.huya.com/", "note": "虎牙 TLS SAN / CSP 实测发现的虎牙与 YY/多玩国内关联域补全（DoH 核验）", "legacy": ["Surge/Media/Huya.list:14"]},
+    {"rule": "DOMAIN,al.flv.huya.com", "role": "业务主机", "source": "第四阶段 · www.huya.com", "url": "https://www.huya.com", "legacy": ["Surge/Media/HuyaLive.list:1"]},
+    {"rule": "DOMAIN,al.hls.huya.com", "role": "业务主机", "source": "第四阶段 · www.huya.com", "url": "https://www.huya.com", "legacy": ["Surge/Media/HuyaLive.list:2"]},
+    {"rule": "DOMAIN,hs.flv.huya.com", "role": "业务主机", "source": "第四阶段 · www.huya.com", "url": "https://www.huya.com", "legacy": ["Surge/Media/HuyaLive.list:3"]},
+    {"rule": "DOMAIN,hs.hls.huya.com", "role": "业务主机", "source": "第四阶段 · www.huya.com", "url": "https://www.huya.com", "legacy": ["Surge/Media/HuyaLive.list:4"]},
+    {"rule": "DOMAIN,tx.flv.huya.com", "role": "业务主机", "source": "第四阶段 · www.huya.com", "url": "https://www.huya.com", "legacy": ["Surge/Media/HuyaLive.list:5"]},
+    {"rule": "DOMAIN,tx.hls.huya.com", "role": "业务主机", "source": "第四阶段 · www.huya.com", "url": "https://www.huya.com", "legacy": ["Surge/Media/HuyaLive.list:6"]}
+  ]
+}

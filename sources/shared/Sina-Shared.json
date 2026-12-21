@@ -1,0 +1,9 @@
+{
+  "id": "@Sina-Shared",
+  "name": "新浪网与微博共用登录",
+  "users": ["China/SinaNews", "Social/Weibo"],
+  "rules": [
+    {"rule": "DOMAIN,i.sso.sina.com.cn", "role": "业务主机", "source": "服务覆盖复查 · finance.sina.com.cn", "url": "https://finance.sina.com.cn", "note": "官网链接或资源引用", "legacy": ["Surge/China/SinaAccount.list:1"]},
+    {"rule": "DOMAIN,login.sina.com.cn", "role": "账号登录", "source": "服务覆盖复查 · finance.sina.com.cn", "url": "https://finance.sina.com.cn", "note": "官网链接或资源引用", "legacy": ["Surge/China/SinaAccount.list:2"]}
+  ]
+}

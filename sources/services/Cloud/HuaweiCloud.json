@@ -1,0 +1,21 @@
+{
+  "id": "Cloud/HuaweiCloud",
+  "name": "华为云",
+  "entry": "huaweicloud.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,huaweicloud.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · huaweicloud.com", "url": "https://huaweicloud.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Cloud/HuaweiCloud.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,huaweicloud.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.huaweicloud.com", "url": "https://www.huaweicloud.com/", "note": "华为云 API / DNS / 静态 CDN 及昇腾/鲲鹏官方域补全（hwclouds-dns，DoH 核验）", "legacy": ["Surge/Cloud/HuaweiCloud.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,huaweicloudapis.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.huaweicloud.com", "url": "https://www.huaweicloud.com/", "note": "华为云 API / DNS / 静态 CDN 及昇腾/鲲鹏官方域补全（hwclouds-dns，DoH 核验）", "legacy": ["Surge/Cloud/HuaweiCloud.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,huaweicloud-dns.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.huaweicloud.com", "url": "https://www.huaweicloud.com/", "note": "华为云 API / DNS / 静态 CDN 及昇腾/鲲鹏官方域补全（hwclouds-dns，DoH 核验）", "legacy": ["Surge/Cloud/HuaweiCloud.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,huaweicloud-dns.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.huaweicloud.com", "url": "https://www.huaweicloud.com/", "note": "华为云 API / DNS / 静态 CDN 及昇腾/鲲鹏官方域补全（hwclouds-dns，DoH 核验）", "legacy": ["Surge/Cloud/HuaweiCloud.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,huaweicloud-dns.org", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.huaweicloud.com", "url": "https://www.huaweicloud.com/", "note": "华为云 API / DNS / 静态 CDN 及昇腾/鲲鹏官方域补全（hwclouds-dns，DoH 核验）", "legacy": ["Surge/Cloud/HuaweiCloud.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,huaweicloud-dns.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.huaweicloud.com", "url": "https://www.huaweicloud.com/", "note": "华为云 API / DNS / 静态 CDN 及昇腾/鲲鹏官方域补全（hwclouds-dns，DoH 核验）", "legacy": ["Surge/Cloud/HuaweiCloud.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,hc-cdn.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.huaweicloud.com", "url": "https://www.huaweicloud.com/", "note": "华为云 API / DNS / 静态 CDN 及昇腾/鲲鹏官方域补全（hwclouds-dns，DoH 核验）", "legacy": ["Surge/Cloud/HuaweiCloud.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,hiascend.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.huaweicloud.com", "url": "https://www.huaweicloud.com/", "note": "华为云 API / DNS / 静态 CDN 及昇腾/鲲鹏官方域补全（hwclouds-dns，DoH 核验）", "legacy": ["Surge/Cloud/HuaweiCloud.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,hikunpeng.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.huaweicloud.com", "url": "https://www.huaweicloud.com/", "note": "华为云 API / DNS / 静态 CDN 及昇腾/鲲鹏官方域补全（hwclouds-dns，DoH 核验）", "legacy": ["Surge/Cloud/HuaweiCloud.list:10"]}
+  ]
+}

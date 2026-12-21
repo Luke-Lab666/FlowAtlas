@@ -1,0 +1,21 @@
+{
+  "id": "@ByteDance-CN-Shared",
+  "name": "字节跳动国内产品共用（抖音、今日头条、西瓜、飞书等）",
+  "users": ["China/Toutiao", "Media/Douyin", "Media/DouyinHuoshan", "Media/Xigua", "Productivity/Feishu"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,pstatp.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.toutiao.com", "url": "https://www.toutiao.com/", "note": "今日头条与字节跳动国内基础接口、图片与静态资源域（DoH 核验）", "legacy": ["Surge/China/Toutiao.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,byteimg.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.toutiao.com", "url": "https://www.toutiao.com/", "note": "今日头条与字节跳动国内基础接口、图片与静态资源域（DoH 核验）", "legacy": ["Surge/China/Toutiao.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,bytedance.net", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.toutiao.com", "url": "https://www.toutiao.com/", "note": "今日头条与字节跳动国内基础接口、图片与静态资源域（DoH 核验）", "legacy": ["Surge/China/Toutiao.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,bytetos.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.toutiao.com", "url": "https://www.toutiao.com/", "note": "今日头条与字节跳动国内基础接口、图片与静态资源域（DoH 核验）", "legacy": ["Surge/China/Toutiao.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,bytegoofy.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.toutiao.com", "url": "https://www.toutiao.com/", "note": "今日头条与字节跳动国内基础接口、图片与静态资源域（DoH 核验）", "legacy": ["Surge/China/Toutiao.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,bytescm.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.toutiao.com", "url": "https://www.toutiao.com/", "note": "今日头条与字节跳动国内基础接口、图片与静态资源域（DoH 核验）", "legacy": ["Surge/China/Toutiao.list:14"]},
+    {"rule": "DOMAIN-SUFFIX,zijieapi.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.toutiao.com", "url": "https://www.toutiao.com/", "note": "今日头条与字节跳动国内基础接口、图片与静态资源域（DoH 核验）", "legacy": ["Surge/China/Toutiao.list:15"]},
+    {"rule": "DOMAIN-SUFFIX,snssdk.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.douyin.com", "url": "https://www.douyin.com/", "note": "抖音图片/静态/直播/活动 CDN、西瓜视频与字节国内 SDK 接口（DoH 核验）", "legacy": ["Surge/Media/Douyin.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,zjcdn.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.douyin.com", "url": "https://www.douyin.com/", "note": "抖音图片/静态/直播/活动 CDN、西瓜视频与字节国内 SDK 接口（DoH 核验）", "legacy": ["Surge/Media/Douyin.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,bytedns.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.douyin.com", "url": "https://www.douyin.com/", "note": "抖音 / 火山版与字节国内静态/资源域补全（vip*.alidns.com，DoH 核验）", "legacy": ["Surge/Media/Douyin.list:15"]},
+    {"rule": "DOMAIN-SUFFIX,bytednsdoc.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.douyin.com", "url": "https://www.douyin.com/", "note": "抖音 / 火山版与字节国内静态/资源域补全（vip*.alidns.com，DoH 核验）", "legacy": ["Surge/Media/Douyin.list:16"]},
+    {"rule": "DOMAIN-SUFFIX,bytegecko.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.douyin.com", "url": "https://www.douyin.com/", "note": "抖音 / 火山版与字节国内静态/资源域补全（vip*.alidns.com，DoH 核验）", "legacy": ["Surge/Media/Douyin.list:17"]},
+    {"rule": "DOMAIN-SUFFIX,zjbyte.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.douyin.com", "url": "https://www.douyin.com/", "note": "抖音 / 火山版与字节国内静态/资源域补全（vip*.alidns.com，DoH 核验）", "legacy": ["Surge/Media/Douyin.list:18"]},
+    {"rule": "DOMAIN-SUFFIX,byted-static.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.feishu.cn", "url": "https://www.feishu.cn/", "note": "飞书 CSP 实测静态资源与文档域补全（DoH 核验）", "legacy": ["Surge/Productivity/Feishu.list:7"]}
+  ]
+}

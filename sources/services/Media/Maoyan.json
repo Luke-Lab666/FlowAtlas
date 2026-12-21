@@ -1,0 +1,12 @@
+{
+  "id": "Media/Maoyan",
+  "name": "猫眼",
+  "entry": "maoyan.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,maoyan.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.meituan.com", "url": "https://www.meituan.com/", "note": "美团全系域名、静态 CDN、三快科技、猫眼与美团云（dns1.sankuai.com / DoH 核验）", "legacy": ["Surge/China/Meituan.list:5"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Google/Chrome-CN",
+  "name": "Chrome 开发者中国",
+  "entry": "developer.chrome.google.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,developer.chrome.google.cn", "role": "入口", "source": "服务覆盖复查 · developers.google.cn", "url": "https://developers.google.cn/identity/protocols/oauth2/web-server?hl=zh-cn", "note": "官网链接或资源引用", "legacy": ["Surge/Google/Chrome.list:7"]}
+  ]
+}

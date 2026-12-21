@@ -1,0 +1,22 @@
+# FlowAtlas · 共享源 @Microsoft-Shared · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN-SUFFIX,auth.microsoft.com
+DOMAIN-SUFFIX,msauth.net
+DOMAIN-SUFFIX,msauthimages.net
+DOMAIN-SUFFIX,msftauth.net
+DOMAIN-SUFFIX,msftauthimages.net
+DOMAIN,graph.microsoft.com
+DOMAIN,graph.windows.net
+DOMAIN,config.edge.skype.com
+DOMAIN-SUFFIX,msedge.net
+DOMAIN-SUFFIX,svc.ms
+DOMAIN-SUFFIX,microsoftusercontent.com
+DOMAIN-SUFFIX,usercontent.microsoft
+DOMAIN-SUFFIX,static.microsoft
+DOMAIN-SUFFIX,aria.microsoft.com
+DOMAIN-SUFFIX,events.data.microsoft.com
+DOMAIN,apis.live.net
+DOMAIN,g.live.com
+DOMAIN,go.microsoft.com
+DOMAIN-SUFFIX,aka.ms
+DOMAIN-SUFFIX,aspnetcdn.com
+DOMAIN-SUFFIX,s-microsoft.com

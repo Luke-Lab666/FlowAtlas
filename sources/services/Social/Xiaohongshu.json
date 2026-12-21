@@ -1,0 +1,18 @@
+{
+  "id": "Social/Xiaohongshu",
+  "name": "小红书",
+  "entry": "xiaohongshu.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,xiaohongshu.com", "role": "入口", "source": "第一阶段补充依据 · open.xiaohongshu.com", "url": "https://open.xiaohongshu.com/", "note": "官方入口 open.xiaohongshu.com", "legacy": ["Surge/Social/Xiaohongshu.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,xhscdn.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · creator.xiaohongshu.com", "url": "https://creator.xiaohongshu.com/", "note": "资料或网页引用 fe-static.xhscdn.com", "legacy": ["Surge/Social/Xiaohongshu.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,xhslink.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · xhslink.com", "url": "https://xhslink.com/", "note": "仅确认跳转目标 www.xiaohongshu.com", "legacy": ["Surge/Social/Xiaohongshu.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,xhscdn.net", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.xiaohongshu.com", "url": "https://www.xiaohongshu.com/", "note": "小红书备用 CDN 与国内域（DoH 核验）", "legacy": ["Surge/Social/Xiaohongshu.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,xiaohongshu.cn", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.xiaohongshu.com", "url": "https://www.xiaohongshu.com/", "note": "小红书备用 CDN 与国内域（DoH 核验）", "legacy": ["Surge/Social/Xiaohongshu.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,xhs.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.xiaohongshu.com", "url": "https://www.xiaohongshu.com/", "note": "小红书短域与备用域补全（DoH 核验）", "legacy": ["Surge/Social/Xiaohongshu.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,xiaohongshu.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.xiaohongshu.com", "url": "https://www.xiaohongshu.com/", "note": "小红书短域与备用域补全（DoH 核验）", "legacy": ["Surge/Social/Xiaohongshu.list:7"]}
+  ]
+}

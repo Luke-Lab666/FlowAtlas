@@ -1,0 +1,12 @@
+{
+  "id": "Game/ZenlessZoneZero",
+  "name": "绝区零（国际服）",
+  "entry": "zenlesszonezero.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,zenlesszonezero.com", "role": "入口", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.hoyoverse.com", "url": "https://www.hoyoverse.com/", "note": "HoYoverse 国际服主域、HoYoLAB、短链与崩坏3/绝区零国际服域（DoH 核验）", "legacy": ["Surge/Game/HoYoverse.list:5"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Developer/RaySo",
+  "name": "ray.so",
+  "entry": "ray.so",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,ray.so", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.raycast.com", "url": "https://www.raycast.com/", "note": "Raycast 官方代码分享工具 ray.so 与应用域补全（DoH 核验）", "legacy": ["Surge/Developer/Raycast.list:2"]}
+  ]
+}

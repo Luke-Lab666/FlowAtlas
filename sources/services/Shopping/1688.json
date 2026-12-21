@@ -1,0 +1,12 @@
+{
+  "id": "Shopping/1688",
+  "name": "阿里巴巴 1688",
+  "entry": "1688.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Alibaba-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,1688.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.1688.com", "url": "https://www.1688.com/", "note": "阿里巴巴 1688 批发全站完整后缀（DoH 核验）", "legacy": ["Surge/Shopping/1688.list:1"]}
+  ]
+}

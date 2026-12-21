@@ -1,0 +1,13 @@
+{
+  "id": "Google/Groups",
+  "name": "Google 网上论坛",
+  "entry": "groups.google.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,deja.com", "role": "官方域名（含子域）", "source": "第十七阶段 · Google 全球官方域名清单与生态全家桶根后缀升格 · about.google", "url": "https://about.google/products/", "note": "Google 官方 .google 品牌域及经 ns*.google.com / zdns.google 核验的第一方产品与历史域补全（DoH 核验）", "legacy": ["Surge/Google/Search.list:239"]},
+    {"rule": "DOMAIN,groups.google.com", "role": "入口", "source": "服务覆盖复查 · developers.google.com", "url": "https://developers.google.com/speed/public-dns/docs/doh", "note": "官网链接或资源引用", "legacy": ["Surge/Google/Workspace.list:5"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Transit/SMRT",
+  "name": "新加坡SMRT",
+  "entry": "smrt.com.sg",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,smrt.com.sg", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · smrt.com.sg", "url": "https://smrt.com.sg/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Transit/SMRT.list:1"]}
+  ]
+}

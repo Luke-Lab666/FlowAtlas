@@ -1,0 +1,14 @@
+{
+  "id": "Apple/Developer",
+  "name": "Apple Developer",
+  "entry": "developer.apple.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,developer.apple.com", "role": "入口", "source": "第一阶段补充依据 · developer.apple.com", "url": "https://developer.apple.com", "note": "官方入口 developer.apple.com", "legacy": ["Surge/Apple/Developer.list:1"]},
+    {"rule": "DOMAIN,devimages-cdn.apple.com", "role": "静态资源/CDN", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/Developer.list:3"]},
+    {"rule": "DOMAIN,opensource.apple.com", "role": "业务主机", "source": "服务覆盖复查 · developer.apple.com", "url": "https://developer.apple.com/icloud/cloudkit/", "note": "官网链接或资源引用", "legacy": ["Surge/Apple/Developer.list:8"]}
+  ]
+}

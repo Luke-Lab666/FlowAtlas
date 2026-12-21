@@ -1,0 +1,12 @@
+{
+  "id": "Productivity/Yuque",
+  "name": "语雀",
+  "entry": "yuque.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,yuque.com", "role": "入口", "source": "第十三阶段 · www.yuque.com", "url": "https://www.yuque.com/", "note": "蚂蚁语雀知识库官方域（DoH 已核验）", "legacy": ["Surge/Productivity/Yuque.list:1"]}
+  ]
+}

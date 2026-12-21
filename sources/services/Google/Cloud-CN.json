@@ -1,0 +1,12 @@
+{
+  "id": "Google/Cloud-CN",
+  "name": "Google Cloud 文档中国",
+  "entry": "docs.cloud.google.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,docs.cloud.google.cn", "role": "入口", "source": "服务覆盖复查 · developers.google.cn", "url": "https://developers.google.cn/identity/protocols/oauth2/web-server?hl=zh-cn", "note": "官网链接或资源引用", "legacy": ["Surge/Google/Cloud.list:33"]}
+  ]
+}

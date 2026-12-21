@@ -1,0 +1,13 @@
+{
+  "id": "Media/SoundCloud",
+  "name": "SoundCloud",
+  "entry": "soundcloud.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,soundcloud.com", "role": "入口", "source": "第一阶段补充依据 · soundcloud.com", "url": "https://soundcloud.com", "note": "官方入口 soundcloud.com", "legacy": ["Surge/Media/SoundCloud.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,sndcdn.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · soundcloud.com", "url": "https://soundcloud.com", "note": "资料或网页引用 i1.sndcdn.com", "legacy": ["Surge/Media/SoundCloud.list:2"]}
+  ]
+}

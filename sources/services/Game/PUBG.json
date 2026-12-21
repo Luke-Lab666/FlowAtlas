@@ -1,0 +1,14 @@
+{
+  "id": "Game/PUBG",
+  "name": "PUBG",
+  "entry": "pubg.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,pubg.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · pubg.com", "url": "https://pubg.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Game/PUBG.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,pubg.io", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.pubg.com", "url": "https://www.pubg.com/", "note": "PUBG 与母公司 KRAFTON 官方域补全（DoH 核验）", "legacy": ["Surge/Game/PUBG.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,battlegroundsgame.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.pubg.com", "url": "https://www.pubg.com/", "note": "PUBG 与母公司 KRAFTON 官方域补全（DoH 核验）", "legacy": ["Surge/Game/PUBG.list:4"]}
+  ]
+}

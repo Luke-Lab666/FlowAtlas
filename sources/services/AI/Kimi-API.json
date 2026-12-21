@@ -1,0 +1,15 @@
+{
+  "id": "AI/Kimi-API",
+  "name": "月之暗面开放平台",
+  "entry": "kimi.ai",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,api.moonshot.cn", "role": "接口", "source": "第四阶段 · platform.kimi.com", "url": "https://platform.kimi.com/docs/guide/start-using-kimi-api", "legacy": ["Surge/AI/Kimi-API.list:1"]},
+    {"rule": "DOMAIN,platform.moonshot.cn", "role": "业务主机", "source": "第四阶段 · platform.moonshot.cn", "url": "https://platform.moonshot.cn", "legacy": ["Surge/AI/Kimi-API.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,kimi.ai", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · kimi.ai", "url": "https://kimi.ai/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/AI/Kimi-API.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,moonshot.ai", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · kimi.ai", "url": "https://kimi.ai/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/AI/Kimi-API.list:4"]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "AI/Bolt",
+  "name": "Bolt.new",
+  "entry": "bolt.new",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": ["@StackBlitz-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,bolt.new", "role": "入口", "source": "第十三阶段 · bolt.new", "url": "https://bolt.new/", "note": "StackBlitz Bolt.new 官方域（DoH 已核验）", "legacy": ["Surge/AI/Bolt.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,stackblitz.io", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · bolt.new", "url": "https://bolt.new/", "note": "Bolt.new / StackBlitz WebContainer 运行时官方域补全（同 zoe/igor.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/AI/Bolt.list:5"]}
+  ]
+}

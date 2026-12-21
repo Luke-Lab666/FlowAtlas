@@ -1,0 +1,24 @@
+{
+  "id": "Media/HBO",
+  "name": "HBO",
+  "entry": "hbomax.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,hbomax.com", "role": "入口", "source": "第一阶段补充依据 · apps.apple.com", "url": "https://apps.apple.com/us/app/hbo-max-stream-tv-movies/id1666653815", "note": "应用商店内开发者提供的链接", "legacy": ["Surge/Media/HBO.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,max.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · play.google.com", "url": "https://play.google.com/store/apps/details?id=com.wbd.stream", "note": "应用商店内开发者提供的链接", "legacy": ["Surge/Media/HBO.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,hbo.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.max.com", "url": "https://www.max.com/", "note": "HBO / Max 全球及亚洲版主域、视频 CDN、Cinemax 与华纳兄弟探索集团域（DoH 核验）", "legacy": ["Surge/Media/HBO.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,hbogo.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.max.com", "url": "https://www.max.com/", "note": "HBO / Max 全球及亚洲版主域、视频 CDN、Cinemax 与华纳兄弟探索集团域（DoH 核验）", "legacy": ["Surge/Media/HBO.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,hbonow.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.max.com", "url": "https://www.max.com/", "note": "HBO / Max 全球及亚洲版主域、视频 CDN、Cinemax 与华纳兄弟探索集团域（DoH 核验）", "legacy": ["Surge/Media/HBO.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,hbogoasia.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.max.com", "url": "https://www.max.com/", "note": "HBO / Max 全球及亚洲版主域、视频 CDN、Cinemax 与华纳兄弟探索集团域（DoH 核验）", "legacy": ["Surge/Media/HBO.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,hbogoasia.hk", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.max.com", "url": "https://www.max.com/", "note": "HBO / Max 全球及亚洲版主域、视频 CDN、Cinemax 与华纳兄弟探索集团域（DoH 核验）", "legacy": ["Surge/Media/HBO.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,hbomaxcdn.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.max.com", "url": "https://www.max.com/", "note": "HBO / Max 全球及亚洲版主域、视频 CDN、Cinemax 与华纳兄弟探索集团域（DoH 核验）", "legacy": ["Surge/Media/HBO.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,maxgo.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.max.com", "url": "https://www.max.com/", "note": "HBO / Max 全球及亚洲版主域、视频 CDN、Cinemax 与华纳兄弟探索集团域（DoH 核验）", "legacy": ["Surge/Media/HBO.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,discomax.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.max.com", "url": "https://www.max.com/", "note": "HBO / Max 全球及亚洲版主域、视频 CDN、Cinemax 与华纳兄弟探索集团域（DoH 核验）", "legacy": ["Surge/Media/HBO.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,cinemax.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.max.com", "url": "https://www.max.com/", "note": "HBO / Max 全球及亚洲版主域、视频 CDN、Cinemax 与华纳兄弟探索集团域（DoH 核验）", "legacy": ["Surge/Media/HBO.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,warnermediacdn.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.max.com", "url": "https://www.max.com/", "note": "Max / HBO 页面实测 WarnerMedia CDN 与华纳官方域补全（DoH / NS 核验）", "legacy": ["Surge/Media/HBO.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,hbomax.eu", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.max.com", "url": "https://www.max.com/", "note": "Max / HBO 页面实测 WarnerMedia CDN 与华纳官方域补全（DoH / NS 核验）", "legacy": ["Surge/Media/HBO.list:16"]}
+  ]
+}

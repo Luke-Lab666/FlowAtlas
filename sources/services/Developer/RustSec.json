@@ -1,0 +1,12 @@
+{
+  "id": "Developer/RustSec",
+  "name": "RustSec",
+  "entry": "rustsec.org",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,rustsec.org", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · crates.io", "url": "https://crates.io/", "note": "Rust Crates 官方文档站 docs.rs 与安全公告站 rustsec.org 补全（crates.io 页面引用，DoH 核验）", "legacy": ["Surge/Developer/Crates.list:3"]}
+  ]
+}

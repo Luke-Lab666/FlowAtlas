@@ -1,0 +1,13 @@
+{
+  "id": "AI/Devin",
+  "name": "Devin",
+  "entry": "devin.ai",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,devin.ai", "role": "入口", "source": "第十三阶段 · devin.ai", "url": "https://devin.ai/", "note": "Cognition Devin 官方域（DoH 已核验）", "legacy": ["Surge/AI/Devin.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,cognition.ai", "role": "官方域名（含子域）", "source": "第十三阶段 · devin.ai", "url": "https://devin.ai/", "note": "Cognition Devin 官方域（DoH 已核验）", "legacy": ["Surge/AI/Devin.list:2"]}
+  ]
+}

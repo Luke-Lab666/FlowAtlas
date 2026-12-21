@@ -1,0 +1,17 @@
+{
+  "id": "Shopping/Pinduoduo",
+  "name": "拼多多",
+  "entry": "pinduoduo.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,pinduoduo.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.pinduoduo.com", "url": "https://www.pinduoduo.com/", "note": "拼多多全站主域、移动端接口、图片 CDN 与 UGC 域（DoH 核验）", "legacy": ["Surge/Shopping/Pinduoduo.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,yangkeduo.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.pinduoduo.com", "url": "https://www.pinduoduo.com/", "note": "拼多多全站主域、移动端接口、图片 CDN 与 UGC 域（DoH 核验）", "legacy": ["Surge/Shopping/Pinduoduo.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,pddpic.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.pinduoduo.com", "url": "https://www.pinduoduo.com/", "note": "拼多多全站主域、移动端接口、图片 CDN 与 UGC 域（DoH 核验）", "legacy": ["Surge/Shopping/Pinduoduo.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,pinduoduo.net", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.pinduoduo.com", "url": "https://www.pinduoduo.com/", "note": "拼多多全站主域、移动端接口、图片 CDN 与 UGC 域（DoH 核验）", "legacy": ["Surge/Shopping/Pinduoduo.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,pddugc.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.pinduoduo.com", "url": "https://www.pinduoduo.com/", "note": "拼多多全站主域、移动端接口、图片 CDN 与 UGC 域（DoH 核验）", "legacy": ["Surge/Shopping/Pinduoduo.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,duoduocdn.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.pinduoduo.com", "url": "https://www.pinduoduo.com/", "note": "拼多多静态资源 CDN 补全（DoH 核验）", "legacy": ["Surge/Shopping/Pinduoduo.list:6"]}
+  ]
+}

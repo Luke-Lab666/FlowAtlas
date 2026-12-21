@@ -1,0 +1,9 @@
+# FlowAtlas · Claude（AI/Claude） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN,claude.com
+DOMAIN,www.claude.com
+DOMAIN,mcp-proxy.anthropic.com
+DOMAIN,assets-proxy.anthropic.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claudemcpcontent.com

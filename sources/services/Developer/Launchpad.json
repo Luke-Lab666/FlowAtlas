@@ -1,0 +1,13 @@
+{
+  "id": "Developer/Launchpad",
+  "name": "Launchpad",
+  "entry": "launchpad.net",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,launchpad.net", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · ubuntu.com", "url": "https://ubuntu.com/", "note": "Ubuntu 软件源（archive/security/ports/cdimage）、Canonical、Launchpad 与 Snapcraft 补全（ns*.canonical.com，DoH 核验）", "legacy": ["Surge/Developer/Ubuntu.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,launchpadlibrarian.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · ubuntu.com", "url": "https://ubuntu.com/", "note": "Ubuntu 软件源（archive/security/ports/cdimage）、Canonical、Launchpad 与 Snapcraft 补全（ns*.canonical.com，DoH 核验）", "legacy": ["Surge/Developer/Ubuntu.list:8"]}
+  ]
+}

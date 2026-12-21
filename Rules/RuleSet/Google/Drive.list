@@ -1,0 +1,8 @@
+# FlowAtlas · Drive（Google/Drive） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,drive.usercontent.google.com
+DOMAIN-SUFFIX,drive.google.com
+DOMAIN,googledrive.com
+DOMAIN,drive-data-export.usercontent.google.com
+DOMAIN,drive-data-export-eu.usercontent.google.com
+DOMAIN,driveactivity.googleapis.com
+DOMAIN,drivelabels.googleapis.com

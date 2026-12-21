@@ -1,0 +1,28 @@
+{
+  "id": "Developer/Ubuntu",
+  "name": "Ubuntu系统",
+  "entry": "assets.ubuntu.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,assets.ubuntu.com", "role": "入口", "source": "服务覆盖复查 · ubuntu.com", "url": "https://ubuntu.com/", "note": "官网链接或资源引用", "legacy": ["Surge/Developer/Ubuntu.list:1"]},
+    {"rule": "DOMAIN,documentation.ubuntu.com", "role": "业务主机", "source": "服务覆盖复查 · ubuntu.com", "url": "https://ubuntu.com/", "note": "官网链接或资源引用", "legacy": ["Surge/Developer/Ubuntu.list:3"]},
+    {"rule": "DOMAIN,releases.ubuntu.com", "role": "下载更新", "source": "服务覆盖复查 · ubuntu.com", "url": "https://ubuntu.com/download", "note": "官网链接或资源引用", "legacy": ["Surge/Developer/Ubuntu.list:4"]},
+    {"rule": "DOMAIN,ubuntu.com", "role": "业务主机", "source": "服务覆盖复查 · ubuntu.com", "url": "https://ubuntu.com/", "note": "官方站点", "legacy": ["Surge/Developer/Ubuntu.list:5"]},
+    {"rule": "DOMAIN,archive.ubuntu.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · ubuntu.com", "url": "https://ubuntu.com/", "note": "Ubuntu 软件源（archive/security/ports/cdimage）、Canonical、Launchpad 与 Snapcraft 补全（ns*.canonical.com，DoH 核验）", "legacy": ["Surge/Developer/Ubuntu.list:10"]},
+    {"rule": "DOMAIN,security.ubuntu.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · ubuntu.com", "url": "https://ubuntu.com/", "note": "Ubuntu 软件源（archive/security/ports/cdimage）、Canonical、Launchpad 与 Snapcraft 补全（ns*.canonical.com，DoH 核验）", "legacy": ["Surge/Developer/Ubuntu.list:11"]},
+    {"rule": "DOMAIN,packages.ubuntu.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · ubuntu.com", "url": "https://ubuntu.com/", "note": "Ubuntu 软件源（archive/security/ports/cdimage）、Canonical、Launchpad 与 Snapcraft 补全（ns*.canonical.com，DoH 核验）", "legacy": ["Surge/Developer/Ubuntu.list:12"]},
+    {"rule": "DOMAIN,changelogs.ubuntu.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · ubuntu.com", "url": "https://ubuntu.com/", "note": "Ubuntu 软件源（archive/security/ports/cdimage）、Canonical、Launchpad 与 Snapcraft 补全（ns*.canonical.com，DoH 核验）", "legacy": ["Surge/Developer/Ubuntu.list:13"]},
+    {"rule": "DOMAIN,discourse.ubuntu.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · ubuntu.com", "url": "https://ubuntu.com/", "note": "Ubuntu 软件源（archive/security/ports/cdimage）、Canonical、Launchpad 与 Snapcraft 补全（ns*.canonical.com，DoH 核验）", "legacy": ["Surge/Developer/Ubuntu.list:14"]},
+    {"rule": "DOMAIN,wiki.ubuntu.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · ubuntu.com", "url": "https://ubuntu.com/", "note": "Ubuntu 软件源（archive/security/ports/cdimage）、Canonical、Launchpad 与 Snapcraft 补全（ns*.canonical.com，DoH 核验）", "legacy": ["Surge/Developer/Ubuntu.list:15"]},
+    {"rule": "DOMAIN,www.ubuntu.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · ubuntu.com", "url": "https://ubuntu.com/", "note": "Ubuntu 软件源（archive/security/ports/cdimage）、Canonical、Launchpad 与 Snapcraft 补全（ns*.canonical.com，DoH 核验）", "legacy": ["Surge/Developer/Ubuntu.list:16"]},
+    {"rule": "DOMAIN,cdimage.ubuntu.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · ubuntu.com", "url": "https://ubuntu.com/", "note": "Ubuntu 软件源（archive/security/ports/cdimage）、Canonical、Launchpad 与 Snapcraft 补全（ns*.canonical.com，DoH 核验）", "legacy": ["Surge/Developer/Ubuntu.list:17"]},
+    {"rule": "DOMAIN,cloud-images.ubuntu.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · ubuntu.com", "url": "https://ubuntu.com/", "note": "Ubuntu 软件源（archive/security/ports/cdimage）、Canonical、Launchpad 与 Snapcraft 补全（ns*.canonical.com，DoH 核验）", "legacy": ["Surge/Developer/Ubuntu.list:18"]},
+    {"rule": "DOMAIN,old-releases.ubuntu.com", "role": "下载更新", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · ubuntu.com", "url": "https://ubuntu.com/", "note": "Ubuntu 软件源（archive/security/ports/cdimage）、Canonical、Launchpad 与 Snapcraft 补全（ns*.canonical.com，DoH 核验）", "legacy": ["Surge/Developer/Ubuntu.list:19"]},
+    {"rule": "DOMAIN,ports.ubuntu.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · ubuntu.com", "url": "https://ubuntu.com/", "note": "Ubuntu 软件源（archive/security/ports/cdimage）、Canonical、Launchpad 与 Snapcraft 补全（ns*.canonical.com，DoH 核验）", "legacy": ["Surge/Developer/Ubuntu.list:20"]},
+    {"rule": "DOMAIN,esm.ubuntu.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · ubuntu.com", "url": "https://ubuntu.com/", "note": "Ubuntu 软件源（archive/security/ports/cdimage）、Canonical、Launchpad 与 Snapcraft 补全（ns*.canonical.com，DoH 核验）", "legacy": ["Surge/Developer/Ubuntu.list:21"]},
+    {"rule": "DOMAIN,motd.ubuntu.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · ubuntu.com", "url": "https://ubuntu.com/", "note": "Ubuntu 软件源（archive/security/ports/cdimage）、Canonical、Launchpad 与 Snapcraft 补全（ns*.canonical.com，DoH 核验）", "legacy": ["Surge/Developer/Ubuntu.list:22"]}
+  ]
+}

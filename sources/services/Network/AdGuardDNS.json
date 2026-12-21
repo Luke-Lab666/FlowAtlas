@@ -1,0 +1,25 @@
+{
+  "id": "Network/AdGuardDNS",
+  "name": "AdGuard DNS",
+  "entry": "adguard-dns.com",
+  "region": "global",
+  "scene": null,
+  "shared": [],
+  "notes": ["E-05 批复 B：不进任何场景聚合，只提供主库"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,adguard-dns.com", "role": "入口", "source": "第十三阶段 · adguard-dns.io", "url": "https://adguard-dns.io/en/public-dns.html", "note": "AdGuard 公共 DNS 官方 DoH/DoT 域（DoH 已核验）", "legacy": ["Surge/Network/AdGuardDNS.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,adguard-dns.io", "role": "官方域名（含子域）", "source": "第十三阶段 · adguard-dns.io", "url": "https://adguard-dns.io/en/public-dns.html", "note": "AdGuard 公共 DNS 官方 DoH/DoT 域（DoH 已核验）", "legacy": ["Surge/Network/AdGuardDNS.list:2"]},
+    {"rule": "IP-CIDR,94.140.14.14/32,no-resolve", "role": "服务 IP", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · adguard-dns.io", "url": "https://adguard-dns.io/en/public-dns.html", "note": "AdGuard 公共 DNS（默认/家庭保护/无过滤）官方固定 IPv4/IPv6 地址", "legacy": ["Surge/Network/AdGuardDNS.list:3"]},
+    {"rule": "IP-CIDR,94.140.15.15/32,no-resolve", "role": "服务 IP", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · adguard-dns.io", "url": "https://adguard-dns.io/en/public-dns.html", "note": "AdGuard 公共 DNS（默认/家庭保护/无过滤）官方固定 IPv4/IPv6 地址", "legacy": ["Surge/Network/AdGuardDNS.list:4"]},
+    {"rule": "IP-CIDR,94.140.14.15/32,no-resolve", "role": "服务 IP", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · adguard-dns.io", "url": "https://adguard-dns.io/en/public-dns.html", "note": "AdGuard 公共 DNS（默认/家庭保护/无过滤）官方固定 IPv4/IPv6 地址", "legacy": ["Surge/Network/AdGuardDNS.list:5"]},
+    {"rule": "IP-CIDR,94.140.15.16/32,no-resolve", "role": "服务 IP", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · adguard-dns.io", "url": "https://adguard-dns.io/en/public-dns.html", "note": "AdGuard 公共 DNS（默认/家庭保护/无过滤）官方固定 IPv4/IPv6 地址", "legacy": ["Surge/Network/AdGuardDNS.list:6"]},
+    {"rule": "IP-CIDR,94.140.14.140/32,no-resolve", "role": "服务 IP", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · adguard-dns.io", "url": "https://adguard-dns.io/en/public-dns.html", "note": "AdGuard 公共 DNS（默认/家庭保护/无过滤）官方固定 IPv4/IPv6 地址", "legacy": ["Surge/Network/AdGuardDNS.list:7"]},
+    {"rule": "IP-CIDR,94.140.14.141/32,no-resolve", "role": "服务 IP", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · adguard-dns.io", "url": "https://adguard-dns.io/en/public-dns.html", "note": "AdGuard 公共 DNS（默认/家庭保护/无过滤）官方固定 IPv4/IPv6 地址", "legacy": ["Surge/Network/AdGuardDNS.list:8"]},
+    {"rule": "IP-CIDR6,2a10:50c0::ad1:ff/128,no-resolve", "role": "服务 IP", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · adguard-dns.io", "url": "https://adguard-dns.io/en/public-dns.html", "note": "AdGuard 公共 DNS（默认/家庭保护/无过滤）官方固定 IPv4/IPv6 地址", "legacy": ["Surge/Network/AdGuardDNS.list:9"]},
+    {"rule": "IP-CIDR6,2a10:50c0::ad2:ff/128,no-resolve", "role": "服务 IP", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · adguard-dns.io", "url": "https://adguard-dns.io/en/public-dns.html", "note": "AdGuard 公共 DNS（默认/家庭保护/无过滤）官方固定 IPv4/IPv6 地址", "legacy": ["Surge/Network/AdGuardDNS.list:10"]},
+    {"rule": "IP-CIDR6,2a10:50c0::bad1:ff/128,no-resolve", "role": "服务 IP", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · adguard-dns.io", "url": "https://adguard-dns.io/en/public-dns.html", "note": "AdGuard 公共 DNS（默认/家庭保护/无过滤）官方固定 IPv4/IPv6 地址", "legacy": ["Surge/Network/AdGuardDNS.list:11"]},
+    {"rule": "IP-CIDR6,2a10:50c0::bad2:ff/128,no-resolve", "role": "服务 IP", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · adguard-dns.io", "url": "https://adguard-dns.io/en/public-dns.html", "note": "AdGuard 公共 DNS（默认/家庭保护/无过滤）官方固定 IPv4/IPv6 地址", "legacy": ["Surge/Network/AdGuardDNS.list:12"]},
+    {"rule": "IP-CIDR6,2a10:50c0::1:ff/128,no-resolve", "role": "服务 IP", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · adguard-dns.io", "url": "https://adguard-dns.io/en/public-dns.html", "note": "AdGuard 公共 DNS（默认/家庭保护/无过滤）官方固定 IPv4/IPv6 地址", "legacy": ["Surge/Network/AdGuardDNS.list:13"]},
+    {"rule": "IP-CIDR6,2a10:50c0::2:ff/128,no-resolve", "role": "服务 IP", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · adguard-dns.io", "url": "https://adguard-dns.io/en/public-dns.html", "note": "AdGuard 公共 DNS（默认/家庭保护/无过滤）官方固定 IPv4/IPv6 地址", "legacy": ["Surge/Network/AdGuardDNS.list:14"]}
+  ]
+}

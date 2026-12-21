@@ -1,0 +1,18 @@
+{
+  "id": "China/Huawei",
+  "name": "华为",
+  "entry": "huawei.com.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Huawei-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,consumer.huawei.com", "role": "业务主机", "source": "服务覆盖复查 · www.huawei.com", "url": "https://www.huawei.com/cn/", "note": "官网链接或资源引用", "legacy": ["Surge/China/Huawei.list:1"]},
+    {"rule": "DOMAIN,info.support.huawei.com", "role": "业务主机", "source": "服务覆盖复查 · www.huawei.com", "url": "https://www.huawei.com/cn/", "note": "官网链接或资源引用", "legacy": ["Surge/China/Huawei.list:3"]},
+    {"rule": "DOMAIN,support.huawei.com", "role": "业务主机", "source": "服务覆盖复查 · www.huawei.com", "url": "https://www.huawei.com/cn/", "note": "官网链接或资源引用", "legacy": ["Surge/China/Huawei.list:4"]},
+    {"rule": "DOMAIN,www-file.huawei.com", "role": "业务主机", "source": "服务覆盖复查 · www.huawei.com", "url": "https://www.huawei.com/cn/", "note": "官网链接或资源引用", "legacy": ["Surge/China/Huawei.list:5"]},
+    {"rule": "DOMAIN,www.huawei.com", "role": "业务主机", "source": "服务覆盖复查 · www.huawei.com", "url": "https://www.huawei.com/cn/", "note": "官方站点", "legacy": ["Surge/China/Huawei.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,huawei.com.cn", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.huawei.com", "url": "https://www.huawei.com/", "note": "华为终端云服务（dbankcloud/dbankedge）、海思与国内域补全（huawei/huaweicloud-dns，DoH 核验）", "legacy": ["Surge/China/Huawei.list:15"]},
+    {"rule": "DOMAIN-SUFFIX,huawei.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.huawei.com", "url": "https://www.huawei.com/", "note": "华为终端云服务（dbankcloud/dbankedge）、海思与国内域补全（huawei/huaweicloud-dns，DoH 核验）", "legacy": ["Surge/China/Huawei.list:16"]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "Shopping/TikTokShop",
+  "name": "TikTok Shop",
+  "entry": "tiktokshop.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@ByteDance-Intl-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,tiktokglobalshop.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.tiktok.com", "url": "https://www.tiktok.com/", "note": "TikTok 页面 CSP 实测发现的海外字节 CDN / API / 直播与 TikTok Shop 第一方域补全（同 Akamai NS 集群，DoH 核验）", "legacy": ["Surge/Media/TikTok.list:31"]},
+    {"rule": "DOMAIN-SUFFIX,tiktokshop.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.tiktok.com", "url": "https://www.tiktok.com/", "note": "TikTok 页面 CSP 实测发现的海外字节 CDN / API / 直播与 TikTok Shop 第一方域补全（同 Akamai NS 集群，DoH 核验）", "legacy": ["Surge/Media/TikTok.list:32"]}
+  ]
+}

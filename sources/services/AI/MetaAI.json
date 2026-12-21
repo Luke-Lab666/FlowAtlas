@@ -1,0 +1,12 @@
+{
+  "id": "AI/MetaAI",
+  "name": "Meta AI",
+  "entry": "meta.ai",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,meta.ai", "role": "入口", "source": "第十三阶段 · ai.meta.com", "url": "https://ai.meta.com/", "note": "Meta AI 官方网页与研究主页（DoH 已核验）", "legacy": ["Surge/AI/MetaAI.list:1"]}
+  ]
+}

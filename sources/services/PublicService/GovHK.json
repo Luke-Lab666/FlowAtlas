@@ -1,0 +1,12 @@
+{
+  "id": "PublicService/GovHK",
+  "name": "香港政府一站通",
+  "entry": "www.gov.hk",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.gov.hk", "role": "入口", "source": "第七阶段 · www.gov.hk", "url": "https://www.gov.hk/", "note": "入口", "legacy": ["Surge/PublicService/GovHK.list:1"]}
+  ]
+}

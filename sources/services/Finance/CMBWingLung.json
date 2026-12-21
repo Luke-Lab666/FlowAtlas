@@ -1,0 +1,12 @@
+{
+  "id": "Finance/CMBWingLung",
+  "name": "招商永隆银行",
+  "entry": "cmbwinglungbank.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,cmbwinglungbank.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.cmbchina.com", "url": "https://www.cmbchina.com/", "note": "招商银行静态资源域、国内短域与招商永隆银行域补全（ns*.cmbchina.com，DoH 核验）", "legacy": ["Surge/Finance/ChinaMerchantsBank.list:3"]}
+  ]
+}

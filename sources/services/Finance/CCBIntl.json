@@ -1,0 +1,12 @@
+{
+  "id": "Finance/CCBIntl",
+  "name": "建银国际",
+  "entry": "ccbintl.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,ccbintl.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.ccb.com", "url": "https://www.ccb.com/", "note": "中国建设银行国内短域与建银国际域补全（ns*.ccb.cn，DoH 核验）", "legacy": ["Surge/Finance/CCB.list:4"]}
+  ]
+}

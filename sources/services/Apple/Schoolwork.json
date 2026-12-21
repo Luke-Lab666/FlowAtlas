@@ -1,0 +1,13 @@
+{
+  "id": "Apple/Schoolwork",
+  "name": "课业 Schoolwork",
+  "entry": "Schoolwork App",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,cls-iosclient.itunes.apple.com", "role": "业务主机", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppleEnterprise.list:22"]},
+    {"rule": "DOMAIN,cls-ingest.itunes.apple.com", "role": "业务主机", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/AppleEnterprise.list:23"]}
+  ]
+}

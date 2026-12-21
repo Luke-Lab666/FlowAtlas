@@ -1,0 +1,13 @@
+{
+  "id": "Media/LineTV",
+  "name": "LineTV",
+  "entry": "linetv.tw",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,linetv.tw", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · linetv.tw", "url": "https://linetv.tw/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Media/LineTV.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,chocotv.com.tw", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.linetv.tw", "url": "https://www.linetv.tw/", "note": "LINE TV 台湾运营方巧克科技原服务域补全（DoH 核验）", "legacy": ["Surge/Media/LineTV.list:2"]}
+  ]
+}

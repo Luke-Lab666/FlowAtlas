@@ -1,0 +1,12 @@
+{
+  "id": "Travel/Orbitz",
+  "name": "Orbitz",
+  "entry": "orbitz.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,orbitz.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.expedia.com", "url": "https://www.expedia.com/", "note": "Expedia Group 全球地区站及旗下 Vrbo / Orbitz / Travelocity / Hotwire 补全（ultradns2，DoH 核验）", "legacy": ["Surge/Travel/Expedia.list:14"]}
+  ]
+}

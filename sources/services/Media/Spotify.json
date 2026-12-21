@@ -1,0 +1,26 @@
+{
+  "id": "Media/Spotify",
+  "name": "Spotify",
+  "entry": "spotify.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,spotify.com", "role": "入口", "source": "第一阶段补充依据 · www.spotify.com", "url": "https://www.spotify.com", "note": "www.spotify.com → open.spotify.com", "legacy": ["Surge/Media/Spotify.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,scdn.co", "role": "静态资源/CDN", "source": "第一阶段补充依据 · open.spotify.com", "url": "https://open.spotify.com", "note": "资料或网页引用 i.scdn.co", "legacy": ["Surge/Media/Spotify.list:2", "Specific/Media/SpotifyCDN.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,spotifycdn.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · open.spotify.com", "url": "https://open.spotify.com", "note": "资料或网页引用 open.spotifycdn.com", "legacy": ["Surge/Media/Spotify.list:3", "Specific/Media/SpotifyCDN.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,spotify.link", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · spotify.link", "url": "https://spotify.link/", "note": "应用链接指向 com.spotify.music", "legacy": ["Surge/Media/Spotify.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,spoti.fi", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · open.spotify.com", "url": "https://open.spotify.com/", "note": "Spotify 官方短链、CDN、榜单、Spotify Codes 与品牌域（NS1 p07.nsone.net / DoH 核验）", "legacy": ["Surge/Media/Spotify.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,pscdn.co", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · open.spotify.com", "url": "https://open.spotify.com/", "note": "Spotify 官方短链、CDN、榜单、Spotify Codes 与品牌域（NS1 p07.nsone.net / DoH 核验）", "legacy": ["Surge/Media/Spotify.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,spotify.design", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · open.spotify.com", "url": "https://open.spotify.com/", "note": "Spotify 官方短链、CDN、榜单、Spotify Codes 与品牌域（NS1 p07.nsone.net / DoH 核验）", "legacy": ["Surge/Media/Spotify.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,spotifycdn.net", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · open.spotify.com", "url": "https://open.spotify.com/", "note": "Spotify 官方短链、CDN、榜单、Spotify Codes 与品牌域（NS1 p07.nsone.net / DoH 核验）", "legacy": ["Surge/Media/Spotify.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,spotifycharts.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · open.spotify.com", "url": "https://open.spotify.com/", "note": "Spotify 官方短链、CDN、榜单、Spotify Codes 与品牌域（NS1 p07.nsone.net / DoH 核验）", "legacy": ["Surge/Media/Spotify.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,spotifycodes.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · open.spotify.com", "url": "https://open.spotify.com/", "note": "Spotify 官方短链、CDN、榜单、Spotify Codes 与品牌域（NS1 p07.nsone.net / DoH 核验）", "legacy": ["Surge/Media/Spotify.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,spotifyforbrands.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · open.spotify.com", "url": "https://open.spotify.com/", "note": "Spotify 官方短链、CDN、榜单、Spotify Codes 与品牌域（NS1 p07.nsone.net / DoH 核验）", "legacy": ["Surge/Media/Spotify.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,spotifyjobs.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · open.spotify.com", "url": "https://open.spotify.com/", "note": "Spotify 官方短链、CDN、榜单、Spotify Codes 与品牌域（NS1 p07.nsone.net / DoH 核验）", "legacy": ["Surge/Media/Spotify.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,byspotify.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · open.spotify.com", "url": "https://open.spotify.com/", "note": "Spotify 官方短链、CDN、榜单、Spotify Codes 与品牌域（NS1 p07.nsone.net / DoH 核验）", "legacy": ["Surge/Media/Spotify.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,tospotify.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · open.spotify.com", "url": "https://open.spotify.com/", "note": "Spotify 官方短链、CDN、榜单、Spotify Codes 与品牌域（NS1 p07.nsone.net / DoH 核验）", "legacy": ["Surge/Media/Spotify.list:14"]},
+    {"rule": "DOMAIN-SUFFIX,spotifynewsroom.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · open.spotify.com", "url": "https://open.spotify.com/", "note": "Spotify 日本官方新闻中心域补全（nsone 同集群，DoH 核验）", "legacy": ["Surge/Media/Spotify.list:15"]}
+  ]
+}

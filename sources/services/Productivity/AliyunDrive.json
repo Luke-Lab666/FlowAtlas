@@ -1,0 +1,14 @@
+{
+  "id": "Productivity/AliyunDrive",
+  "name": "阿里云盘",
+  "entry": "aliyundrive.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,aliyundrive.com", "role": "入口", "source": "第一阶段补充依据 · www.aliyundrive.com", "url": "https://www.aliyundrive.com", "note": "官方入口 www.aliyundrive.com", "legacy": ["Surge/Productivity/AliyunDrive.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,alipan.com", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · www.alipan.com", "url": "https://www.alipan.com", "note": "官方入口 www.alipan.com", "legacy": ["Surge/Productivity/AliyunDrive.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,aliyundrive.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.alipan.com", "url": "https://www.alipan.com/", "note": "阿里云盘官方基础设施域 aliyundrive.net 补全（alibabadns，DoH 核验）", "legacy": ["Surge/Productivity/AliyunDrive.list:3"]}
+  ]
+}

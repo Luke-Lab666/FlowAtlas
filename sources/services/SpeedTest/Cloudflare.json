@@ -1,0 +1,12 @@
+{
+  "id": "SpeedTest/Cloudflare",
+  "name": "Cloudflare",
+  "entry": "speed.cloudflare.com",
+  "region": "global",
+  "scene": null,
+  "shared": [],
+  "notes": ["E-05 批复 B：不进任何场景聚合，只提供主库"],
+  "rules": [
+    {"rule": "DOMAIN,speed.cloudflare.com", "role": "入口", "source": "第三阶段扩充 · speed.cloudflare.com", "url": "https://speed.cloudflare.com", "note": "官网入口", "legacy": ["Surge/SpeedTest/Cloudflare.list:1"]}
+  ]
+}

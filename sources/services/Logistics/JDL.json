@@ -1,0 +1,14 @@
+{
+  "id": "Logistics/JDL",
+  "name": "京东物流",
+  "entry": "jdl.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@JD-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,jdl.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · jdl.com", "url": "https://jdl.com/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Logistics/JDL.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,jdl.cn", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.jd.com", "url": "https://www.jd.com/", "note": "京东主站、京东国际、360buy 图片 CDN、京东云、京喜与 3.cn 短链（DoH 核验）", "legacy": ["Surge/Shopping/JD.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,jdwl.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.jd.com", "url": "https://www.jd.com/", "note": "京东 TLS SAN 实测发现的白条/七鲜/京喜/京东健康/网银在线/物流官方域补全（ns*.jdcache.com / jd.com，DoH 核验）", "legacy": ["Surge/Shopping/JD.list:18"]}
+  ]
+}

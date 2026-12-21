@@ -1,0 +1,12 @@
+{
+  "id": "Microsoft/Microsoft-CN",
+  "name": "Microsoft 中国官网",
+  "entry": "microsoft.com.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Microsoft-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,microsoft.com.cn", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · www.microsoft.com", "url": "https://www.microsoft.com/", "note": "Microsoft 官方短链 aka.ms、静态资源与基础域升级补全（DoH / azure-dns 核验）", "legacy": ["Surge/Microsoft/SharedServices.list:16"]}
+  ]
+}

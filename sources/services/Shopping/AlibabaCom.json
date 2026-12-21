@@ -1,0 +1,12 @@
+{
+  "id": "Shopping/AlibabaCom",
+  "name": "Alibaba.com",
+  "entry": "alibaba.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Alibaba-Shared"],
+  "notes": [".alibaba.com：E", ".alibaba.com：-", ".alibaba.com：1", ".alibaba.com：2", ".alibaba.com： ", ".alibaba.com：后", ".alibaba.com：缀", ".alibaba.com：同", ".alibaba.com：时", ".alibaba.com：覆", ".alibaba.com：盖", ".alibaba.com： ", ".alibaba.com：A", ".alibaba.com：l", ".alibaba.com：i", ".alibaba.com：b", ".alibaba.com：a", ".alibaba.com：b", ".alibaba.com：a", ".alibaba.com：.", ".alibaba.com：c", ".alibaba.com：o", ".alibaba.com：m", ".alibaba.com： ", ".alibaba.com：与", ".alibaba.com：集", ".alibaba.com：团", ".alibaba.com：多", ".alibaba.com：项", ".alibaba.com：服", ".alibaba.com：务"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,alibaba.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.taobao.com", "url": "https://www.taobao.com/", "note": "淘宝 TLS SAN 实测图片 CDN、聚划算、国际站与短域补全（ns*.taobao.com / alibabadns，DoH 核验）", "legacy": ["Surge/Shopping/Taobao.list:10"]}
+  ]
+}

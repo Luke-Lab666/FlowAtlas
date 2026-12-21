@@ -1,0 +1,19 @@
+{
+  "id": "Productivity/Lark",
+  "name": "飞书国际版",
+  "entry": "larksuite.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@ByteDance-Intl-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,larksuite.com", "role": "入口", "source": "第十三阶段 · www.larksuite.com", "url": "https://www.larksuite.com/", "note": "Lark 飞书国际版官方域（DoH 已核验）", "legacy": ["Surge/Productivity/Lark.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,larkoffice.com", "role": "官方域名（含子域）", "source": "第十三阶段 · www.larksuite.com", "url": "https://www.larksuite.com/", "note": "Lark 飞书国际版官方域（DoH 已核验）", "legacy": ["Surge/Productivity/Lark.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,larksuitecdn.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.larksuite.com", "url": "https://www.larksuite.com/", "note": "Lark 国际版 CSP 实测静态资源、安装包与美区官方域补全（volc-dns / akam.net，DoH 核验）", "legacy": ["Surge/Productivity/Lark.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,larkenterprise.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.larksuite.com", "url": "https://www.larksuite.com/", "note": "Lark 国际版 CSP 实测静态资源、安装包与美区官方域补全（volc-dns / akam.net，DoH 核验）", "legacy": ["Surge/Productivity/Lark.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,larksuite.us", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.larksuite.com", "url": "https://www.larksuite.com/", "note": "Lark 国际版 CSP 实测静态资源、安装包与美区官方域补全（volc-dns / akam.net，DoH 核验）", "legacy": ["Surge/Productivity/Lark.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,larkofficecdn.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.larksuite.com", "url": "https://www.larksuite.com/", "note": "Lark 国际版 CSP 实测静态资源、安装包与美区官方域补全（volc-dns / akam.net，DoH 核验）", "legacy": ["Surge/Productivity/Lark.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,larkofficepkg.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.larksuite.com", "url": "https://www.larksuite.com/", "note": "Lark 国际版 CSP 实测静态资源、安装包与美区官方域补全（volc-dns / akam.net，DoH 核验）", "legacy": ["Surge/Productivity/Lark.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,larkofficeimg.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.larksuite.com", "url": "https://www.larksuite.com/", "note": "Lark 国际版 CSP 实测静态资源、安装包与美区官方域补全（volc-dns / akam.net，DoH 核验）", "legacy": ["Surge/Productivity/Lark.list:8"]}
+  ]
+}

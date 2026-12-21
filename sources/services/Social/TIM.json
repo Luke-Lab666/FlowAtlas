@@ -1,0 +1,12 @@
+{
+  "id": "Social/TIM",
+  "name": "TIM",
+  "entry": "tim.qq.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Tencent-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,tim.qq.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · im.qq.com", "url": "https://im.qq.com/", "note": "QQ TIM 与腾讯 TBS/浏览器内核服务主机补全（DoH 核验）", "legacy": ["Surge/China/QQ.list:35"]}
+  ]
+}

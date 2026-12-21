@@ -1,0 +1,13 @@
+{
+  "id": "Logistics/SFHK",
+  "name": "顺丰香港",
+  "entry": "htm.sf-express.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,htm.sf-express.com", "role": "入口", "source": "第七阶段 · htm.sf-express.com", "url": "https://htm.sf-express.com/hk/tc/dynamic_function/waybill/", "note": "入口、引用", "legacy": ["Surge/Logistics/SFHK.list:1"]},
+    {"rule": "DOMAIN,hk.sf-express.com", "role": "业务主机", "source": "第七阶段 · htm.sf-express.com", "url": "https://htm.sf-express.com/hk/tc/dynamic_function/waybill/", "note": "入口、引用", "legacy": ["Surge/Logistics/SFHK.list:2"]}
+  ]
+}

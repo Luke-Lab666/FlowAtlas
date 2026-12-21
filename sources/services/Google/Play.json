@@ -1,0 +1,25 @@
+{
+  "id": "Google/Play",
+  "name": "Play",
+  "entry": "play.google",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,play.google.com", "role": "业务主机", "source": "第一阶段补充依据 · play.google.com", "url": "https://play.google.com", "note": "官方入口 play.google.com", "legacy": ["Surge/Google/Play.list:1"]},
+    {"rule": "DOMAIN,play.googleapis.com", "role": "业务主机", "source": "第一阶段补充依据 · support.google.com", "url": "https://support.google.com/chrome/a/answer/6334001?hl=en", "note": "Chrome 网络清单列出的连接检测端点，非 Play 独占", "legacy": ["Surge/Google/Play.list:2"]},
+    {"rule": "DOMAIN,play-lh.googleusercontent.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · play.google.com", "url": "https://play.google.com", "note": "资料或网页引用 play-lh.googleusercontent.com", "legacy": ["Surge/Google/Play.list:3", "Specific/Google/PlayDownload.list:2"]},
+    {"rule": "DOMAIN,android.clients.google.com", "role": "业务主机", "source": "第十三阶段 · support.google.com", "url": "https://support.google.com/work/android/answer/10513641", "note": "Google Play 应用下载与前端接口主机（DoH 已核验）", "legacy": ["Surge/Google/Play.list:4", "Specific/Google/PlayDownload.list:1"]},
+    {"rule": "DOMAIN,play-fe.googleapis.com", "role": "业务主机", "source": "第十三阶段 · support.google.com", "url": "https://support.google.com/work/android/answer/10513641", "note": "Google Play 应用下载与前端接口主机（DoH 已核验）", "legacy": ["Surge/Google/Play.list:5"]},
+    {"rule": "DOMAIN,androidpublisher.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/Play.list:6"]},
+    {"rule": "DOMAIN,playcustomapp.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/Play.list:7"]},
+    {"rule": "DOMAIN,playdeveloperreporting.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/Play.list:8"]},
+    {"rule": "DOMAIN,playgrouping.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/Play.list:9"]},
+    {"rule": "DOMAIN,playintegrity.googleapis.com", "role": "业务主机", "source": "服务覆盖复查 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "官方网络清单或接口文档", "legacy": ["Surge/Google/Play.list:10"]},
+    {"rule": "DOMAIN,play.app.goo.gl", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · play.google.com", "url": "https://play.google.com/", "note": "Google Play 短链与官方接口补全（DoH 核验）", "legacy": ["Surge/Google/Play.list:11"]},
+    {"rule": "DOMAIN,playatoms-pa.googleapis.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · play.google.com", "url": "https://play.google.com/", "note": "Google Play 短链与官方接口补全（DoH 核验）", "legacy": ["Surge/Google/Play.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,play.google", "role": "入口", "source": "第十七阶段 · Google 全球官方域名清单与生态全家桶根后缀升格 · play.google.com", "url": "https://play.google.com/", "note": "Google Play 品牌域补全（DoH / NS 核验）", "legacy": ["Surge/Google/Play.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,googleplay.com", "role": "官方域名（含子域）", "source": "第十七阶段 · Google 全球官方域名清单与生态全家桶根后缀升格 · play.google.com", "url": "https://play.google.com/", "note": "Google Play 品牌域补全（DoH / NS 核验）", "legacy": ["Surge/Google/Play.list:14"]}
+  ]
+}

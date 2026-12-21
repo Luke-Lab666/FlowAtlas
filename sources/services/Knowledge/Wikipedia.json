@@ -1,0 +1,12 @@
+{
+  "id": "Knowledge/Wikipedia",
+  "name": "Wikipedia",
+  "entry": "wikipedia.org",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,wikipedia.org", "role": "入口", "source": "第一阶段补充依据 · www.wikipedia.org", "url": "https://www.wikipedia.org", "note": "官方入口 www.wikipedia.org", "legacy": ["Surge/Knowledge/Wikipedia.list:1"]}
+  ]
+}

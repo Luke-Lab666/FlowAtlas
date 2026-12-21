@@ -1,0 +1,16 @@
+# FlowAtlas · 网飞（Media/Netflix） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN-SUFFIX,netflix.com
+DOMAIN-SUFFIX,netflix.net
+DOMAIN-SUFFIX,nflxvideo.net
+DOMAIN-SUFFIX,nflximg.net
+DOMAIN,cdn-0.nflximg.com
+DOMAIN,cdn-1.nflximg.com
+DOMAIN,cdn-2.nflximg.com
+DOMAIN-SUFFIX,nflxso.net
+DOMAIN-SUFFIX,nflxext.com
+DOMAIN-SUFFIX,netflix.ca
+DOMAIN-SUFFIX,netflix.com.au
+DOMAIN-SUFFIX,netflixinvestor.com
+DOMAIN-SUFFIX,netflixtechblog.com
+DOMAIN-SUFFIX,netflixstudios.com
+DOMAIN-SUFFIX,netflix.com.sg

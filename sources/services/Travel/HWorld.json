@@ -1,0 +1,14 @@
+{
+  "id": "Travel/HWorld",
+  "name": "华住",
+  "entry": "huazhu.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,huazhu.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · huazhu.com", "url": "https://huazhu.com/", "note": "单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验）", "legacy": ["Surge/Travel/HWorld.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,hworld.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · huazhu.com", "url": "https://huazhu.com/", "note": "单品牌/单机构独占主域升级为完整第一方后缀并补齐静态 CDN（DoH / NS 核验）", "legacy": ["Surge/Travel/HWorld.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,huazhu.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.huazhu.com", "url": "https://www.huazhu.com/", "note": "华住会国内短域 huazhu.cn 补全（DoH 核验）", "legacy": ["Surge/Travel/HWorld.list:3"]}
+  ]
+}

@@ -1,0 +1,6 @@
+# FlowAtlas · Apple 地图（Apple/AppleMaps） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,maps.apple.com
+DOMAIN-SUFFIX,apple-mapkit.com
+DOMAIN-SUFFIX,ls.apple.com
+DOMAIN,gs-loc.apple.com
+DOMAIN,gs-loc-cn.apple.com

@@ -1,0 +1,15 @@
+{
+  "id": "China/WeRead",
+  "name": "微信读书",
+  "entry": "cdn.weread.qq.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,cdn.weread.qq.com", "role": "入口", "source": "服务覆盖复查 · weread.qq.com", "url": "https://weread.qq.com/", "note": "官网链接或资源引用", "legacy": ["Surge/China/WeRead.list:1"]},
+    {"rule": "DOMAIN,weread-1258476243.file.myqcloud.com", "role": "第三方 CDN/托管：由微信读书实际使用（2②）", "source": "服务覆盖复查 · weread.qq.com", "url": "https://weread.qq.com/", "note": "官网链接或资源引用", "legacy": ["Surge/China/WeRead.list:2"]},
+    {"rule": "DOMAIN,weread.qq.com", "role": "业务主机", "source": "服务覆盖复查 · weread.qq.com", "url": "https://weread.qq.com/", "note": "官方站点", "legacy": ["Surge/China/WeRead.list:3"]},
+    {"rule": "DOMAIN,wfqqreader-1252317822.image.myqcloud.com", "role": "第三方 CDN/托管：由微信读书实际使用（2②）", "source": "服务覆盖复查 · weread.qq.com", "url": "https://weread.qq.com/", "note": "官网链接或资源引用", "legacy": ["Surge/China/WeRead.list:4"]}
+  ]
+}

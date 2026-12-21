@@ -1,0 +1,23 @@
+{
+  "id": "Social/Snapchat",
+  "name": "Snapchat",
+  "entry": "snapchat.com",
+  "region": "global",
+  "scene": "社交",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,snapchat.com", "role": "入口", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.snapchat.com", "url": "https://www.snapchat.com/", "note": "Snapchat 与 Snap 官方应用域、CDN、Snap Kit 及媒体静态资源（DoH 核验）", "legacy": ["Surge/Social/Snapchat.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,sc-cdn.net", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.snapchat.com", "url": "https://www.snapchat.com/", "note": "Snapchat 与 Snap 官方应用域、CDN、Snap Kit 及媒体静态资源（DoH 核验）", "legacy": ["Surge/Social/Snapchat.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,snap.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.snapchat.com", "url": "https://www.snapchat.com/", "note": "Snapchat 与 Snap 官方应用域、CDN、Snap Kit 及媒体静态资源（DoH 核验）", "legacy": ["Surge/Social/Snapchat.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,snapkit.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.snapchat.com", "url": "https://www.snapchat.com/", "note": "Snapchat 与 Snap 官方应用域、CDN、Snap Kit 及媒体静态资源（DoH 核验）", "legacy": ["Surge/Social/Snapchat.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,snap-dev.net", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.snapchat.com", "url": "https://www.snapchat.com/", "note": "Snapchat 与 Snap 官方应用域、CDN、Snap Kit 及媒体静态资源（DoH 核验）", "legacy": ["Surge/Social/Snapchat.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,sc-static.net", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.snapchat.com", "url": "https://www.snapchat.com/", "note": "Snapchat 与 Snap 官方应用域、CDN、Snap Kit 及媒体静态资源（DoH 核验）", "legacy": ["Surge/Social/Snapchat.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,sc-gw.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.snapchat.com", "url": "https://www.snapchat.com/", "note": "Snapchat 与 Snap 官方应用域、CDN、Snap Kit 及媒体静态资源（DoH 核验）", "legacy": ["Surge/Social/Snapchat.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,sc-jpl.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.snapchat.com", "url": "https://www.snapchat.com/", "note": "Snapchat 与 Snap 官方应用域、CDN、Snap Kit 及媒体静态资源（DoH 核验）", "legacy": ["Surge/Social/Snapchat.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,sc-prod.net", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.snapchat.com", "url": "https://www.snapchat.com/", "note": "Snapchat 与 Snap 官方应用域、CDN、Snap Kit 及媒体静态资源（DoH 核验）", "legacy": ["Surge/Social/Snapchat.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,sc-corp.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.snapchat.com", "url": "https://www.snapchat.com/", "note": "Snapchat TLS SAN 与 CSP 实测发现的 Bitmoji / Lens Studio / Snap AR / Snap Map 域补全（DoH 核验）", "legacy": ["Surge/Social/Snapchat.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,feelinsonice.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.snapchat.com", "url": "https://www.snapchat.com/", "note": "Snapchat TLS SAN 与 CSP 实测发现的 Bitmoji / Lens Studio / Snap AR / Snap Map 域补全（DoH 核验）", "legacy": ["Surge/Social/Snapchat.list:15"]},
+    {"rule": "DOMAIN-SUFFIX,snapmap.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.snapchat.com", "url": "https://www.snapchat.com/", "note": "Snapchat TLS SAN 与 CSP 实测发现的 Bitmoji / Lens Studio / Snap AR / Snap Map 域补全（DoH 核验）", "legacy": ["Surge/Social/Snapchat.list:16"]}
+  ]
+}

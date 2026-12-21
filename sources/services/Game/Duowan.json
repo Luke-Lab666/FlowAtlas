@@ -1,0 +1,12 @@
+{
+  "id": "Game/Duowan",
+  "name": "多玩游戏网",
+  "entry": "duowan.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,duowan.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.huya.com", "url": "https://www.huya.com/", "note": "虎牙 TLS SAN / CSP 实测发现的虎牙与 YY/多玩国内关联域补全（DoH 核验）", "legacy": ["Surge/Media/Huya.list:11"]}
+  ]
+}

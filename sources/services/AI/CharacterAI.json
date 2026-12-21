@@ -1,0 +1,13 @@
+{
+  "id": "AI/CharacterAI",
+  "name": "Character.ai",
+  "entry": "character.ai",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,character.ai", "role": "入口", "source": "第十三阶段 · character.ai", "url": "https://character.ai/", "note": "Character.ai 官方域（DoH 已核验）", "legacy": ["Surge/AI/CharacterAI.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,c.ai", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · character.ai", "url": "https://character.ai/", "note": "Character.ai 官方短域 c.ai 补全（DoH 核验）", "legacy": ["Surge/AI/CharacterAI.list:2"]}
+  ]
+}

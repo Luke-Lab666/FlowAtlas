@@ -1,0 +1,20 @@
+{
+  "id": "Apple/iCloud",
+  "name": "iCloud",
+  "entry": "icloud.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,icloud.com", "role": "入口", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/iCloud.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,icloud-content.com", "role": "静态资源/CDN", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/iCloud.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,icloud.apple.com", "role": "官方域名（含子域）", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/iCloud.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,apple-cloudkit.com", "role": "官方域名（含子域）", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/iCloud.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,apple-livephotoskit.com", "role": "官方域名（含子域）", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/iCloud.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,apzones.com", "role": "官方域名（含子域）", "source": "Apple · 企业网络主机清单", "url": "https://support.apple.com/en-us/101555", "legacy": ["Surge/Apple/iCloud.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,me.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "iCloud 历史邮箱域（me.com/mac.com）及云上贵州/沙箱官方域补全（DoH / NS 核验）", "legacy": ["Surge/Apple/iCloud.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,mac.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "iCloud 历史邮箱域（me.com/mac.com）及云上贵州/沙箱官方域补全（DoH / NS 核验）", "legacy": ["Surge/Apple/iCloud.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,icloud-sandbox.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · support.apple.com", "url": "https://support.apple.com/en-us/101555", "note": "iCloud 历史邮箱域（me.com/mac.com）及云上贵州/沙箱官方域补全（DoH / NS 核验）", "legacy": ["Surge/Apple/iCloud.list:13"]}
+  ]
+}

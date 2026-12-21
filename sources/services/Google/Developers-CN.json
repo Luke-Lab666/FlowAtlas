@@ -1,0 +1,12 @@
+{
+  "id": "Google/Developers-CN",
+  "name": "Google 开发者中国",
+  "entry": "developers.google.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,developers.google.cn", "role": "入口", "source": "第六阶段 · developers.google.cn", "url": "https://developers.google.cn/identity/protocols/oauth2/web-server?hl=zh-cn", "note": "Google 开发者文档中国站。", "legacy": ["Surge/Google/Developers.list:2"]}
+  ]
+}

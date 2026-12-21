@@ -1,0 +1,13 @@
+{
+  "id": "AI/MiniMax",
+  "name": "MiniMax",
+  "entry": "www.minimax.io",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.minimax.io", "role": "入口", "source": "第四阶段 · www.minimax.io", "url": "https://www.minimax.io", "legacy": ["Surge/AI/MiniMax.list:1"]},
+    {"rule": "DOMAIN,minimax.io", "role": "业务主机", "source": "第十三阶段 · minimax.io", "url": "https://minimax.io/", "note": "HTTPS 302 跳转至 www.minimax.io", "legacy": ["Surge/AI/MiniMax.list:2"]}
+  ]
+}

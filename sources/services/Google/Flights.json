@@ -1,0 +1,13 @@
+{
+  "id": "Google/Flights",
+  "name": "Google 航班",
+  "entry": "flights.google.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,flights.google.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · www.google.com", "url": "https://www.google.com/", "note": "Google 各地区搜索 ccTLD 升级完整后缀，并补全官方短链与核心入口（DoH / NS 核验）", "legacy": ["Surge/Google/Search.list:68"]},
+    {"rule": "DOMAIN-SUFFIX,googleflights.net", "role": "官方域名（含子域）", "source": "第十七阶段 · Google 功能域补充（方案 C 核对） · www.google.com/travel/flights", "url": "https://www.google.com/travel/flights", "note": "Google Flights QPX 机票引擎域 googleflights.net（ns*.googledomains.com，DoH 核验）", "legacy": ["Surge/Google/Search.list:248"]}
+  ]
+}

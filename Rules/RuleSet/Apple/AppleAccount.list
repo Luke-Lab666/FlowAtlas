@@ -1,0 +1,9 @@
+# FlowAtlas · Apple 账户（Apple/AppleAccount） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,account.apple.com
+DOMAIN,appleid.apple.com
+DOMAIN,idmsa.apple.com
+DOMAIN,appleid.cdn-apple.com
+DOMAIN,gsa.apple.com
+DOMAIN,iforgot.apple.com
+DOMAIN,idv.cdn-apple.com
+DOMAIN,idv-prod1.apple.com

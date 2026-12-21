@@ -1,0 +1,11 @@
+# FlowAtlas · Outlook（Microsoft/Outlook） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,outlook.live.com
+DOMAIN,outlook.office.com
+DOMAIN,outlook.office365.com
+DOMAIN,smtp.office365.com
+DOMAIN,outlook.cloud.microsoft
+DOMAIN-SUFFIX,outlookmobile.com
+DOMAIN-SUFFIX,outlook.com
+DOMAIN-SUFFIX,hotmail.com
+DOMAIN-SUFFIX,acompli.net
+DOMAIN-SUFFIX,mx.microsoft

@@ -1,0 +1,12 @@
+{
+  "id": "Media/CBS",
+  "name": "CBS",
+  "entry": "cbs.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": ["@Paramount-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,cbs.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.paramountplus.com", "url": "https://www.paramountplus.com/", "note": "Paramount+ / CBS / Viacom 官方同 NS 集群域补全（p09.nsone.net，DoH 核验）", "legacy": ["Surge/Media/ParamountPlus.list:7"]}
+  ]
+}

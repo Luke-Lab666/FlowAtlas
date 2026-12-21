@@ -1,0 +1,13 @@
+{
+  "id": "Game/PerfectWorld",
+  "name": "完美世界",
+  "entry": "wanmei.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,pwrd.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · store.steamchina.com", "url": "https://store.steamchina.com/", "note": "蒸汽平台国服域 wmsjsteam.com（同 Valve Akamai NS）与运营方完美世界官方域补全（DoH 核验）", "legacy": ["Surge/Game/SteamChina.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,wanmei.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · store.steamchina.com", "url": "https://store.steamchina.com/", "note": "蒸汽平台国服域 wmsjsteam.com（同 Valve Akamai NS）与运营方完美世界官方域补全（DoH 核验）", "legacy": ["Surge/Game/SteamChina.list:4"]}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "Cloud/Vercel",
+  "name": "Vercel",
+  "entry": "vercel.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,vercel.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · vercel.com", "url": "https://vercel.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Cloud/Vercel.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,vercel-dns.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · vercel.com", "url": "https://vercel.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Cloud/Vercel.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,vercel-status.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · vercel.com", "url": "https://vercel.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Cloud/Vercel.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,zeit.co", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · vercel.com", "url": "https://vercel.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Cloud/Vercel.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,vercel-storage.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · vercel.com", "url": "https://vercel.com/", "note": "Vercel 存储/预览域及旗下 Next.js / Turborepo 官方域补全（vercel-dns.com，DoH 核验）", "legacy": ["Surge/Cloud/Vercel.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,vercel.sh", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · vercel.com", "url": "https://vercel.com/", "note": "Vercel 存储/预览域及旗下 Next.js / Turborepo 官方域补全（vercel-dns.com，DoH 核验）", "legacy": ["Surge/Cloud/Vercel.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,vercel.live", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · vercel.com", "url": "https://vercel.com/", "note": "Vercel 存储/预览域及旗下 Next.js / Turborepo 官方域补全（vercel-dns.com，DoH 核验）", "legacy": ["Surge/Cloud/Vercel.list:7"]}
+  ]
+}

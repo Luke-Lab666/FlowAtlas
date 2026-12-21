@@ -1,0 +1,14 @@
+{
+  "id": "Developer/PyPI",
+  "name": "PyPI",
+  "entry": "pypi.org",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,pypi.org", "role": "入口", "source": "第一阶段补充依据 · pypi.org", "url": "https://pypi.org", "note": "官方入口 pypi.org", "legacy": ["Surge/Developer/PyPI.list:1"]},
+    {"rule": "DOMAIN,pypi.python.org", "role": "业务主机", "source": "第一阶段补充依据 · pypi.python.org", "url": "https://pypi.python.org", "note": "pypi.python.org → pypi.org", "legacy": ["Surge/Developer/PyPI.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,pythonhosted.org", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · pypi.org", "url": "https://pypi.org/", "note": "PyPI 软件包分发与文档托管后缀（DoH 核验）", "legacy": ["Surge/Developer/PyPI.list:3"]}
+  ]
+}

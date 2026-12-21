@@ -1,0 +1,17 @@
+{
+  "id": "Productivity/WPSCN",
+  "name": "WPS 国内版与金山文档",
+  "entry": "wps.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,wps.cn", "role": "入口", "source": "第十三阶段 · www.wps.cn", "url": "https://www.wps.cn/", "note": "WPS 国内版与金山文档官方域（DoH 已核验）", "legacy": ["Surge/Productivity/WPSCN.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,wpscdn.cn", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.wps.cn", "url": "https://www.wps.cn/", "note": "金山办公 WPS 国内静态 CDN、在线文档与母公司官方域补全（kingsoft/kingclouddns，DoH 核验）", "legacy": ["Surge/Productivity/WPSCN.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,wpscdn.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.wps.cn", "url": "https://www.wps.cn/", "note": "金山办公 WPS 国内静态 CDN、在线文档与母公司官方域补全（kingsoft/kingclouddns，DoH 核验）", "legacy": ["Surge/Productivity/WPSCN.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,ksord.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.wps.cn", "url": "https://www.wps.cn/", "note": "金山办公 WPS 国内静态 CDN、在线文档与母公司官方域补全（kingsoft/kingclouddns，DoH 核验）", "legacy": ["Surge/Productivity/WPSCN.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,qwps.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.wps.cn", "url": "https://www.wps.cn/", "note": "金山办公 WPS 国内静态 CDN、在线文档与母公司官方域补全（kingsoft/kingclouddns，DoH 核验）", "legacy": ["Surge/Productivity/WPSCN.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,wps.com.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.wps.cn", "url": "https://www.wps.cn/", "note": "金山办公 WPS 国内静态 CDN、在线文档与母公司官方域补全（kingsoft/kingclouddns，DoH 核验）", "legacy": ["Surge/Productivity/WPSCN.list:8"]}
+  ]
+}

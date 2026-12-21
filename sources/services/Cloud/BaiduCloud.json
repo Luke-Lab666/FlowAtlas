@@ -1,0 +1,18 @@
+{
+  "id": "Cloud/BaiduCloud",
+  "name": "百度",
+  "entry": "bcebos.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,bcebos.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.baidu.com", "url": "https://www.baidu.com/", "note": "百度静态资源 CDN、BOS 对象存储、Hao123、Shifen 与核心登录/搜索建议主机（ns1.baidu.com / DoH 核验）", "legacy": ["Surge/China/Baidu.list:22"]},
+    {"rule": "DOMAIN,cloud.baidu.com", "role": "业务主机", "source": "第三阶段扩充 · cloud.baidu.com", "url": "https://cloud.baidu.com", "note": "官网入口", "legacy": ["Surge/Cloud/BaiduCloud.list:1"]},
+    {"rule": "DOMAIN,console.bce.baidu.com", "role": "业务主机", "source": "第三阶段扩充 · console.bce.baidu.com", "url": "https://console.bce.baidu.com", "note": "官网入口", "legacy": ["Surge/Cloud/BaiduCloud.list:2"]},
+    {"rule": "DOMAIN,login.bce.baidu.com", "role": "账号登录", "source": "服务覆盖复查 · developer.baidu.com", "url": "https://developer.baidu.com/", "note": "官网链接或资源引用", "legacy": ["Surge/Cloud/BaiduCloud.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,baidubce.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · cloud.baidu.com", "url": "https://cloud.baidu.com/", "note": "百度智能云主域 baidubce.com 与官方 DNS 域补全（DoH / NS 核验）", "legacy": ["Surge/Cloud/BaiduCloud.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,bdydns.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · cloud.baidu.com", "url": "https://cloud.baidu.com/", "note": "百度智能云主域 baidubce.com 与官方 DNS 域补全（DoH / NS 核验）", "legacy": ["Surge/Cloud/BaiduCloud.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,baiduyundns.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · cloud.baidu.com", "url": "https://cloud.baidu.com/", "note": "百度智能云主域 baidubce.com 与官方 DNS 域补全（DoH / NS 核验）", "legacy": ["Surge/Cloud/BaiduCloud.list:6"]}
+  ]
+}

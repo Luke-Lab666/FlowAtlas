@@ -1,0 +1,19 @@
+# FlowAtlas · Microsoft Entra ID（Microsoft/Entra） · 由 sources/ 自动生成，请勿手改 · DOMAIN-SET
+login.microsoft.com
+login.windows.net
+.msftidentity.com
+account.activedirectory.windowsazure.com
+accounts.accesscontrol.windows.net
+enterpriseregistration.windows.net
+entra.microsoft.com
+mysignins.microsoft.com
+.microsoftonline.com
+.microsoftonline-p.com
+.microsoftonline-p.net
+.microsoftazuread-sso.com
+.phonefactor.net
+login.windows-ppe.net
+api.azrbac.mspim.azure.com
+appmanagement.activedirectory.microsoft.com
+elm.iga.azure.com
+.msidentity.com

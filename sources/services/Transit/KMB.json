@@ -1,0 +1,13 @@
+{
+  "id": "Transit/KMB",
+  "name": "香港九巴",
+  "entry": "kmb.hk",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,data.etabus.gov.hk", "role": "业务主机", "source": "第七阶段 · data.etabus.gov.hk", "url": "https://data.etabus.gov.hk/v1/transport/kmb/route/", "note": "香港政府公开的九巴路线数据", "legacy": ["Surge/Transit/KMB.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,kmb.hk", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · kmb.hk", "url": "https://kmb.hk/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Transit/KMB.list:2"]}
+  ]
+}

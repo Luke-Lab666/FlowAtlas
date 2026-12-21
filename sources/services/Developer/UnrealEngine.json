@@ -1,0 +1,12 @@
+{
+  "id": "Developer/UnrealEngine",
+  "name": "UnrealEngine",
+  "entry": "unrealengine.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,unrealengine.com", "role": "入口", "source": "第一阶段补充依据 · www.unrealengine.com", "url": "https://www.unrealengine.com", "note": "官方入口 www.unrealengine.com", "legacy": ["Surge/Developer/UnrealEngine.list:1"]}
+  ]
+}

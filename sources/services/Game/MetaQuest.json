@@ -1,0 +1,13 @@
+{
+  "id": "Game/MetaQuest",
+  "name": "Meta Quest",
+  "entry": "meta.com/quest",
+  "region": "global",
+  "scene": "游戏",
+  "shared": ["@Meta-Shared"],
+  "notes": ["E-12 oculus.com 已跳转 meta.com，Quest 入口在 meta.com 路径下"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,oculus.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.facebook.com", "url": "https://www.facebook.com/", "note": "Meta / Facebook 官方短链、媒体 CDN、Oculus、Workplace 与主站入口（a.ns.facebook.com / DoH 核验）", "legacy": ["Surge/Social/Facebook.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,oculuscdn.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.facebook.com", "url": "https://www.facebook.com/", "note": "Meta / Facebook 官方短链、媒体 CDN、Oculus、Workplace 与主站入口（a.ns.facebook.com / DoH 核验）", "legacy": ["Surge/Social/Facebook.list:11"]}
+  ]
+}

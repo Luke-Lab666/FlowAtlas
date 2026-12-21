@@ -1,0 +1,17 @@
+{
+  "id": "Travel/RakutenTravel",
+  "name": "乐天旅行",
+  "entry": "travel.rakuten.co.jp",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,travel.rakuten.co.jp", "role": "入口", "source": "第七阶段 · travel.rakuten.co.jp", "url": "https://travel.rakuten.co.jp/", "note": "入口、引用", "legacy": ["Surge/Travel/RakutenTravel.list:1"]},
+    {"rule": "DOMAIN,search.travel.rakuten.co.jp", "role": "业务主机", "source": "第七阶段 · travel.rakuten.co.jp", "url": "https://travel.rakuten.co.jp/", "note": "入口、引用", "legacy": ["Surge/Travel/RakutenTravel.list:2"]},
+    {"rule": "DOMAIN,bus.travel.rakuten.co.jp", "role": "业务主机", "source": "第七阶段 · travel.rakuten.co.jp", "url": "https://travel.rakuten.co.jp/", "note": "入口、引用", "legacy": ["Surge/Travel/RakutenTravel.list:3"]},
+    {"rule": "DOMAIN,cars.travel.rakuten.co.jp", "role": "业务主机", "source": "第七阶段 · travel.rakuten.co.jp", "url": "https://travel.rakuten.co.jp/", "note": "入口、引用", "legacy": ["Surge/Travel/RakutenTravel.list:4"]},
+    {"rule": "DOMAIN,mypage.travel.rakuten.co.jp", "role": "业务主机", "source": "第七阶段 · travel.rakuten.co.jp", "url": "https://travel.rakuten.co.jp/", "note": "入口、引用", "legacy": ["Surge/Travel/RakutenTravel.list:5"]},
+    {"rule": "DOMAIN,img.travel.rakuten.co.jp", "role": "静态资源/CDN", "source": "第七阶段 · travel.rakuten.co.jp", "url": "https://travel.rakuten.co.jp/", "note": "入口、引用", "legacy": ["Surge/Travel/RakutenTravel.list:6"]}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "@StackExchange-Shared",
+  "name": "Stack Exchange 各站共用静态资源",
+  "users": ["Developer/AskUbuntu", "Developer/ServerFault", "Developer/StackOverflow", "Developer/SuperUser", "Knowledge/MathOverflow", "Knowledge/StackExchange"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,sstatic.net", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · stackoverflow.com", "url": "https://stackoverflow.com/", "note": "Stack Exchange 全系站点与静态资源域 sstatic.net 补全（同 damian/sureena.ns.cloudflare.com，DoH 核验）", "legacy": ["Surge/Developer/StackOverflow.list:3"]}
+  ]
+}

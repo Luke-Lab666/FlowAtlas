@@ -1,0 +1,13 @@
+{
+  "id": "Developer/Go",
+  "name": "Go",
+  "entry": "golang.org",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,golang.org", "role": "入口", "source": "第一阶段补充依据 · golang.org", "url": "https://golang.org", "note": "golang.org → go.dev", "legacy": ["Surge/Developer/Go.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,go.dev", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · go.dev", "url": "https://go.dev", "note": "官方入口 go.dev", "legacy": ["Surge/Developer/Go.list:2"]}
+  ]
+}

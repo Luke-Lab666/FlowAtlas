@@ -1,0 +1,13 @@
+{
+  "id": "Google/Slides",
+  "name": "Google 幻灯片",
+  "entry": "slides.google.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": ["E-13 见 Google/Docs"],
+  "rules": [
+    {"rule": "DOMAIN,slides.google.com", "role": "入口", "source": "Google · 云端硬盘和协作平台网络要求", "url": "https://support.google.com/a/answer/2589954?hl=en", "legacy": ["Surge/Google/Docs.list:2", "Specific/Google/WorkspaceEditors.list:2"]},
+    {"rule": "DOMAIN,slides.googleapis.com", "role": "业务主机", "source": "第一阶段补充依据 · www.googleapis.com", "url": "https://www.googleapis.com/discovery/v1/apis", "note": "资料或网页引用 slides.googleapis.com", "legacy": ["Surge/Google/Docs.list:6", "Specific/Google/WorkspaceEditors.list:5"]}
+  ]
+}

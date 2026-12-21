@@ -1,0 +1,9 @@
+{
+  "id": "@Alibaba-Shared",
+  "name": "阿里系电商共用 CDN（淘宝、天猫、1688、闲鱼、AliExpress 等）",
+  "users": ["Shopping/1688", "Shopping/AliExpress", "Shopping/AlibabaCom", "Shopping/Taobao", "Shopping/Tmall", "Shopping/Xianyu"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,alicdn.com", "role": "静态资源/CDN", "source": "第十三阶段 · www.taobao.com", "url": "https://www.taobao.com/", "note": "官网首页直接引用多组 alicdn 静态资源主机", "legacy": ["Surge/China/AlibabaCDN.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,aliimg.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.taobao.com", "url": "https://www.taobao.com/", "note": "淘宝 TLS SAN 实测图片 CDN、聚划算、国际站与短域补全（ns*.taobao.com / alibabadns，DoH 核验）", "legacy": ["Surge/Shopping/Taobao.list:7"]}
+  ]
+}

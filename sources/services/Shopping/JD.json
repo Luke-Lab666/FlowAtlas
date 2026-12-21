@@ -1,0 +1,17 @@
+{
+  "id": "Shopping/JD",
+  "name": "京东",
+  "entry": "jd.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@JD-Shared"],
+  "notes": [".jdx.com：E", ".jdx.com：-", ".jdx.com：1", ".jdx.com：2", ".jdx.com： ", ".jdx.com：京", ".jdx.com：东", ".jdx.com：工", ".jdx.com：业", ".jdx.com：品", ".jdx.com：还", ".jdx.com：是", ".jdx.com：京", ".jdx.com：东", ".jdx.com：其", ".jdx.com：他", ".jdx.com：业", ".jdx.com：务", ".jdx.com：待", ".jdx.com：核"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,jd.com", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.jd.com", "url": "https://www.jd.com/", "note": "京东主站、京东国际、360buy 图片 CDN、京东云、京喜与 3.cn 短链（DoH 核验）", "legacy": ["Surge/Shopping/JD.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,jd.hk", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.jd.com", "url": "https://www.jd.com/", "note": "京东主站、京东国际、360buy 图片 CDN、京东云、京喜与 3.cn 短链（DoH 核验）", "legacy": ["Surge/Shopping/JD.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,360buy.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.jd.com", "url": "https://www.jd.com/", "note": "京东主站、京东国际、360buy 图片 CDN、京东云、京喜与 3.cn 短链（DoH 核验）", "legacy": ["Surge/Shopping/JD.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,3.cn", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.jd.com", "url": "https://www.jd.com/", "note": "京东主站、京东国际、360buy 图片 CDN、京东云、京喜与 3.cn 短链（DoH 核验）", "legacy": ["Surge/Shopping/JD.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,jd.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.jd.com", "url": "https://www.jd.com/", "note": "京东 TLS SAN 实测发现的白条/七鲜/京喜/京东健康/网银在线/物流官方域补全（ns*.jdcache.com / jd.com，DoH 核验）", "legacy": ["Surge/Shopping/JD.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,jdx.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.jd.com", "url": "https://www.jd.com/", "note": "京东 TLS SAN 实测发现的白条/七鲜/京喜/京东健康/网银在线/物流官方域补全（ns*.jdcache.com / jd.com，DoH 核验）", "legacy": ["Surge/Shopping/JD.list:12"]}
+  ]
+}

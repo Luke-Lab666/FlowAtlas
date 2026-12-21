@@ -1,0 +1,26 @@
+{
+  "id": "Social/LINE",
+  "name": "LINE",
+  "entry": "line-scdn.net",
+  "region": "global",
+  "scene": "社交",
+  "shared": [],
+  "notes": [".linefriends.com：E", ".linefriends.com：-", ".linefriends.com：1", ".linefriends.com：2", ".linefriends.com： ", ".linefriends.com：L", ".linefriends.com：I", ".linefriends.com：N", ".linefriends.com：E", ".linefriends.com： ", ".linefriends.com：F", ".linefriends.com：R", ".linefriends.com：I", ".linefriends.com：E", ".linefriends.com：N", ".linefriends.com：D", ".linefriends.com：S", ".linefriends.com： ", ".linefriends.com：为", ".linefriends.com：独", ".linefriends.com：立", ".linefriends.com：公", ".linefriends.com：司", ".linefriends.com：站"],
+  "rules": [
+    {"rule": "DOMAIN,line.me", "role": "业务主机", "source": "第八阶段 · www.line.me", "url": "https://www.line.me/en/", "legacy": ["Surge/Social/LINE.list:1"]},
+    {"rule": "DOMAIN,www.line.me", "role": "业务主机", "source": "第八阶段 · www.line.me", "url": "https://www.line.me/en/", "legacy": ["Surge/Social/LINE.list:2"]},
+    {"rule": "DOMAIN,access.line.me", "role": "业务主机", "source": "第八阶段 · www.line.me", "url": "https://www.line.me/en/", "legacy": ["Surge/Social/LINE.list:3"]},
+    {"rule": "DOMAIN,liff.line.me", "role": "业务主机", "source": "第八阶段 · www.line.me", "url": "https://www.line.me/en/", "legacy": ["Surge/Social/LINE.list:4"]},
+    {"rule": "DOMAIN,store.line.me", "role": "业务主机", "source": "第八阶段 · www.line.me", "url": "https://www.line.me/en/", "legacy": ["Surge/Social/LINE.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,line-scdn.net", "role": "入口", "source": "第八阶段 · developers.line.biz", "url": "https://developers.line.biz/en/reference/messaging-api/", "legacy": ["Surge/Social/LINE.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,line-apps.com", "role": "官方域名（含子域）", "source": "第八阶段 · developers.line.biz", "url": "https://developers.line.biz/en/reference/messaging-api/", "legacy": ["Surge/Social/LINE.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,line-cdn.net", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · line.me", "url": "https://line.me/", "note": "LINE 官方 CDN、短链、母公司站、Friends 商城与 Naver 接入域（DoH 核验）", "legacy": ["Surge/Social/LINE.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,lin.ee", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · line.me", "url": "https://line.me/", "note": "LINE 官方 CDN、短链、母公司站、Friends 商城与 Naver 接入域（DoH 核验）", "legacy": ["Surge/Social/LINE.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,linecorp.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · line.me", "url": "https://line.me/", "note": "LINE 官方 CDN、短链、母公司站、Friends 商城与 Naver 接入域（DoH 核验）", "legacy": ["Surge/Social/LINE.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,linefriends.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · line.me", "url": "https://line.me/", "note": "LINE 官方 CDN、短链、母公司站、Friends 商城与 Naver 接入域（DoH 核验）", "legacy": ["Surge/Social/LINE.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,line.naver.jp", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · line.me", "url": "https://line.me/", "note": "LINE 官方 CDN、短链、母公司站、Friends 商城与 Naver 接入域（DoH 核验）", "legacy": ["Surge/Social/LINE.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,line-beta.me", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · line.me", "url": "https://line.me/", "note": "LINE 第一方测试与云对象域补全（linecorp.com / naver.jp NS，DoH 核验）", "legacy": ["Surge/Social/LINE.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,gcld-line.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · line.me", "url": "https://line.me/", "note": "LINE 第一方测试与云对象域补全（linecorp.com / naver.jp NS，DoH 核验）", "legacy": ["Surge/Social/LINE.list:14"]},
+    {"rule": "DOMAIN-SUFFIX,line-objects-dev.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · line.me", "url": "https://line.me/", "note": "LINE 第一方测试与云对象域补全（linecorp.com / naver.jp NS，DoH 核验）", "legacy": ["Surge/Social/LINE.list:15"]}
+  ]
+}

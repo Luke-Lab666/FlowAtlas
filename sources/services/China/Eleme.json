@@ -1,0 +1,14 @@
+{
+  "id": "China/Eleme",
+  "name": "饿了么",
+  "entry": "ele.me",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,ele.me", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.ele.me", "url": "https://www.ele.me/", "note": "饿了么全站主域、静态 CDN 与商户系统域（ns1.alibabadns.com / DoH 核验）", "legacy": ["Surge/China/Eleme.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,elemecdn.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.ele.me", "url": "https://www.ele.me/", "note": "饿了么全站主域、静态 CDN 与商户系统域（ns1.alibabadns.com / DoH 核验）", "legacy": ["Surge/China/Eleme.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,elenet.me", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.ele.me", "url": "https://www.ele.me/", "note": "饿了么全站主域、静态 CDN 与商户系统域（ns1.alibabadns.com / DoH 核验）", "legacy": ["Surge/China/Eleme.list:3"]}
+  ]
+}

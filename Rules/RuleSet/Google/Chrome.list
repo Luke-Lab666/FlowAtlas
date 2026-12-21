@@ -1,0 +1,13 @@
+# FlowAtlas · 谷歌浏览器（Google/Chrome） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,chromemanagement.googleapis.com
+DOMAIN,chromepolicy.googleapis.com
+DOMAIN,chromereporting-pa.googleapis.com
+DOMAIN,chromeuxreport.googleapis.com
+DOMAIN-SUFFIX,chrome.com
+DOMAIN-SUFFIX,chromecast.com
+DOMAIN-SUFFIX,chromeenterprise.google
+DOMAIN-SUFFIX,chromebook.com
+DOMAIN,chrome.google.com
+DOMAIN,optimizationguide-pa.googleapis.com
+DOMAIN,clientservices.googleapis.com
+DOMAIN-SUFFIX,chromeexperiments.com

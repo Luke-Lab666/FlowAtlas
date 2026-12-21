@@ -1,0 +1,15 @@
+{
+  "id": "Productivity/ProtonMail",
+  "name": "Proton Mail",
+  "entry": "mail.proton.me",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Proton-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,mail.proton.me", "role": "入口", "source": "第一阶段补充依据 · mail.proton.me", "url": "https://mail.proton.me", "note": "官方入口 mail.proton.me", "legacy": ["Surge/Productivity/ProtonMail.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,protonmail.ch", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · proton.me", "url": "https://proton.me/support/what-is-difference-between-proton-domains", "note": "资料或网页引用 protonmail.ch", "legacy": ["Surge/Productivity/ProtonMail.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,protonmail.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · protonmail.com", "url": "https://protonmail.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Productivity/ProtonMail.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,pm.me", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · protonmail.com", "url": "https://protonmail.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Productivity/ProtonMail.list:7"]}
+  ]
+}

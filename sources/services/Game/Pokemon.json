@@ -1,0 +1,13 @@
+{
+  "id": "Game/Pokemon",
+  "name": "Pokémon",
+  "entry": "pokemon.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,pokemon.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.nintendo.com", "url": "https://www.nintendo.com/", "note": "Nintendo 各地区站点与 Pokemon 官方域补全（DoH 核验）", "legacy": ["Surge/Game/Nintendo.list:26"]},
+    {"rule": "DOMAIN-SUFFIX,pokemon.co.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.nintendo.com", "url": "https://www.nintendo.com/", "note": "Nintendo 各地区站点与 Pokemon 官方域补全（DoH 核验）", "legacy": ["Surge/Game/Nintendo.list:27"]}
+  ]
+}

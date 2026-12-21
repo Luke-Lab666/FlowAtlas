@@ -1,0 +1,18 @@
+{
+  "id": "AI/Anthropic",
+  "name": "Anthropic 官网",
+  "entry": "anthropic.ai",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,anthropic.com", "role": "业务主机", "source": "第一阶段补充依据 · anthropic.com", "url": "https://anthropic.com", "note": "anthropic.com → www.anthropic.com", "legacy": ["Surge/AI/Anthropic.list:1"]},
+    {"rule": "DOMAIN,www.anthropic.com", "role": "业务主机", "source": "第一阶段补充依据 · www.anthropic.com", "url": "https://www.anthropic.com", "note": "官方入口 www.anthropic.com", "legacy": ["Surge/AI/Anthropic.list:2"]},
+    {"rule": "DOMAIN,status.anthropic.com", "role": "业务主机", "source": "第十三阶段 · code.claude.com", "url": "https://code.claude.com/docs/en/network-config", "note": "Anthropic 官方网络要求文档", "legacy": ["Surge/AI/Anthropic.list:4"]},
+    {"rule": "DOMAIN,trust.anthropic.com", "role": "业务主机", "source": "第十三阶段 · code.claude.com", "url": "https://code.claude.com/docs/en/network-config", "note": "Anthropic 官方网络要求文档", "legacy": ["Surge/AI/Anthropic.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,anthropic.ai", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.anthropic.com", "url": "https://www.anthropic.com/", "note": "Anthropic 官方 .ai 品牌域补全（MarkMonitor，DoH 核验）", "legacy": ["Surge/AI/Anthropic.list:6"]},
+    {"rule": "DOMAIN,support.claude.com", "role": "业务主机", "source": "第十三阶段 · code.claude.com", "url": "https://code.claude.com/docs/en/network-config", "note": "Claude Code 官方网络要求文档", "legacy": ["Surge/AI/Claude.list:7"]},
+    {"rule": "DOMAIN,academy.claude.com", "role": "业务主机", "source": "第十三阶段 · code.claude.com", "url": "https://code.claude.com/docs/en/network-config", "note": "Claude Code 官方网络要求文档", "legacy": ["Surge/AI/Claude.list:8"]}
+  ]
+}

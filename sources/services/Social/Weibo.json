@@ -1,0 +1,21 @@
+{
+  "id": "Social/Weibo",
+  "name": "微博",
+  "entry": "weibo.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Sina-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,weibo.com", "role": "入口", "source": "第一阶段补充依据 · weibo.cn", "url": "https://weibo.cn", "note": "资料或网页引用 kf.weibo.com", "legacy": ["Surge/Social/Weibo.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,weibo.cn", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · weibo.cn", "url": "https://weibo.cn", "note": "官方入口 weibo.cn", "legacy": ["Surge/Social/Weibo.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,sinaimg.cn", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · weibo.com", "url": "https://weibo.com/", "note": "微博图床、静态脚本、CDN、t.cn 短链与手机新浪域（DoH 核验）", "legacy": ["Surge/Social/Weibo.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,sinajs.cn", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · weibo.com", "url": "https://weibo.com/", "note": "微博图床、静态脚本、CDN、t.cn 短链与手机新浪域（DoH 核验）", "legacy": ["Surge/Social/Weibo.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,weibocdn.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · weibo.com", "url": "https://weibo.com/", "note": "微博图床、静态脚本、CDN、t.cn 短链与手机新浪域（DoH 核验）", "legacy": ["Surge/Social/Weibo.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,t.cn", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · weibo.com", "url": "https://weibo.com/", "note": "微博图床、静态脚本、CDN、t.cn 短链与手机新浪域（DoH 核验）", "legacy": ["Surge/Social/Weibo.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,krcom.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · weibo.com", "url": "https://weibo.com/", "note": "微博 TLS SAN 实测发现的图片/视频 CDN 与备用域补全（ns*.sina.com.cn，DoH 核验）", "legacy": ["Surge/Social/Weibo.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,wbimg.cn", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · weibo.com", "url": "https://weibo.com/", "note": "微博 TLS SAN 实测发现的图片/视频 CDN 与备用域补全（ns*.sina.com.cn，DoH 核验）", "legacy": ["Surge/Social/Weibo.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,wcdn.cn", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · weibo.com", "url": "https://weibo.com/", "note": "微博 TLS SAN 实测发现的图片/视频 CDN 与备用域补全（ns*.sina.com.cn，DoH 核验）", "legacy": ["Surge/Social/Weibo.list:10"]},
+    {"rule": "DOMAIN-SUFFIX,weibo.com.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · weibo.com", "url": "https://weibo.com/", "note": "微博 TLS SAN 实测发现的图片/视频 CDN 与备用域补全（ns*.sina.com.cn，DoH 核验）", "legacy": ["Surge/Social/Weibo.list:11"]}
+  ]
+}

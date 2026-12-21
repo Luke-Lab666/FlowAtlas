@@ -1,0 +1,16 @@
+{
+  "id": "Airlines/AirChina",
+  "name": "中国国航",
+  "entry": "airchina.com.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,airchina.com.cn", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · airchina.com.cn", "url": "https://airchina.com.cn/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Airlines/AirChina.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,airchina.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.airchina.com.cn", "url": "https://www.airchina.com.cn/", "note": "中国国际航空国际站点公式域补全（DoH 核验）", "legacy": ["Surge/Airlines/AirChina.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,airchina.us", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.airchina.com.cn", "url": "https://www.airchina.com.cn/", "note": "中国国际航空国际站点公式域补全（DoH 核验）", "legacy": ["Surge/Airlines/AirChina.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,airchina.de", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.airchina.com.cn", "url": "https://www.airchina.com.cn/", "note": "中国国际航空国际站点公式域补全（DoH 核验）", "legacy": ["Surge/Airlines/AirChina.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,airchina.co.uk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.airchina.com.cn", "url": "https://www.airchina.com.cn/", "note": "中国国际航空国际站点公式域补全（DoH 核验）", "legacy": ["Surge/Airlines/AirChina.list:5"]}
+  ]
+}

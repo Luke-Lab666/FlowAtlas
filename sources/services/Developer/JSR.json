@@ -1,0 +1,12 @@
+{
+  "id": "Developer/JSR",
+  "name": "JSR",
+  "entry": "jsr.io",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,jsr.io", "role": "入口", "source": "第十三阶段 · deno.com", "url": "https://deno.com/", "note": "Deno 与 JSR 官方包仓库域（DoH 已核验）", "legacy": ["Surge/Developer/Deno.list:3"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "China/Foxmail",
+  "name": "Foxmail",
+  "entry": "foxmail.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,foxmail.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · mail.qq.com", "url": "https://mail.qq.com/", "note": "Foxmail 官方域补全（ns*.qq.com，DoH 核验）", "legacy": ["Surge/China/QQMail.list:3"]}
+  ]
+}

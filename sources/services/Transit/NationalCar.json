@@ -1,0 +1,12 @@
+{
+  "id": "Transit/NationalCar",
+  "name": "National Car Rental",
+  "entry": "nationalcar.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,nationalcar.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.enterprise.com", "url": "https://www.enterprise.com/", "note": "Enterprise Holdings 及旗下 Alamo / National 租车官方域补全（ns*.enterprise.com，DoH 核验）", "legacy": ["Surge/Transit/Enterprise.list:5"]}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "PublicService/GovUS",
+  "name": "美国政府",
+  "entry": "www.usa.gov",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.usa.gov", "role": "入口", "source": "第七阶段 · www.usa.gov", "url": "https://www.usa.gov/", "note": "入口、引用", "legacy": ["Surge/PublicService/GovUS.list:1"]},
+    {"rule": "DOMAIN,search.usa.gov", "role": "业务主机", "source": "第七阶段 · www.usa.gov", "url": "https://www.usa.gov/", "note": "入口、引用", "legacy": ["Surge/PublicService/GovUS.list:2"]},
+    {"rule": "DOMAIN,usa.gov", "role": "业务主机", "source": "第十三阶段 · usa.gov", "url": "https://usa.gov/", "note": "HTTPS 302 跳转至 www.usa.gov", "legacy": ["Surge/PublicService/GovUS.list:3"]}
+  ]
+}

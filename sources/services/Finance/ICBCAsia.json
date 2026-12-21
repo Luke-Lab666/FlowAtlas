@@ -1,0 +1,13 @@
+{
+  "id": "Finance/ICBCAsia",
+  "name": "工银亚洲",
+  "entry": "icbcasia.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,icbcasia.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.icbc.com.cn", "url": "https://www.icbc.com.cn/", "note": "中国工商银行官方域与工银亚洲/新加坡域补全（严格排除非工行的 icbc.com，DoH 核验）", "legacy": ["Surge/Finance/ICBC.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,icbc.com.hk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.icbc.com.cn", "url": "https://www.icbc.com.cn/", "note": "中国工商银行官方域与工银亚洲/新加坡域补全（严格排除非工行的 icbc.com，DoH 核验）", "legacy": ["Surge/Finance/ICBC.list:4"]}
+  ]
+}

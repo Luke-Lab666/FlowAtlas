@@ -1,0 +1,12 @@
+{
+  "id": "AI/Augment",
+  "name": "Augment Code",
+  "entry": "augmentcode.com",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,augmentcode.com", "role": "入口", "source": "第十三阶段 · www.augmentcode.com", "url": "https://www.augmentcode.com/", "note": "Augment Code 官方域（DoH 已核验）", "legacy": ["Surge/AI/Augment.list:1"]}
+  ]
+}

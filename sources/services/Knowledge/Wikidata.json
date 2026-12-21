@@ -1,0 +1,12 @@
+{
+  "id": "Knowledge/Wikidata",
+  "name": "Wikidata",
+  "entry": "wikidata.org",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,wikidata.org", "role": "入口", "source": "第一阶段补充依据 · www.wikidata.org", "url": "https://www.wikidata.org", "note": "官方入口 www.wikidata.org", "legacy": ["Surge/Knowledge/Wikimedia.list:2"]}
+  ]
+}

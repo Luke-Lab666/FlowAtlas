@@ -1,0 +1,15 @@
+{
+  "id": "AI/Runway",
+  "name": "Runway",
+  "entry": "runway.com",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,runwayml.com", "role": "业务主机", "source": "第四阶段 · runwayml.com", "url": "https://runwayml.com", "legacy": ["Surge/AI/Runway.list:1"]},
+    {"rule": "DOMAIN,app.runwayml.com", "role": "业务主机", "source": "第四阶段 · app.runwayml.com", "url": "https://app.runwayml.com", "legacy": ["Surge/AI/Runway.list:2"]},
+    {"rule": "DOMAIN,www.runwayml.com", "role": "业务主机", "source": "第十三阶段 · www.runway.com", "url": "https://www.runway.com/", "note": "、www.runwayml.com HTTPS 301 跳转至 runway.com；HTTPS 301 跳转至 runwayml.com", "legacy": ["Surge/AI/Runway.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,runway.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · runway.com", "url": "https://runway.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/AI/Runway.list:4"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "AI/Trae",
+  "name": "Trae 国际版",
+  "entry": "trae.ai",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,trae.ai", "role": "入口", "source": "第十三阶段 · www.trae.ai", "url": "https://www.trae.ai/", "note": "Trae 国际版 AI IDE 官方域（DoH 已核验）", "legacy": ["Surge/AI/Trae.list:1"]}
+  ]
+}

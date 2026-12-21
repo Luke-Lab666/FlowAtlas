@@ -1,0 +1,16 @@
+{
+  "id": "Social/LinkedIn",
+  "name": "LinkedIn",
+  "entry": "linkedin.com",
+  "region": "global",
+  "scene": "社交",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,linkedin.com", "role": "入口", "source": "第一阶段补充依据 · www.linkedin.com", "url": "https://www.linkedin.com", "note": "官方入口 www.linkedin.com", "legacy": ["Surge/Social/LinkedIn.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,licdn.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · www.linkedin.com", "url": "https://www.linkedin.com", "note": "资料或网页引用 static.licdn.com", "legacy": ["Surge/Social/LinkedIn.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,lnkd.in", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · lnkd.in", "url": "https://lnkd.in/", "note": "lnkd.in → www.linkedin.com", "legacy": ["Surge/Social/LinkedIn.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,lynda.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.linkedin.com", "url": "https://www.linkedin.com/", "note": "LinkedIn CSP 实测关联域（Lynda / SlideShare CDN / 地区域）补全（DoH / azure-dns 核验）", "legacy": ["Surge/Social/LinkedIn.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,linkedin.at", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.linkedin.com", "url": "https://www.linkedin.com/", "note": "LinkedIn CSP 实测关联域（Lynda / SlideShare CDN / 地区域）补全（DoH / azure-dns 核验）", "legacy": ["Surge/Social/LinkedIn.list:7"]}
+  ]
+}

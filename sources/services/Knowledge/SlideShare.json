@@ -1,0 +1,13 @@
+{
+  "id": "Knowledge/SlideShare",
+  "name": "SlideShare",
+  "entry": "slideshare.net",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,slideshare.net", "role": "入口", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · www.linkedin.com", "url": "https://www.linkedin.com/", "note": "LinkedIn 旗下 SlideShare 演示文稿平台（DoH 核验）", "legacy": ["Surge/Social/LinkedIn.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,slidesharecdn.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.linkedin.com", "url": "https://www.linkedin.com/", "note": "LinkedIn CSP 实测关联域（Lynda / SlideShare CDN / 地区域）补全（DoH / azure-dns 核验）", "legacy": ["Surge/Social/LinkedIn.list:6"]}
+  ]
+}

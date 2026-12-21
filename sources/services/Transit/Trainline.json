@@ -1,0 +1,15 @@
+{
+  "id": "Transit/Trainline",
+  "name": "Trainline",
+  "entry": "thetrainline.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,thetrainline.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · thetrainline.com", "url": "https://thetrainline.com/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Transit/Trainline.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,trainline.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.thetrainline.com", "url": "https://www.thetrainline.com/", "note": "Trainline 欧洲多地区官方域补全（同 Cloudflare NS，DoH 核验）", "legacy": ["Surge/Transit/Trainline.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,trainline.eu", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.thetrainline.com", "url": "https://www.thetrainline.com/", "note": "Trainline 欧洲多地区官方域补全（同 Cloudflare NS，DoH 核验）", "legacy": ["Surge/Transit/Trainline.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,trainline.fr", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.thetrainline.com", "url": "https://www.thetrainline.com/", "note": "Trainline 欧洲多地区官方域补全（同 Cloudflare NS，DoH 核验）", "legacy": ["Surge/Transit/Trainline.list:4"]}
+  ]
+}

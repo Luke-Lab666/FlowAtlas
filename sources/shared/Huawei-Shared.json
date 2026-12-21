@@ -1,0 +1,12 @@
+{
+  "id": "@Huawei-Shared",
+  "name": "华为终端产品共用 CDN",
+  "users": ["China/Huawei", "China/Huawei-System", "China/HuaweiCloudDrive", "Shopping/HuaweiStore"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,dbankcdn.com", "role": "静态资源/CDN", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · consumer.huawei.com", "url": "https://consumer.huawei.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/China/Huawei.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,dbankcloud.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.huawei.com", "url": "https://www.huawei.com/", "note": "华为终端云服务（dbankcloud/dbankedge）、海思与国内域补全（huawei/huaweicloud-dns，DoH 核验）", "legacy": ["Surge/China/Huawei.list:11"]},
+    {"rule": "DOMAIN-SUFFIX,dbankcloud.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.huawei.com", "url": "https://www.huawei.com/", "note": "华为终端云服务（dbankcloud/dbankedge）、海思与国内域补全（huawei/huaweicloud-dns，DoH 核验）", "legacy": ["Surge/China/Huawei.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,dbankedge.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.huawei.com", "url": "https://www.huawei.com/", "note": "华为终端云服务（dbankcloud/dbankedge）、海思与国内域补全（huawei/huaweicloud-dns，DoH 核验）", "legacy": ["Surge/China/Huawei.list:13"]},
+    {"rule": "DOMAIN-SUFFIX,dbankedge.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.huawei.com", "url": "https://www.huawei.com/", "note": "华为终端云服务（dbankcloud/dbankedge）、海思与国内域补全（huawei/huaweicloud-dns，DoH 核验）", "legacy": ["Surge/China/Huawei.list:14"]}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "Media/Roku",
+  "name": "Roku",
+  "entry": "roku.com",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,roku.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · roku.com", "url": "https://roku.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Media/Roku.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,rokutime.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.roku.com", "url": "https://www.roku.com/", "note": "Roku 官方服务域补全（DoH 核验）", "legacy": ["Surge/Media/Roku.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,ravm.tv", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.roku.com", "url": "https://www.roku.com/", "note": "Roku 官方服务域补全（DoH 核验）", "legacy": ["Surge/Media/Roku.list:3"]}
+  ]
+}

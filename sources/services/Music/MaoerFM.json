@@ -1,0 +1,12 @@
+{
+  "id": "Music/MaoerFM",
+  "name": "猫耳FM",
+  "entry": "missevan.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,maoercdn.com", "role": "静态资源/CDN", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.bilibili.com", "url": "https://www.bilibili.com/", "note": "哔哩哔哩 API、短链、视频分发、B 站游戏与猫耳 FM CDN（不含海外 biliintl.com，ns1.hdslb.net / DoH 核验）", "legacy": ["Surge/Media/Bilibili.list:12"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Music/LineMusic",
+  "name": "LineMusic",
+  "entry": "music.line.me",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,music.line.me", "role": "入口", "source": "第四阶段 · music.line.me", "url": "https://music.line.me", "legacy": ["Surge/Music/LineMusic.list:1"]}
+  ]
+}

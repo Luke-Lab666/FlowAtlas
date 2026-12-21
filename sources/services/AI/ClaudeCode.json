@@ -1,0 +1,12 @@
+{
+  "id": "AI/ClaudeCode",
+  "name": "Claude Code",
+  "entry": "code.claude.com",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": ["@Anthropic-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,code.claude.com", "role": "入口", "source": "第十三阶段 · code.claude.com", "url": "https://code.claude.com/docs/en/network-config", "note": "Claude Code 官方网络要求文档", "legacy": ["Surge/AI/Claude.list:5"]}
+  ]
+}

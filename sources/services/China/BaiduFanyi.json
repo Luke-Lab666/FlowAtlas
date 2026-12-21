@@ -1,0 +1,13 @@
+{
+  "id": "China/BaiduFanyi",
+  "name": "百度翻译",
+  "entry": "fanyi.baidu.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@Baidu-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,fanyi.baidu.com", "role": "入口", "source": "第三阶段扩充 · fanyi.baidu.com", "url": "https://fanyi.baidu.com", "note": "官网入口", "legacy": ["Surge/China/Baidu.list:8"]},
+    {"rule": "DOMAIN,api.fanyi.baidu.com", "role": "接口", "source": "第三阶段扩充 · developer.baidu.com", "url": "https://developer.baidu.com/", "note": "官网或文档列出的主机", "legacy": ["Surge/China/Baidu.list:10"]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "Network/NIST",
+  "name": "NIST",
+  "entry": "time.nist.gov",
+  "region": "global",
+  "scene": null,
+  "shared": [],
+  "notes": ["E-05 批复 B：不进任何场景聚合，只提供主库"],
+  "rules": [
+    {"rule": "DOMAIN,time.nist.gov", "role": "入口", "source": "第四阶段 · www.nist.gov", "url": "https://www.nist.gov/pml/time-and-frequency-division/time-distribution/internet-time-service-its", "legacy": ["Surge/Network/NIST.list:1"]},
+    {"rule": "DOMAIN,time-a-b.nist.gov", "role": "业务主机", "source": "第四阶段 · tf.nist.gov", "url": "https://tf.nist.gov/tf-cgi/servers.cgi", "legacy": ["Surge/Network/NIST.list:2"]},
+    {"rule": "DOMAIN,time-b-b.nist.gov", "role": "业务主机", "source": "第四阶段 · tf.nist.gov", "url": "https://tf.nist.gov/tf-cgi/servers.cgi", "legacy": ["Surge/Network/NIST.list:3"]},
+    {"rule": "DOMAIN,time-a-g.nist.gov", "role": "业务主机", "source": "第四阶段 · tf.nist.gov", "url": "https://tf.nist.gov/tf-cgi/servers.cgi", "legacy": ["Surge/Network/NIST.list:4"]},
+    {"rule": "DOMAIN,time-a-wwv.nist.gov", "role": "业务主机", "source": "第四阶段 · tf.nist.gov", "url": "https://tf.nist.gov/tf-cgi/servers.cgi", "legacy": ["Surge/Network/NIST.list:5"]},
+    {"rule": "DOMAIN,time-b-g.nist.gov", "role": "业务主机", "source": "服务覆盖复查 · tf.nist.gov", "url": "https://tf.nist.gov/tf-cgi/servers.cgi", "note": "官方授时节点", "legacy": ["Surge/Network/NIST.list:6"]},
+    {"rule": "DOMAIN,time-b-wwv.nist.gov", "role": "业务主机", "source": "服务覆盖复查 · tf.nist.gov", "url": "https://tf.nist.gov/tf-cgi/servers.cgi", "note": "官方授时节点", "legacy": ["Surge/Network/NIST.list:7"]},
+    {"rule": "DOMAIN,time-c-b.nist.gov", "role": "业务主机", "source": "服务覆盖复查 · tf.nist.gov", "url": "https://tf.nist.gov/tf-cgi/servers.cgi", "note": "官方授时节点", "legacy": ["Surge/Network/NIST.list:8"]},
+    {"rule": "DOMAIN,time-c-g.nist.gov", "role": "业务主机", "source": "服务覆盖复查 · tf.nist.gov", "url": "https://tf.nist.gov/tf-cgi/servers.cgi", "note": "官方授时节点", "legacy": ["Surge/Network/NIST.list:9"]},
+    {"rule": "DOMAIN,time-c-wwv.nist.gov", "role": "业务主机", "source": "服务覆盖复查 · tf.nist.gov", "url": "https://tf.nist.gov/tf-cgi/servers.cgi", "note": "官方授时节点", "legacy": ["Surge/Network/NIST.list:10"]},
+    {"rule": "DOMAIN,time-d-b.nist.gov", "role": "业务主机", "source": "服务覆盖复查 · tf.nist.gov", "url": "https://tf.nist.gov/tf-cgi/servers.cgi", "note": "官方授时节点", "legacy": ["Surge/Network/NIST.list:11"]},
+    {"rule": "DOMAIN,time-d-g.nist.gov", "role": "业务主机", "source": "服务覆盖复查 · tf.nist.gov", "url": "https://tf.nist.gov/tf-cgi/servers.cgi", "note": "官方授时节点", "legacy": ["Surge/Network/NIST.list:12"]},
+    {"rule": "DOMAIN,time-d-wwv.nist.gov", "role": "业务主机", "source": "服务覆盖复查 · tf.nist.gov", "url": "https://tf.nist.gov/tf-cgi/servers.cgi", "note": "官方授时节点", "legacy": ["Surge/Network/NIST.list:13"]},
+    {"rule": "DOMAIN,time-e-b.nist.gov", "role": "业务主机", "source": "服务覆盖复查 · tf.nist.gov", "url": "https://tf.nist.gov/tf-cgi/servers.cgi", "note": "官方授时节点", "legacy": ["Surge/Network/NIST.list:14"]},
+    {"rule": "DOMAIN,time-e-g.nist.gov", "role": "业务主机", "source": "服务覆盖复查 · tf.nist.gov", "url": "https://tf.nist.gov/tf-cgi/servers.cgi", "note": "官方授时节点", "legacy": ["Surge/Network/NIST.list:15"]},
+    {"rule": "DOMAIN,time-e-wwv.nist.gov", "role": "业务主机", "source": "服务覆盖复查 · tf.nist.gov", "url": "https://tf.nist.gov/tf-cgi/servers.cgi", "note": "官方授时节点", "legacy": ["Surge/Network/NIST.list:16"]},
+    {"rule": "DOMAIN,time-f-g.nist.gov", "role": "业务主机", "source": "服务覆盖复查 · tf.nist.gov", "url": "https://tf.nist.gov/tf-cgi/servers.cgi", "note": "官方授时节点", "legacy": ["Surge/Network/NIST.list:17"]}
+  ]
+}

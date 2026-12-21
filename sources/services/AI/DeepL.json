@@ -1,0 +1,13 @@
+{
+  "id": "AI/DeepL",
+  "name": "DeepL",
+  "entry": "deepl.com",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": ["E-16 翻译类：DeepL 在 AI 工具，Google 翻译在国外常用"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,deepl.com", "role": "入口", "source": "第十三阶段 · www.deepl.com", "url": "https://www.deepl.com/", "note": "DeepL 官方翻译网页与开放 API（DoH 已核验）", "legacy": ["Surge/AI/DeepL.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,deepl-partners.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · www.deepl.com", "url": "https://www.deepl.com/", "note": "DeepL 官网页面实测引用第一方域补全（DoH 核验）", "legacy": ["Surge/AI/DeepL.list:2"]}
+  ]
+}

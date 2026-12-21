@@ -1,0 +1,11 @@
+# FlowAtlas · GOG（Game/GOG） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,www.gog.com
+DOMAIN,login.gog.com
+DOMAIN,api.gog.com
+DOMAIN,images.gog.com
+DOMAIN,gog.com
+DOMAIN-SUFFIX,gogalaxy.com
+DOMAIN,webinstallers.gog-statics.com
+DOMAIN,auth.gog.com
+DOMAIN,content-system.gog.com
+DOMAIN,gogalaxy.gog-statics.com

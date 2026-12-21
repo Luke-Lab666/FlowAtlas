@@ -1,0 +1,14 @@
+{
+  "id": "AI/Replit",
+  "name": "Replit",
+  "entry": "replit.com",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": ["E-16 在线 IDE 归 AI 工具还是开发工具"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,replit.com", "role": "入口", "source": "第十三阶段 · replit.com", "url": "https://replit.com/", "note": "Replit 官方开发与 AI 平台（DoH 已核验）", "legacy": ["Surge/AI/Replit.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,repl.it", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · replit.com", "url": "https://replit.com/", "note": "Replit 官方短域与静态资源 CDN 补全（DoH 核验）", "legacy": ["Surge/AI/Replit.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,replitcdn.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · replit.com", "url": "https://replit.com/", "note": "Replit 官方短域与静态资源 CDN 补全（DoH 核验）", "legacy": ["Surge/AI/Replit.list:3"]}
+  ]
+}

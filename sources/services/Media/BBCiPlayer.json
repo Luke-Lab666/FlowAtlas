@@ -1,0 +1,18 @@
+{
+  "id": "Media/BBCiPlayer",
+  "name": "BBC（含 iPlayer）",
+  "entry": "bbc.co.uk",
+  "region": "global",
+  "scene": "流媒体",
+  "shared": [],
+  "notes": ["E-13 iPlayer、Sounds 位于 bbc.co.uk 路径下"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,bbc.co.uk", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · bbc.co.uk", "url": "https://bbc.co.uk/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Media/BBCiPlayer.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,bbci.co.uk", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · bbc.co.uk", "url": "https://bbc.co.uk/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Media/BBCiPlayer.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,bbc.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · bbc.co.uk", "url": "https://bbc.co.uk/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Media/BBCiPlayer.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,bbc.net.uk", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · bbc.co.uk", "url": "https://bbc.co.uk/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Media/BBCiPlayer.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,bbc.in", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.bbc.co.uk/iplayer", "url": "https://www.bbc.co.uk/iplayer", "note": "BBC 短链与 BBC iPlayer 媒体流基础设施域补全（bbcdns.net，DoH 核验）", "legacy": ["Surge/Media/BBCiPlayer.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,bbcverticals.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.bbc.co.uk/iplayer", "url": "https://www.bbc.co.uk/iplayer", "note": "BBC 短链与 BBC iPlayer 媒体流基础设施域补全（bbcdns.net，DoH 核验）", "legacy": ["Surge/Media/BBCiPlayer.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,bidi.net.uk", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.bbc.co.uk/iplayer", "url": "https://www.bbc.co.uk/iplayer", "note": "BBC 短链与 BBC iPlayer 媒体流基础设施域补全（bbcdns.net，DoH 核验）", "legacy": ["Surge/Media/BBCiPlayer.list:7"]}
+  ]
+}

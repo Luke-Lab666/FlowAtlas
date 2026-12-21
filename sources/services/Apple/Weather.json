@@ -1,0 +1,14 @@
+{
+  "id": "Apple/Weather",
+  "name": "Apple 天气",
+  "entry": "天气 App",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,weather-data.apple.com", "role": "业务主机", "source": "第十三阶段 · developer.apple.com", "url": "https://developer.apple.com/weatherkit/", "note": "Apple 天气数据、边缘节点与 WeatherKit 官方服务主机（DoH 已核验）", "legacy": ["Surge/Apple/Weather.list:1"]},
+    {"rule": "DOMAIN,weather-edge.apple.com", "role": "业务主机", "source": "第十三阶段 · developer.apple.com", "url": "https://developer.apple.com/weatherkit/", "note": "Apple 天气数据、边缘节点与 WeatherKit 官方服务主机（DoH 已核验）", "legacy": ["Surge/Apple/Weather.list:2"]},
+    {"rule": "DOMAIN,weatherkit.apple.com", "role": "业务主机", "source": "第十三阶段 · developer.apple.com", "url": "https://developer.apple.com/weatherkit/", "note": "Apple 天气数据、边缘节点与 WeatherKit 官方服务主机（DoH 已核验）", "legacy": ["Surge/Apple/Weather.list:3"]}
+  ]
+}

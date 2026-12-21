@@ -1,0 +1,18 @@
+{
+  "id": "Productivity/Feishu",
+  "name": "飞书",
+  "entry": "feishu.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": ["@ByteDance-CN-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,feishu.cn", "role": "入口", "source": "第一阶段补充依据 · www.feishu.cn", "url": "https://www.feishu.cn/hc/zh-CN/", "note": "官方入口 www.feishu.cn", "legacy": ["Surge/Productivity/Feishu.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,feishucdn.com", "role": "静态资源/CDN", "source": "第一阶段补充依据 · www.feishu.cn", "url": "https://www.feishu.cn/hc/zh-CN/", "note": "资料或网页引用 sf3-cn.feishucdn.com", "legacy": ["Surge/Productivity/Feishu.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,feishu.net", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.feishu.cn", "url": "https://www.feishu.cn/", "note": "飞书国内辅助域、应用包与 AnyCross 集成平台（ns-mobile.bytedns.com / DoH 核验）", "legacy": ["Surge/Productivity/Feishu.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,feishuapp.cn", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.feishu.cn", "url": "https://www.feishu.cn/", "note": "飞书国内辅助域、应用包与 AnyCross 集成平台（ns-mobile.bytedns.com / DoH 核验）", "legacy": ["Surge/Productivity/Feishu.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,feishupkg.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.feishu.cn", "url": "https://www.feishu.cn/", "note": "飞书国内辅助域、应用包与 AnyCross 集成平台（ns-mobile.bytedns.com / DoH 核验）", "legacy": ["Surge/Productivity/Feishu.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,anycross.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.feishu.cn", "url": "https://www.feishu.cn/", "note": "飞书国内辅助域、应用包与 AnyCross 集成平台（ns-mobile.bytedns.com / DoH 核验）", "legacy": ["Surge/Productivity/Feishu.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,feishudoc.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.feishu.cn", "url": "https://www.feishu.cn/", "note": "飞书 CSP 实测静态资源与文档域补全（DoH 核验）", "legacy": ["Surge/Productivity/Feishu.list:8"]}
+  ]
+}

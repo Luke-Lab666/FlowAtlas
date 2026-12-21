@@ -1,0 +1,13 @@
+{
+  "id": "Transit/Lyft",
+  "name": "Lyft",
+  "entry": "lyft.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,lyft.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · lyft.com", "url": "https://lyft.com/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Transit/Lyft.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,lyft.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.lyft.com", "url": "https://www.lyft.com/", "note": "Lyft 官方基础设施域 lyft.net 补全（DoH 核验）", "legacy": ["Surge/Transit/Lyft.list:2"]}
+  ]
+}

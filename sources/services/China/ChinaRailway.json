@@ -1,0 +1,12 @@
+{
+  "id": "China/ChinaRailway",
+  "name": "中国国家铁路集团",
+  "entry": "china-railway.com.cn",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,china-railway.com.cn", "role": "入口", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.12306.cn", "url": "https://www.12306.cn/", "note": "中国铁路 12306 客运、95306 货运与国铁集团官网（DoH 核验）", "legacy": ["Surge/China/ChinaRail.list:3"]}
+  ]
+}

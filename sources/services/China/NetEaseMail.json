@@ -1,0 +1,23 @@
+{
+  "id": "China/NetEaseMail",
+  "name": "网易邮箱",
+  "entry": "yeah.net",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,mail.163.com", "role": "业务主机", "source": "第三阶段扩充 · mail.163.com", "url": "https://mail.163.com", "note": "官网入口", "legacy": ["Surge/China/NetEaseMail.list:1"]},
+    {"rule": "DOMAIN,email.163.com", "role": "业务主机", "source": "第三阶段扩充 · email.163.com", "url": "https://email.163.com", "note": "官网入口", "legacy": ["Surge/China/NetEaseMail.list:2"]},
+    {"rule": "DOMAIN,iplocator.mail.163.com", "role": "业务主机", "source": "服务覆盖复查 · mail.yeah.net", "url": "https://mail.yeah.net", "note": "官网链接或资源引用", "legacy": ["Surge/China/NetEaseMail.list:3"]},
+    {"rule": "DOMAIN,ir3.mail.163.com", "role": "业务主机", "source": "服务覆盖复查 · email.163.com", "url": "https://email.163.com", "note": "官网链接或资源引用", "legacy": ["Surge/China/NetEaseMail.list:4"]},
+    {"rule": "DOMAIN,mimg.127.net", "role": "业务主机", "source": "服务覆盖复查 · email.163.com", "url": "https://email.163.com", "note": "官网链接或资源引用", "legacy": ["Surge/China/NetEaseMail.list:5"]},
+    {"rule": "DOMAIN,r.mail.163.com", "role": "业务主机", "source": "服务覆盖复查 · email.163.com", "url": "https://email.163.com", "note": "官网链接或资源引用", "legacy": ["Surge/China/NetEaseMail.list:6"]},
+    {"rule": "DOMAIN,scanlogin.mail.163.com", "role": "业务主机", "source": "服务覆盖复查 · email.163.com", "url": "https://email.163.com", "note": "官网链接或资源引用", "legacy": ["Surge/China/NetEaseMail.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,yeah.net", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · yeah.net", "url": "https://yeah.net/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/China/NetEaseMail.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,126.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · mail.163.com", "url": "https://mail.163.com/", "note": "网易 126/188 邮箱升级完整后缀及 VIP/企业邮箱主机补全（ns*.166.com / nease.net，DoH 核验）", "legacy": ["Surge/China/NetEaseMail.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,188.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · mail.163.com", "url": "https://mail.163.com/", "note": "网易 126/188 邮箱升级完整后缀及 VIP/企业邮箱主机补全（ns*.166.com / nease.net，DoH 核验）", "legacy": ["Surge/China/NetEaseMail.list:10"]},
+    {"rule": "DOMAIN,vip.163.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · mail.163.com", "url": "https://mail.163.com/", "note": "网易 126/188 邮箱升级完整后缀及 VIP/企业邮箱主机补全（ns*.166.com / nease.net，DoH 核验）", "legacy": ["Surge/China/NetEaseMail.list:11"]},
+    {"rule": "DOMAIN,ym.163.com", "role": "业务主机", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · mail.163.com", "url": "https://mail.163.com/", "note": "网易 126/188 邮箱升级完整后缀及 VIP/企业邮箱主机补全（ns*.166.com / nease.net，DoH 核验）", "legacy": ["Surge/China/NetEaseMail.list:12"]}
+  ]
+}

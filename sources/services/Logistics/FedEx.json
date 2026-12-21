@@ -1,0 +1,15 @@
+{
+  "id": "Logistics/FedEx",
+  "name": "FedEx",
+  "entry": "fedex.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [".tnt.com：E", ".tnt.com：-", ".tnt.com：1", ".tnt.com：2", ".tnt.com： ", ".tnt.com：T", ".tnt.com：N", ".tnt.com：T", ".tnt.com： ", ".tnt.com：已", ".tnt.com：并", ".tnt.com：入", ".tnt.com： ", ".tnt.com：F", ".tnt.com：e", ".tnt.com：d", ".tnt.com：E", ".tnt.com：x", ".tnt.com：，", ".tnt.com：是", ".tnt.com：否", ".tnt.com：仍", ".tnt.com：有", ".tnt.com：独", ".tnt.com：立", ".tnt.com：入", ".tnt.com：口"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,fedex.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第三批：航空 / 交通 / 旅行 / 餐饮 / 物流 / 政务） · fedex.com", "url": "https://fedex.com/", "note": "单品牌/单机构独占主域由精确主机升级为完整后缀（DoH 核验）", "legacy": ["Surge/Logistics/FedEx.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,fedex.ca", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.fedex.com", "url": "https://www.fedex.com/", "note": "FedEx 地区站及旗下 TNT 官方域补全（*.dns.fedex.com，DoH 核验）", "legacy": ["Surge/Logistics/FedEx.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,fedex.co.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.fedex.com", "url": "https://www.fedex.com/", "note": "FedEx 地区站及旗下 TNT 官方域补全（*.dns.fedex.com，DoH 核验）", "legacy": ["Surge/Logistics/FedEx.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,tnt.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.fedex.com", "url": "https://www.fedex.com/", "note": "FedEx 地区站及旗下 TNT 官方域补全（*.dns.fedex.com，DoH 核验）", "legacy": ["Surge/Logistics/FedEx.list:4"]}
+  ]
+}

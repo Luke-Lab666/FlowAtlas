@@ -1,0 +1,13 @@
+{
+  "id": "PublicService/GovSG",
+  "name": "新加坡政府",
+  "entry": "www.gov.sg",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,www.gov.sg", "role": "入口", "source": "第七阶段 · www.gov.sg", "url": "https://www.gov.sg/", "note": "入口", "legacy": ["Surge/PublicService/GovSG.list:1"]},
+    {"rule": "DOMAIN,gov.sg", "role": "业务主机", "source": "第十三阶段 · gov.sg", "url": "https://gov.sg/", "note": "HTTPS 301 跳转至 www.gov.sg", "legacy": ["Surge/PublicService/GovSG.list:2"]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "Google/Patents",
+  "name": "Google 专利",
+  "entry": "patents.google.com",
+  "region": "global",
+  "scene": "国外常用",
+  "shared": ["@Google-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,patents.google.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · www.google.com", "url": "https://www.google.com/", "note": "Google 各地区搜索 ccTLD 升级完整后缀，并补全官方短链与核心入口（DoH / NS 核验）", "legacy": ["Surge/Google/Search.list:71"]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "Game/FinalFantasyXIV",
+  "name": "FinalFantasyXIV",
+  "entry": "finalfantasyxiv.com",
+  "region": "global",
+  "scene": "游戏",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,finalfantasyxiv.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · finalfantasyxiv.com", "url": "https://finalfantasyxiv.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Game/FinalFantasyXIV.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,ffxiv.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.finalfantasyxiv.com", "url": "https://www.finalfantasyxiv.com/", "note": "最终幻想 14 官方短域 ffxiv.com 补全（DoH 核验）", "legacy": ["Surge/Game/FinalFantasyXIV.list:2"]}
+  ]
+}

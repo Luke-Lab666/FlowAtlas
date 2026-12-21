@@ -1,0 +1,12 @@
+{
+  "id": "Apple/AppStoreConnect",
+  "name": "App Store Connect",
+  "entry": "appstoreconnect.apple.com",
+  "region": "global",
+  "scene": "开发工具",
+  "shared": ["@Apple-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,appstoreconnect.apple.com", "role": "入口", "source": "第一阶段补充依据 · appstoreconnect.apple.com", "url": "https://appstoreconnect.apple.com", "note": "官方入口 appstoreconnect.apple.com", "legacy": ["Surge/Apple/Developer.list:2"]}
+  ]
+}

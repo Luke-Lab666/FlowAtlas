@@ -1,0 +1,13 @@
+{
+  "id": "AI/Hunyuan",
+  "name": "腾讯混元",
+  "entry": "hunyuan.tencent.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN,hunyuan.tencent.com", "role": "入口", "source": "第八阶段 · hunyuan.tencent.com", "url": "https://hunyuan.tencent.com/", "legacy": ["Surge/AI/Hunyuan.list:1"]},
+    {"rule": "DOMAIN,api.hunyuan.tencent.com", "role": "接口", "source": "第八阶段 · hunyuan.tencent.com", "url": "https://hunyuan.tencent.com/", "legacy": ["Surge/AI/Hunyuan.list:2"]}
+  ]
+}

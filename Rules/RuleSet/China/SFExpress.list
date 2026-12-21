@@ -1,0 +1,6 @@
+# FlowAtlas · 顺丰速运（China/SFExpress） · 由 sources/ 自动生成，请勿手改 · RULE-SET
+DOMAIN,www.sf-express.com
+DOMAIN,open.sf-express.com
+DOMAIN,ucmp.sf-express.com
+DOMAIN-SUFFIX,sf-tech.com.cn
+DOMAIN-SUFFIX,sf-express.com.cn

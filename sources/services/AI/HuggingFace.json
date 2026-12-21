@@ -1,0 +1,16 @@
+{
+  "id": "AI/HuggingFace",
+  "name": "HuggingFace",
+  "entry": "huggingface.co",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": [],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,huggingface.co", "role": "入口", "source": "第一阶段补充依据 · huggingface.co", "url": "https://huggingface.co", "note": "官方入口 huggingface.co", "legacy": ["Surge/AI/HuggingFace.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,hf.co", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · hf.co", "url": "https://hf.co", "note": "hf.co → huggingface.co", "legacy": ["Surge/AI/HuggingFace.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,hf.space", "role": "官方域名（含子域）", "source": "第一阶段补充依据 · huggingface.co", "url": "https://huggingface.co/docs/hub/spaces-embed", "note": "资料或网页引用 hf.space", "legacy": ["Surge/AI/HuggingFace.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,huggingface.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · huggingface.co", "url": "https://huggingface.co/", "note": "Hugging Face .com 域与旗下 Gradio 官方域补全（DoH 核验）", "legacy": ["Surge/AI/HuggingFace.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,gradio.app", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（AI / Developer / Cloud / Network / Knowledge / SpeedTest） · huggingface.co", "url": "https://huggingface.co/", "note": "Hugging Face .com 域与旗下 Gradio 官方域补全（DoH 核验）", "legacy": ["Surge/AI/HuggingFace.list:5"]}
+  ]
+}

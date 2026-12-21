@@ -1,0 +1,12 @@
+{
+  "id": "AI/Sora",
+  "name": "Sora",
+  "entry": "sora.com",
+  "region": "global",
+  "scene": "AI 工具",
+  "shared": ["@OpenAI-Shared"],
+  "notes": [],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,sora.com", "role": "入口", "source": "第十三阶段 · sora.com", "url": "https://sora.com/", "note": "OpenAI Sora 官方独立域（DoH 已核验）", "legacy": ["Surge/AI/OpenAI.list:6"]}
+  ]
+}

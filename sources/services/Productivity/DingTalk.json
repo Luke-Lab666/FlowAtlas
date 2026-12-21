@@ -1,0 +1,20 @@
+{
+  "id": "Productivity/DingTalk",
+  "name": "钉钉",
+  "entry": "dingtalk.com",
+  "region": "cn",
+  "scene": "国内直连",
+  "shared": [],
+  "notes": [".qwenwork.cn：E", ".qwenwork.cn：-", ".qwenwork.cn：1", ".qwenwork.cn：2", ".qwenwork.cn： ", ".qwenwork.cn：与", ".qwenwork.cn：钉", ".qwenwork.cn：钉", ".qwenwork.cn：的", ".qwenwork.cn：关", ".qwenwork.cn：系", ".qwenwork.cn：待", ".qwenwork.cn：核"],
+  "rules": [
+    {"rule": "DOMAIN-SUFFIX,dingtalk.com", "role": "入口", "source": "第一阶段补充依据 · www.dingtalk.com", "url": "https://www.dingtalk.com", "note": "官方入口 www.dingtalk.com", "legacy": ["Surge/Productivity/DingTalk.list:1"]},
+    {"rule": "DOMAIN-SUFFIX,dingtalkapps.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.dingtalk.com", "url": "https://www.dingtalk.com/", "note": "钉钉应用、国内域、短链与来往历史域（ns4.taobao.com / ns1.alibabadns.com 核验）", "legacy": ["Surge/Productivity/DingTalk.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,dingtalk.cn", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.dingtalk.com", "url": "https://www.dingtalk.com/", "note": "钉钉应用、国内域、短链与来往历史域（ns4.taobao.com / ns1.alibabadns.com 核验）", "legacy": ["Surge/Productivity/DingTalk.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,dingtalk.net", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.dingtalk.com", "url": "https://www.dingtalk.com/", "note": "钉钉应用、国内域、短链与来往历史域（ns4.taobao.com / ns1.alibabadns.com 核验）", "legacy": ["Surge/Productivity/DingTalk.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,ddurl.to", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.dingtalk.com", "url": "https://www.dingtalk.com/", "note": "钉钉应用、国内域、短链与来往历史域（ns4.taobao.com / ns1.alibabadns.com 核验）", "legacy": ["Surge/Productivity/DingTalk.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,laiwang.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.dingtalk.com", "url": "https://www.dingtalk.com/", "note": "钉钉应用、国内域、短链与来往历史域（ns4.taobao.com / ns1.alibabadns.com 核验）", "legacy": ["Surge/Productivity/DingTalk.list:6"]},
+    {"rule": "DOMAIN-SUFFIX,dingtalk.jp", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.dingtalk.com", "url": "https://www.dingtalk.com/", "note": "钉钉官方备用域与官网引用生态域补全（alibabadns / taobao.com，DoH 核验）", "legacy": ["Surge/Productivity/DingTalk.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,dingtalk.com.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.dingtalk.com", "url": "https://www.dingtalk.com/", "note": "钉钉官方备用域与官网引用生态域补全（alibabadns / taobao.com，DoH 核验）", "legacy": ["Surge/Productivity/DingTalk.list:8"]},
+    {"rule": "DOMAIN-SUFFIX,qwenwork.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.dingtalk.com", "url": "https://www.dingtalk.com/", "note": "钉钉官方备用域与官网引用生态域补全（alibabadns / taobao.com，DoH 核验）", "legacy": ["Surge/Productivity/DingTalk.list:9"]}
+  ]
+}
