@@ -25,6 +25,7 @@ jobs:
         run: |
           python3 -m unittest discover -s tools -v
           python3 tools/audit.py
+          python3 tools/compat.py
           python3 tools/build.py --output dist
           (cd dist && sha256sum --check SHA256SUMS)
       - name: Compare all published lists with main

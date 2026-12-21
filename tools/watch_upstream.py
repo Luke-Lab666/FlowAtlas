@@ -12,11 +12,12 @@ import time
 import urllib.request
 from pathlib import Path
 
+import atlas
 import boundaries
 import check
 import dns_report
 
-USER_AGENT = "FlowAtlas/1.1 (+https://github.com/Luke-Lab666/FlowAtlas)"
+USER_AGENT = "FlowAtlas/4.0 (+https://github.com/Luke-Lab666/FlowAtlas)"
 APPLE_APNS_URL = "https://support.apple.com/en-us/102266"
 GITHUB_META_URL = "https://api.github.com/meta"
 ANTIGRAVITY_NET_URL = "https://antigravity.google/docs/business/networking/"
@@ -75,6 +76,19 @@ def load_stale_dns_hosts(root):
 
 
 
+
+def service_lines(base, sid):
+    """监测对象从 sources/ 读取：迁移后 APNs 网段在 Apple 系统服务，Actions 主机在 GitHub。"""
+    path = base / atlas.SOURCES / "services" / f"{sid}.json"
+    return [r["rule"] for r in json.loads(path.read_text(encoding="utf-8"))["rules"]]
+
+
+def atlas_rules(base):
+    """全部主库与共享源规则，形如 check.load_rules 的 {值: (类型, 来源文件)}。"""
+    a = atlas.Atlas(base)
+    return {v: (k, f"sources/{'shared/' + s[1:] if s.startswith('@') else 'services/' + s}.json")
+            for v, (k, s) in a.owner.items()}
+
 def fetch_text(url, *, headers=None, timeout=20):
     req_headers = {"User-Agent": USER_AGENT}
     if headers:
@@ -117,7 +131,7 @@ def parse_apple_apns_cidrs(html):
 def check_apple_apns(html, *, root=None):
     base = check.ROOT if root is None else root
     upstream = set(parse_apple_apns_cidrs(html))
-    local_lines = (base / "Surge/Apple/Push.list").read_text(encoding="utf-8").splitlines()
+    local_lines = service_lines(base, "Apple/Apple-System")
     local = {l.split(",")[1] for l in local_lines if l.startswith("IP-CIDR")}
     return sorted(upstream - local), sorted(local - upstream)
 
@@ -145,16 +159,9 @@ def parse_github_actions_hosts(meta_json):
 def check_github_meta(meta_json, *, root=None):
     base = check.ROOT if root is None else root
     up_storage, up_compute = parse_github_actions_hosts(meta_json)
-    loc_storage = {
-        l.split(",")[1]
-        for l in (base / "Surge/Developer/GitHubActionsStorage.list").read_text(encoding="utf-8").splitlines()
-        if l.startswith("DOMAIN,")
-    }
-    loc_compute = {
-        l.split(",")[1]
-        for l in (base / "Surge/Developer/GitHubActionsCompute.list").read_text(encoding="utf-8").splitlines()
-        if l.startswith("DOMAIN,")
-    }
+    hosts = {l.split(",")[1] for l in service_lines(base, "Developer/GitHub") if l.startswith("DOMAIN,")}
+    loc_storage = {h for h in hosts if GH_STORAGE_RE.fullmatch(h)}
+    loc_compute = {h for h in hosts if GH_COMPUTE_RE.fullmatch(h)}
     added = sorted((set(up_storage) - loc_storage) | (set(up_compute) - loc_compute))
     removed = sorted((loc_storage - set(up_storage)) | (loc_compute - set(up_compute)))
     return added, removed
@@ -170,7 +177,7 @@ def parse_antigravity_hosts(html):
 def check_antigravity(html, *, root=None):
     base = check.ROOT if root is None else root
     upstream = set(parse_antigravity_hosts(html))
-    local_lines = (base / "Surge/AI/Antigravity.list").read_text(encoding="utf-8").splitlines()
+    local_lines = service_lines(base, "AI/Antigravity")
     local_exact = {l.split(",")[1] for l in local_lines if l.startswith("DOMAIN,")}
     local_suffixes = {l.split(",")[1] for l in local_lines if l.startswith("DOMAIN-SUFFIX,")}
 
@@ -186,10 +193,13 @@ def check_antigravity(html, *, root=None):
 
 def check_dns_anomalies(*, root=None, provider="google"):
     base = check.ROOT if root is None else root
-    rules = check.load_rules(root=base)
-    samples = check.load_samples(rules, root=base)
+    legacy = check.load_rules(root=base)
+    rules = atlas_rules(base)
+    samples = check.load_samples(legacy, root=base)
     stale = set(load_stale_dns_hosts(base))
-    rows, probes = dns_report.observe(dns_report.query_rules(rules, promoted=True), samples, doh=provider)
+    targets = dns_report.query_rules(legacy, promoted=True)
+    targets.update(rules)  # 新结构全部规则（含覆盖补缺），旧细分与根后缀保留
+    rows, probes = dns_report.observe(targets, samples, doh=provider)
     if not any(row[-1] == "已解析" for row in rows):
         raise ValueError("未取得有效的 DNS 响应")
     rows, probes, _ = dns_report.confirm(rows, probes, provider)
@@ -236,9 +246,9 @@ def main():
         gh_headers["Authorization"] = f"Bearer {gh_token}"
 
     checks = (
-        ("Apple APNs 官方 IP 网段（Surge/Apple/Push.list）", APPLE_APNS_URL, {}, check_apple_apns),
-        ("GitHub Actions 官方主机清单（GitHubActionsStorage / Compute）", GITHUB_META_URL, gh_headers, check_github_meta),
-        ("Google Antigravity 官方网络清单（Surge/AI/Antigravity.list）", ANTIGRAVITY_NET_URL, {}, check_antigravity),
+        ("Apple APNs 官方 IP 网段（sources/services/Apple/Apple-System.json）", APPLE_APNS_URL, {}, check_apple_apns),
+        ("GitHub Actions 官方主机清单（sources/services/Developer/GitHub.json）", GITHUB_META_URL, gh_headers, check_github_meta),
+        ("Google Antigravity 官方网络清单（sources/services/AI/Antigravity.json）", ANTIGRAVITY_NET_URL, {}, check_antigravity),
     )
     for title, url, headers, checker in checks:
         try:

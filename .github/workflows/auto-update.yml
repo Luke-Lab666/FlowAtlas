@@ -19,7 +19,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     permissions:
       contents: write
     outputs:
@@ -45,44 +45,39 @@ jobs:
       - name: Refresh optional ChatGPT voice addresses
         run: python3 -B tools/voice_ip.py --write
 
-      - name: Refresh catalogs, validate, and push if changed
+      - name: Fetch upstream rule lists and rebuild the coverage matrix
+        run: python3 -B tools/coverage.py --fetch --write
+
+      - name: Rebuild, validate, write changelog and push only if data changed
         id: commit
         run: |
           set -euo pipefail
-          if git diff --quiet; then
+          if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard)" ]; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "IP 数据源无变化，跳过提交。"
+            echo "官方数据与上游覆盖均无变化，跳过发布。"
             exit 0
           fi
 
           python3 -B tools/build.py --refresh
           python3 -B -m unittest discover -s tools -v
           python3 -B tools/audit.py
+          python3 -B tools/compat.py
           python3 -B tools/build.py --output dist
           (cd dist && sha256sum --check SHA256SUMS)
           python3 -B tools/build_pages.py --output _site
           rm -rf dist _site
 
-          parts=()
-          if ! git diff --quiet Regions/APNIC/; then
-            serial=$(python3 -B -c "import json; print(json.load(open('Regions/APNIC/manifest.json'))['serial'])")
-            parts+=("APNIC ${serial}")
+          if ! summary=$(python3 -B tools/changelog.py); then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            git checkout -- .
+            echo "只有派生格式变化，没有数据变化，跳过发布。"
+            exit 0
           fi
-          if ! git diff --quiet Surge/Social/Telegram.list; then
-            parts+=("Telegram CIDR")
-          fi
-          if ! git diff --quiet tools/google_ip.json; then
-            parts+=("Google-IP")
-          fi
-          if ! git diff --quiet tools/voice_ip.json; then
-            parts+=("ChatGPT-Voice-IP")
-          fi
-          summary=$(IFS=' + '; echo "${parts[*]:-official feeds}")
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "chore(auto): update ${summary}"
+          git commit -m "chore(auto): ${summary}"
           git push origin HEAD:main
           echo "changed=true" >> "$GITHUB_OUTPUT"
 

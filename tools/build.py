@@ -143,6 +143,8 @@ def export(folder, rules, documented, details, bundle_outputs=None):
         "Surge-DomainSet.zip": domainset_bundles,
         "Surge-Specific.zip": {n: (ROOT / n).read_bytes() for _, n in set(details.values())},
         "Surge-APNIC.zip": ip_files,
+        "FlowAtlas-Rules.zip": {p.relative_to(ROOT).as_posix(): p.read_bytes() for p in (ROOT / "Rules").rglob("*.list")},
+        "FlowAtlas-Scenes.zip": {p.relative_to(ROOT).as_posix(): p.read_bytes() for p in (ROOT / "Scenes").rglob("*.list")},
     }
     sums = [f"{archive(folder / file, contents)}  {file}\n" for file, contents in packages.items()]
     (folder / "SHA256SUMS").write_text("".join(sums), encoding="ascii")
