@@ -7,6 +7,7 @@
   "shared": [],
   "notes": [],
   "rules": [
-    {"rule": "DOMAIN-SUFFIX,nbc.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.peacocktv.com", "url": "https://www.peacocktv.com/", "note": "Peacock / NBCUniversal 官方主域补全（页面实测引用，DoH 核验）", "legacy": ["Surge/Media/Peacock.list:4"]}
+    {"rule": "DOMAIN-SUFFIX,nbc.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.peacocktv.com", "url": "https://www.peacocktv.com/", "note": "Peacock / NBCUniversal 官方主域补全（页面实测引用，DoH 核验）", "legacy": ["Surge/Media/Peacock.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,nbc.co", "role": "官方域名（含子域）", "source": "覆盖对照补缺 · https://www.nbc.com/", "url": "https://www.nbc.com/", "note": "官方入口页引用 adm.nbc.co；上游 blackmatrix7:NBC 收录"}
   ]
 }

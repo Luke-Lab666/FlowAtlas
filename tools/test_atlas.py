@@ -38,14 +38,14 @@ class AtlasTest(unittest.TestCase):
             ids, shared = self.atlas.scene_members(scene)
             expected = [r["rule"] for s in ids for r in self.atlas.services[s]["rules"]]
             expected += [r["rule"] for ref in shared for r in self.atlas.shared[ref]["rules"]]
-            body = self.files[f"Scenes/RuleSet/{slug}.list"].splitlines()[1:]
+            body = self.files[f"Scenes/RuleSet/{slug}.list"].splitlines()
             self.assertEqual(body, expected, scene)
 
     def test_scenes_do_not_overlap(self):
         seen = {}
         for rel, text in self.files.items():
             if rel.startswith("Scenes/RuleSet/"):
-                for line in text.splitlines()[1:]:
+                for line in text.splitlines():
                     self.assertNotIn(line, seen, f"{rel} 与 {seen.get(line)} 重叠")
                     seen[line] = rel
 
@@ -63,12 +63,10 @@ class AtlasTest(unittest.TestCase):
 
     def test_format_rules(self):
         for rel, text in self.files.items():
+            if not rel.endswith(".list"):
+                continue
+            self.assertTrue(text.isascii() and text.endswith("\n") and "#" not in text, rel)
             lines = text.splitlines()
-            if rel.startswith(("Rules/", "Scenes/")):
-                self.assertTrue(lines[0].startswith("# FlowAtlas"), rel)
-                kind = "DOMAIN-SET" if "/DomainSet/" in rel else "RULE-SET"
-                self.assertTrue(lines[0].endswith(kind), rel)
-                lines = lines[1:]
             self.assertTrue(lines, rel)
             for line in lines:
                 if "/DomainSet/" in rel:

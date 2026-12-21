@@ -8,6 +8,7 @@
   "notes": [],
   "rules": [
     {"rule": "DOMAIN-SUFFIX,smzdm.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · smzdm.com", "url": "https://smzdm.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Shopping/SMZDM.list:1"]},
-    {"rule": "DOMAIN-SUFFIX,zdmimg.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.smzdm.com", "url": "https://www.smzdm.com/", "note": "什么值得买图片 CDN 补全（DoH 核验）", "legacy": ["Surge/Shopping/SMZDM.list:2"]}
+    {"rule": "DOMAIN-SUFFIX,zdmimg.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.smzdm.com", "url": "https://www.smzdm.com/", "note": "什么值得买图片 CDN 补全（DoH 核验）", "legacy": ["Surge/Shopping/SMZDM.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,zhidemai.com", "role": "官方域名（含子域）", "source": "覆盖对照补缺 · https://www.smzdm.com/", "url": "https://www.smzdm.com/", "note": "官方入口页引用 www.zhidemai.com；上游 blackmatrix7:SMZDM 收录"}
   ]
 }

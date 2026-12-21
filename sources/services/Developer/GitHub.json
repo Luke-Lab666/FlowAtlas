@@ -189,6 +189,7 @@
     {"rule": "DOMAIN,productionresultssa198.blob.core.windows.net", "role": "第三方 CDN/托管：由GitHub实际使用（2②）", "source": "第十一阶段 · api.github.com", "url": "https://api.github.com/meta", "legacy": ["Surge/Developer/GitHubActionsStorage.list:139"]},
     {"rule": "DOMAIN,productionresultssa199.blob.core.windows.net", "role": "第三方 CDN/托管：由GitHub实际使用（2②）", "source": "第十一阶段 · api.github.com", "url": "https://api.github.com/meta", "legacy": ["Surge/Developer/GitHubActionsStorage.list:140"]},
     {"rule": "DOMAIN,fulcio.githubapp.com", "role": "业务主机", "source": "第十一阶段 · api.github.com", "url": "https://api.github.com/meta", "legacy": ["Surge/Developer/GitHubAttestations.list:1"]},
-    {"rule": "DOMAIN,timestamp.githubapp.com", "role": "业务主机", "source": "第十一阶段 · api.github.com", "url": "https://api.github.com/meta", "legacy": ["Surge/Developer/GitHubAttestations.list:2"]}
+    {"rule": "DOMAIN,timestamp.githubapp.com", "role": "业务主机", "source": "第十一阶段 · api.github.com", "url": "https://api.github.com/meta", "legacy": ["Surge/Developer/GitHubAttestations.list:2"]},
+    {"rule": "DOMAIN-SUFFIX,thegithubshop.com", "role": "官方域名（含子域）", "source": "覆盖对照补缺 · https://github.com/", "url": "https://github.com/", "note": "官方入口页引用 thegithubshop.com；上游 blackmatrix7:GitHub 收录"}
   ]
 }

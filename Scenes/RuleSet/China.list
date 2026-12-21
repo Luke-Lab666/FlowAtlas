@@ -1,4 +1,3 @@
-# FlowAtlas 场景聚合 · 国内直连 · 274 份主库 · 由 sources/ 自动生成，请勿手改 · RULE-SET
 DOMAIN-SUFFIX,coze.cn
 DOMAIN-SUFFIX,deepseek.com
 DOMAIN-SUFFIX,doubao.com
@@ -68,6 +67,7 @@ DOMAIN,suggestion.baidu.com
 DOMAIN,mbd.baidu.com
 DOMAIN-SUFFIX,baidu.cn
 DOMAIN-SUFFIX,baidu.com.cn
+DOMAIN-SUFFIX,baidu-img.cn
 DOMAIN,baike.baidu.com
 DOMAIN,developer.baidu.com
 DOMAIN,fanyi.baidu.com
@@ -316,6 +316,8 @@ DOMAIN-SUFFIX,xunlei.cn
 DOMAIN-SUFFIX,kanimg.com
 DOMAIN-SUFFIX,onethingcloud.com
 DOMAIN-SUFFIX,onethingpcs.com
+DOMAIN-SUFFIX,88cdn.com
+DOMAIN-SUFFIX,thunderurl.com
 DOMAIN-SUFFIX,myapp.com
 DOMAIN-SUFFIX,iqoo.com
 DOMAIN,dashscope.aliyuncs.com
@@ -434,6 +436,7 @@ DOMAIN-SUFFIX,alipaydev.com
 DOMAIN-SUFFIX,alipaydns.com
 DOMAIN-SUFFIX,koubei.com
 DOMAIN-SUFFIX,zmxy.com.cn
+DOMAIN-SUFFIX,alipay.net
 DOMAIN-SUFFIX,antgroup.com
 DOMAIN-SUFFIX,antfin.com
 DOMAIN-SUFFIX,antfin-inc.com
@@ -456,6 +459,8 @@ DOMAIN-SUFFIX,cmbimg.com
 DOMAIN-SUFFIX,baifubao.com
 DOMAIN-SUFFIX,icbc.com.cn
 DOMAIN-SUFFIX,icbc-ltd.com
+DOMAIN-SUFFIX,95588.com
+DOMAIN-SUFFIX,95588.com.cn
 DOMAIN-SUFFIX,jdpay.com
 DOMAIN-SUFFIX,wangyin.com
 DOMAIN-SUFFIX,baitiao.com
@@ -580,6 +585,7 @@ DOMAIN-SUFFIX,douyucdn2.cn
 DOMAIN-SUFFIX,douyuscdn.com
 DOMAIN-SUFFIX,douyutv.com
 DOMAIN-SUFFIX,edgesrv.com
+DOMAIN-SUFFIX,douyu.tv
 DOMAIN-SUFFIX,fanxing.com
 DOMAIN,www.huya.com
 DOMAIN,huya.com
@@ -773,6 +779,7 @@ DOMAIN-SUFFIX,pddugc.com
 DOMAIN-SUFFIX,duoduocdn.com
 DOMAIN-SUFFIX,smzdm.com
 DOMAIN-SUFFIX,zdmimg.com
+DOMAIN-SUFFIX,zhidemai.com
 DOMAIN-SUFFIX,suning.com
 DOMAIN-SUFFIX,suning.cn
 DOMAIN-SUFFIX,suningcloud.com
@@ -789,6 +796,7 @@ DOMAIN-SUFFIX,tmall.hk
 DOMAIN-SUFFIX,vip.com
 DOMAIN-SUFFIX,vipstatic.com
 DOMAIN-SUFFIX,appsimg.com
+DOMAIN-SUFFIX,appvipshop.com
 DOMAIN-SUFFIX,goofish.com
 DOMAIN-SUFFIX,xiaomiyoupin.com
 DOMAIN,qzone.qq.com
@@ -867,6 +875,9 @@ DOMAIN-SUFFIX,17u.cn
 DOMAIN-SUFFIX,17u.com
 DOMAIN-SUFFIX,17usoft.com
 DOMAIN-SUFFIX,ly.cn
+DOMAIN-SUFFIX,40017.cn
+DOMAIN-SUFFIX,elong.com
+DOMAIN-SUFFIX,elongstatic.com
 DOMAIN-SUFFIX,tujia.com
 DOMAIN-SUFFIX,tujia.cn
 DOMAIN,openauth.baidu.com

@@ -1,4 +1,3 @@
-# FlowAtlas · AdGuard DNS（Network/AdGuardDNS） · 由 sources/ 自动生成，请勿手改 · RULE-SET
 DOMAIN-SUFFIX,adguard-dns.com
 DOMAIN-SUFFIX,adguard-dns.io
 IP-CIDR,94.140.14.14/32,no-resolve

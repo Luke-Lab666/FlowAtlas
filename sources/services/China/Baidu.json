@@ -18,6 +18,7 @@
     {"rule": "DOMAIN,suggestion.baidu.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.baidu.com", "url": "https://www.baidu.com/", "note": "百度静态资源 CDN、BOS 对象存储、Hao123、Shifen 与核心登录/搜索建议主机（ns1.baidu.com / DoH 核验）", "legacy": ["Surge/China/Baidu.list:26"]},
     {"rule": "DOMAIN,mbd.baidu.com", "role": "业务主机", "source": "v2.0 旗舰应用补全（国内核心服务、电商、金融与音视频） · www.baidu.com", "url": "https://www.baidu.com/", "note": "百度静态资源 CDN、BOS 对象存储、Hao123、Shifen 与核心登录/搜索建议主机（ns1.baidu.com / DoH 核验）", "legacy": ["Surge/China/Baidu.list:27"]},
     {"rule": "DOMAIN-SUFFIX,baidu.cn", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.baidu.com", "url": "https://www.baidu.com/", "note": "百度 TLS SAN 实测国内备用域、度小满/百付宝与 Apollo 域补全（ns*.baidu.com，DoH 核验）", "legacy": ["Surge/China/Baidu.list:28"]},
-    {"rule": "DOMAIN-SUFFIX,baidu.com.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.baidu.com", "url": "https://www.baidu.com/", "note": "百度 TLS SAN 实测国内备用域、度小满/百付宝与 Apollo 域补全（ns*.baidu.com，DoH 核验）", "legacy": ["Surge/China/Baidu.list:29"]}
+    {"rule": "DOMAIN-SUFFIX,baidu.com.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.baidu.com", "url": "https://www.baidu.com/", "note": "百度 TLS SAN 实测国内备用域、度小满/百付宝与 Apollo 域补全（ns*.baidu.com，DoH 核验）", "legacy": ["Surge/China/Baidu.list:29"]},
+    {"rule": "DOMAIN-SUFFIX,baidu-img.cn", "role": "静态资源/CDN", "source": "覆盖对照补缺 · https://www.baidu.com/", "url": "https://www.baidu.com/", "note": "官方入口页引用 cdn00.baidu-img.cn；上游 blackmatrix7:Baidu 收录"}
   ]
 }

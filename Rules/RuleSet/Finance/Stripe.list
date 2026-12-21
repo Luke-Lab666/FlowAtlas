@@ -1,4 +1,3 @@
-# FlowAtlas · Stripe（Finance/Stripe） · 由 sources/ 自动生成，请勿手改 · RULE-SET
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,stripe.network
 DOMAIN-SUFFIX,stripecdn.com
@@ -7,3 +6,4 @@ DOMAIN-SUFFIX,stripe.dev
 DOMAIN-SUFFIX,stripe.global
 DOMAIN-SUFFIX,stripe.partners
 DOMAIN-SUFFIX,stripe.me
+DOMAIN-SUFFIX,stripe.events

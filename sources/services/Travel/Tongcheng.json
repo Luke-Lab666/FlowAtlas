@@ -11,6 +11,9 @@
     {"rule": "DOMAIN-SUFFIX,17u.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.ly.com", "url": "https://www.ly.com/", "note": "同程旅行 17u / 17usoft / ly.cn 官方域补全（DoH 核验）", "legacy": ["Surge/Travel/Tongcheng.list:2"]},
     {"rule": "DOMAIN-SUFFIX,17u.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.ly.com", "url": "https://www.ly.com/", "note": "同程旅行 17u / 17usoft / ly.cn 官方域补全（DoH 核验）", "legacy": ["Surge/Travel/Tongcheng.list:3"]},
     {"rule": "DOMAIN-SUFFIX,17usoft.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.ly.com", "url": "https://www.ly.com/", "note": "同程旅行 17u / 17usoft / ly.cn 官方域补全（DoH 核验）", "legacy": ["Surge/Travel/Tongcheng.list:4"]},
-    {"rule": "DOMAIN-SUFFIX,ly.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.ly.com", "url": "https://www.ly.com/", "note": "同程旅行 17u / 17usoft / ly.cn 官方域补全（DoH 核验）", "legacy": ["Surge/Travel/Tongcheng.list:5"]}
+    {"rule": "DOMAIN-SUFFIX,ly.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Airlines / Transit / Travel / Food / Logistics） · www.ly.com", "url": "https://www.ly.com/", "note": "同程旅行 17u / 17usoft / ly.cn 官方域补全（DoH 核验）", "legacy": ["Surge/Travel/Tongcheng.list:5"]},
+    {"rule": "DOMAIN-SUFFIX,40017.cn", "role": "静态资源/CDN", "source": "覆盖对照补缺 · https://www.ly.com/", "url": "https://www.ly.com/", "note": "官方入口页引用 file.40017.cn；上游 blackmatrix7:TongCheng 收录"},
+    {"rule": "DOMAIN-SUFFIX,elong.com", "role": "官方域名（含子域）", "source": "覆盖对照补缺 · https://www.ly.com/", "url": "https://www.ly.com/", "note": "官方入口页引用 privacy-policy-w.elong.com；上游 blackmatrix7:TongCheng 收录"},
+    {"rule": "DOMAIN-SUFFIX,elongstatic.com", "role": "静态资源/CDN", "source": "覆盖对照补缺 · https://www.ly.com/", "url": "https://www.ly.com/", "note": "官方入口页引用 m.elongstatic.com；上游 blackmatrix7:TongCheng 收录"}
   ]
 }

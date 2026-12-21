@@ -7,6 +7,9 @@
   "shared": ["@Paramount-Shared"],
   "notes": [],
   "rules": [
-    {"rule": "DOMAIN-SUFFIX,cbs.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.paramountplus.com", "url": "https://www.paramountplus.com/", "note": "Paramount+ / CBS / Viacom 官方同 NS 集群域补全（p09.nsone.net，DoH 核验）", "legacy": ["Surge/Media/ParamountPlus.list:7"]}
+    {"rule": "DOMAIN-SUFFIX,cbs.com", "role": "入口", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.paramountplus.com", "url": "https://www.paramountplus.com/", "note": "Paramount+ / CBS / Viacom 官方同 NS 集群域补全（p09.nsone.net，DoH 核验）", "legacy": ["Surge/Media/ParamountPlus.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,cbsig.net", "role": "静态资源/CDN", "source": "覆盖对照补缺 · https://www.cbs.com/", "url": "https://www.cbs.com/", "note": "官方入口页引用 thumbnails.cbsig.net；上游 blackmatrix7:CBS 收录"},
+    {"rule": "DOMAIN-SUFFIX,cbsistatic.com", "role": "静态资源/CDN", "source": "覆盖对照补缺 · https://www.cbs.com/", "url": "https://www.cbs.com/", "note": "官方入口页引用 2fsportshub.cbsistatic.com；上游 blackmatrix7:CBS 收录"},
+    {"rule": "DOMAIN-SUFFIX,cbsstatic.com", "role": "静态资源/CDN", "source": "覆盖对照补缺 · https://www.cbs.com/", "url": "https://www.cbs.com/", "note": "官方入口页引用 stage-wwwimage-tve.cbsstatic.com；上游 blackmatrix7:CBS 收录"}
   ]
 }

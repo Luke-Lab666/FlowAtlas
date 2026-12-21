@@ -8,6 +8,8 @@
   "notes": [],
   "rules": [
     {"rule": "DOMAIN-SUFFIX,icbc.com.cn", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第一批：AI / 购物 / 金融 / 云计算 / 开发 / 测速 / 网络） · icbc.com.cn", "url": "https://icbc.com.cn/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Finance/ICBC.list:1"]},
-    {"rule": "DOMAIN-SUFFIX,icbc-ltd.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.icbc.com.cn", "url": "https://www.icbc.com.cn/", "note": "中国工商银行官方域与工银亚洲/新加坡域补全（严格排除非工行的 icbc.com，DoH 核验）", "legacy": ["Surge/Finance/ICBC.list:3"]}
+    {"rule": "DOMAIN-SUFFIX,icbc-ltd.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.icbc.com.cn", "url": "https://www.icbc.com.cn/", "note": "中国工商银行官方域与工银亚洲/新加坡域补全（严格排除非工行的 icbc.com，DoH 核验）", "legacy": ["Surge/Finance/ICBC.list:3"]},
+    {"rule": "DOMAIN-SUFFIX,95588.com", "role": "官方域名（含子域）", "source": "覆盖对照补缺 · https://icbc.com.cn/", "url": "https://icbc.com.cn/", "note": "官方入口页引用 1.95588.com；上游 blackmatrix7:ICBC 收录"},
+    {"rule": "DOMAIN-SUFFIX,95588.com.cn", "role": "官方域名（含子域）", "source": "覆盖对照补缺 · https://icbc.com.cn/", "url": "https://icbc.com.cn/", "note": "官方入口页引用 95588.com.cn；上游 blackmatrix7:ICBC 收录"}
   ]
 }

@@ -1,4 +1,3 @@
-# FlowAtlas · Dropbox（Productivity/Dropbox） · 由 sources/ 自动生成，请勿手改 · RULE-SET
 DOMAIN-SUFFIX,dropbox.com
 DOMAIN-SUFFIX,dropboxapi.com
 DOMAIN-SUFFIX,dropboxusercontent.com
@@ -9,3 +8,10 @@ DOMAIN-SUFFIX,dropboxforum.com
 DOMAIN-SUFFIX,dropboxmail.com
 DOMAIN-SUFFIX,dropbox.jp
 DOMAIN-SUFFIX,dropbox.tech
+DOMAIN-SUFFIX,dropbox-dns.com
+DOMAIN-SUFFIX,dropbox.zendesk.com
+DOMAIN-SUFFIX,dropboxcaptcha.com
+DOMAIN-SUFFIX,dropboxforums.com
+DOMAIN-SUFFIX,dropboxinsiders.com
+DOMAIN-SUFFIX,dropboxpartners.com
+DOMAIN-SUFFIX,getdropbox.com

@@ -14,6 +14,7 @@
     {"rule": "DOMAIN-SUFFIX,stripe.dev", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · stripe.com", "url": "https://stripe.com/", "note": "Stripe CSP / 页面实测资源域与 Stripe Link 快捷结账域 link.com 补全（DoH 核验）", "legacy": ["Surge/Finance/Stripe.list:5"]},
     {"rule": "DOMAIN-SUFFIX,stripe.global", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · stripe.com", "url": "https://stripe.com/", "note": "Stripe CSP / 页面实测资源域与 Stripe Link 快捷结账域 link.com 补全（DoH 核验）", "legacy": ["Surge/Finance/Stripe.list:6"]},
     {"rule": "DOMAIN-SUFFIX,stripe.partners", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · stripe.com", "url": "https://stripe.com/", "note": "Stripe CSP / 页面实测资源域与 Stripe Link 快捷结账域 link.com 补全（DoH 核验）", "legacy": ["Surge/Finance/Stripe.list:7"]},
-    {"rule": "DOMAIN-SUFFIX,stripe.me", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · stripe.com", "url": "https://stripe.com/", "note": "Stripe CSP / 页面实测资源域与 Stripe Link 快捷结账域 link.com 补全（DoH 核验）", "legacy": ["Surge/Finance/Stripe.list:9"]}
+    {"rule": "DOMAIN-SUFFIX,stripe.me", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · stripe.com", "url": "https://stripe.com/", "note": "Stripe CSP / 页面实测资源域与 Stripe Link 快捷结账域 link.com 补全（DoH 核验）", "legacy": ["Surge/Finance/Stripe.list:9"]},
+    {"rule": "DOMAIN-SUFFIX,stripe.events", "role": "官方域名（含子域）", "source": "覆盖对照补缺 · https://stripe.com/en-hk", "url": "https://stripe.com/en-hk", "note": "官方入口页引用 stripe.events；上游 ACL4SSR:Stripe 收录"}
   ]
 }

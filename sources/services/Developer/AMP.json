@@ -8,6 +8,7 @@
   "notes": [],
   "rules": [
     {"rule": "DOMAIN-SUFFIX,ampproject.org", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · about.google", "url": "https://about.google/products/", "note": "Google 核心分发 CDN（gvt1/2/3、1e100、xn--ngstr-lra8j）、PKI/reCAPTCHA 与旗下官方产品域补全（不含广告追踪域，DoH / NS 核验）", "legacy": ["Surge/Google/SharedServices.list:35"]},
-    {"rule": "DOMAIN-SUFFIX,ampproject.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · about.google", "url": "https://about.google/products/", "note": "Google 核心分发 CDN（gvt1/2/3、1e100、xn--ngstr-lra8j）、PKI/reCAPTCHA 与旗下官方产品域补全（不含广告追踪域，DoH / NS 核验）", "legacy": ["Surge/Google/SharedServices.list:36"]}
+    {"rule": "DOMAIN-SUFFIX,ampproject.net", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Apple / Google / Microsoft） · about.google", "url": "https://about.google/products/", "note": "Google 核心分发 CDN（gvt1/2/3、1e100、xn--ngstr-lra8j）、PKI/reCAPTCHA 与旗下官方产品域补全（不含广告追踪域，DoH / NS 核验）", "legacy": ["Surge/Google/SharedServices.list:36"]},
+    {"rule": "DOMAIN-SUFFIX,amp.dev", "role": "官方域名（含子域）", "source": "覆盖对照补缺 · https://amp.dev/", "url": "https://amp.dev/", "note": "官方入口页引用 252fblog.amp.dev；上游 blackmatrix7:AMP 收录"}
   ]
 }

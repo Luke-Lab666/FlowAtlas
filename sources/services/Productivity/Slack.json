@@ -18,6 +18,7 @@
     {"rule": "DOMAIN-SUFFIX,slackstatus.com", "role": "官方域名（含子域）", "source": "v2.0 旗舰应用补全（海外服务与公共 DNS IP） · slack.com", "url": "https://slack.com/", "note": "Slack 官方短域、跳转、核心消息与状态页（DoH 核验）", "legacy": ["Surge/Productivity/Slack.list:9"]},
     {"rule": "DOMAIN-SUFFIX,slack-imgs.com", "role": "静态资源/CDN", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · slack-imgs.com", "url": "https://slack-imgs.com/", "note": "单品牌独占主域由精确主机升级为完整第一方后缀（DoH 核验）", "legacy": ["Surge/Productivity/Slack.list:10"]},
     {"rule": "DOMAIN-SUFFIX,slackdemo.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · slack.com", "url": "https://slack.com/", "note": "Slack 官方演示与认证域补全（slackdns.com，DoH 核验）", "legacy": ["Surge/Productivity/Slack.list:11"]},
-    {"rule": "DOMAIN-SUFFIX,slackatwork.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · slack.com", "url": "https://slack.com/", "note": "Slack 官方演示与认证域补全（slackdns.com，DoH 核验）", "legacy": ["Surge/Productivity/Slack.list:12"]}
+    {"rule": "DOMAIN-SUFFIX,slackatwork.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · slack.com", "url": "https://slack.com/", "note": "Slack 官方演示与认证域补全（slackdns.com，DoH 核验）", "legacy": ["Surge/Productivity/Slack.list:12"]},
+    {"rule": "DOMAIN-SUFFIX,slackcertified.com", "role": "官方域名（含子域）", "source": "覆盖对照补缺 · https://slack.com/", "url": "https://slack.com/", "note": "官方入口页引用 slackcertified.com；上游 blackmatrix7:Slack 收录"}
   ]
 }

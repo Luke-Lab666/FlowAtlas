@@ -10,6 +10,7 @@
     {"rule": "DOMAIN-SUFFIX,dazn.com", "role": "入口", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · dazn.com", "url": "https://dazn.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Media/DAZN.list:1"]},
     {"rule": "DOMAIN-SUFFIX,dazndn.com", "role": "官方域名（含子域）", "source": "v2.0 全库后缀与 CDN 补全（第二批：流媒体 / 音乐 / 游戏 / 社交 / 国内服务 / 办公 / 知识库） · dazn.com", "url": "https://dazn.com/", "note": "单品牌独占主域升级为完整第一方后缀并补齐静态 CDN 与辅助域（DoH / NS 核验）", "legacy": ["Surge/Media/DAZN.list:2"]},
     {"rule": "DOMAIN-SUFFIX,indazn.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.dazn.com", "url": "https://www.dazn.com/", "note": "DAZN 页面实测发现的播放与 API 域 indazn.com 补全（DoH 核验）", "legacy": ["Surge/Media/DAZN.list:3"]},
-    {"rule": "DOMAIN-SUFFIX,indaznlab.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.dazn.com", "url": "https://www.dazn.com/", "note": "DAZN 页面实测发现的播放与 API 域 indazn.com 补全（DoH 核验）", "legacy": ["Surge/Media/DAZN.list:4"]}
+    {"rule": "DOMAIN-SUFFIX,indaznlab.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Social / Media / Music） · www.dazn.com", "url": "https://www.dazn.com/", "note": "DAZN 页面实测发现的播放与 API 域 indazn.com 补全（DoH 核验）", "legacy": ["Surge/Media/DAZN.list:4"]},
+    {"rule": "DOMAIN-SUFFIX,dazn-api.com", "role": "接口", "source": "覆盖对照补缺 · https://www.dazn.com/", "url": "https://www.dazn.com/", "note": "官方入口页引用 youth-protection.dazn-api.com；上游 blackmatrix7:DAZN, ACL4SSR:DAZN 收录"}
   ]
 }

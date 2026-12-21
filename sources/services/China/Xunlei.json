@@ -13,6 +13,8 @@
     {"rule": "DOMAIN-SUFFIX,xunlei.cn", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.xunlei.com", "url": "https://www.xunlei.com/", "note": "迅雷及网心云官方域补全（DoH 核验）", "legacy": ["Surge/China/Xunlei.list:4"]},
     {"rule": "DOMAIN-SUFFIX,kanimg.com", "role": "静态资源/CDN", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.xunlei.com", "url": "https://www.xunlei.com/", "note": "迅雷及网心云官方域补全（DoH 核验）", "legacy": ["Surge/China/Xunlei.list:5"]},
     {"rule": "DOMAIN-SUFFIX,onethingcloud.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.xunlei.com", "url": "https://www.xunlei.com/", "note": "迅雷及网心云官方域补全（DoH 核验）", "legacy": ["Surge/China/Xunlei.list:6"]},
-    {"rule": "DOMAIN-SUFFIX,onethingpcs.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.xunlei.com", "url": "https://www.xunlei.com/", "note": "迅雷及网心云官方域补全（DoH 核验）", "legacy": ["Surge/China/Xunlei.list:7"]}
+    {"rule": "DOMAIN-SUFFIX,onethingpcs.com", "role": "官方域名（含子域）", "source": "第十六阶段 · 全库深度发现与独立核验升级（Game / China / Shopping / Finance / Productivity） · www.xunlei.com", "url": "https://www.xunlei.com/", "note": "迅雷及网心云官方域补全（DoH 核验）", "legacy": ["Surge/China/Xunlei.list:7"]},
+    {"rule": "DOMAIN-SUFFIX,88cdn.com", "role": "静态资源/CDN", "source": "覆盖对照补缺 · https://www.xunlei.com/", "url": "https://www.xunlei.com/", "note": "官方入口页引用 img-vip-ssl.a.88cdn.com；上游 blackmatrix7:Xunlei, ACL4SSR:Xunlei 收录"},
+    {"rule": "DOMAIN-SUFFIX,thunderurl.com", "role": "官方域名（含子域）", "source": "覆盖对照补缺 · https://www.xunlei.com/", "url": "https://www.xunlei.com/", "note": "官方入口页引用 open.thunderurl.com；上游 blackmatrix7:Xunlei 收录"}
   ]
 }

@@ -1,4 +1,3 @@
-# FlowAtlas · Discord（Social/Discord） · 由 sources/ 自动生成，请勿手改 · RULE-SET
 DOMAIN-SUFFIX,discord.com
 DOMAIN-SUFFIX,discord.gg
 DOMAIN-SUFFIX,discordapp.com
@@ -18,3 +17,4 @@ DOMAIN-SUFFIX,discordsays.com
 DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com
 DOMAIN-SUFFIX,discord-activities.com
 DOMAIN-SUFFIX,watchanimeattheoffice.com
+DOMAIN-SUFFIX,discordmerch.com

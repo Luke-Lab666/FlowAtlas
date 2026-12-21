@@ -1,2 +1,4 @@
-# FlowAtlas · CBS（Media/CBS） · 由 sources/ 自动生成，请勿手改 · RULE-SET
 DOMAIN-SUFFIX,cbs.com
+DOMAIN-SUFFIX,cbsig.net
+DOMAIN-SUFFIX,cbsistatic.com
+DOMAIN-SUFFIX,cbsstatic.com

@@ -1,4 +1,3 @@
-# FlowAtlas · GitHub（Developer/GitHub） · 由 sources/ 自动生成，请勿手改 · RULE-SET
 DOMAIN,raw.githubusercontent.com
 DOMAIN,objects.githubusercontent.com
 DOMAIN,avatars.githubusercontent.com
@@ -182,3 +181,4 @@ DOMAIN,productionresultssa198.blob.core.windows.net
 DOMAIN,productionresultssa199.blob.core.windows.net
 DOMAIN,fulcio.githubapp.com
 DOMAIN,timestamp.githubapp.com
+DOMAIN-SUFFIX,thegithubshop.com

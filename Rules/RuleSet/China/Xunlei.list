@@ -1,4 +1,3 @@
-# FlowAtlas · 迅雷（China/Xunlei） · 由 sources/ 自动生成，请勿手改 · RULE-SET
 DOMAIN-SUFFIX,xunlei.com
 DOMAIN-SUFFIX,sandai.net
 DOMAIN-SUFFIX,xycdn.com
@@ -6,3 +5,5 @@ DOMAIN-SUFFIX,xunlei.cn
 DOMAIN-SUFFIX,kanimg.com
 DOMAIN-SUFFIX,onethingcloud.com
 DOMAIN-SUFFIX,onethingpcs.com
+DOMAIN-SUFFIX,88cdn.com
+DOMAIN-SUFFIX,thunderurl.com

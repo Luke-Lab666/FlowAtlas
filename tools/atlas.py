@@ -264,33 +264,71 @@ class Atlas:
     def outputs(self):
         files = {}
 
-        def emit(rel_id, title, lines, kind_note=""):
-            head = f"# FlowAtlas · {title} · 由 sources/ 自动生成，请勿手改{kind_note}"
-            files[f"Rules/RuleSet/{rel_id}.list"] = "\n".join([head + " · RULE-SET", *lines]) + "\n"
+        def emit(rel_id, lines):
+            files[f"Rules/RuleSet/{rel_id}.list"] = "\n".join(lines) + "\n"
             if not self.has_ip(lines):
-                files[f"Rules/DomainSet/{rel_id}.list"] = "\n".join(
-                    [head + " · DOMAIN-SET", *map(domainset_line, lines)]) + "\n"
+                files[f"Rules/DomainSet/{rel_id}.list"] = "\n".join(map(domainset_line, lines)) + "\n"
 
         for sid, data in self.services.items():
-            emit(sid, f"{data['name']}（{sid}）", [r["rule"] for r in data["rules"]])
+            emit(sid, [r["rule"] for r in data["rules"]])
             for sub in data.get("subsets", []):
-                emit(sub["id"], f"{sub['name']}（{sub['id']}，{sid} 的细分）", sub["rules"])
+                emit(sub["id"], sub["rules"])
         for ref, data in self.shared.items():
-            emit(f"Shared/{ref[1:]}", f"共享源 {ref}", [r["rule"] for r in data["rules"]])
+            emit(f"Shared/{ref[1:]}", [r["rule"] for r in data["rules"]])
         for scene, slug in SCENES:
             if scene in ("广告拦截", "地区 IP"):
                 continue
             ids, shared = self.scene_members(scene)
             lines = [r["rule"] for s in ids for r in self.services[s]["rules"]]
             lines += [r["rule"] for ref in shared for r in self.shared[ref]["rules"]]
-            head = f"# FlowAtlas 场景聚合 · {scene} · {len(ids)} 份主库 · 由 sources/ 自动生成，请勿手改"
-            files[f"Scenes/RuleSet/{slug}.list"] = "\n".join([head + " · RULE-SET", *lines]) + "\n"
+            files[f"Scenes/RuleSet/{slug}.list"] = "\n".join(lines) + "\n"
             if not self.has_ip(lines):
-                files[f"Scenes/DomainSet/{slug}.list"] = "\n".join(
-                    [head + " · DOMAIN-SET", *map(domainset_line, lines)]) + "\n"
+                files[f"Scenes/DomainSet/{slug}.list"] = "\n".join(map(domainset_line, lines)) + "\n"
         for path, lines in self.legacy.items():
             files[path] = "\n".join(lines) + "\n"
+        files["RULES.md"] = self.catalog(files)
         return files
+
+    def catalog(self, files):
+        """新结构目录：每个生成的 .list 一行，供人查阅和 verify_links 在线核对。"""
+        from urllib.parse import quote
+        out = ["# 规则目录", "", "由 `tools/atlas.py` 从 [sources/](sources/) 自动生成，请勿手改。"
+               "分类依据见[分类表](docs/redesign/CLASSIFICATION.md)。旧版文件见 [CATALOG.md](CATALOG.md)。", "",
+               "`RULE-SET` 与 `DOMAIN-SET` 是两个不同的 URL，引用时类型必须对应，不能混用。", "",
+               "## 场景聚合", "", "推荐按本表顺序放进 `[Rule]`；地区 IP 放在末尾并加 `no-resolve`。", "",
+               "| 文件 | 场景 | 主库 | 类型 | 链接 |", "| --- | --- | ---: | --- | --- |"]
+
+        def row(rel, *cells):
+            kind = "DOMAIN-SET" if "/DomainSet/" in rel else "RULE-SET"
+            out.append(f"| [{rel}]({quote(rel)}) | " + " | ".join(cells) + f" | {kind} | [原文]({RAW}{quote(rel)}) |")
+
+        for scene, slug in SCENES:
+            if scene in ("广告拦截", "地区 IP"):
+                continue
+            ids, _ = self.scene_members(scene)
+            for kind in ("RuleSet", "DomainSet"):
+                rel = f"Scenes/{kind}/{slug}.list"
+                if rel in files:
+                    row(rel, scene, str(len(ids)))
+        out += ["", "广告拦截：E-08 批复暂不提供。场景为空的主库（DNS、NTP、测速、VPN，E-05）只提供主库文件。", "",
+                "## 主库与细分", "", "| 文件 | 名称 | 场景 | 类型 | 链接 |", "| --- | --- | --- | --- | --- |"]
+        for sid, data in self.services.items():
+            for kind in ("RuleSet", "DomainSet"):
+                rel = f"Rules/{kind}/{sid}.list"
+                if rel in files:
+                    row(rel, data["name"], data.get("scene") or "—")
+            for sub in data.get("subsets", []):
+                for kind in ("RuleSet", "DomainSet"):
+                    rel = f"Rules/{kind}/{sub['id']}.list"
+                    if rel in files:
+                        row(rel, f"{sub['name']}（{data['name']}的细分）", data.get("scene") or "—")
+        out += ["", "## 共享源", "", "| 文件 | 说明 | 使用者 | 类型 | 链接 |", "| --- | --- | ---: | --- | --- |"]
+        for ref, data in self.shared.items():
+            for kind in ("RuleSet", "DomainSet"):
+                rel = f"Rules/{kind}/Shared/{ref[1:]}.list"
+                if rel in files:
+                    row(rel, data["name"], str(len(data["users"])))
+        return "\n".join(out) + "\n"
 
     def build(self, check=False):
         files = self.outputs()
@@ -303,7 +341,7 @@ class Atlas:
                     path.parent.mkdir(parents=True, exist_ok=True)
                     path.write_text(text, encoding="utf-8")
         for d in GENERATED_DIRS:
-            for path in (self.root / d).rglob("*.list") if (self.root / d).exists() else []:
+            for path in (self.root / d).rglob("*.list") if (self.root / d).exists() else []:  # noqa: E501
                 rel = path.relative_to(self.root).as_posix()
                 if rel not in files:
                     stale.append(rel)

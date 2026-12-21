@@ -15,11 +15,12 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener, getproxie
 from check import ROOT, RAW
 
 CATALOGS = {
+    "RULES.md": ("Rules", "Scenes"),
     "CATALOG.md": ("Surge", "Regions"),
     "SPECIFIC.md": ("Specific",),
     "BUNDLES.md": ("Bundles/RuleSet", "Bundles/DomainSet"),
 }
-USER_AGENT = "FlowAtlas/1.1 (+https://github.com/Luke-Lab666/FlowAtlas)"
+USER_AGENT = "FlowAtlas/4.0 (+https://github.com/Luke-Lab666/FlowAtlas)"
 _THREAD_LOCAL = threading.local()
 
 
