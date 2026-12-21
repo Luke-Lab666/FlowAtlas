@@ -1,0 +1,548 @@
+{
+ "summary": {
+  "old_main": 726,
+  "old_rules": 4251,
+  "new_main": 1060,
+  "shared": 22,
+  "platform": 5,
+  "new_services": 371,
+  "split_files": 139,
+  "merged_files": 24,
+  "untouched": 565,
+  "moved_rules": 1125,
+  "specific_split": 2,
+  "specific_pending": 5,
+  "specific_drop": 56,
+  "scenes": {
+   "AI 工具": [
+    76,
+    174
+   ],
+   "国内直连": [
+    274,
+    870
+   ],
+   "国外常用": [
+    346,
+    1435
+   ],
+   "开发工具": [
+    120,
+    708
+   ],
+   "待批 E-05": [
+    27,
+    98
+   ],
+   "流媒体": [
+    84,
+    318
+   ],
+   "游戏": [
+    92,
+    254
+   ],
+   "社交": [
+    41,
+    226
+   ]
+  },
+  "ip_overlaps": 8,
+  "cn_in_global": 1
+ },
+ "shared": [
+  [
+   "@Alibaba-Shared",
+   "阿里系电商共用 CDN（淘宝、天猫、1688、闲鱼、AliExpress 等）",
+   [
+    "Shopping/1688",
+    "Shopping/AliExpress",
+    "Shopping/AlibabaCom",
+    "Shopping/Taobao",
+    "Shopping/Tmall",
+    "Shopping/Xianyu"
+   ],
+   [
+    "国内直连",
+    "国外常用"
+   ]
+  ],
+  [
+   "@Amazon-Shared",
+   "Amazon 系产品共用图片 CDN 与短链（Amazon、Prime Video、IMDb、Audible 等）",
+   [
+    "Media/IMDb",
+    "Media/PrimeVideo",
+    "Music/AmazonMusic",
+    "Music/Audible",
+    "Shopping/Amazon"
+   ],
+   [
+    "国外常用",
+    "流媒体"
+   ]
+  ],
+  [
+   "@Anthropic-Shared",
+   "Claude、Claude Code 与开发者平台共用 SSO",
+   [
+    "AI/Anthropic-API",
+    "AI/Claude",
+    "AI/ClaudeCode"
+   ],
+   [
+    "AI 工具"
+   ]
+  ],
+  [
+   "@Apple-Shared",
+   "Apple 多产品共用：mzstatic 资源、IDS 消息基础设施、短链、统计、VPP",
+   [
+    "Apple/AppStore",
+    "Apple/AppStoreConnect",
+    "Apple/Apple",
+    "Apple/Apple-CN",
+    "Apple/Apple-System",
+    "Apple/AppleAccount",
+    "Apple/AppleBusinessConnect",
+    "Apple/AppleBusinessManager",
+    "Apple/AppleMaps",
+    "Apple/AppleMusic",
+    "Apple/AppleMusicClassical",
+    "Apple/AppleNews",
+    "Apple/AppleSchoolManager",
+    "Apple/AppleTV",
+    "Apple/Beats",
+    "Apple/Books",
+    "Apple/Developer",
+    "Apple/FaceTime",
+    "Apple/FeedbackAssistant",
+    "Apple/FindMy",
+    "Apple/Fitness",
+    "Apple/GameCenter",
+    "Apple/MFi",
+    "Apple/Messages",
+    "Apple/Podcasts",
+    "Apple/Schoolwork",
+    "Apple/SwiftPlaygrounds",
+    "Apple/TestFlight",
+    "Apple/Wallet",
+    "Apple/Weather",
+    "Apple/iCloud",
+    "Apple/iCloud-CN",
+    "Apple/iWork"
+   ],
+   [
+    "国内直连",
+    "国外常用",
+    "开发工具",
+    "流媒体",
+    "游戏",
+    "社交"
+   ]
+  ],
+  [
+   "@Baidu-Shared",
+   "百度系产品共用静态资源与账号",
+   [
+    "China/Baidu",
+    "China/BaiduBaike",
+    "China/BaiduDeveloper",
+    "China/BaiduFanyi",
+    "China/BaiduMaps",
+    "China/BaiduTieba",
+    "China/BaiduWenku",
+    "China/BaiduZhidao",
+    "China/Hao123",
+    "Finance/Duxiaoman",
+    "Productivity/BaiduPan"
+   ],
+   [
+    "国内直连"
+   ]
+  ],
+  [
+   "@ByteDance-CN-Shared",
+   "字节跳动国内产品共用（抖音、今日头条、西瓜、飞书等）",
+   [
+    "China/Toutiao",
+    "Media/Douyin",
+    "Media/DouyinHuoshan",
+    "Media/Xigua",
+    "Productivity/Feishu"
+   ],
+   [
+    "国内直连"
+   ]
+  ],
+  [
+   "@ByteDance-Intl-Shared",
+   "字节跳动海外产品共用（TikTok 等）",
+   [
+    "Media/TikTok",
+    "Productivity/Lark",
+    "Shopping/TikTokShop"
+   ],
+   [
+    "国外常用",
+    "流媒体"
+   ]
+  ],
+  [
+   "@Disney-Shared",
+   "Disney+ 与 Hulu 共用",
+   [
+    "Media/DisneyPlus",
+    "Media/Hulu"
+   ],
+   [
+    "流媒体"
+   ]
+  ],
+  [
+   "@Google-Shared",
+   "Google 多产品共用：gstatic/ggpht/googleusercontent、下载与更新、reCAPTCHA、Widevine、短链",
+   [
+    "AI/AIStudio",
+    "AI/Gemini",
+    "AI/NotebookLM",
+    "Cloud/Firebase",
+    "Google/Accounts",
+    "Google/Android",
+    "Google/Android-CN",
+    "Google/AppsScript",
+    "Google/ArtsAndCulture",
+    "Google/Books",
+    "Google/Calendar",
+    "Google/Chat",
+    "Google/Chrome",
+    "Google/Chrome-CN",
+    "Google/ChromeWebStore",
+    "Google/Classroom",
+    "Google/Cloud",
+    "Google/Cloud-CN",
+    "Google/Developers",
+    "Google/Developers-CN",
+    "Google/Docs",
+    "Google/Drive",
+    "Google/Earth",
+    "Google/FeedBurner",
+    "Google/Finance",
+    "Google/Fitbit",
+    "Google/Flights",
+    "Google/Fonts",
+    "Google/Forms",
+    "Google/Gmail",
+    "Google/Google",
+    "Google/GoogleAdmin",
+    "Google/GoogleFiber",
+    "Google/GoogleHome",
+    "Google/GoogleOne",
+    "Google/GoogleTV",
+    "Google/Groups",
+    "Google/Keep",
+    "Google/Lens",
+    "Google/Maps",
+    "Google/Meet",
+    "Google/News",
+    "Google/Patents",
+    "Google/Photos",
+    "Google/Play",
+    "Google/Scholar",
+    "Google/Search",
+    "Google/Sheets",
+    "Google/Shopping",
+    "Google/Sites",
+    "Google/Slides",
+    "Google/Snapseed",
+    "Google/Store",
+    "Google/Takeout",
+    "Google/Tasks",
+    "Google/Translate",
+    "Google/Trends",
+    "Google/Vault",
+    "Google/Wallet",
+    "Google/Workspace",
+    "Media/YouTube",
+    "Media/YouTubeKids"
+   ],
+   [
+    "AI 工具",
+    "国内直连",
+    "国外常用",
+    "开发工具",
+    "流媒体",
+    "社交"
+   ]
+  ],
+  [
+   "@Huawei-Shared",
+   "华为终端产品共用 CDN",
+   [
+    "China/Huawei",
+    "China/Huawei-System",
+    "China/HuaweiCloudDrive",
+    "Shopping/HuaweiStore"
+   ],
+   [
+    "国内直连"
+   ]
+  ],
+  [
+   "@JD-Shared",
+   "京东系产品共用图片与 CDN",
+   [
+    "Food/7Fresh",
+    "Logistics/JDL",
+    "Shopping/JD",
+    "Shopping/JDHealth",
+    "Shopping/Jingxi"
+   ],
+   [
+    "国内直连"
+   ]
+  ],
+  [
+   "@Kakao-Shared",
+   "Kakao 系产品共用 CDN",
+   [
+    "Finance/KakaoBank",
+    "Finance/KakaoPay",
+    "Game/KakaoGames",
+    "Social/Daum",
+    "Social/Kakao"
+   ],
+   [
+    "国外常用",
+    "游戏",
+    "社交"
+   ]
+  ],
+  [
+   "@Meta-Shared",
+   "Facebook、Instagram、Meta Quest 共用账户中心",
+   [
+    "Game/MetaQuest",
+    "Social/Facebook",
+    "Social/Instagram",
+    "Social/Threads"
+   ],
+   [
+    "游戏",
+    "社交"
+   ]
+  ],
+  [
+   "@Microsoft-Shared",
+   "Microsoft 多产品共用：登录界面资源、Graph、遥测、通用 CDN、短链",
+   [
+    "Developer/AzureDevOps",
+    "Developer/VSCode",
+    "Developer/VisualStudio",
+    "Microsoft/Account",
+    "Microsoft/Azure",
+    "Microsoft/Azure-CN",
+    "Microsoft/Bing",
+    "Microsoft/Bing-CN",
+    "Microsoft/Copilot",
+    "Microsoft/Defender",
+    "Microsoft/Edge",
+    "Microsoft/Entra",
+    "Microsoft/MSN",
+    "Microsoft/MSN-CN",
+    "Microsoft/Marketplace",
+    "Microsoft/Microsoft",
+    "Microsoft/Microsoft-CN",
+    "Microsoft/Office",
+    "Microsoft/OneDrive",
+    "Microsoft/OneNote",
+    "Microsoft/Outlook",
+    "Microsoft/PowerApps",
+    "Microsoft/PowerAutomate",
+    "Microsoft/Purview",
+    "Microsoft/SharePoint",
+    "Microsoft/Store",
+    "Microsoft/Sway",
+    "Microsoft/Teams",
+    "Microsoft/ToDo",
+    "Microsoft/VivaEngage",
+    "Microsoft/Windows-System"
+   ],
+   [
+    "AI 工具",
+    "国内直连",
+    "国外常用",
+    "开发工具",
+    "社交"
+   ]
+  ],
+  [
+   "@OPPO-Shared",
+   "OPPO、一加、realme 共用 CDN",
+   [
+    "China/OPPO",
+    "China/OPPO-System",
+    "China/OnePlus",
+    "China/Realme"
+   ],
+   [
+    "国内直连"
+   ]
+  ],
+  [
+   "@OpenAI-Shared",
+   "ChatGPT、Sora 与开发者平台共用的登录和 CDN",
+   [
+    "AI/ChatGPT",
+    "AI/OpenAI",
+    "AI/OpenAI-API",
+    "AI/Sora"
+   ],
+   [
+    "AI 工具"
+   ]
+  ],
+  [
+   "@Paramount-Shared",
+   "Paramount+、CBS、CBS News 共用视频基础设施",
+   [
+    "Media/CBS",
+    "Media/CBSNews",
+    "Media/ParamountPlus"
+   ],
+   [
+    "流媒体"
+   ]
+  ],
+  [
+   "@Proton-Shared",
+   "Proton 各产品共用账号",
+   [
+    "Finance/ProtonWallet",
+    "Productivity/Proton",
+    "Productivity/ProtonCalendar",
+    "Productivity/ProtonDrive",
+    "Productivity/ProtonMail",
+    "Productivity/ProtonMeet",
+    "Productivity/ProtonPass",
+    "Productivity/ProtonVPN"
+   ],
+   [
+    "国外常用"
+   ]
+  ],
+  [
+   "@Sina-Shared",
+   "新浪网与微博共用登录",
+   [
+    "China/SinaNews",
+    "Social/Weibo"
+   ],
+   [
+    "国内直连"
+   ]
+  ],
+  [
+   "@StackBlitz-Shared",
+   "Bolt.new 与 StackBlitz 共用 WebContainer 预览域",
+   [
+    "AI/Bolt",
+    "Developer/StackBlitz"
+   ],
+   [
+    "AI 工具",
+    "开发工具"
+   ]
+  ],
+  [
+   "@StackExchange-Shared",
+   "Stack Exchange 各站共用静态资源",
+   [
+    "Developer/AskUbuntu",
+    "Developer/ServerFault",
+    "Developer/StackOverflow",
+    "Developer/SuperUser",
+    "Knowledge/MathOverflow",
+    "Knowledge/StackExchange"
+   ],
+   [
+    "国外常用",
+    "开发工具"
+   ]
+  ],
+  [
+   "@Tencent-Shared",
+   "腾讯系产品共用静态资源、QQ 互联登录与下载",
+   [
+    "China/QQ",
+    "China/QQMail",
+    "China/Tencent",
+    "Game/TencentGames",
+    "Media/QQMusic",
+    "Media/TencentVideo",
+    "Social/Qzone",
+    "Social/TIM",
+    "Social/WeChat"
+   ],
+   [
+    "国内直连"
+   ]
+  ]
+ ],
+ "ip_overlaps": [
+  [
+   "Apple/Apple-System",
+   "2403:300:a42::/48",
+   "SG",
+   "2403:300::/32"
+  ],
+  [
+   "Apple/Apple-System",
+   "2403:300:a51::/48",
+   "SG",
+   "2403:300::/32"
+  ],
+  [
+   "Network/AliDNS",
+   "223.5.5.5/32",
+   "CN",
+   "223.0.0.0/12"
+  ],
+  [
+   "Network/AliDNS",
+   "223.6.6.6/32",
+   "CN",
+   "223.0.0.0/12"
+  ],
+  [
+   "Network/AliDNS",
+   "2400:3200::1/128",
+   "CN",
+   "2400:3200::/32"
+  ],
+  [
+   "Network/AliDNS",
+   "2400:3200:baba::1/128",
+   "CN",
+   "2400:3200::/32"
+  ],
+  [
+   "Network/CloudflareDNS",
+   "1.0.0.1/32",
+   "AU",
+   "1.0.0.0/24"
+  ],
+  [
+   "Network/CloudflareDNS",
+   "1.1.1.1/32",
+   "AU",
+   "1.1.1.0/24"
+  ]
+ ],
+ "cn_in_global": [
+  [
+   "Apple/AppleMaps",
+   "gs-loc-cn.apple.com"
+  ]
+ ]
+}
