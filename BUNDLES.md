@@ -1,6 +1,6 @@
 # 聚合规则目录
 
-根据 [聚合清单](tools/bundles.json) 和 [官方 IP 数据](tools/google_ip.json) 自动编译，包含 **42 份 `RULE-SET`** 与 **33 份纯域名 `DOMAIN-SET`**。同一聚合包内自动去重、吸收被后缀覆盖的冗余主机并按类型稳定排序。
+根据 [兼容聚合清单](sources/compat/bundles.json) 和 [官方 IP 数据](tools/google_ip.json) 自动编译，包含 **42 份 `RULE-SET`** 与 **33 份纯域名 `DOMAIN-SET`**。同一聚合包内自动去重、吸收被后缀覆盖的冗余主机并按类型稳定排序。
 
 - 纯域名聚合包同时提供 `RULE-SET` 与更省内存的 Surge 原生 `DOMAIN-SET`（精确域写 `host`，后缀写 `.suffix`）。
 - 生态全家桶（如 `Google`、`Apple`、`Microsoft`、`OpenAI`、`Claude`、`Steam`、`GitHub`）在编译时会将拆散在多个主库文件中的自有第一方根域自动升格为完整 `DOMAIN-SUFFIX`（可能覆盖共享服务），避免遗漏子域；如需把 `YouTube`、`Gemini` 等拆出单独策略，在 Surge `[Rule]` 中排在 `Google` 之前即可。

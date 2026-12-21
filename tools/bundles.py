@@ -30,7 +30,7 @@ GROUPS = (
 
 def load_manifest(root=None):
     base = root if root is not None else check.ROOT
-    specs = json.loads((base / "tools/bundles.json").read_text(encoding="utf-8"))
+    specs = json.loads((base / "sources/compat/bundles.json").read_text(encoding="utf-8"))
     if not isinstance(specs, list) or not specs:
         raise ValueError("bundles.json 为空或格式错误")
     seen = set()
@@ -303,7 +303,7 @@ def catalog(compiled):
     lines = [
         "# 聚合规则目录",
         "",
-        f"根据 [聚合清单](tools/bundles.json) 和 [官方 IP 数据](tools/google_ip.json) 自动编译，包含 **{rs_count} 份 `RULE-SET`** 与 **{ds_count} 份纯域名 `DOMAIN-SET`**。"
+        f"根据 [兼容聚合清单](sources/compat/bundles.json) 和 [官方 IP 数据](tools/google_ip.json) 自动编译，包含 **{rs_count} 份 `RULE-SET`** 与 **{ds_count} 份纯域名 `DOMAIN-SET`**。"
         "同一聚合包内自动去重、吸收被后缀覆盖的冗余主机并按类型稳定排序。",
         "",
         "- 纯域名聚合包同时提供 `RULE-SET` 与更省内存的 Surge 原生 `DOMAIN-SET`（精确域写 `host`，后缀写 `.suffix`）。",

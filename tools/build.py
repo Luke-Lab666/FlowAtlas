@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import quote
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
+import atlas
 import bundles
 import check
 from check import RAW, ROOT, load_rules, load_samples, check_sources, check_pending, check_specific
@@ -166,6 +167,10 @@ def main():
     parser.add_argument("--refresh", action="store_true", help="Refresh indexes, README and bundles")
     parser.add_argument("--output", type=Path, help="Directory for ZIPs and SHA256SUMS")
     args = parser.parse_args()
+    # 第 7 条：先从 sources/ 生成主库、场景与旧 Surge/Specific 兼容产物，再编译旧聚合包
+    _, changed, stale = atlas.Atlas().build(check=not args.refresh)
+    if not args.refresh and (changed or stale):
+        raise ValueError(f"生成物与 sources/ 不一致（{len(changed) + len(stale)} 个），请执行 python3 tools/build.py --refresh")
     rules = load_rules()
     docs = check_sources(rules)
     pending = check_pending(rules, docs)

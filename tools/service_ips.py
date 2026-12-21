@@ -97,7 +97,8 @@ def update_service_source(root, spec, ip_lines):
     atlas.write_json(path, data)
     # 与旧版行为一致：旧 URL 中域名行按原顺序在前，官方 CIDR 依次接在后面
     docs = {}
-    for file in (Path(root) / atlas.SOURCES).rglob("*.json"):
+    base = Path(root) / atlas.SOURCES
+    for file in [*base.glob("services/*/*.json"), *base.glob("shared/*.json"), base / "compat/specific-extra.json"]:
         docs[file] = atlas.json.loads(file.read_text(encoding="utf-8"))
     tagged = []
     for file, doc in docs.items():

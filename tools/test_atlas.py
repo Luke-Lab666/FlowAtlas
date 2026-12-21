@@ -107,5 +107,14 @@ class AtlasTest(unittest.TestCase):
             self.assertFalse(service_ips.update_service_source(tmp, spec, new))
 
 
+
+class CompatTest(unittest.TestCase):
+    def test_legacy_urls_keep_hits(self):
+        import compat
+        manifest, problems = compat.verify()
+        self.assertEqual(len(manifest), 888)
+        self.assertEqual(problems, [])
+
+
 if __name__ == "__main__":
     unittest.main()

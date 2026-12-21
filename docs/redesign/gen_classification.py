@@ -35,7 +35,7 @@ def read_rules(path):
 
 # ------------------------------------------------------------------ 原始清单
 surge_files = sorted(str(p.relative_to(ROOT)) for p in (ROOT / "Surge").glob("*/*.list"))
-bundles = json.loads((ROOT / "tools/bundles.json").read_text())
+bundles = json.loads((ROOT / "sources/compat/bundles.json").read_text())
 
 
 def members(spec):

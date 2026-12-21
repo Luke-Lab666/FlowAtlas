@@ -1,0 +1,2700 @@
+{
+ "baseline": "v3.0.0（6c87f87）",
+ "note": "旧 URL 指纹；只有用户批准后才能重新冻结（第 12 条）",
+ "files": {
+  "Surge/AI/Anthropic-API.list": {
+   "sha256": "f14d82ef3912893cd480a64f550ec6da4f3c652b7c72066ac327820f8ef29331"
+  },
+  "Surge/AI/Anthropic.list": {
+   "sha256": "15c3f916f749f2c6d2b28e6dfd282f78cad4db81c1bac6010924d21e455b959b"
+  },
+  "Surge/AI/Antigravity.list": {
+   "sha256": "72a34a4e74640ff168b0c90d2df0c81a9d3100c021a4fc0b8aa3b86f4e91ee9f"
+  },
+  "Surge/AI/AssemblyAI.list": {
+   "sha256": "d758208c1e9e7d519768aa28834d2f53f385b6ea6ea7fbd842fa63627441123d"
+  },
+  "Surge/AI/Augment.list": {
+   "sha256": "7196a494a61d612204460bc13b35a041fa069df6dd20a3fb6c0152527bfffd82"
+  },
+  "Surge/AI/BlackForestLabs.list": {
+   "sha256": "e7bd3d58a9e3ede7b786a3e971e2c7586395f7c1c3d995778874532eae3fcbc0"
+  },
+  "Surge/AI/Bolt.list": {
+   "sha256": "9e3d13396185238b2130b4c67ea5cd514b1c55c1390b39768c27a6ab10e472ef"
+  },
+  "Surge/AI/Cerebras.list": {
+   "sha256": "c15dda5bc8d8acc18c8425f2a24f8379375807b723a0403844c8c7465d14fb20"
+  },
+  "Surge/AI/CharacterAI.list": {
+   "sha256": "d5e13cc3367796c2357805ed36806b2db8c7eb678f26b980018532351d169f69"
+  },
+  "Surge/AI/ChatGPT.list": {
+   "sha256": "7e5948f2f11be9ff931f548fdd988791004cb92d7b4da457b48431567e6d91dd"
+  },
+  "Surge/AI/Civitai.list": {
+   "sha256": "a8b540de45d889f91e4303e31ce2cbaa74f9fc2a44ddce6d5d5d593409c81c7e"
+  },
+  "Surge/AI/Claude.list": {
+   "sha256": "2c43b064861c3e66ae9527e1fef0d0adc01006748882d267ad0564b1914a2410"
+  },
+  "Surge/AI/Cline.list": {
+   "sha256": "1a215209e13e720be6b6583592535aa434d6aa13fbea545cfeba3a897013f324"
+  },
+  "Surge/AI/Cohere.list": {
+   "sha256": "b242c31b5d6965584a944132cfe5796ee1c7fd8320abac58c65f1cbd036dff2a"
+  },
+  "Surge/AI/Coze.list": {
+   "sha256": "85235073a284b30114d3f4c463ab08dd192050069b4abe750275765776b287a3"
+  },
+  "Surge/AI/CozeCN.list": {
+   "sha256": "db2a330a4557a4d6f5b1846e53d1c2e9d1e9db8878e02d8072ea473836e1bf3a"
+  },
+  "Surge/AI/Cursor.list": {
+   "sha256": "06be95297b6d5d55d4ad436a6df63114e0578d2f77aeb5d6dcca3fecaf530dda"
+  },
+  "Surge/AI/DeepL.list": {
+   "sha256": "4738f5d8e0a1268255c0ec93175f6378a94b3a6cbcb9c91b72957ce06dbabd76"
+  },
+  "Surge/AI/DeepMind.list": {
+   "sha256": "0aa988713bc370c487a22315d6f4c0c2c2642122fe388ded396e4650fcb03e18"
+  },
+  "Surge/AI/DeepSeek.list": {
+   "sha256": "03c3c63eb9e1e6957d7de1fb34535bc89426987b6b60e503eea87b90b175376f"
+  },
+  "Surge/AI/Deepgram.list": {
+   "sha256": "2c6a09e880bec5db79c1124dee4c1530b1b443452bbb3538db6ac09efd11db61"
+  },
+  "Surge/AI/Devin.list": {
+   "sha256": "086db0692d833d1c38fc0bca4b962ccb3c43250554c854c5d50d4ea7edf1b5ae"
+  },
+  "Surge/AI/Dify.list": {
+   "sha256": "2107ef522e7bad81ee932248f1c607621ffd9bac8e6013cb5c6f6e8ba653bfac"
+  },
+  "Surge/AI/Doubao.list": {
+   "sha256": "0ed382fcbe35131f1a8df1fbc61c4688028e286f7472441c5de738b843725d41"
+  },
+  "Surge/AI/ElevenLabs.list": {
+   "sha256": "42763bec3b93eadfd570a08593476302a2ae1a57aad578eff566a4b4a479950e"
+  },
+  "Surge/AI/Exa.list": {
+   "sha256": "629917db0a0a68532cb4a79cc0cbd2f2adcfcaaede92fac2016f06c3444bc51f"
+  },
+  "Surge/AI/Fal.list": {
+   "sha256": "0620e535567b1ea171dd38f4369003a4bdfbf8767582880dccf0f77f96599c61"
+  },
+  "Surge/AI/Fireworks.list": {
+   "sha256": "d27827dbe0e7cd3e24ccab2b52429bc3b3e8617098c4058f7f9ac78c7bdf3a8e"
+  },
+  "Surge/AI/FishAudio.list": {
+   "sha256": "6e6e3d5342f73bf97c70731d363536d1ed169fb44220686a04fe9dc00f2a9f21"
+  },
+  "Surge/AI/Gemini.list": {
+   "sha256": "5b925a0cacbef5de8d4d9239ea5a911c0f383dc8aba2f403912545ad75f1189f"
+  },
+  "Surge/AI/GeminiEnterprise.list": {
+   "sha256": "577949a81390295d3512f2f14eb78960140e0e1c507be0b4bf4411a0ee7e4060"
+  },
+  "Surge/AI/Genspark.list": {
+   "sha256": "0538e7b3a1336146895e46adb1288e697f7992c875a6cf781d621210adb07b55"
+  },
+  "Surge/AI/GitHubCopilot.list": {
+   "sha256": "5b5a867fd10b08efe708bdf9c7f35986c21bfbc8d5a6d44fc1b1aadf1bc9ab0a"
+  },
+  "Surge/AI/GoogleLabs.list": {
+   "sha256": "440caafe97be55ccb5061aad838da9bd39569853e870d821d5c3c3bfc0ee968f"
+  },
+  "Surge/AI/Grok-Platform.list": {
+   "sha256": "b19fcefe633f6d93ecd1355996fc45e3cb0b7bad82e7e33822e5f2020cde85ff"
+  },
+  "Surge/AI/Grok.list": {
+   "sha256": "ff6acd88b17adfd3de806484fc3e06a64ebf68dbe728fec3d052abae39301600"
+  },
+  "Surge/AI/Groq.list": {
+   "sha256": "c25618d6e673762890944bbccf594711322787bac1820a38e340f48b81fe0c5c"
+  },
+  "Surge/AI/HuggingFace.list": {
+   "sha256": "fc6edfdaa10023a20e7263c900a55b4df4acb0aa5a8432182015004729fa605c"
+  },
+  "Surge/AI/Hunyuan.list": {
+   "sha256": "f6084b757cd0e6a6619a9c209a60a02b2d333ad22eb860faab86e78a8809c8de"
+  },
+  "Surge/AI/Ideogram.list": {
+   "sha256": "acd4341d9e71482bffb245c532cdc5e8725b2cd8b261cd90b728e76ff9ac3b4c"
+  },
+  "Surge/AI/Kimi-API.list": {
+   "sha256": "bf51a489504c1fe8acf7c063a75e11e15c8a09c40d0f2e2e9689fd70cac14f9b"
+  },
+  "Surge/AI/Kimi.list": {
+   "sha256": "3ca5c32462ee6f18229107a4ea5be42bf908ecb61ab9cf11ebb1ff079b4c3d94"
+  },
+  "Surge/AI/Kling.list": {
+   "sha256": "ac6fcf5544b1ef9d4d0e44a7ad6191f9fb33ec23eeb66d537b406c9a7e440166"
+  },
+  "Surge/AI/KlingCN.list": {
+   "sha256": "8a9ae823f8d0bc332414c2c0a2f8c07f42e3fbfaffd0ecc319c31447978e0ac4"
+  },
+  "Surge/AI/LMStudio.list": {
+   "sha256": "1b3a36f468a8b996b57c24f64a80be58363140a87c0d6daf82a20b90e327140f"
+  },
+  "Surge/AI/Lovable.list": {
+   "sha256": "dd98081f906471414a142b8176677f3d19b3e4e3cf3639ed5a4966cfaebeac7f"
+  },
+  "Surge/AI/Luma.list": {
+   "sha256": "1ead9551076e78cd5bf6ca103c950492a8934f254050cbac0df2e0e72e79f42b"
+  },
+  "Surge/AI/Manus.list": {
+   "sha256": "06ebdb0f3983136c07bd4aee9ec7286eb033b4105422c95b1545b5ca1725d394"
+  },
+  "Surge/AI/MetaAI.list": {
+   "sha256": "2815a66b8617d550b0765a0b65f9e31b3d0b83b06df23a9215b9d48c7e14f053"
+  },
+  "Surge/AI/Midjourney.list": {
+   "sha256": "218637ee725ebb13fcc0fc8e8454864132f526349dd91ad25f5ea20323d33d0a"
+  },
+  "Surge/AI/MiniMax-API.list": {
+   "sha256": "3f2bf4d3d9e45a4d8f6d4be971ab52936a44ec67ccee610314310ffa24ae7e78"
+  },
+  "Surge/AI/MiniMax.list": {
+   "sha256": "077727fa71bded10a18560cd1aa9c20f244c7ac464fb2c402558c1c323edd0ad"
+  },
+  "Surge/AI/MiniMaxCN.list": {
+   "sha256": "e02a1488eedcdfee46997378cb9ce4196454b4ead8bf4860cd9d4633dbea5a70"
+  },
+  "Surge/AI/Mistral.list": {
+   "sha256": "0ceca8a497986a6d35a2de096cd1888cf1bc7cf1fe50a5141a8c0c40708a17f6"
+  },
+  "Surge/AI/ModelScope.list": {
+   "sha256": "e33c943233ceb85c65e57a71628f9abd6b108ca58351776e017bf69579f33eed"
+  },
+  "Surge/AI/Muse.list": {
+   "sha256": "a6aff31fce4cd31d8e7c852577ed45d8b667ec06f57cc7463dcc6e72d081dba4"
+  },
+  "Surge/AI/NotebookLM.list": {
+   "sha256": "b759af0439d009b84294184dabb26ee118312979a7e67047ef5c6926088d85c3"
+  },
+  "Surge/AI/Ollama.list": {
+   "sha256": "7b17dd666ac682f6ecd81cf63ba2c4ae0bbdbca62cfd813ca33abc16b4c0082c"
+  },
+  "Surge/AI/OpenAI-API.list": {
+   "sha256": "b308ba34fa4dcb30c0b27925bedd5f6a11c243c53e0925d58ed3eed5d7b90200"
+  },
+  "Surge/AI/OpenAI-Auth.list": {
+   "sha256": "296db1157dbc961fac961e214697eb173eb82b0661f2161f41636af34a9a59d0"
+  },
+  "Surge/AI/OpenAI.list": {
+   "sha256": "52269be9949b386efda6c08d16cf50096c12fad0ea1cfd0f58fb66d535c061c4"
+  },
+  "Surge/AI/OpenRouter.list": {
+   "sha256": "d3b2da8cc0785497d185fc5e26387439d420714a0019fc09724b777bceaf26b9"
+  },
+  "Surge/AI/OpenWebUI.list": {
+   "sha256": "26031ce3b51b671fc807f4539965e2ce2f06464fc37aa46c1acdd9f49956a940"
+  },
+  "Surge/AI/Perplexity.list": {
+   "sha256": "de60946b0f8f958afb1dfd072809ec6c59c54dd98a7005e38e75ce6ec257584d"
+  },
+  "Surge/AI/Pika.list": {
+   "sha256": "a400fcbe9630f7214b0c79268f073f85abc9d56c4c2c2318a7d7784fd5528d6f"
+  },
+  "Surge/AI/Poe.list": {
+   "sha256": "3c45a2766439de06ae3907eec8e0cb764cefb2dce607cebdbdbf866f52420233"
+  },
+  "Surge/AI/Qianwen.list": {
+   "sha256": "a747987eb3ba9c9d9c70216458fc850b5eb3550bcf1233eef472c11fe002a9f4"
+  },
+  "Surge/AI/Qwen-API.list": {
+   "sha256": "8d89b0f69e224e6f3c0411014099e6ec6a3e28be3d76cc4222a67a63e4e864d6"
+  },
+  "Surge/AI/Qwen.list": {
+   "sha256": "9ab357096e6499ffd3acc9d6d1f106637275d533d9947ad2cd1bb8dda58c9a56"
+  },
+  "Surge/AI/Replicate.list": {
+   "sha256": "c08227a9b3aa5834eee74fc2ccf759e32f5502b9fd330f1645a2130f3fb5b312"
+  },
+  "Surge/AI/Replit.list": {
+   "sha256": "63306397fde0cfba1f44ddbe4fb53277d69b1be11ae09a2a806fd2815230de89"
+  },
+  "Surge/AI/Runway.list": {
+   "sha256": "d204b76602b0412a7ad59e918b4fc5979e055000a77a5a24bbd0a706672f2628"
+  },
+  "Surge/AI/RunwayAPI.list": {
+   "sha256": "9dfd58d5278732fc6653e58dff6cb5f3fa2f1f9b5abf50bd65f2f165954cacea"
+  },
+  "Surge/AI/SambaNova.list": {
+   "sha256": "22c3c06a90b63c6d6b1602b5967f3bdcc7bd990b482ee07030fe14911845c3aa"
+  },
+  "Surge/AI/SiliconFlow.list": {
+   "sha256": "d631311ee73180fbcaee42d32c7a089f46d02ea0c87fefb67fc6dfef3ea3b27c"
+  },
+  "Surge/AI/SiliconFlowCN.list": {
+   "sha256": "3d87c0cbf025238e79f7bcf4e2febcda4da9749bcb49994a1542875911bcc6e0"
+  },
+  "Surge/AI/Spark.list": {
+   "sha256": "3f73bbc9c346da073e89d0ecbff11108f1e9c8f9f4466b0cb0969abb3b3fe7ac"
+  },
+  "Surge/AI/Stability.list": {
+   "sha256": "e9e661d511170b9adbd72a316c3f3a5c2e6f29b7b4bb52d8ddedee11083ee07d"
+  },
+  "Surge/AI/StepFun.list": {
+   "sha256": "f3a645d69abeb3ee36e7bf57991beb490540560c1d5afc4b0344e940a2ca8307"
+  },
+  "Surge/AI/Suno.list": {
+   "sha256": "4da8a77c4e76b0e07a8f1f901df00f7ddc94bfc56b2bf552c72b4bac67e24a6c"
+  },
+  "Surge/AI/Tavily.list": {
+   "sha256": "ed44163db0ea2575500519b26c093846d87ae00a22dfcd097aeb1ff59317ddf6"
+  },
+  "Surge/AI/Together.list": {
+   "sha256": "de0a97fe9bac1d93131ef3f3b2c309d49eb485ab449f7f83d7dd2de6850219e0"
+  },
+  "Surge/AI/Trae.list": {
+   "sha256": "c02eae5b6aee10d9c6e1c5ef1a772bbfbb11e43f146dad7c09575f29836870e9"
+  },
+  "Surge/AI/TraeCN.list": {
+   "sha256": "b265d996b8d1d9a062ffd7897bdfdc4703d2dd02bc3dcc778acd000777b1e728"
+  },
+  "Surge/AI/V0.list": {
+   "sha256": "ccd2136c7b6227edcd4fbdcd4945b1209798a3795906cbda6174ce4b153797a6"
+  },
+  "Surge/AI/Wenxin.list": {
+   "sha256": "8063a4d80940e41a4cc19e715a77dcb6cee43de2fe8a633f9cfa0ab617b68e65"
+  },
+  "Surge/AI/Windsurf.list": {
+   "sha256": "b01dffbf5a513d14ef917ac98fdf791a2c085018ef46eb26f7882db3a26f797f"
+  },
+  "Surge/AI/Yuanbao.list": {
+   "sha256": "6734603adf07980c233ca3f89056cddd8df9b20e2739f4a2c628ac0d47d60a8b"
+  },
+  "Surge/AI/Zed.list": {
+   "sha256": "a10244240c97626affb5cb226b6b0a46510adba6a8edb2b49c2ccf3ead2484eb"
+  },
+  "Surge/AI/Zhipu.list": {
+   "sha256": "793dd3f66d3bc625c0a8eeb34c8d0bc14192c51f7318e65eac83c2dded0f31ac"
+  },
+  "Surge/Airlines/ANA.list": {
+   "sha256": "e5dca9d8e6471753ac1b4e10501fabbc69f2b895a14e5fc33af075f16b5c9e53"
+  },
+  "Surge/Airlines/AirAsia.list": {
+   "sha256": "eef68395befec0ffe9a3d31378473bb445b46f944e4ef44e5918df5cd912369b"
+  },
+  "Surge/Airlines/AirCanada.list": {
+   "sha256": "ab6e20227fa0568e2d58d1a4ead882380869a4d22182f44651aed1883e131cff"
+  },
+  "Surge/Airlines/AirChina.list": {
+   "sha256": "19065b0e3f32b705b9a996a7be0826725c5a377992999d3b4db5992418e3aac0"
+  },
+  "Surge/Airlines/AirNewZealand.list": {
+   "sha256": "ece2c3ca28a377bc9cc2255d44b292a7349c9fcccb2cd54612bb0dced5e820da"
+  },
+  "Surge/Airlines/AmericanAir.list": {
+   "sha256": "d5c9511d4865f3c5d52a73edfeb283b5da538870967ddc6b1db054f7cb510d7a"
+  },
+  "Surge/Airlines/BritishAirways.list": {
+   "sha256": "0cf008150ec439c87834a91cd27447720f94732ea48b93c71b1c4ca9ca31d38d"
+  },
+  "Surge/Airlines/Cathay.list": {
+   "sha256": "13c8856c71ef4f704e5d7163162eb3abce80cb282cbc11af71714385a646b133"
+  },
+  "Surge/Airlines/ChinaAirlines.list": {
+   "sha256": "d33faf9b3a56e56dadecefb9f932780f17ac51f857e212b329bfd9173fbe8110"
+  },
+  "Surge/Airlines/ChinaEastern.list": {
+   "sha256": "5dcc602eb864bd12966439eeeccff5048de80e967f67eb968621e7230ae6add0"
+  },
+  "Surge/Airlines/ChinaSouthern.list": {
+   "sha256": "ee96c7887226427ab1963afa7da14ecd087745eaa113a61107386818cad9ced5"
+  },
+  "Surge/Airlines/Delta.list": {
+   "sha256": "7ca01de3a70c535973b580c864f44b7521d594ac842be0eb47858fe99ea58fa5"
+  },
+  "Surge/Airlines/EVA.list": {
+   "sha256": "b7e488b0fecdbbd1fbe3de02d8fc915bf74edd2b66442702ca6a304b34acc214"
+  },
+  "Surge/Airlines/EasyJet.list": {
+   "sha256": "69d5356efdfa8878912fac3d0b0ddf49731b4a42478722cec0576447ba6c2e98"
+  },
+  "Surge/Airlines/Emirates.list": {
+   "sha256": "a9e0b67864a18e5fcb1ff632131c9b0ffb0008c33fd375986bb2f5f9758a85c0"
+  },
+  "Surge/Airlines/FlightAware.list": {
+   "sha256": "684f7528423c62fdd4badf01534b1ba0b2814a9a5afae13997caf58422fcb01c"
+  },
+  "Surge/Airlines/Flightradar24.list": {
+   "sha256": "fe69d4b738efa37b0f7cf23b60fce8da1c216483973ea44105b884be62586d3a"
+  },
+  "Surge/Airlines/HainanAir.list": {
+   "sha256": "d0b0b8f2e5535e2ec5d2efa87dc3de9e7216077c31816fdb3fc41500a2fd0f48"
+  },
+  "Surge/Airlines/HongKongAirlines.list": {
+   "sha256": "36ce2e00c327ac601f3359526719551c9e329c85594360399c3bb61ec63d9e8e"
+  },
+  "Surge/Airlines/JAL.list": {
+   "sha256": "912ee0f4d037c3c22ed9a3c02e5ff28bafb6b3a708e286e6d5b0a3eb85b5e736"
+  },
+  "Surge/Airlines/Lufthansa.list": {
+   "sha256": "1e66355d57cc578bdc31b79a2cbffca3d9b9c69ddb6461c1ab96244e9847eede"
+  },
+  "Surge/Airlines/Peach.list": {
+   "sha256": "4a52857a3f9c758fb727040ba36aeb26034d432ed4b7845bd5c1d97315815bde"
+  },
+  "Surge/Airlines/Ryanair.list": {
+   "sha256": "044727f688bfda3bd681b6b2b490a23e2eeafa6d591c954e95af30e189e3be25"
+  },
+  "Surge/Airlines/Scoot.list": {
+   "sha256": "b7bedd053eb6b5010a07485ee25e36289c88b204d5e23584a722e0b6c41d1b34"
+  },
+  "Surge/Airlines/ShenzhenAir.list": {
+   "sha256": "50bddbb277aad0f5b6adf1503c79267f13d173b02b78308910a1f889dc9a6ec5"
+  },
+  "Surge/Airlines/SichuanAir.list": {
+   "sha256": "7ae4d02deda2083bdce9cbcb110c823e702e549d36e14efd88f16dd9f82ba6d0"
+  },
+  "Surge/Airlines/SingaporeAir.list": {
+   "sha256": "404c95d2ac8b36336af5d2f18a68a0a51fb28406e1ef158cdf7c3415d23229d7"
+  },
+  "Surge/Airlines/Southwest.list": {
+   "sha256": "b60e79d47b03aa49609665a6b9e850cfc1a20f0e373b86999392ae57fb6c13c5"
+  },
+  "Surge/Airlines/SpringAir.list": {
+   "sha256": "c202e4c6f42b400ee01c1b37ea89a77e422119cee7a06d6215e73fbb8ee3ed5f"
+  },
+  "Surge/Airlines/TurkishAirlines.list": {
+   "sha256": "b6bde921b35794c04cfadfe02077ac0d1907c7d9f65098c8329ad0d9b0824ec1"
+  },
+  "Surge/Airlines/Umetrip.list": {
+   "sha256": "223efeada31e348b0d604d4a8df56756df70180bca6a6d38d2310891198bbdf5"
+  },
+  "Surge/Airlines/United.list": {
+   "sha256": "a36c7a5314ea7e1fb2be978ba2ee1cf56d40862ad71222438a579e130bc2a53a"
+  },
+  "Surge/Airlines/VariFlight.list": {
+   "sha256": "adc78060befb0aa0b7799c844228ceac861ddf145114e57fbdf1e4e83f3ec506"
+  },
+  "Surge/Airlines/XiamenAir.list": {
+   "sha256": "4f1aa7b4e8929b6b5774783050b59551eb34718d0c983adc53698efd92b8e462"
+  },
+  "Surge/Airlines/Zipair.list": {
+   "sha256": "73f678752d150e7d3269d25ba5ca68f4bee100d8beaf7036e021355041787259"
+  },
+  "Surge/Apple/AppStore.list": {
+   "sha256": "cb2ed8d80f4f0113389cc2d1628c017a2b5f9e8144fd77366dd14f4ca0a921e8"
+  },
+  "Surge/Apple/AppleAccount.list": {
+   "sha256": "c81cedaf19d63ca5cf0625fb827aec1b489a0252f4587efc7dbdc61045866bc9"
+  },
+  "Surge/Apple/AppleCore.list": {
+   "sha256": "874a6590b4d22c763420cdd8d0377d44bd18d29b54a4fc9e6b437eec20e6173c"
+  },
+  "Surge/Apple/AppleEnterprise.list": {
+   "sha256": "da651a7a9f3969b4fe0ec667e199b8c9457c5453f01a2ec5b6e8534903008ad4"
+  },
+  "Surge/Apple/AppleIntelligence.list": {
+   "sha256": "53dcf2909336f4beac67cfbdfb0053cdda67aa16370bd8250f220a68330aa816"
+  },
+  "Surge/Apple/AppleMaps.list": {
+   "sha256": "522d9e2f92caaad33dbcc8040dcb438eab131c15c6d8e29b940abf8a1608cb26"
+  },
+  "Surge/Apple/AppleMusic.list": {
+   "sha256": "ba1e2c5a74f582ba8ed6b833ee6e3aa069d35db3efa805822d33faf0d1425dc7"
+  },
+  "Surge/Apple/AppleTV.list": {
+   "sha256": "15639fe71c7acac3e4d0cac72317c01aeb9f4c7878c0b1aa23a0eaca801cc055"
+  },
+  "Surge/Apple/Developer.list": {
+   "sha256": "8c2b43678c0298609a1167e8bbd382b7cb8eacc031fa23b69787eb1c23bc1a68"
+  },
+  "Surge/Apple/Messaging.list": {
+   "sha256": "cf0dd57f6f03cadf98b9baf9fd3fc57a6f7d55e6aa249197f7c1e1e794b10bd1"
+  },
+  "Surge/Apple/Push.list": {
+   "sha256": "d4864894ba220fea5f8286a9d840471f1c6907c2ebadbfa315052ffd38ab8ba2"
+  },
+  "Surge/Apple/SoftwareUpdate.list": {
+   "sha256": "c608acc28f731bf12e998ae9da48f3ab1b2e887a048b1cdddae8599ee9c6df7d"
+  },
+  "Surge/Apple/Weather.list": {
+   "sha256": "cf1debbeb2910e93584a098cb73908be2d68e6f763c0986a3d56950db6e00b60"
+  },
+  "Surge/Apple/iCloud.list": {
+   "sha256": "0f5a88c68106d5787390a23f8353ada9b38e4ced8680309ca4ad6dcb5b3af379"
+  },
+  "Surge/China/AMap.list": {
+   "sha256": "36b35f1298c7da945a7bf8d3dea714e09165042c259d1dbfcceeb738c2f3c005"
+  },
+  "Surge/China/AlibabaCDN.list": {
+   "sha256": "dab2b04039b2cb36623c1a8a2948603060e2a0f69973561e19f8f42f54b68c41"
+  },
+  "Surge/China/Baidu.list": {
+   "sha256": "76ca3aa21773353fb2cc7a7030136e1bba7037498700fb5a841db44514271d3c"
+  },
+  "Surge/China/BaiduMaps.list": {
+   "sha256": "7cc9b3e9bd771de8a9decdf26f7e6a3af4c76b34be366aebf790584625fda325"
+  },
+  "Surge/China/Cainiao.list": {
+   "sha256": "5ed479e71d8ab431b1a568a5dfea7c94065be40895ea371120125a28a3b6f54c"
+  },
+  "Surge/China/ChinaMobile.list": {
+   "sha256": "2d1c4b7811be6644528600ce740c4b8e6e8f82f177ee06898de771fa18abc6c5"
+  },
+  "Surge/China/ChinaRail.list": {
+   "sha256": "2614fb7cc7574047eb2e4a948fb3da2fb8f526a6088a4e7f40f6830b0b2f8ba3"
+  },
+  "Surge/China/ChinaTelecom.list": {
+   "sha256": "b70aaf9731a266f296e852906a3d6436c89c96fabcc9e2ada5235fba827ed552"
+  },
+  "Surge/China/ChinaUnicom.list": {
+   "sha256": "97df21130ed6578f32d09dc0d26a332375cefdf9b6e1060a8912dfc6e2b38595"
+  },
+  "Surge/China/Ctrip.list": {
+   "sha256": "c98154e54a55f932101f48d8a43a85dc207b8d934215ead108644a5fd838c28d"
+  },
+  "Surge/China/DiDi.list": {
+   "sha256": "9b62b600c2f39b3e209ca4358cb1ec3713506fc10f994ce7b736afe6e3a088f1"
+  },
+  "Surge/China/Dianping.list": {
+   "sha256": "a3c8f9bfbd09a48484c8263737b2c314a31b6f8352b36af4aea9b59533dfb80c"
+  },
+  "Surge/China/Douban.list": {
+   "sha256": "0fc8620ba439aacfd8c98f9b17a4f87731fb296312646ab1ebe442a9f5e427e4"
+  },
+  "Surge/China/Eleme.list": {
+   "sha256": "cbb71eecc10b70989ffef429a5e78e12bbfcda1f1f4195d3e260a69f2209c4b4"
+  },
+  "Surge/China/Honor.list": {
+   "sha256": "7227df4df664b22e4cb64f674701e7fa8079e163f6c25992429c731ea547f6da"
+  },
+  "Surge/China/Huawei.list": {
+   "sha256": "2ce17d9079fdc04f7e5027e52f5eeb8d7b41546369903dcdbf36dd3899c40d18"
+  },
+  "Surge/China/HuaweiCloudDrive.list": {
+   "sha256": "f7dc6791834a4c4889a8a98d652c221639c639129de1fe6cc73abd2389b2c08c"
+  },
+  "Surge/China/ITHome.list": {
+   "sha256": "08313d96c3dc25366b3c3c0d97537b8287cba7589273294b079ba87cf4bb3607"
+  },
+  "Surge/China/Kuaishou.list": {
+   "sha256": "1545b74c4353257fee92649f9046da835496b3f5432729d6dc58422b22f931e7"
+  },
+  "Surge/China/Meituan.list": {
+   "sha256": "8b9a727259aa6889d70a75db631829c52799e8d106ec9065faf131be244dcf12"
+  },
+  "Surge/China/NetEaseAccount.list": {
+   "sha256": "36c90f424d60417a08595b8ae3bad168606a11e27c3f79cd126c217c132a0c08"
+  },
+  "Surge/China/NetEaseMail.list": {
+   "sha256": "81bb24a634927f748a6674e24130b4ad986da079782b247add7cd1194f855822"
+  },
+  "Surge/China/NetEaseNews.list": {
+   "sha256": "c5f7d1c009af81cc0ae4dbde807025f68c65da4b169aa99765024306587e6667"
+  },
+  "Surge/China/OPPO.list": {
+   "sha256": "1a6043fe75784315c0afb65d4a4db9e9266adb06a484934ed33e81e71146dcab"
+  },
+  "Surge/China/QQ.list": {
+   "sha256": "aec78c95c586abeb874cbba86870eefac6a378d343fdf3b8855707281fdc1e48"
+  },
+  "Surge/China/QQMail.list": {
+   "sha256": "a00b78234be38e00f970b4ad661947936d936e9667d8801b4911b640570521f1"
+  },
+  "Surge/China/SFExpress.list": {
+   "sha256": "52ee866c0ee96e043dd379259666427ff9cbf8384cd1097ff20890f8e39f7f6a"
+  },
+  "Surge/China/SinaAccount.list": {
+   "sha256": "8a93b91adfed3e0f429fc9d465f8df8e48f0db0643ab0e23a45180c987a33965"
+  },
+  "Surge/China/SinaNews.list": {
+   "sha256": "4322355f29d949dd8f6188a8c8b8d7a4e2c74ba7b3478ec1280ee930f0d3a773"
+  },
+  "Surge/China/Tencent.list": {
+   "sha256": "a7c833965e28ab8e71a8f85a7a7abd5badff96fefcbd20472355313dcbf7db9e"
+  },
+  "Surge/China/TencentDocs.list": {
+   "sha256": "a623f69b8f2aa3a9259752ab4ec1f1c64fa20b58d0c2185f81691066b56622e3"
+  },
+  "Surge/China/TencentMaps.list": {
+   "sha256": "19c3c7efa10f723a56e88aaad2f3d88d724b7f6b6a6fdeafb3121c9a0c35dc4e"
+  },
+  "Surge/China/TencentNews.list": {
+   "sha256": "57394959ad8f1d79666b3fd4b64b6c5433b018ed77d45321c23efea67af64330"
+  },
+  "Surge/China/Toutiao.list": {
+   "sha256": "33768615ded6f2ad6621e0506b5d87c954b3e8e5598a767edbb91baa5965ea49"
+  },
+  "Surge/China/Vivo.list": {
+   "sha256": "f74ba4af69f014ac955eeab72febc35dfefd2a36a22d29203939a59310fb24c5"
+  },
+  "Surge/China/WeRead.list": {
+   "sha256": "44b0cd520f25892ccde15d53ded1db4a17e2558beb53da5d8c67af5f64df94e2"
+  },
+  "Surge/China/XiaomiCloud.list": {
+   "sha256": "7a9837ff3f5b39064587d20661fa65d9caebf1c11304e25d860541fdac9295dd"
+  },
+  "Surge/China/Xunlei.list": {
+   "sha256": "58918a5a080991f816c4a15e990aef3e805ed0dd80a4393a1e02c2b8417f3269"
+  },
+  "Surge/Cloud/AWS.list": {
+   "sha256": "9f0d6d9abb4c1711a18f7d054e16f77f0cea5d804764005c367cc1c9a3baa7ef"
+  },
+  "Surge/Cloud/Aliyun.list": {
+   "sha256": "bb1d4dbef243197cf6707dcf71a4a0e1bfb2424e98f7a967b3b5d83f91651fde"
+  },
+  "Surge/Cloud/BaiduCloud.list": {
+   "sha256": "2302d4104eb378ca7668d7f5a0cb2ebd1ccc430da79fb3730b6bd2f6d7c842cf"
+  },
+  "Surge/Cloud/Cloudflare.list": {
+   "sha256": "ed944661bb8cccb7bb264e255b89be6b511183bcedb0901e91b29901b31a72e5"
+  },
+  "Surge/Cloud/DigitalOcean.list": {
+   "sha256": "8f6154d76d3850644c2f30299b473de8cdf3d8e7131bbabfd2075db55460c1fa"
+  },
+  "Surge/Cloud/Firebase.list": {
+   "sha256": "52fe657163fa46253cb3316a59bc98bc479cc99dd0e214114cd33ca7fb6891f9"
+  },
+  "Surge/Cloud/FlyIO.list": {
+   "sha256": "bf1e65050bcf3d5b017986d667edf86c36543e61e76a6172edd3ead000cdd6e5"
+  },
+  "Surge/Cloud/Heroku.list": {
+   "sha256": "bf165abc44fa008affb1824b780abe4d905cddbc5fc9988b52d91799dca411cd"
+  },
+  "Surge/Cloud/Hetzner.list": {
+   "sha256": "37142bad04f7f23627d47c66b8da70ce522a3f1b639360bfa95a2cab280bc4f7"
+  },
+  "Surge/Cloud/HuaweiCloud.list": {
+   "sha256": "3d39e636ebde9eaade8c10edbd280793dc17ba646e3c5ad828d241fc7eb8d87d"
+  },
+  "Surge/Cloud/Linode.list": {
+   "sha256": "7d30558f61437331cf04256b8354740d16e4cea624f45e62e2a276fb414e646a"
+  },
+  "Surge/Cloud/Netlify.list": {
+   "sha256": "8d0ef72f1f70cf21ada1325b15800635544c338ca7a07e2ef7594b425a3ae1a6"
+  },
+  "Surge/Cloud/OVH.list": {
+   "sha256": "d736fac9955c19a8d027e5ea6ab506a9700a24106a419839f12bf5943638a52e"
+  },
+  "Surge/Cloud/OracleCloud.list": {
+   "sha256": "89ca1aaabd2bd729195b9cc5e888c7373a83b2bd6e168d602b692d2bb818540d"
+  },
+  "Surge/Cloud/Qiniu.list": {
+   "sha256": "0bb05685327f050aa590d72759bd46314eeed373cbd3b17ef6930dab56aa3058"
+  },
+  "Surge/Cloud/Railway.list": {
+   "sha256": "93b3418867ffa82cbb106b33de2c063c42511e97a6332641ad457409f2a885e3"
+  },
+  "Surge/Cloud/Render.list": {
+   "sha256": "1e03254ac7a4a3dd3903ff7b0ce122dcc93b8e142a7f3214ac40d2731df10958"
+  },
+  "Surge/Cloud/Supabase.list": {
+   "sha256": "84f16f6e0bc15d567c6091be9991cfa2462ffa89f13a0194c6a8c4189d72185b"
+  },
+  "Surge/Cloud/TencentCloud.list": {
+   "sha256": "8ae6aa0bcd5265fc6f79cfa56c679c5ff976be14ddbba0a0ae85d80920d25322"
+  },
+  "Surge/Cloud/Upyun.list": {
+   "sha256": "7d0b59dcec67cd575c07da60591fd5589651ffb6f8753b62d4a6f7db2a8de2ec"
+  },
+  "Surge/Cloud/Vercel.list": {
+   "sha256": "ce9f0e2e3b3990900385549d2d9b48fb0cf225c624999ab5bc08adf53e2ed4cf"
+  },
+  "Surge/Cloud/Volcengine.list": {
+   "sha256": "cb60de1c7156a36c9e7aaf4667cb5a5c2d1e7a26191da8dc4f75dd7c8f8da775"
+  },
+  "Surge/Developer/Astral.list": {
+   "sha256": "c5329e4259b305dc140e37f9b32c89e2df3249d38ff5c05101d679d8521b2f2e"
+  },
+  "Surge/Developer/Bitbucket.list": {
+   "sha256": "bd92b304e9537c41af9ec1c2d5ca1ac227a98d10aa5bcd7db1a043d70e2addb2"
+  },
+  "Surge/Developer/Bun.list": {
+   "sha256": "95ce7e915cd5492f80744da2ab459202e9d41f54feea5990541fb6323f75579c"
+  },
+  "Surge/Developer/Codeberg.list": {
+   "sha256": "1626f0ad0c110f5ebfcec69cf70f82801d651ce7cbde40e59f678b64a9d7b129"
+  },
+  "Surge/Developer/Composer.list": {
+   "sha256": "a12e0856fed914b8974b144ce43c652b376c2508ebf41701d922c876fa2cd871"
+  },
+  "Surge/Developer/Crates.list": {
+   "sha256": "199a0de1e244262238cba2e76c0cd3383051978e2ebc8568e7f5e926755dd5f3"
+  },
+  "Surge/Developer/Debian.list": {
+   "sha256": "1ae66b46e56720958e26af53b46c72780edabbc4836d634faa36e7ca2027d24a"
+  },
+  "Surge/Developer/Deno.list": {
+   "sha256": "88d7bbba6e534c08ae5ebf01463a4f6c5433cf37522fa807d122cc6301d82c12"
+  },
+  "Surge/Developer/Docker.list": {
+   "sha256": "a6cdbc506038dfa69361e29eeb94fc0aec327634ab8930b37f229e1d0dc9cf96"
+  },
+  "Surge/Developer/Firefox.list": {
+   "sha256": "ba142e2b863854db8fb0a09d5c0348ca6ebac0cf1ddd606639059d5f9b254ac7"
+  },
+  "Surge/Developer/GitHub.list": {
+   "sha256": "b1d06b4a752409493c27c660a6bb22a39485f3085efb6e0ec60408791a1dfd4e"
+  },
+  "Surge/Developer/GitHubActionsCompute.list": {
+   "sha256": "3158c92679b638f87538fcb6e23455a8ec14071578e33a4faa9a3ee5b212bfd0"
+  },
+  "Surge/Developer/GitHubActionsStorage.list": {
+   "sha256": "164517638780b4a07861e5bd812baca66bb5b57ee55f51afc6c2be69464f5c88"
+  },
+  "Surge/Developer/GitHubAttestations.list": {
+   "sha256": "592c172575c7eec7abe872f0a3640824d21bffe29c799d4fe235f12896f63575"
+  },
+  "Surge/Developer/GitLab.list": {
+   "sha256": "1b6beb2e49901bcafb71a320fe74a0bf4fc94141e3a0f22da9387d990ceba404"
+  },
+  "Surge/Developer/Gitee.list": {
+   "sha256": "e363820bff499c3c36a23b30cb77eb1808cd564b2ddf2fed74ff9f86b78f3f2b"
+  },
+  "Surge/Developer/Go.list": {
+   "sha256": "d5cb0f507a00d36be83fdc465369605cb7b1090f1aaedb7df070427e8259b7c7"
+  },
+  "Surge/Developer/GoogleMaven.list": {
+   "sha256": "f121fd67bbc5232adb5e1078327ed83c358bd294bd30cb45bd73563c2aafd279"
+  },
+  "Surge/Developer/Homebrew.list": {
+   "sha256": "5b6a0ba52312287581fff2f949f01a578bcd896de69dc7c432cd41255b86168d"
+  },
+  "Surge/Developer/JetBrains.list": {
+   "sha256": "03e83636370bf14bc8f43f56cca2180296cc02f79134de52760c7c81b55a6bf2"
+  },
+  "Surge/Developer/Kubernetes.list": {
+   "sha256": "20d0ad3c652cc882b43b94c64cf7f40d71df2c77e8985924943f0fcac24e5cf5"
+  },
+  "Surge/Developer/LinuxKernel.list": {
+   "sha256": "451ee766f1793b1e1e10b876532a18c5e53485af23a260692a4100a6fd1ce570"
+  },
+  "Surge/Developer/Maven.list": {
+   "sha256": "cb1831dfad9135e8688e05a690374b7ee344e8ef52855c6056d9ec557d03b073"
+  },
+  "Surge/Developer/Mozilla.list": {
+   "sha256": "be656074d91d56791006bcf55c9d8a34e259743b1ccb48ac4bec756142006ab5"
+  },
+  "Surge/Developer/NPM.list": {
+   "sha256": "5cc363440fc17b57c3e9971f9b529bbe46088a852452798947e393bd14349541"
+  },
+  "Surge/Developer/NVIDIA.list": {
+   "sha256": "c042d05d896236bc1f52cd98c10b24b38c8795056536a96df9b3272bbd0a90af"
+  },
+  "Surge/Developer/NodeJS.list": {
+   "sha256": "5df7bbe89c3b162a4793df30295aed4c6e152d963b3b5dbd292f90bf0c1ccb6f"
+  },
+  "Surge/Developer/NuGet.list": {
+   "sha256": "b12c6fee4aaa0364971ef2a36d6879148f2ff7e8c40314180622489b61f2c1d5"
+  },
+  "Surge/Developer/PHP.list": {
+   "sha256": "00cbfc7004ce1e27ebe90922add7abe602eb710afc1c5590f7a8e65c9b48a4f6"
+  },
+  "Surge/Developer/PNPM.list": {
+   "sha256": "a24d20e36cfac582bb94cc0365d185c36f19affd638aa8708a34602ea51021ea"
+  },
+  "Surge/Developer/Packagist.list": {
+   "sha256": "926fb2c91993b982fb79080e9b783adcb009e90a069c770a37b8e2dc017a26a2"
+  },
+  "Surge/Developer/Postman.list": {
+   "sha256": "9fffc261cbee5e4152accc6ffcf42fce9aa60623088d5f046423aef885358f38"
+  },
+  "Surge/Developer/PyPI.list": {
+   "sha256": "eed30907618644dad99acd73c08d30762503f4a03f0c784f98b6cf7e0a6d27d3"
+  },
+  "Surge/Developer/PyTorch.list": {
+   "sha256": "2795cf680846eb6b3f05a7af1f75cf38b62c962a5d22d2068719c2e04e294d65"
+  },
+  "Surge/Developer/Python.list": {
+   "sha256": "a254427cf72de93062fcc2a531e716bdafabbf60337f84432f832b29b4103e32"
+  },
+  "Surge/Developer/Raycast.list": {
+   "sha256": "3204cd996921c12cf16837a3bcbeb039709695af2d530033ef6657b9c2040a0c"
+  },
+  "Surge/Developer/Ruby.list": {
+   "sha256": "bd0e7a6ca608e1bec6a33a2823b5756b25de18a3c4da1eec8a8da0d2b4ff652d"
+  },
+  "Surge/Developer/RubyGems.list": {
+   "sha256": "65aead40a181eba387c4ced9178b10252768532d098d9b8d85f5de04aa05c9fa"
+  },
+  "Surge/Developer/Rust.list": {
+   "sha256": "30ebbd09920e210db042441cb4d7b837d84c65eb209ed6da054161e90508ba5f"
+  },
+  "Surge/Developer/Sentry.list": {
+   "sha256": "e553410f2c44b7b90433f6bfebea588246fe9c5a20b1d7a6892a07d2a92589be"
+  },
+  "Surge/Developer/StackOverflow.list": {
+   "sha256": "4af18be70403a7f2feb535fa890cb757266040b34042f273f61ef8a53f391273"
+  },
+  "Surge/Developer/Tailscale.list": {
+   "sha256": "af83bb14295b548a312ef60e8ede3d4302f7ae89f6d9167f5c008f9b5a6d43f2"
+  },
+  "Surge/Developer/TensorFlow.list": {
+   "sha256": "15555c95b910abf72b1bae2fea26ad070eb42d328e3ef864e91824d1bb8492bd"
+  },
+  "Surge/Developer/Ubuntu.list": {
+   "sha256": "b9bbaf1a5ad3dfceee82f9c48cad2102bf213d470070f47c38f02b2e585a4aa6"
+  },
+  "Surge/Developer/Unity.list": {
+   "sha256": "0c28c39739f681e7e2d61b5a01675598d4c8760df2c8081d1fb2f174dce7f066"
+  },
+  "Surge/Developer/UnrealEngine.list": {
+   "sha256": "ab678fcb8e08549a278bc318bfcd2a4791572e0795921da9aff8116b3fe1081b"
+  },
+  "Surge/Developer/VSCode.list": {
+   "sha256": "ad7dfd4c858351994d5c28122b49cd6baeec6aa7148cc7d67dd6f8d8d2ecf51a"
+  },
+  "Surge/Developer/Yarn.list": {
+   "sha256": "aa8dba19bf802bd144daeb20de0fc34c4a2528ad2b3c3ce19f4127f37b3717af"
+  },
+  "Surge/Finance/ABC.list": {
+   "sha256": "4d74dad18018a25eea3a372218b38135205478e68a486a53229636e424d4ccc9"
+  },
+  "Surge/Finance/Adyen.list": {
+   "sha256": "bfa994df0262aaf5b783b660e6f62751c1dad73b3224a1269a9dc25a380d5f8f"
+  },
+  "Surge/Finance/Airwallex.list": {
+   "sha256": "4df4fe4b293a4e4696ce9407f289fed7bd95d4028d9d532b291c796f63cb59ba"
+  },
+  "Surge/Finance/Alipay.list": {
+   "sha256": "eb329a7ca250190307b2e0e3d1a284590064951822cbeaffc5074557e58e7178"
+  },
+  "Surge/Finance/AlipayHK.list": {
+   "sha256": "476c2b5f7a21b84cd5e60eefb93f9738ddf8e0b5a953b47b9d39cff208710cee"
+  },
+  "Surge/Finance/AlipayPlus.list": {
+   "sha256": "239b51efc36cd6063095edf21ba70776a63573b171f4309e51e0104d1aa8ced2"
+  },
+  "Surge/Finance/Amex.list": {
+   "sha256": "2845b7953453ca7a9ba3514f114b8ea72e0ea4f7e50c7b605a4b58f518668ae5"
+  },
+  "Surge/Finance/BankOfChina.list": {
+   "sha256": "c2d1a15e5e1a12c9b23041713c90ab524fb79092c962420ef984d4add9aaaf7e"
+  },
+  "Surge/Finance/BankOfCommunications.list": {
+   "sha256": "94d533cc161126e851c0dfe403a10e6c338cc187b9d1b6504f531c972b7427fb"
+  },
+  "Surge/Finance/CCB.list": {
+   "sha256": "72b6439046570843fd661ecb719fea772e627e2bd47731f45e40ea690cb60977"
+  },
+  "Surge/Finance/CITIC.list": {
+   "sha256": "d829ea6f8a18ce80fe721ea5fdc01c7b3613626562cf60394b1c8276487dc75d"
+  },
+  "Surge/Finance/CMBC.list": {
+   "sha256": "b1bbc7cc2d3049f7d6b72e838e467c039554c18608a450b83d2d452e707bd2b0"
+  },
+  "Surge/Finance/ChinaMerchantsBank.list": {
+   "sha256": "3d0a2a2f60b168b81ed419a81731bf82ee4e396e2f8fa59c6fcee7de735e29d9"
+  },
+  "Surge/Finance/ICBC.list": {
+   "sha256": "74ce56dcd9525d722ff80ecd8af028259778cb4bb6ea79e430ab5b81d97bd2f2"
+  },
+  "Surge/Finance/JDPay.list": {
+   "sha256": "629593630d5ca2e60a73ebcc8a3ffb322261f335a90783a037695486bf9ac45f"
+  },
+  "Surge/Finance/Mastercard.list": {
+   "sha256": "f60b4e626ab9133154ce460ea60f44147d8d860ef8ba0eefdaaccbae37527d80"
+  },
+  "Surge/Finance/PSBC.list": {
+   "sha256": "d09cd7ff4e686cbc330eafd1360224ca857d4dc713dbf6ce9dd6ee7b3c4bf29e"
+  },
+  "Surge/Finance/PayPal.list": {
+   "sha256": "b1d2533d7c75f0992decf10ec356c2fd587977c3995bd6f29e17d68b2511a35f"
+  },
+  "Surge/Finance/Payoneer.list": {
+   "sha256": "4a90ca57acfefd6a3802b84765d818b7662fec31ea0a39d20681000450154640"
+  },
+  "Surge/Finance/SPDB.list": {
+   "sha256": "85311fc8c512e849ecabf35d3abaab88f1607b8f8c1a0aa10d053000442fb2a2"
+  },
+  "Surge/Finance/Stripe.list": {
+   "sha256": "1be7ffe389d3bcf2876c8a01510a5071326bcc1f70d7c94f0b4f7336429b97c7"
+  },
+  "Surge/Finance/Tenpay.list": {
+   "sha256": "a7c7c6bb3fbafb9d005018db6839f88539c8e7393e5f78ca68089f63eae681d9"
+  },
+  "Surge/Finance/UnionPay.list": {
+   "sha256": "bdec6c0013e6c3f1aa1fd962ef4a885a2bab7d67022f4f7320c0743d82604417"
+  },
+  "Surge/Finance/Visa.list": {
+   "sha256": "53746de1008518b8768cae0259da97bcad54250c753fdbcd441dd78a1e635183"
+  },
+  "Surge/Finance/VisaCN.list": {
+   "sha256": "5ec3ad300ceacaa6136552a7342eca559dc2d9d729e93e25ca9cb2f4651acd79"
+  },
+  "Surge/Finance/WeChatPay.list": {
+   "sha256": "e5637577cfc0c493ff6bad5fe7f0f1a5ba0d45773dc8e23d6ce589015943c665"
+  },
+  "Surge/Finance/Wise.list": {
+   "sha256": "e07c9d56b6ce3d3f45cb57ae38f9e33f4382fa0147aefd4b380718eae12e5fe3"
+  },
+  "Surge/Food/BoltFood.list": {
+   "sha256": "f411c7c7555fd03927d8a4388b2b9f4db67aa4751119f97558b8f5178ac30675"
+  },
+  "Surge/Food/Deliveroo.list": {
+   "sha256": "98ac6a709a0d7ce966fed653fc3ffac5821786b3e20297bfe67325c7f57c799e"
+  },
+  "Surge/Food/Dingdong.list": {
+   "sha256": "238d83d6de83e0839abf9f5abd1cad63e19eb76cbeff42ce2fab571238314019"
+  },
+  "Surge/Food/Dominos.list": {
+   "sha256": "4320dd54825be79006c3b93607153e5af334e41d8f3ac0b1e295a0db47d3de28"
+  },
+  "Surge/Food/DoorDash.list": {
+   "sha256": "18007dff1b563691db2bff6f925ebf7c6c9b9285cd6029e198f8068cc9483425"
+  },
+  "Surge/Food/FamilyMart.list": {
+   "sha256": "4e1740a759dc60866f5e359fa6e0d1dcc4c5aa2ecd98262ddc33afe0908c508d"
+  },
+  "Surge/Food/Foodpanda.list": {
+   "sha256": "02587899d24d0fca013ad20b7295eabd4357cc4a8c2a306d9fa35f638f1580e8"
+  },
+  "Surge/Food/GrabFood.list": {
+   "sha256": "f562052c690e5211058305263396cf72ee2abf1d2b841ffed3e22aaa9ca4822d"
+  },
+  "Surge/Food/Grubhub.list": {
+   "sha256": "0ce7f4fc9c2d85e2a2983dc569196a8665d10e6a7838f3f4422536755fd18121"
+  },
+  "Surge/Food/Haidilao.list": {
+   "sha256": "5e9a29a322e25376d0179eeb14a755e27dfed010c1d220192d9390e934f7fd30"
+  },
+  "Surge/Food/Hema.list": {
+   "sha256": "a1a53bc2cb80f18b39bd9e95d57c270ff5a3daa7f939575bb7d2fb890d5c1fa5"
+  },
+  "Surge/Food/HeyTea.list": {
+   "sha256": "ef4b2be2269c8fb732c08edee2e1fbe869a423452a9e7d5c156eb3ece7069886"
+  },
+  "Surge/Food/JustEat.list": {
+   "sha256": "00414149a61b56a3d4778b15b5f1b853590363dc65a2b573ec509a77cefde9d1"
+  },
+  "Surge/Food/KFCChina.list": {
+   "sha256": "b69005956e1c887239b5e3719cec61451baedb2b3fdad22caef2bc252c83e8f4"
+  },
+  "Surge/Food/Luckin.list": {
+   "sha256": "4c440dfc14583a5ab650c1ba1db51047b5ce8bdb46168b78a29d7f7ff745cce4"
+  },
+  "Surge/Food/McDonalds.list": {
+   "sha256": "0c0734bcaa22c458a057d5d49948f12d8b5503da3060f4a519cec42746285ef8"
+  },
+  "Surge/Food/McDonaldsChina.list": {
+   "sha256": "5e6c828ae03dd93b7ae812a9cd83a4725134712126d5818780053f8e5f647c05"
+  },
+  "Surge/Food/OpenTable.list": {
+   "sha256": "ae0f4af8b7668b0a256b09f4905e1b8e72ccae20a696cd66a3d3c7f7e65233f8"
+  },
+  "Surge/Food/PizzaHutChina.list": {
+   "sha256": "4e175593cf7c07adaa816e694a909fb1d97fe862f7ecf89da9dbc02c0c62b31e"
+  },
+  "Surge/Food/Starbucks.list": {
+   "sha256": "67303fee10ea09726600234d8e8861a04706fd3a409061756f6aecef1b62e1af"
+  },
+  "Surge/Food/StarbucksChina.list": {
+   "sha256": "2f3d2d40e9c8f152da1894d37fdb0ebb0ee83431539b51b7c8d1b315b701fbfc"
+  },
+  "Surge/Food/Subway.list": {
+   "sha256": "fdc4e587dde1c70cb224b67d7d2e35242fa61ccb92bce8f5e844e791bc5c3486"
+  },
+  "Surge/Food/Tabelog.list": {
+   "sha256": "b429113746df6caebab53d60783c1342aecbdd5f83aaafacf5403cbeff6681b9"
+  },
+  "Surge/Food/TimHortons.list": {
+   "sha256": "68ffb72590f704ce69c8213dae55791acbdc753f201fe5b4bc4238c6cfd87a75"
+  },
+  "Surge/Food/UberEats.list": {
+   "sha256": "43f268bbfb1c98dcfcd4e6c8a1130e797bbe7c26bf17a49927703592e605a6cf"
+  },
+  "Surge/Game/Blizzard.list": {
+   "sha256": "be5bb39707628b34f5b77393e937620e357215b7a0a7430f2b98b3776c9616d8"
+  },
+  "Surge/Game/Bungie.list": {
+   "sha256": "6a35ad0d7b0fd303f685e39b797e893e9dd1d3357311b54ea030432604ac2595"
+  },
+  "Surge/Game/EA.list": {
+   "sha256": "58e74fd3fb54ad79c606f690082300fc76bea84223fe3cf9ad6c9125582c2fb6"
+  },
+  "Surge/Game/EpicGames.list": {
+   "sha256": "f25f554fc2edfa377aaf73356e7286ad2ff3c7dae640c297adbf3e93c5eab56e"
+  },
+  "Surge/Game/Faceit.list": {
+   "sha256": "14ceff34dec3c66fa7a0d79d49951de148e90af9269881fbf0d5bbaffe098824"
+  },
+  "Surge/Game/FallGuys.list": {
+   "sha256": "d0e34307f7727e914c425ada95cbac070d908dd5d92b17916e9478191c6dc390"
+  },
+  "Surge/Game/FinalFantasyXIV.list": {
+   "sha256": "66fd25402b1ed2d71c3cbe278190b2b49a44fd78c571441a8354b87ee5864a5d"
+  },
+  "Surge/Game/Fortnite.list": {
+   "sha256": "d96050ba825c28af0d362644ffffe473e1e05a138c24abb591e46e23163f1b96"
+  },
+  "Surge/Game/GOG.list": {
+   "sha256": "6f7a04aed37232a05e536e18da11a36b2aa95a1f4557b979e3d469764f2a32a9"
+  },
+  "Surge/Game/GOGDownload.list": {
+   "sha256": "855d98bede11dfc483a20a9ea6cc4b7859412cbd9532281e16facd50311de920"
+  },
+  "Surge/Game/GOGGalaxy.list": {
+   "sha256": "71f1a25b04aed01fda7e2d16ddbdb802ce5c3c45318aeace1eff88f4ff05e841"
+  },
+  "Surge/Game/GeForceNow.list": {
+   "sha256": "ea8723b59f16826cde352fb6332b3cbf4f4da6c4c0c28603af89eb43a938a21f"
+  },
+  "Surge/Game/GuildWars2.list": {
+   "sha256": "ecd7490eed4215b42cdb214b2411eed7f004ed6693438594347d62f64e24566d"
+  },
+  "Surge/Game/HoYoverse.list": {
+   "sha256": "b9adbf779ebdfc1736751abea74789c049db9f769711b5beffa2c9019f90a04e"
+  },
+  "Surge/Game/HonorOfKings.list": {
+   "sha256": "b385bb815a85558db62a0da3d0b607a41c34a303d9c753ecc32e218f14f273e5"
+  },
+  "Surge/Game/HumbleBundle.list": {
+   "sha256": "55a568f665aa895c73892807a62bbd642814dd9d746ef559d9b59c321b7cacf8"
+  },
+  "Surge/Game/Itch.list": {
+   "sha256": "33bdc77b6e0c84933e0eda254bed50b8359aa06dbdf358dbe0cdb89b0e142b34"
+  },
+  "Surge/Game/LoLCN.list": {
+   "sha256": "fdf3250f5b829ddf87e49a609a351749af83285f3bc37972ec89f6bf084f75fd"
+  },
+  "Surge/Game/Luna.list": {
+   "sha256": "518af7c95056c93a5b7d74ac32abe70a9cc5543d1129de7504e9301ae12d59c1"
+  },
+  "Surge/Game/MiHoYo.list": {
+   "sha256": "5f131e15297ba20ae829c8ab7dcea7fc4e85dfb27517a63d602e169008fc525b"
+  },
+  "Surge/Game/Minecraft.list": {
+   "sha256": "d8165a3b43778730991319ea540342bd753432d57ff7df56bdfcedfea93944c3"
+  },
+  "Surge/Game/MinecraftCN.list": {
+   "sha256": "beff8d7e78d2e2cf3463dfb03d482ce9494dba144179d059c791529318001863"
+  },
+  "Surge/Game/Nintendo.list": {
+   "sha256": "c6a326b1a572acd13dd19f5cacaaf5807fcf43cfe22729787e5886f1b42fabd6"
+  },
+  "Surge/Game/Osu.list": {
+   "sha256": "4fa0646b5ab68f7fec765d0d0975a0cd3436546655a4fdaa5f78e7a94ac1f3b3"
+  },
+  "Surge/Game/PUBG.list": {
+   "sha256": "87ece844f76b19f84d2d10547838116094dae5141e854ce4d9cad6527f69c596"
+  },
+  "Surge/Game/PUBGCN.list": {
+   "sha256": "f696bb5306200ce9b12f9b641f6a7bbc696a6c6d1204b778eff1e5083c24dee2"
+  },
+  "Surge/Game/PUBGMobile.list": {
+   "sha256": "c9fcb1124c636afdf797f7c086a37b719a0c4b61d9bb3b682b9b6df0d843ee95"
+  },
+  "Surge/Game/PlayStation.list": {
+   "sha256": "da6a7f27fe04de6aa5a9eba8b2cbab8956506da67b24aae413ef5da31775c3c3"
+  },
+  "Surge/Game/RiotGames.list": {
+   "sha256": "3952a08cf65f1cfe72c431e70e949a1d544b9f3472493aed080f611b18c4eb63"
+  },
+  "Surge/Game/Roblox.list": {
+   "sha256": "27c19a2df9e167c3360113d455c18cca7a55ef9451e0633f7564d8354c1fe403"
+  },
+  "Surge/Game/RocketLeague.list": {
+   "sha256": "52467142432ff6a6f7fd7dc2bad3fa0175d4a90142440f8e6cf47aaa28965d98"
+  },
+  "Surge/Game/Rockstar.list": {
+   "sha256": "8d5988d7b7c96538d511031484578154a4507ac977eed77df88af888feedc1a3"
+  },
+  "Surge/Game/SquareEnix.list": {
+   "sha256": "d8ecd2b760f08ae8494bf5b0321774a91e7d3922156a5f81eb6db1d9d59c4237"
+  },
+  "Surge/Game/SteamChina.list": {
+   "sha256": "b1007beffec8640b25b904fd50b3d4ae335b54dd84d6b7e31de33365324aaf0e"
+  },
+  "Surge/Game/SteamCommunity.list": {
+   "sha256": "0563d0db0602540321a7e1aca7b0c2a769ab53ddcd2c3c89847a31d783d8273b"
+  },
+  "Surge/Game/SteamDownload.list": {
+   "sha256": "aaad38926435a8b8e56ddf2ddb102cce55cb622e30f8e61e8a4e66352e7a513a"
+  },
+  "Surge/Game/SteamShared.list": {
+   "sha256": "c559b2c4c9ee11a0c2ada09ebb8d05f3e2bc6c633f67391854a6c93ed514ab40"
+  },
+  "Surge/Game/SteamStore.list": {
+   "sha256": "33b5458d97c228945e0445004e4568165af98f42d24023d6333193acc541a08c"
+  },
+  "Surge/Game/Steamworks.list": {
+   "sha256": "e2e88b1367eeacdd3339848217f6bef301575d3b62ded3977ba9208e3d104898"
+  },
+  "Surge/Game/TapTap.list": {
+   "sha256": "8b3cbfd82f02f59f022dd1b63a154570fd68df37cdc86a0de069a0926b2cbc61"
+  },
+  "Surge/Game/TapTapCN.list": {
+   "sha256": "269e73a254419383f2b2f1b8e41befcccec86a93100109aad066bbf09105cccd"
+  },
+  "Surge/Game/TencentGames.list": {
+   "sha256": "c6dc25eb200a58d0331b62a5e49ace5cd7b485848385d4c3a41faffe75fab934"
+  },
+  "Surge/Game/Ubisoft.list": {
+   "sha256": "be5f55ce259d19e77567f1ae786add418bda4b95cabc7f049f1b4f98b886f798"
+  },
+  "Surge/Game/ValorantCN.list": {
+   "sha256": "98b9e5c975fe157c021ad9cca62ca69363aa43e5da6bdba1e02243a743c4cb5c"
+  },
+  "Surge/Game/Warframe.list": {
+   "sha256": "36337f9e96d488594163e8771118114f5841b707ff8ed422deb9fae770259042"
+  },
+  "Surge/Game/WarframeDownload.list": {
+   "sha256": "dcf61df28d5d4c0a9d04301af0825c21766724bd079e4ef32731cc961030f50f"
+  },
+  "Surge/Game/WeGame.list": {
+   "sha256": "cc25cdc25d2e526926630185dbc17bcb4573941c1b2b84cf61e36b9c975dbdce"
+  },
+  "Surge/Game/WoWCN.list": {
+   "sha256": "b227b4c8de0fd8039b4c616eebcf1cab324c24049b545053fdd4239cf5e542e8"
+  },
+  "Surge/Game/WorldOfWarships.list": {
+   "sha256": "8e540d900e8b41fd396358d093d29ed0499e92abe54a38b54cec259c8c5442ec"
+  },
+  "Surge/Game/WutheringWaves.list": {
+   "sha256": "e6938912c4dc759d9c5f54d44b88fd2157d0d100546f4c8cbdc80591f3125451"
+  },
+  "Surge/Game/Xbox.list": {
+   "sha256": "e68c21ee4a73ba129d5eaa610da1d6fd6a4e876806869cc07fd71ebec3a9255a"
+  },
+  "Surge/Google/Accounts.list": {
+   "sha256": "00566e8ead1622248dd0b5435ae2b784e83a4816e4e2d2391b5fc2d9ca45249e"
+  },
+  "Surge/Google/Android.list": {
+   "sha256": "fab5cb8a9df2b6d885b930eb2c815d05efae9549ad34e833700ee8ee13c5e87e"
+  },
+  "Surge/Google/Calendar.list": {
+   "sha256": "c7685e4cdb50d11633da626c4cb353a195232ed61c91dcc33784188625d09438"
+  },
+  "Surge/Google/Chat.list": {
+   "sha256": "262b20744ca733c970b32ea16fdc24db952f7348ca5ff4d7aa63af9f534199a1"
+  },
+  "Surge/Google/Chrome.list": {
+   "sha256": "082de72c37684aa8db5aae879b17f18555631a3857dc07f1a309d3f991ab70f8"
+  },
+  "Surge/Google/Cloud.list": {
+   "sha256": "8d50d50885b7de10e05f38513172b499964881842b4a5b3e00d7987e0122edb5"
+  },
+  "Surge/Google/Developers.list": {
+   "sha256": "44f954d05c685394d93f6db069fe4048c5b1a736952e60c353514557097281de"
+  },
+  "Surge/Google/Docs.list": {
+   "sha256": "2190d90460853806c2767aeee9d5d9d5a259a9a895c8827da75a4c1c65e1bc3d"
+  },
+  "Surge/Google/Drive.list": {
+   "sha256": "3f6e53eb7f1cf19206ecfad57ae5972ef2d90fac708985aa907795080978af91"
+  },
+  "Surge/Google/FCM.list": {
+   "sha256": "f0a566f6ecdbe005ef1dfe34b3034ea1d35de2cc82966508294d2721f0d67a14"
+  },
+  "Surge/Google/Fonts.list": {
+   "sha256": "f744a11a0349f9e7dc208c6a58cbbe4b7233d7396813d13f9f78e1b4982bfb10"
+  },
+  "Surge/Google/Gmail.list": {
+   "sha256": "e257bd68bcfda83db70442c9a3f762c05781d27729325f13956bce110863abbb"
+  },
+  "Surge/Google/Maps.list": {
+   "sha256": "93525711a572140d24f78adfd48b1e1249b4459c26ea9739e7f9cac08bcda88c"
+  },
+  "Surge/Google/Meet.list": {
+   "sha256": "be470ce00b9a68b584eac56856e14d729de0c509c034fef7c2faa72130327c53"
+  },
+  "Surge/Google/Photos.list": {
+   "sha256": "70beeec3fc629de8897fbd650501f4ac8d42fab5952b94933de7becb664b8c0d"
+  },
+  "Surge/Google/Play.list": {
+   "sha256": "3d02a7f1284b2892b61ba02d9fe403e582989b32ef9260e8ce4ede8a256f257a"
+  },
+  "Surge/Google/Scholar.list": {
+   "sha256": "38fa027946b429fae1c791abc2a9c765ea450b788149f1f20dc803f7e4dfb72a"
+  },
+  "Surge/Google/Search.list": {
+   "sha256": "96177e7d105c280a21d7c8788add808c0b484195b00cde19a64e42a2bc813f91"
+  },
+  "Surge/Google/SharedServices.list": {
+   "sha256": "8fd0ef7952c106ecaab121fd1df2ccf723a144f04c6967229064bc13db6eeaaa"
+  },
+  "Surge/Google/Translate.list": {
+   "sha256": "adc86d9c98bd3328efa5de6e8ec97d3be35a0d468bc377c99ad710aea0330fee"
+  },
+  "Surge/Google/Wallet.list": {
+   "sha256": "6348fb3842d71ff2424f950506052a1070e94102f0469cae0f0a88280069587e"
+  },
+  "Surge/Google/Workspace.list": {
+   "sha256": "33e1ccbb5316aca87cf63f0e2711d84fd38743a6831973c0cbd263db8c62cff8"
+  },
+  "Surge/Knowledge/Arxiv.list": {
+   "sha256": "d21543c6773d46bf386974ddd2498818431fc89cd78218909322b3fed97644a6"
+  },
+  "Surge/Knowledge/Coursera.list": {
+   "sha256": "d9ef25112f4dcf45d36a8dac8b3a294d62c7a28b2d395a55cb33a9dbaa949dc8"
+  },
+  "Surge/Knowledge/Duolingo.list": {
+   "sha256": "cb904e5ef30c3244673532db578438c95b6eba4e811677a1c29730a1d6225d26"
+  },
+  "Surge/Knowledge/InternetArchive.list": {
+   "sha256": "26faaba88a855782e437cbdcfb67a6287cf3d66912918fa94b592b20efacddf5"
+  },
+  "Surge/Knowledge/KhanAcademy.list": {
+   "sha256": "8a7b07b28bd3b60542c72b0d826291132ec982c318de2d4e9a3602eae3e45095"
+  },
+  "Surge/Knowledge/Wikimedia.list": {
+   "sha256": "ad94bcbc009db24426a33e87257ff3a1ec152de58bd46be591f6cbb9f3665abd"
+  },
+  "Surge/Knowledge/Wikipedia.list": {
+   "sha256": "dbf78f90fe12ea85d6a3d0726f503e3b39ff35bdbc77d36f6a9b0ba254c56c37"
+  },
+  "Surge/Knowledge/Wikisource.list": {
+   "sha256": "07881a27732e82612dd919152a95443d67c1f45b0114138be2fa0ce7d670ce0b"
+  },
+  "Surge/Logistics/AustraliaPost.list": {
+   "sha256": "72029a89f5aef33de9b3d6f7db4771342d8d4fdff546d16ac519c794d148c811"
+  },
+  "Surge/Logistics/CanadaPost.list": {
+   "sha256": "6ef43059fbf3a94e495b677b397001b6b7b773646fcd0d40061f52a5676d7990"
+  },
+  "Surge/Logistics/ChinaPost.list": {
+   "sha256": "23ec6876c18587da089a28b024912fbbc3a98e29d68d8fd9eaf4eba080d767ca"
+  },
+  "Surge/Logistics/ChunghwaPost.list": {
+   "sha256": "d3b1432ced1de47a98684eb5807541475f74b339a4dd0f916e2a284168cee88b"
+  },
+  "Surge/Logistics/DHL.list": {
+   "sha256": "786aab04ba5a1651070f4214608cac850b6c9eaed18dbbb6ad96651a8bb1f166"
+  },
+  "Surge/Logistics/DPD.list": {
+   "sha256": "d2ba2079507b096e3fe9d8fd1eb6a762c7be1db52e586e2459594a489c88f288"
+  },
+  "Surge/Logistics/Deppon.list": {
+   "sha256": "7922d634300fb928e9ae76c0b183ff8c8e3add75f83aec6366d3179036783c4f"
+  },
+  "Surge/Logistics/EMS.list": {
+   "sha256": "a6a3ac900bb50fbec5e7045a566391acdaa9979bb27109e140e1e5fc6900c691"
+  },
+  "Surge/Logistics/FedEx.list": {
+   "sha256": "3b763aacc8ae84cc2ff35e0e18e731fd2088050777e1989aa5cc279eeccfc97c"
+  },
+  "Surge/Logistics/JDL.list": {
+   "sha256": "a9f583bcddf491d80b4f4c95d0d270329fdea50563e74cd8664272f9c590e3cf"
+  },
+  "Surge/Logistics/JNT.list": {
+   "sha256": "49b58f8c8769775c2c09e784111f961b97918d0bedacac835768601909b1cfdf"
+  },
+  "Surge/Logistics/JapanPost.list": {
+   "sha256": "948fe0e99c44aa33a6d4c329369421f83bfc131436f20316fc90cb5c2aa24d5d"
+  },
+  "Surge/Logistics/KoreaPost.list": {
+   "sha256": "3719d24969f2bbc8396fa65c10f65aea00878ca1d82a2ddaf71f2d082a6a974a"
+  },
+  "Surge/Logistics/Kuaidi100.list": {
+   "sha256": "8e51b2e605495ebd14fa1060b8e03c10468e1f2b3fab81ce2f421435d4d0cc61"
+  },
+  "Surge/Logistics/LaPoste.list": {
+   "sha256": "b952a0e9a8e2eb7ee365b0cf476bfbb489c211c040542fcfabd2e1cb9396655b"
+  },
+  "Surge/Logistics/RoyalMail.list": {
+   "sha256": "4788d9772097d714712165ac2c92130f4ac33630f2cc7e1328f87cc594759000"
+  },
+  "Surge/Logistics/SFHK.list": {
+   "sha256": "9a109694eca1fc97ff78827c89a5d8a75ba2f3d611251b9965f77a002272d31a"
+  },
+  "Surge/Logistics/SFInternational.list": {
+   "sha256": "2d5d9c79a8c8f10341c23bc54fe113da419fce76f6077a2c06a3497115b2a889"
+  },
+  "Surge/Logistics/STO.list": {
+   "sha256": "baafc7ee644ee332f68fb143a9964d596fbe445d0459a5e95784a6220fda0b37"
+  },
+  "Surge/Logistics/Sagawa.list": {
+   "sha256": "f30af66ab993a3b09619f2ca37dec97bb620f7ec6aef9c55b88bc2289c94efe2"
+  },
+  "Surge/Logistics/SingPost.list": {
+   "sha256": "1fc0d39908e089ac4217d56a5cb2b7ad55dfd018bbd205da4399322dc0ffb1ff"
+  },
+  "Surge/Logistics/Tracking17.list": {
+   "sha256": "921ec7ea9293e30478fd6dc92f4994d5e46203b634cf86cfb8a74f61122790fc"
+  },
+  "Surge/Logistics/UPS.list": {
+   "sha256": "ec854a6246799a54fbc2c7109597000b519ef828b12697858f71e1234d7b4b8f"
+  },
+  "Surge/Logistics/USPS.list": {
+   "sha256": "c3592dcebc86cee22bbf2de561f043c9f80e63fc18b1b7abd97191cbdbdadf8c"
+  },
+  "Surge/Logistics/YTO.list": {
+   "sha256": "e7cd3715d02a45b1c49e78cd6dbae90113605dffe31eba96d371dec7cda096dd"
+  },
+  "Surge/Logistics/Yamato.list": {
+   "sha256": "5417a4d71d3aee28c5e46afdeada7f40338ae992877c695490671d18dff0450f"
+  },
+  "Surge/Logistics/Yunda.list": {
+   "sha256": "f38c38cbb3428056f364582bafa88e60c183378b6368c6aadae816c02c60163a"
+  },
+  "Surge/Logistics/ZTO.list": {
+   "sha256": "f0e3aa20b13c50f6bfb153dea8215330082a9f2f106ede1140fe08d96583a9c3"
+  },
+  "Surge/Media/Abema.list": {
+   "sha256": "19eae93f61aeb4f3093df7b8f854affe6c3efac2450a737bc1022e2eb2974a8e"
+  },
+  "Surge/Media/AcFun.list": {
+   "sha256": "8e8fb30088a3b9808c66eba20889ee95df64afa3f8bbd7ed9a6db086d70c3aec"
+  },
+  "Surge/Media/BBCiPlayer.list": {
+   "sha256": "301494f5e80ce6b05a41744a4f5ceb2953b1c53c21e31b39f92f8d943c0fed61"
+  },
+  "Surge/Media/BigoLive.list": {
+   "sha256": "e2b4b1ed481ef0ec98ff9a0d364bee9481826ebafb8829c8cde010319a9fe804"
+  },
+  "Surge/Media/Bilibili.list": {
+   "sha256": "e5c02a624d7c6b39a204aa377ee9635e14dbed579d80c17841efe89f4b7de5eb"
+  },
+  "Surge/Media/BritBox.list": {
+   "sha256": "2a0a174f91c760ac6a5996586f018b2ee22a68a022550be7234165bd9796e06c"
+  },
+  "Surge/Media/CCTV.list": {
+   "sha256": "20b93d1d2588dd03a048f703c3aba6b3c5e5a9535fd46a21a44126f027483ddc"
+  },
+  "Surge/Media/Catchplay.list": {
+   "sha256": "b7996e05bcb43d480a5fae2b5fa7b73ff0b00c6a66b23369eff5d0dcf7a73f74"
+  },
+  "Surge/Media/Channel4.list": {
+   "sha256": "1a94d3977dd1d60e9b832ec77b48dd94279d2fd2142435df3d29f9283416446b"
+  },
+  "Surge/Media/Crunchyroll.list": {
+   "sha256": "9b1ca24498e156a2c88d06225223080cc52e3b2ac94b95383b5462fa323edc2b"
+  },
+  "Surge/Media/DAZN.list": {
+   "sha256": "7b1f861b7855ad999b61d7deb548ae7cb13c1c277fd9d567a0a4e1e2dcced24b"
+  },
+  "Surge/Media/Dailymotion.list": {
+   "sha256": "72231ca2bb8465876fad27f857f4d3595c0ef0814e58f2e3a8a738b264e23d01"
+  },
+  "Surge/Media/Deezer.list": {
+   "sha256": "215d6a2d772aec82f32a0e7140339384caadef351ac052914aee17f3e8521063"
+  },
+  "Surge/Media/DiscoveryPlus.list": {
+   "sha256": "9c998bb5e410341867f48795f6698471b5fbff6a45926bc1603b1ceb15411da7"
+  },
+  "Surge/Media/DisneyPlayback.list": {
+   "sha256": "9cc9767c6cb31130c97809eef7ea38c93e8ee5238a8c86fc4e55abc0658c4757"
+  },
+  "Surge/Media/DisneyPlus.list": {
+   "sha256": "6ef37e205d98039581d8d45be7c2e15bec0f59f63594bf0e537df7047f6d87a6"
+  },
+  "Surge/Media/DisneyShared.list": {
+   "sha256": "2b6e1a553ff67888146f7d2486d297d36590e76f373c004f2997623d64294814"
+  },
+  "Surge/Media/Douyin.list": {
+   "sha256": "94fb8fc0639989c9e82a559ed039343a6f6584764ebd3b4390bf78969ba78c2b"
+  },
+  "Surge/Media/Douyu.list": {
+   "sha256": "4be803daea9d2200518bbac23bf089a75dc2d3483bd07463194de0ff27812ddd"
+  },
+  "Surge/Media/ESPN.list": {
+   "sha256": "e3db99dd9043a8ef9fa1241fdef4644cde832231b6eab9977fcc8a08fa7e2b95"
+  },
+  "Surge/Media/Emby.list": {
+   "sha256": "c738d7249648fc187bb893578acc456e73749c8fb9b0b0894a4806d6eaee93b8"
+  },
+  "Surge/Media/FOD.list": {
+   "sha256": "8154269cd26f3ad3acb790e325f582b0e4a1f10fa4aeff6511e3e082e52aba08"
+  },
+  "Surge/Media/FandangoAtHome.list": {
+   "sha256": "357bf1cbbbba3dbac57da30541a22df6ebc0f8853ad2c2d9e9df6c538887585d"
+  },
+  "Surge/Media/Fubo.list": {
+   "sha256": "070d671ffbe8852518fb4494b621e15e7c00d72212c9f6636de4e7cacb4dc438"
+  },
+  "Surge/Media/HBO.list": {
+   "sha256": "cefacd4c008a6c60e6d6f9a03e2c9a41c7e26bb3e20c281286268c10a037d0c7"
+  },
+  "Surge/Media/Hotstar.list": {
+   "sha256": "4e8433ceac6d2feb5d4e0cd8565f32006ad285a0598af2117f5faafea2710baf"
+  },
+  "Surge/Media/Hulu.list": {
+   "sha256": "faed8cd2babef3c54c1aba7cf59e1add6366761915d46d9c154e7e85e6ca3c49"
+  },
+  "Surge/Media/HuluJP.list": {
+   "sha256": "5f448394d264265dfb0bfead7b516901e9a61d09637bc9767d2fc0c836257173"
+  },
+  "Surge/Media/Huya.list": {
+   "sha256": "0e3ae12a7cb1a963f425bd520b1cfdb34a392624f7c7fe62117f959d42f55bb3"
+  },
+  "Surge/Media/HuyaLive.list": {
+   "sha256": "ca21ac4dd0d9852cd6535b4fbc06cc6a264d4ebc2dd4a76aa13c6d8e0f1836aa"
+  },
+  "Surge/Media/IQIYI.list": {
+   "sha256": "9a77d5d491630ce945bc26cf5f7a1db410fb6118d0c4ba5c4eb5025fb56e1b96"
+  },
+  "Surge/Media/ITVX.list": {
+   "sha256": "c7d34b192598c662cff5981a1d0e7ebaccffb6d9dfce32a941454c99ea6ca084"
+  },
+  "Surge/Media/Jellyfin.list": {
+   "sha256": "1bd2584ec336693145f59326a4c69a1ae6904fa1f2600e006c7a27f381788ed4"
+  },
+  "Surge/Media/JioCinema.list": {
+   "sha256": "78e4bd29e5ce90b13456a2e123bc86341513139daaa87ca1426bdbc667402e41"
+  },
+  "Surge/Media/Kick.list": {
+   "sha256": "0754c55f4f0bd821617db0171d273c8013eb0798cd180d214701cd9b4be29ebe"
+  },
+  "Surge/Media/LineTV.list": {
+   "sha256": "d2792e08c93aa27f27da179f19f200cc3e577f4bf81b5e7a58806232eb5f700e"
+  },
+  "Surge/Media/MangoTV.list": {
+   "sha256": "86eacab715d45d8d7c88281015cf69b2bae041942159e753aecec6b97fe9be60"
+  },
+  "Surge/Media/MyTVSuper.list": {
+   "sha256": "ea40d61f000548f4e964af7590b1177ea00ae1e7adf8080d43a9b85d340bf4a5"
+  },
+  "Surge/Media/NetEaseMusic.list": {
+   "sha256": "12513448246bcebf004d7c4391b6ad792f09452a62e7de713c53bc3654b95579"
+  },
+  "Surge/Media/Netflix.list": {
+   "sha256": "ccdc8b280e88aec1cc23f8ae71fc0d1613e07bf9f9058956cc8ebec8feb96055"
+  },
+  "Surge/Media/Niconico.list": {
+   "sha256": "00cb2899849eff91c6f357cdb8050b6ad6ef219e863b65c2dfed89b5c0850529"
+  },
+  "Surge/Media/ParamountPlus.list": {
+   "sha256": "5c78fe24958e063150962aecc00de604d2828e4e2047569adc7fd84a592c0f37"
+  },
+  "Surge/Media/Peacock.list": {
+   "sha256": "8bac0ebf07d9e5ab9d4ac47a89f88def209b5bad1935fa2903f021aba8a94679"
+  },
+  "Surge/Media/Philo.list": {
+   "sha256": "f5fe0af8713ac2204f511088a22ec47fb48f46ee209f889514ec088fd8a6d049"
+  },
+  "Surge/Media/Plex.list": {
+   "sha256": "4ec35bfc13ecf2cb2621a45f6c36b40e2a922283ccc8c04630351d9164a01d10"
+  },
+  "Surge/Media/Pluto.list": {
+   "sha256": "d400f410b49910a68aeda12bed4b4dcfabf42bc854bad9b171290869cca97fb2"
+  },
+  "Surge/Media/PrimeVideo.list": {
+   "sha256": "90f22e25e13faf150fe3429c35abe28afa6c10142b6e59488b9108cd1fa258d8"
+  },
+  "Surge/Media/QQMusic.list": {
+   "sha256": "6c8628189b7cf182a5be03d6cf626576ed86031da7f7ee8c8704c50ad7cdad68"
+  },
+  "Surge/Media/Roku.list": {
+   "sha256": "5ee1044cb9381ba1c6ba3cf8147f80724c63d6924b4d5d8dfad8ba28a6a074c8"
+  },
+  "Surge/Media/SlingTV.list": {
+   "sha256": "62fd7ca59e869875aa1438bdf5de8b36a4aeba86d5509d79b625816f1522d004"
+  },
+  "Surge/Media/SoundCloud.list": {
+   "sha256": "be523995efd32db859598c608998527576ee6d0a40875b6c2ec0f00cc55ee730"
+  },
+  "Surge/Media/Spotify.list": {
+   "sha256": "558deb58ece3b5a40e44906a744f5bb66352c5c4093d29124469fc3cd3e34de2"
+  },
+  "Surge/Media/Streamable.list": {
+   "sha256": "e53aa7411a79f27ca54038734021bfe8af1f8473fd85e7992671bc90fc0d1dfd"
+  },
+  "Surge/Media/TVer.list": {
+   "sha256": "265e8c62ff9e8a214a2469eb66f6ee94c61dcaf66fdc423173d32f82fe3e101f"
+  },
+  "Surge/Media/TencentVideo.list": {
+   "sha256": "887d3602b57fedef3802e86d7813e6efbb21202345d3cf2ea0ca5cf3f722b8d3"
+  },
+  "Surge/Media/Tidal.list": {
+   "sha256": "6ce8281baeae4edfd235faad37a6105210b1c32837afcdd20860672b8a2b0b19"
+  },
+  "Surge/Media/TikTok.list": {
+   "sha256": "d5e43423678220b33b08279b8de0625bc81e757b174fc2b0a532588fe1dba0e7"
+  },
+  "Surge/Media/Tubi.list": {
+   "sha256": "4b26c95c6ce00d69f3a12d5e329e43a5990a66bf41db4c38fc04eaba5d2cb420"
+  },
+  "Surge/Media/Tudou.list": {
+   "sha256": "d0839e6b8e8dfa1833bfe53adfe4f5abebcf01420bde70196b4aaa05755200dc"
+  },
+  "Surge/Media/Twitch.list": {
+   "sha256": "8d5ca9b55e53cd4b9f1e0b4772302dff8a6da6e48d006bf4d029a81908b8b33c"
+  },
+  "Surge/Media/UNext.list": {
+   "sha256": "4fb99fd7b1b1f9661d055767896f8c7669cdccae39c8e4c1bc3538e4775f9b92"
+  },
+  "Surge/Media/Viki.list": {
+   "sha256": "475fc6232ac62a13267ab55ef7c21d09f841b16f40454a86055581ae25a0bf42"
+  },
+  "Surge/Media/Vimeo.list": {
+   "sha256": "e499fa5c9711c22df666cc9ec511bc9c1bee93b1e455f427ab478d1f4dc5c735"
+  },
+  "Surge/Media/Viu.list": {
+   "sha256": "a81945aeb47ccf32ca1d56d8063caa3aedf53226a92f6f145002f1d3257bc982"
+  },
+  "Surge/Media/Wowow.list": {
+   "sha256": "8f35d11d8e8aa3bbd20cae9e95c433c731ef43f42694f9d8e74fad09ff61d002"
+  },
+  "Surge/Media/Yangshipin.list": {
+   "sha256": "e60fa9a80f4ebcadc2bc6bd326c7ae64754ef05aa675d86b2a76ba06854fac4c"
+  },
+  "Surge/Media/YouTube.list": {
+   "sha256": "84b7ce1f5ed7de2509b73d6161a35952fb8a6cd062eaf8fa0f4d18d035c061a6"
+  },
+  "Surge/Media/YouTubeKids.list": {
+   "sha256": "399d9db2400707f3591573a0f765066d552ebc92b47ad517914ab05efe066b39"
+  },
+  "Surge/Media/Youku.list": {
+   "sha256": "4e1a9cff7524da34700ca449fe528493af435fea7509f9cd09913ae0e4d7e49e"
+  },
+  "Surge/Microsoft/Account.list": {
+   "sha256": "9ab8fc66f8eb5737e8ac4caeccb50cc6f118015cab59aed4d37c2c7b00682939"
+  },
+  "Surge/Microsoft/Azure.list": {
+   "sha256": "9298f0c371b54f9c74bdd0df5c30d19285299f5a02806eb8154c05a671f38281"
+  },
+  "Surge/Microsoft/Bing.list": {
+   "sha256": "9f36f440f3e3053844d3ccda47db9acbfc8fbe16513bdc1470369100d7115bcf"
+  },
+  "Surge/Microsoft/Copilot.list": {
+   "sha256": "268b8f4e38b539d5b5c9836064c853117b1e7c9c40b83bad42f0fcf39ca39e72"
+  },
+  "Surge/Microsoft/Defender.list": {
+   "sha256": "fd54f9ddd163cc62c9a961d375f3924eef4dba68f34be8843593e8f1f029e482"
+  },
+  "Surge/Microsoft/Edge.list": {
+   "sha256": "2d3c9c07dc58b12324e56bc8a86e4e979d74a5244fcc9bc8119e7fc8c7733667"
+  },
+  "Surge/Microsoft/MSN.list": {
+   "sha256": "8afb17af897cc9b248dbe2785aefddf55aa7b02a467fd68bbefcca89f6d6cec6"
+  },
+  "Surge/Microsoft/Office.list": {
+   "sha256": "609c202ab0b4ba2ed97d61975360a7cece22e7f9a68cfe742aee9b22b4fa71fa"
+  },
+  "Surge/Microsoft/OneDrive.list": {
+   "sha256": "c576eb10a9910c0bc28024237c154c6d7ee717fb5c46d3a3db002e4e04acab1c"
+  },
+  "Surge/Microsoft/Outlook.list": {
+   "sha256": "e03f129340d0f1bf6e08c245943c95f47b183959dc4cb16526a6fe01ab8b5d48"
+  },
+  "Surge/Microsoft/PowerPlatform.list": {
+   "sha256": "c1f20b150228ae03694d1133799a23d27711452d04426020484ee0ec6c558550"
+  },
+  "Surge/Microsoft/SharePoint.list": {
+   "sha256": "a262c99331f071593441b39b019d1e75c69d25a90ecb29060faa027ffaffc727"
+  },
+  "Surge/Microsoft/SharedServices.list": {
+   "sha256": "c78ce88925aac86b13f4f1328cdbce313e07f5b2b3c53cdae261f0a6235b5af9"
+  },
+  "Surge/Microsoft/Store.list": {
+   "sha256": "c6843591437d6a2ab2c30521eeb1cc62326b62c0d43eee24e635496badea0caa"
+  },
+  "Surge/Microsoft/Support.list": {
+   "sha256": "415516ed7b4068fc0f67f68185ee0376c04c5879b79bc793e63c199fe38b6cad"
+  },
+  "Surge/Microsoft/Teams.list": {
+   "sha256": "f3836d246ecbdbfe8ce606036a7b4c42a404293e3c5421796fee8b68f7a39767"
+  },
+  "Surge/Microsoft/Windows.list": {
+   "sha256": "205de3632a0a5114efead7744b5dc36eefe725a7ab8ade9f711360a0f87cf1ad"
+  },
+  "Surge/Microsoft/WindowsUpdate.list": {
+   "sha256": "272640b02ee76ff049bed7cff2ff1182c3e6afda381221bcac4a7acf255d2cb5"
+  },
+  "Surge/Music/AmazonMusic.list": {
+   "sha256": "e91d1259fa497387b8fab24ff05c91eb4fa17a76bd75e9efa8eca580206b8fae"
+  },
+  "Surge/Music/Audible.list": {
+   "sha256": "ccdcebc37c6e6b4c52bb9b63c345b216fd17b48a2024b129af25f8555571552b"
+  },
+  "Surge/Music/Audiomack.list": {
+   "sha256": "f94bc425610b48d4e5289ba74f48a5bf902018e9ac5ef86ba9b7bd597b4890fe"
+  },
+  "Surge/Music/Bandcamp.list": {
+   "sha256": "32e0b36abdcb1afe05b85b38370433fbfbf9c04b53d0912dab0c474b3aa01fb0"
+  },
+  "Surge/Music/Castbox.list": {
+   "sha256": "a03e478e88a6c61275d634646d2b94715dcb63b0dcb716c66a410f99edec1a20"
+  },
+  "Surge/Music/Genie.list": {
+   "sha256": "99b8399b0e301608556585a65d85e37dc06f5f339db02c92de714c22e68eca18"
+  },
+  "Surge/Music/IHeart.list": {
+   "sha256": "14a9bdcf9ba709a9f5fb79c12984c1abcc5f3cbc32c1d6aec12c5c866229c706"
+  },
+  "Surge/Music/Joox.list": {
+   "sha256": "ce62f17bf4012773b0967339d24eceff61f9acb8f717ff967b722f5386ab947d"
+  },
+  "Surge/Music/Kugou.list": {
+   "sha256": "f04d41ae5b76ebb975b580f1fd9e1c0766ad4326fcfe0d6abe132e5b2dc64638"
+  },
+  "Surge/Music/LineMusic.list": {
+   "sha256": "4b736310d3e36fd3ca6fb951752d52b4e37dae4d3617e3dd43deba1ff10255b3"
+  },
+  "Surge/Music/Lizhi.list": {
+   "sha256": "90a1e1bfa8e9ed8948542b81b0d79d743b06cb5aca613339438631f47ca4d360"
+  },
+  "Surge/Music/Melon.list": {
+   "sha256": "4dccb9e10ba00f7b4cbc8e64e00589ba7eafa19bd31e5ea97672889fa0365898"
+  },
+  "Surge/Music/Migu.list": {
+   "sha256": "f12d79294d34db80053fb620c2557f1300c2888dcd9956fca4c1b241379f217f"
+  },
+  "Surge/Music/Mixcloud.list": {
+   "sha256": "96951ee980645111a487ece0f86dc2b149e6984481c42f1aeeeb213eddea8cd4"
+  },
+  "Surge/Music/Pandora.list": {
+   "sha256": "50fae6a949723c7322ad4a1c60109bfa0599d3a976b21cf94a51c377ee005916"
+  },
+  "Surge/Music/PocketCasts.list": {
+   "sha256": "837db0a5775ed46cd8a15e867366553a5221d725b4a4a311e1cc90365492f2e7"
+  },
+  "Surge/Music/Qobuz.list": {
+   "sha256": "127366bae7fa24afb826431a897f24229bc0c221b437075bd9d8158c7f9bd448"
+  },
+  "Surge/Music/Shazam.list": {
+   "sha256": "7064bd3d8d908d42209294f2dbeb1dd6af3dbd96a5800cb8fd26941e5e77494f"
+  },
+  "Surge/Music/Xiaoyuzhou.list": {
+   "sha256": "5c31463e22cea6013dcdfb9850ed7308ff26eccab3f68247a37b0b1cbfac8c9e"
+  },
+  "Surge/Music/Ximalaya.list": {
+   "sha256": "3cd6ce1abe7463cfd18027cedba1264aa88b468b533b6728ca05e97a17170dc3"
+  },
+  "Surge/Network/AWSTime.list": {
+   "sha256": "c566c28699df77dc6fa372f3365083126dc59709e039f2f1248ae7097223eb4e"
+  },
+  "Surge/Network/AdGuardDNS.list": {
+   "sha256": "4bdcd4751510ae5331358220b3e9844eddd80323e2f1c03d6937ff0710c7771e"
+  },
+  "Surge/Network/AliDNS.list": {
+   "sha256": "6fd30871dc3b817052aca34fe5ae155a3501ebe57977793f4e745d1f55410793"
+  },
+  "Surge/Network/CloudflareDNS.list": {
+   "sha256": "2e52f307cd0631484475736cf7efe8a7e36ee372ea1f73879858a66aca7b784d"
+  },
+  "Surge/Network/CloudflareTime.list": {
+   "sha256": "8c1b085d36a8a3ad408a95c7771b07e7de946541af53f5dbd1118ec0a53e2605"
+  },
+  "Surge/Network/GoogleDNS.list": {
+   "sha256": "05463383e55e6d77aacbda9705bbf2543327563cd33270a5c17ea29d82c0356d"
+  },
+  "Surge/Network/GoogleTime.list": {
+   "sha256": "17640f42f7c3721400b38bed39c54ad800e093c7a08bc8bbc70a3002225b5e8f"
+  },
+  "Surge/Network/NIST.list": {
+   "sha256": "4c15ac4a3e423c62568b8b259a8ea19b1cd441b026674ec52beb738898c9f48d"
+  },
+  "Surge/Network/NTPPool.list": {
+   "sha256": "966b6236bfd82ba7182a1e3b5ee23e541e734f87b202d2fe3be0bb6e7769cbf5"
+  },
+  "Surge/Network/NextDNS.list": {
+   "sha256": "3078a332cebaaccedcc3b641b1fc029b70538c3561ba2858d151cdca11518190"
+  },
+  "Surge/Network/Quad9.list": {
+   "sha256": "ff971bbda940c805b3ac84bae63b320aa434cda026deecbbae0b671f10fdaf58"
+  },
+  "Surge/Network/UbuntuTime.list": {
+   "sha256": "82f4e501fcf0b6664f05e2c7a59ffa6a977a4229767bc6015b645f61baa0341e"
+  },
+  "Surge/Network/WindowsTime.list": {
+   "sha256": "46653ce9566081e029c28e73960046a0c187d82524da024a5011ca661088108f"
+  },
+  "Surge/Productivity/1Password.list": {
+   "sha256": "e26b2d3f16a08739bf5467cb8d23eaffc6305de27bacf6c9a818f54d6abf91cf"
+  },
+  "Surge/Productivity/AliyunDrive.list": {
+   "sha256": "42cfafab03a62798af915e440c0adf00011c4fddcb74b4155762144b4c2da516"
+  },
+  "Surge/Productivity/Atlassian.list": {
+   "sha256": "363c12bf455160df839149f0d8e95d641cec9ad4b56be89b1cca3fb7db1aadbb"
+  },
+  "Surge/Productivity/BaiduPan.list": {
+   "sha256": "dcf4ba5807165b969b015dc0f45aa5cbe6764d02959bd817de500a274c70457a"
+  },
+  "Surge/Productivity/Bitwarden.list": {
+   "sha256": "421db4cd29c74455941de30d23286788084f3756fb3528d386dc82538c550cd2"
+  },
+  "Surge/Productivity/Canva.list": {
+   "sha256": "b71b9c854943f13e047071758e78dcf843858c10078cdd0de43c83d4cc9fb4f1"
+  },
+  "Surge/Productivity/DingTalk.list": {
+   "sha256": "44b6a9c2586d74ed576f4fd4365133312b866874bb0a22d620d8ef2569708271"
+  },
+  "Surge/Productivity/Dropbox.list": {
+   "sha256": "21e8d0b735776484670249084b67bd37b8e211ea7f38e1239c29729290e0a3b6"
+  },
+  "Surge/Productivity/Feishu.list": {
+   "sha256": "30de72317bfedaf5d82fb8e2f91b6d17a200ca7a38a95ae629469b627f687e10"
+  },
+  "Surge/Productivity/Figma.list": {
+   "sha256": "680cf615226a9db2e447f8a0127933866d9985aaa07206c3c3f3f4fc00b9d000"
+  },
+  "Surge/Productivity/Lark.list": {
+   "sha256": "d6e4bfd4ce374b48515b96623449f308730433a102e35f5654b5544d0b3e137a"
+  },
+  "Surge/Productivity/Linear.list": {
+   "sha256": "c82c1bb16660a073deba4508d41d3ed80cf2462f299dc82a35921deee06ed64e"
+  },
+  "Surge/Productivity/Notion.list": {
+   "sha256": "6054798aac40c58f41c51f8bd1f2df94ed3b24250c5ae58173d5c84e19d5a1c2"
+  },
+  "Surge/Productivity/Obsidian.list": {
+   "sha256": "9946f6594b7d2a590e6c1ef6437d7d13a1a612bf9d82452a425e878b154a7262"
+  },
+  "Surge/Productivity/Proton.list": {
+   "sha256": "b36a60e1731ccb576cf3c1fec4b841c729719c742ec59101908637e1b841d22b"
+  },
+  "Surge/Productivity/ProtonMail.list": {
+   "sha256": "ccd71b4f30a32478eae11fc9d0fb22635262581f468a06d5a31f00d2a71403d0"
+  },
+  "Surge/Productivity/Slack.list": {
+   "sha256": "c2a710166869f7a08ebc0c0502b33626f943ef25262013e6b45dcd724242aee7"
+  },
+  "Surge/Productivity/TencentMeeting.list": {
+   "sha256": "310bcd2666e663d6cefe7de5dc3c4bae99f50979ce01e7e59c3617fc19d4305d"
+  },
+  "Surge/Productivity/WPS.list": {
+   "sha256": "b2215bdeac865f6d71485315455de6fdbb8dae2bc6842230a2547ecd972971b6"
+  },
+  "Surge/Productivity/WPSCN.list": {
+   "sha256": "aefa1a7f6892741a6729e6305aa856ccfc4a582ffcbe2c0327e165e19b7bd981"
+  },
+  "Surge/Productivity/Yuque.list": {
+   "sha256": "2fc2a5c98b516818b5598f099a3de0d966b865f4c445f9380191cafbaa530d8f"
+  },
+  "Surge/Productivity/Zoom.list": {
+   "sha256": "37064edd6019381114d04ea3250462a27ed37a1e7c9d1c3c200c6ac15a39c24d"
+  },
+  "Surge/PublicService/BeijingGov.list": {
+   "sha256": "83d5e0715f3ab15ee4e4022e7144390b660491bf2db16fe646a79642ea62170a"
+  },
+  "Surge/PublicService/CMA.list": {
+   "sha256": "27e20f2a8577c56e6d18c7d04e912cd6f817f135669d5edf94b66f5ad08cf98e"
+  },
+  "Surge/PublicService/CWA.list": {
+   "sha256": "9d60dd564c10f09edd11d01bb4d4768fdbf60499cbfed0892a006ae158fdf3eb"
+  },
+  "Surge/PublicService/GovAU.list": {
+   "sha256": "ae97871f8cb392ce91f8883a2234bb4fd472fdd338c022470d8ccac7dbae73fb"
+  },
+  "Surge/PublicService/GovCA.list": {
+   "sha256": "3bd647d0bcc14292d129918e3d74153067b60cea61fd2bafbd894d2a1c25ef75"
+  },
+  "Surge/PublicService/GovCN.list": {
+   "sha256": "30cd512a8787cc911c3e9ac73e119f196ae25e16a82f72cb73033d7a6cfadccf"
+  },
+  "Surge/PublicService/GovHK.list": {
+   "sha256": "d3f703dc4d6fcd791fe5e3101ac7e8c522c4f8bf127fda3c57f0d2b3a81fa815"
+  },
+  "Surge/PublicService/GovMO.list": {
+   "sha256": "64923faf3129e362a192f747ea56be0f85257e96751d0642c16678e82a3f257e"
+  },
+  "Surge/PublicService/GovSG.list": {
+   "sha256": "c62076a0b7e113a59b2ae216182aac3bd8d38aeecdbd3c56631de1a1451e7d03"
+  },
+  "Surge/PublicService/GovTW.list": {
+   "sha256": "b246c510a239969d64c33d907541cae6809c6a6a0b1a5abfde74b7fe65d590b9"
+  },
+  "Surge/PublicService/GovUK.list": {
+   "sha256": "014d96a1995c73db9a28de9ea3cbe5e227b23bda4e724dc0c98ea57378f4c7c1"
+  },
+  "Surge/PublicService/GovUS.list": {
+   "sha256": "9319222d6fb182d7a48b62f3f38e865e1c764fa7055c457236151dfcc6a37bf3"
+  },
+  "Surge/PublicService/GovernmentServices.list": {
+   "sha256": "a3fe7c00715fe764f2d24c517bd5b26f1505c27f591ff554a1ff7e22e3dd7f94"
+  },
+  "Surge/PublicService/GuangdongGov.list": {
+   "sha256": "2c7c9593c14d5e4fc9b030179b4243e3e59497a251ea5b50d3d5b1ded3c5f867"
+  },
+  "Surge/PublicService/HKO.list": {
+   "sha256": "d1fe66b8dac9a6fdc3661ce12fd3afc5b9ce559fc8276a09334d1763dfc4bbe5"
+  },
+  "Surge/PublicService/HealthHubSG.list": {
+   "sha256": "74be7268e2db59f44cf79be833d4b75650c4f99d5448f00b43b4650f8bede035"
+  },
+  "Surge/PublicService/HealthcareCN.list": {
+   "sha256": "7c11d7eed4b2fa7cdaa668fbea0793c356cbb2ad3c6537cf7ad3ad0858d0d445"
+  },
+  "Surge/PublicService/IAMSmart.list": {
+   "sha256": "2366c7daab21f560736e1e57b02bf826d6423121c75fca85307c4b5b9621eabd"
+  },
+  "Surge/PublicService/ImmigrationCN.list": {
+   "sha256": "f7ca3889a977d8f071c4bdbfdde5f69b64eb7bf6c553fd01df64df8741a9c1e2"
+  },
+  "Surge/PublicService/InvoiceCheck.list": {
+   "sha256": "4089b8e1c0de023c362142d25c0c4efe5dcae7c9cf53fc8af6f352c81476a2e6"
+  },
+  "Surge/PublicService/JMA.list": {
+   "sha256": "ea02660cb6a88aea12dfec5bee43148212bfd879e1d83d6ff9b7485c67e9aebd"
+  },
+  "Surge/PublicService/JiangsuGov.list": {
+   "sha256": "acc1cd488871daeef7de22b7baa150c55a54f50d708cc974f88c6e53bb5985c1"
+  },
+  "Surge/PublicService/LegalAid.list": {
+   "sha256": "fdeeaf66a75ceaa223f948fe8b9f5abe584b874bfe8ec7adf1c72b92974066dc"
+  },
+  "Surge/PublicService/LifeSG.list": {
+   "sha256": "23c3b276cde5731272f73eb5a3a8f7206dc5bfd97f1c32f0864a967c9de57263"
+  },
+  "Surge/PublicService/MeteorologyAU.list": {
+   "sha256": "97e5fffc8f45e38ff316ccb9f6bfc9102e41c572fa0f457c5b4ff3c42cb52c0f"
+  },
+  "Surge/PublicService/NHS.list": {
+   "sha256": "93f934a46b0c0893986e66b91e46e97faf18ff4e30cd734e46147d6ddc45a7cf"
+  },
+  "Surge/PublicService/NMC.list": {
+   "sha256": "f77cce8f2d760793018a7d02a749489382e66ac322c4a999fccc58f868f73895"
+  },
+  "Surge/PublicService/ShanghaiGov.list": {
+   "sha256": "c4b09845522066b77a65a5b775e11aa6c4238ef8da722c0aa98928830d2b5105"
+  },
+  "Surge/PublicService/Singpass.list": {
+   "sha256": "ee45fb34e8f4e3d94568593d0514bf8286f457b81d48a24619048df2de8b20b1"
+  },
+  "Surge/PublicService/SocialInsurance.list": {
+   "sha256": "0644a6a72a45696bd7293dff691b6750b708b368383fa5548679e46e4f039f22"
+  },
+  "Surge/PublicService/StateGrid.list": {
+   "sha256": "1f4b432fd0356192f37bda73d3d06a1ad81c700be8aa8eb41deae626dcbb6643"
+  },
+  "Surge/PublicService/TaxCN.list": {
+   "sha256": "eb8bc4ba114765c9c2f70eee5a461480bfa82e6fa22bb36594652baf301ec662"
+  },
+  "Surge/PublicService/Traffic12123.list": {
+   "sha256": "5eb647c01e89760497514e4d195c544c777cacf921177ecfaadb7efce27e0e92"
+  },
+  "Surge/PublicService/WeatherChina.list": {
+   "sha256": "b447476605a5d18f8b41577e0ff1d8704a9ca9deadde45579d5c761efcc38103"
+  },
+  "Surge/PublicService/WeatherSG.list": {
+   "sha256": "cc341cf9c1a76856f58907853004ab79b279516b8c8f1abe0a190cac250f4639"
+  },
+  "Surge/PublicService/WeatherUS.list": {
+   "sha256": "e4264ffdd6e1f633f188b4b80ce2c46ca0b81458fca4b38d8bce10931c67b3f6"
+  },
+  "Surge/Shopping/1688.list": {
+   "sha256": "daedc6eec3047cce9e99ae0e39e63e7589faa07313ccc507c29c77325bfaf44f"
+  },
+  "Surge/Shopping/AliExpress.list": {
+   "sha256": "09ef09ed8030c4894ce155da6723f28f7ff4a022d2147b17afe234e1c844e195"
+  },
+  "Surge/Shopping/Amazon.list": {
+   "sha256": "7a56a5c136eb9ade9a80947540d9d26e112c2ffbd237cc241c91931c60417d39"
+  },
+  "Surge/Shopping/AppleStore.list": {
+   "sha256": "4b166d52bb2aeb51e7b54cea6ed66712ea0641a32c106cc6f8aaf89135b04346"
+  },
+  "Surge/Shopping/BestBuy.list": {
+   "sha256": "5a97b172f80232841994a6dd910efa6769ef3b45590d679522dd3f9586e4a01e"
+  },
+  "Surge/Shopping/Costco.list": {
+   "sha256": "1da0dc42bcbc8e7ed3b227868e5ce1857a93b0419a44b690014fd3e620d58559"
+  },
+  "Surge/Shopping/Dangdang.list": {
+   "sha256": "e1e4e4fff60a58d45216cbe33421075ea7bfbe1629ec6372832ac96d87d0dc36"
+  },
+  "Surge/Shopping/Etsy.list": {
+   "sha256": "a4d2000ebe9627926a33d5d6d6b13043b277b77a1e5666f87404f163c529b185"
+  },
+  "Surge/Shopping/HuaweiStore.list": {
+   "sha256": "aec7b84192063c2ac442c054bb81c23fb58c8e0990366a67933341e7e8e2ebae"
+  },
+  "Surge/Shopping/JD.list": {
+   "sha256": "dd91e592bb470de1fc86faf964428f20fffb43e1efb223257edf36b66a3d22ba"
+  },
+  "Surge/Shopping/Lazada.list": {
+   "sha256": "f2823a21b29f6c7ea0f3e30fe694530b14b19759a3ce9e19b0b16c2f4c420e62"
+  },
+  "Surge/Shopping/Mercari.list": {
+   "sha256": "1d4ca579fae208425d8c8ae61b8c050758fdd0bc47f9e642076dc8e27a2f0d1d"
+  },
+  "Surge/Shopping/Pinduoduo.list": {
+   "sha256": "ef1b21ee8e2f4c6b866f9a0d8e1b27dfa937c095bc4ff6d7758b0c430a37e997"
+  },
+  "Surge/Shopping/Rakuten.list": {
+   "sha256": "b094f82f293af7c0966c5287fcbdc8ee37c50a87c39dbcc32333fb421703b56a"
+  },
+  "Surge/Shopping/SMZDM.list": {
+   "sha256": "a688fcbe4c59afd817a80ebe5b0afab10daab4595b02870044b3449ed6bc3d13"
+  },
+  "Surge/Shopping/Shein.list": {
+   "sha256": "a3bcc7cb79a8296941553d1cc0914ba84e32e53e31e32a723496357903722064"
+  },
+  "Surge/Shopping/Suning.list": {
+   "sha256": "952d0eea16251ba4e42b0bb04f5b0167be05d4072915dbfea6f7c1a5dcc37444"
+  },
+  "Surge/Shopping/Taobao.list": {
+   "sha256": "ff6f4710715d4fbbd3b44ae614a11ed0f5f66cfb5e1d89620f011dacd5c4b1b4"
+  },
+  "Surge/Shopping/Temu.list": {
+   "sha256": "7a22ec2d449e2de54fa4028d2f0e0109b3495591eeea2f5f560edf2903287f2c"
+  },
+  "Surge/Shopping/Tmall.list": {
+   "sha256": "1500c00d8f0da4c2efc54d75ff9449149c9ec3df764c182683b5611047dffd7d"
+  },
+  "Surge/Shopping/Vipshop.list": {
+   "sha256": "6bd94dc590b957b7cec3d67de4c15e80efde694d4c027c44d85298e2a28c5eb0"
+  },
+  "Surge/Shopping/Walmart.list": {
+   "sha256": "4baaf252eb7c3ff3a0831b79d60283dd93bedb1bf49487ca47f0a953798caa17"
+  },
+  "Surge/Shopping/Xianyu.list": {
+   "sha256": "3e68806be5b7bb81148406fed82c13ea4bdb252b0d4f3e7549ec27824e32abad"
+  },
+  "Surge/Shopping/eBay.list": {
+   "sha256": "6a887eb73a741be2a35e193b0b0cd2f2cd05e69af34ce05dced47048006e458c"
+  },
+  "Surge/Social/Bluesky.list": {
+   "sha256": "2bd4a3eac8664128f52ce8df64fe57ed90bec915951899e033b7b5a0ed67a4e7"
+  },
+  "Surge/Social/Discord.list": {
+   "sha256": "e2af63e02596c9908e5835ac709f3204507d737c1802698fbd8de960be3ce469"
+  },
+  "Surge/Social/Element.list": {
+   "sha256": "f243c07e66aa4b19f43403fb21d7270c07ed5012b558ee4172c16ff5f5cd5ea2"
+  },
+  "Surge/Social/Facebook.list": {
+   "sha256": "7bb63a5cd29b9822c368cf13847ef24b1d85cf5d030c4e223239f5380da51686"
+  },
+  "Surge/Social/Instagram.list": {
+   "sha256": "b0e80913983dca26fc633d9d5054e6346787a7754a5576f82ff5eccca6e9d2c4"
+  },
+  "Surge/Social/JitsiMeet.list": {
+   "sha256": "bc6933fd2b431e6332d63b9ffd2e7d1630cee75016897c09639c8b96e2b20fba"
+  },
+  "Surge/Social/Kakao.list": {
+   "sha256": "971faa3fb88e1fa06f743cf4372b1934a0ffa7688404683b7f451bcf1b837b06"
+  },
+  "Surge/Social/LINE.list": {
+   "sha256": "638a05826b831c29784ff0248143e74a5817b4216ca0f6448426f927d5a80139"
+  },
+  "Surge/Social/LinkedIn.list": {
+   "sha256": "1ed4478ff77877f226c134338fae9e3120f002175259c0216f5a9d832aacc1ff"
+  },
+  "Surge/Social/MastodonSocial.list": {
+   "sha256": "4702305bb82a390fc240fe6b6f60dc75a9cc8a334268f1a01061db09a759b577"
+  },
+  "Surge/Social/Matrix.list": {
+   "sha256": "372a994ceb575ddf7eb0d2c53c626987eb63df8abd75650de3b30380ce020c5e"
+  },
+  "Surge/Social/Messenger.list": {
+   "sha256": "593596706efbeccb0ab44411d9bbb6ef2dd619a7fa76ab9ce4a1ef858e339caf"
+  },
+  "Surge/Social/Pinterest.list": {
+   "sha256": "e71488b83d977e25639bcf762752968c53f5db3c38fdefbdf3db1819f0f80d98"
+  },
+  "Surge/Social/Reddit.list": {
+   "sha256": "72116670de6f8c66dd761f90467564825cbe61fc529e219b893523433edd1e37"
+  },
+  "Surge/Social/Signal.list": {
+   "sha256": "5f3f691228fa4ee27b39c1762b96ce32c00c1761301a539018c1407df9693d8d"
+  },
+  "Surge/Social/Snapchat.list": {
+   "sha256": "1bfca4df6955a846a6dd9c1b6170ba033d918d7bb1ecb622e9b9bb1f4d015829"
+  },
+  "Surge/Social/Telegram.list": {
+   "feed": true,
+   "domains": "f2f07a989b927e21385b61a8ad940d1e6c992bcf11739d0c207f156f7f67f655"
+  },
+  "Surge/Social/Threads.list": {
+   "sha256": "8ce2cca5a8ac95095497c0121e79f7f0f8a4b0fe582f09f4747f1e293743b55c"
+  },
+  "Surge/Social/Viber.list": {
+   "sha256": "6f9e86d6dbf57cbc6d39c5eced645a38c2fbf4969b50fc5bd4f18899a5ca85fb"
+  },
+  "Surge/Social/WeChat.list": {
+   "sha256": "c8f055374cff68a26507d7cdd0ae21daa2ef450b13bf7bcfe8afcb23d38d3695"
+  },
+  "Surge/Social/Webex.list": {
+   "sha256": "670ee3adbf6c3ad2ddc2b8c397beb3b7d908b0d7cb3621d3b2a8966cfdf251c6"
+  },
+  "Surge/Social/Weibo.list": {
+   "sha256": "c405ed4d2a8e56f351170f4fba3e2ad7676cae26b5475dfed21d6f7493fac3e4"
+  },
+  "Surge/Social/WhatsApp.list": {
+   "sha256": "542f98f7cef59e9cc0dcf3b8759b9540f6af092316d7df44b9610e8071bc78b0"
+  },
+  "Surge/Social/Whereby.list": {
+   "sha256": "705f60391307cf46fb6e572c72d1cd384c8ab823a26c491510742e8991cbed2c"
+  },
+  "Surge/Social/X.list": {
+   "sha256": "d228f065e5da7fd87c80957c67fb5e46acf186e6255901241957d3a9c670c4f1"
+  },
+  "Surge/Social/Xiaohongshu.list": {
+   "sha256": "43201be4431fc0cd86d2eab1f0b7eed29e12b8e566d2d5a1f308baec32f003b9"
+  },
+  "Surge/Social/Zhihu.list": {
+   "sha256": "a3fb4c00b0b2b5245d225a0d19688fcb1a647dc897e870667205c9bef04fcafc"
+  },
+  "Surge/SpeedTest/Cloudflare.list": {
+   "sha256": "05e8b839590a203111bf62c84a6e43a0f2478a61b4a5b8b47695562b0f34b360"
+  },
+  "Surge/SpeedTest/Fast.list": {
+   "sha256": "544724bb9a7417923e809b4c3dad802265a513d911bed2ff2de6c67106472506"
+  },
+  "Surge/SpeedTest/GoogleFiber.list": {
+   "sha256": "5436e6d2dcaf80d3fc07da8d8a6135a662ac4669e72c209580f0f32e814e48d3"
+  },
+  "Surge/SpeedTest/LibreSpeed.list": {
+   "sha256": "dcd2d72de116957106b6b93d1d3d0825c9062f563fec4807650c46e2c7dffabb"
+  },
+  "Surge/SpeedTest/MLab.list": {
+   "sha256": "6abe0c81af928ca9f6a31d460673a3cf0ad009329170ea6ffd5a971ddedc9ea8"
+  },
+  "Surge/SpeedTest/MSpeed.list": {
+   "sha256": "c15fd4499061752c3dfff905b1fc40b468d20a0e0f9a4fd7b3da8bc9bef6d620"
+  },
+  "Surge/SpeedTest/Meter.list": {
+   "sha256": "5128087397be3342e8c102cd6ca3cffd4c4aee0b47cd9c90d085065b42faf647"
+  },
+  "Surge/SpeedTest/NPerf.list": {
+   "sha256": "59fd672f6658f873b46f71b65f9049678097f1bdafe7780f1a4ea7c82c428a2c"
+  },
+  "Surge/SpeedTest/Ookla.list": {
+   "sha256": "7b70a7a0fc139a24d8748bb19641a605b835de32dff9c02a44bc5c21f76d38cb"
+  },
+  "Surge/SpeedTest/SpeedOfMe.list": {
+   "sha256": "526e8e3a75b1e16060ea88cc8a32b8de98e1001556164506c782ad8a81202772"
+  },
+  "Surge/SpeedTest/SpeedtestCN.list": {
+   "sha256": "4bfc9fd7080f16b6f161acfb69b4580c14ce01085504c11f60eb7074f89bfe40"
+  },
+  "Surge/SpeedTest/TestMy.list": {
+   "sha256": "5a068c29a26d93c43863dc63ecfa23bd3d1f15360d3ae203dbb2c683ecbee40a"
+  },
+  "Surge/Transit/Amtrak.list": {
+   "sha256": "124e380812d84f670b792ec00a08710e3f5ded25b12e2ee3f316debf9081a109"
+  },
+  "Surge/Transit/Avis.list": {
+   "sha256": "e63270adea7ba69b83414bf2fa4b1f81ffc0b46da3c1160775a4935ee7909b19"
+  },
+  "Surge/Transit/BART.list": {
+   "sha256": "91fea68bf2e8b18f00dee9aa9c48adaeb341a02aaa38f0981ce2d137ea953b8b"
+  },
+  "Surge/Transit/BJMTR.list": {
+   "sha256": "4c009c58b30265254745aa90b2bb0bb52aa481e7c1ce9ba4b16a924aba0a7677"
+  },
+  "Surge/Transit/BeijingBus.list": {
+   "sha256": "49ef36d93f00b6c93b5476dae633a6488f2191dd9e6f6cb41d3b52eaa5e55278"
+  },
+  "Surge/Transit/BeijingTransport.list": {
+   "sha256": "757b55783b056ccc331981c955c82b49626fb2ad3f92e8078d85b00714498ad0"
+  },
+  "Surge/Transit/Bolt.list": {
+   "sha256": "c95a49a89c5977a756d6f459cc4e73de58a4e50b7f5ab44fed7c9d8fd2d5dd87"
+  },
+  "Surge/Transit/Caocao.list": {
+   "sha256": "e4218e1d8ea5c9bdeba7adc9acd38390157758675bbfb67cbaf0ba6884474824"
+  },
+  "Surge/Transit/Citymapper.list": {
+   "sha256": "2335d548d20207abf5055a2e85792fb8bdb97d13f07981da1206b3c318a17eb1"
+  },
+  "Surge/Transit/DeutscheBahn.list": {
+   "sha256": "1dea044ef9593853e5e9c69b360c7ffc9bacc4f7743096fe7da92dd97c4f9b0d"
+  },
+  "Surge/Transit/EHi.list": {
+   "sha256": "bf952fb2fa2066d254190a85146d99194abb895eb8ddc55ec00536f9a3557ca2"
+  },
+  "Surge/Transit/EkiNet.list": {
+   "sha256": "2b75f978ae81fa613cc974ce0fa89c4086260f32338aa69b7f1534050f30e28f"
+  },
+  "Surge/Transit/Enterprise.list": {
+   "sha256": "3e8a4e6075676a328af712cc9531644ed69ea177985d8e0eb854579f3c3e6ff1"
+  },
+  "Surge/Transit/GoTaxi.list": {
+   "sha256": "8f450dbf45e6325ebf30f075f3b08a4bfdfc5751e77467febec77f42f7306942"
+  },
+  "Surge/Transit/Gojek.list": {
+   "sha256": "289cf1666a3cfcbd129b4a2ce2ccc3447a28438a65473cae2c00442765304c2c"
+  },
+  "Surge/Transit/Grab.list": {
+   "sha256": "6b4b57e38f25aa19e5c35d7c5847cb343ad85f15946acdebd28a9fb2befe9a16"
+  },
+  "Surge/Transit/Hertz.list": {
+   "sha256": "6a714fce338aa74ef422be68496785235177b8672e1e87a063f4d2c07c8a7ae3"
+  },
+  "Surge/Transit/Huolala.list": {
+   "sha256": "1ba3ac952c281c8fc1af49ee906e7446997ca22a144a5a6eea43bc78a92a1cb0"
+  },
+  "Surge/Transit/Italo.list": {
+   "sha256": "ced456c1fd359d912d23b0f431a8fe4573e3dc2fe026164fcf8f1b2f3af79a47"
+  },
+  "Surge/Transit/JRCentral.list": {
+   "sha256": "0d9f7c5eb087488af7a30d7308a11112b839f02b08df0e08af9efb9b353c5eaa"
+  },
+  "Surge/Transit/JREast.list": {
+   "sha256": "edf1d1824d0fdc3ef32f4da7bfda5b2b4d37e63ab73614e3ff20e4e2e1e6c752"
+  },
+  "Surge/Transit/JRWest.list": {
+   "sha256": "77dd20d22e9466bbef887340ed170b411fdc47583f9e016c01a68844542c9d51"
+  },
+  "Surge/Transit/JapanRailPass.list": {
+   "sha256": "f772059de19622432eea11ddcd10569c9130fcf3a8f66faea049a830188528b2"
+  },
+  "Surge/Transit/KMB.list": {
+   "sha256": "b671a4dd83f685c498d02cccf1755fd327b63d48adbc1d0ee0cbc192cea1fd86"
+  },
+  "Surge/Transit/Lalamove.list": {
+   "sha256": "2f1a63e7b1e737890b8491396a524962a7a8c7588365ade74192637da50cb65a"
+  },
+  "Surge/Transit/Lyft.list": {
+   "sha256": "16bf85a76082fc7031cad391511f4e673bbf7e74c569cf01f8b18c993861daec"
+  },
+  "Surge/Transit/MTA.list": {
+   "sha256": "c9400308c0d43a71da73acbb38544f3573f10eda849ce0ef1699a2a3381d5f2f"
+  },
+  "Surge/Transit/MTR.list": {
+   "sha256": "fb8adb201f5ed22385dcf124969784311b940ca494d93c39df4ed6cbdf11c572"
+  },
+  "Surge/Transit/MacauTransport.list": {
+   "sha256": "f888ab249ba319e6449069a0a491bcfb1cd9a66683696a09821ff0dfbee046e5"
+  },
+  "Surge/Transit/MetroHZ.list": {
+   "sha256": "61d8e472d60aca4fb58fbb82d6bb00fb2108a8a41e76f65bff76faae23fb8757"
+  },
+  "Surge/Transit/NS.list": {
+   "sha256": "b1286c67ad44e4ab93090f972c09b807092b323708b6a0e5bee752567557283f"
+  },
+  "Surge/Transit/NationalRail.list": {
+   "sha256": "740ea411fb1067f186f91786ae409dd55b6f483ac567ac4d483ad5b8d27b2ce1"
+  },
+  "Surge/Transit/OeBB.list": {
+   "sha256": "5526881e077f88d2ab2da681ad8d068042092eca17f76b8fe308a1cb2f2b3dab"
+  },
+  "Surge/Transit/RATP.list": {
+   "sha256": "3c33a3e32cdedf10080cc311685509c0f563f4c7da2669f46909843ad726e65f"
+  },
+  "Surge/Transit/Renfe.list": {
+   "sha256": "be05e459047bcd944ceef3f62ce6d09c7d813c3a7f9d58e91e6c782b9599cf4d"
+  },
+  "Surge/Transit/SMRT.list": {
+   "sha256": "b7b4d27b79ce0c2f128b5fe173a1f867139b1ea1dba9a75041ccaf2d84caff91"
+  },
+  "Surge/Transit/ShanghaiTransport.list": {
+   "sha256": "2a1637261307adbd91d6956334b98d83c192e7f56059b5084f3b5fed130ba33a"
+  },
+  "Surge/Transit/Shenzhou.list": {
+   "sha256": "fdc9fd6ef281ac7a17709fad012e4d5d610631b4c8d25a46e184ad0ca724dd05"
+  },
+  "Surge/Transit/SimplyGo.list": {
+   "sha256": "39fd80fea5d03d65d0ab8171b86e3550f4cafdb767fd598a0e02d09c7263d413"
+  },
+  "Surge/Transit/Sixt.list": {
+   "sha256": "f3004b7ccb1de354e37e1416e2155f675817b4c2baeb1b95fca6bdf36a99c0b4"
+  },
+  "Surge/Transit/SmartEX.list": {
+   "sha256": "d9c28d1d6100f1017f43af15caa1f7bd47e8ae7b420c660e2b16569db8505ed4"
+  },
+  "Surge/Transit/SuicaMobile.list": {
+   "sha256": "074db2a6378930bd89f5c439e32256cb0a16c4fa4b84abcc974ce88f0bc1ec36"
+  },
+  "Surge/Transit/THSR.list": {
+   "sha256": "f219aca47de6a576ea759748faf65ef70d8c23d922836ef914464b68293fe397"
+  },
+  "Surge/Transit/TaipeiMetro.list": {
+   "sha256": "d0b5b42017e156d178af43a347271743c374673ea3e160f39638938e839e6abf"
+  },
+  "Surge/Transit/TaiwanRail.list": {
+   "sha256": "5efa131b9799479e529c6b09c95250dffce756cda8329e05e18a063f4e973c45"
+  },
+  "Surge/Transit/TfL.list": {
+   "sha256": "f9648bb58910cfd00f01d4087a9690ef8c70af7c44f32ad55810db7d7958b764"
+  },
+  "Surge/Transit/TokyoMetro.list": {
+   "sha256": "63bee4b3d4a04a62c806a2f32e4056f01ba2e1c3ca8ffb6a89b6cb7b49b9194f"
+  },
+  "Surge/Transit/Trainline.list": {
+   "sha256": "146abff9d510baba49389937c10540a615da40465682258abbaa768e9efa65a7"
+  },
+  "Surge/Transit/Uber.list": {
+   "sha256": "cc54e7af16ea00c97c2da4aaf3f4439015bd1a861a55bb16199079d3225669dc"
+  },
+  "Surge/Transit/Zipcar.list": {
+   "sha256": "b3828e9150f3843e0d465c9a9ca604fc4af2842bc77ec6e6dc133c04c1216fe4"
+  },
+  "Surge/Travel/Accor.list": {
+   "sha256": "2aebcc5b5e846d87af6a7fdf81deb1e96d820070adec0662f159e9208090b16f"
+  },
+  "Surge/Travel/Agoda.list": {
+   "sha256": "77c75e4f3fa4cc23b33e09aa7e3a7bac1a45c074b518a518350949daaeedb241"
+  },
+  "Surge/Travel/Airbnb.list": {
+   "sha256": "d4005348f3c2d3e2e228a97cba64c66a6de19ae1149a1256abe1135dbe01c671"
+  },
+  "Surge/Travel/AirbnbCN.list": {
+   "sha256": "505c4d55324deae483b6ee6c4e1865d05a1e88c853686fbeb58357dd6e9ba2a6"
+  },
+  "Surge/Travel/Booking.list": {
+   "sha256": "b92529b51a15b22916990506352afcbeeab3f9e2cb174ada566d332734c0fc70"
+  },
+  "Surge/Travel/Expedia.list": {
+   "sha256": "a57bd02a0b89f39974c012f0c81fb216bf12b2c8eeab2626c1cc1bb9ae962802"
+  },
+  "Surge/Travel/Fliggy.list": {
+   "sha256": "21f94a6246c49a4f1015af69552a2a2082abfebec99aa3fb933c82f492431a7e"
+  },
+  "Surge/Travel/HWorld.list": {
+   "sha256": "c89a5237970e6a064680b5c2a44c93206088faab20b482d5fe07704336c07750"
+  },
+  "Surge/Travel/Hilton.list": {
+   "sha256": "d9c6ee6419a780fa461d76d9c06dae8979423b59e4c923ad73a7cb7132d0e699"
+  },
+  "Surge/Travel/HiltonCN.list": {
+   "sha256": "515637a8ed8cbfefe37f563bce136b0eef55e1ab24fc71715ccee843c6dfc97f"
+  },
+  "Surge/Travel/HomeInn.list": {
+   "sha256": "5c4b83f3fe9a0b814de20492387e086c16032df26a680fbfeb38a575424a1898"
+  },
+  "Surge/Travel/Hostelworld.list": {
+   "sha256": "063e44ec2d688902e673ad59a544439e79daff1c283f558a436c411c016f0c25"
+  },
+  "Surge/Travel/Hotels.list": {
+   "sha256": "e190bbb84f0fbad8ba85ea2ea91e5106b28774cd67186cfb38e24deed34e4062"
+  },
+  "Surge/Travel/HotelsCN.list": {
+   "sha256": "5729eb0afbaa4230d2c114dc8d7967f4b8a0115abca0e2ebae52e1ff6515db5a"
+  },
+  "Surge/Travel/Hyatt.list": {
+   "sha256": "c913af0ef0f5cebef8c86457a1cc1ebb2f0b76b687f6e6a8df444967654aed54"
+  },
+  "Surge/Travel/JinJiang.list": {
+   "sha256": "4a4f4f49932e382e7f153df04eb3bdc88614e204609aa5a4f0587cdbbbc2df99"
+  },
+  "Surge/Travel/KKday.list": {
+   "sha256": "7ad4cef7875bd40eb9ef6208f6219d2952a5868baef2c492ec8ca944054e4b14"
+  },
+  "Surge/Travel/Klook.list": {
+   "sha256": "3b749673453a52bbe8acd94a5f6a7221c7ae21d655faf28c7683e8c7487a2afc"
+  },
+  "Surge/Travel/Mafengwo.list": {
+   "sha256": "ff3b504bf6e3f7469251f14fd0c1fb75aedad8b5d332f6137c2b8d9fdb1694fb"
+  },
+  "Surge/Travel/Marriott.list": {
+   "sha256": "920deb879278bfa597050a2c86044258989e2e7abdbcedf5dcaa420d47743fd3"
+  },
+  "Surge/Travel/Qunar.list": {
+   "sha256": "e8bde728e806a17b044a06df5a2c4b40d2286182c0d786257877b90c25aa63fa"
+  },
+  "Surge/Travel/RakutenTravel.list": {
+   "sha256": "fb747d9bf8ad23ca19048fe14c176779c3f8cf644b805c6e7bec7590b8d05f0a"
+  },
+  "Surge/Travel/Skyscanner.list": {
+   "sha256": "e459ad24b9b03a27d2ca9b6815984c6cbd981c02c5e6c0c6ca20e8931623c639"
+  },
+  "Surge/Travel/Tongcheng.list": {
+   "sha256": "63c483a39287d57f4f0ae76346b3dede96e51feeaec5d8346f6fa2b1f0e1e883"
+  },
+  "Surge/Travel/Traveloka.list": {
+   "sha256": "89a0eaa415de2303a7241f70887152a3e6e7e80e4af8ff0f8a2a035867c87b60"
+  },
+  "Surge/Travel/TripCom.list": {
+   "sha256": "2a1b042000bd61a2391fcd8212b4fb8dbc092554d010fb48ac1d4e832090a752"
+  },
+  "Surge/Travel/Tujia.list": {
+   "sha256": "c4eadd993ffef0908c4edd27c0cae0fee275a49e015a51ae08e0b8d002c28153"
+  },
+  "Specific/AI/ClaudeAPI.list": {
+   "sha256": "18728eab4500021263f5220dd688218a94a7d58a5c7264450adecf6b7a603b4a"
+  },
+  "Specific/AI/ClaudeConsole.list": {
+   "sha256": "660025e84db40d12fbbfe10a9d19965643218c7306578053302affa77518807b"
+  },
+  "Specific/AI/DeepSeekAPI.list": {
+   "sha256": "beb29422c868d2a3c5283ccb1b272c4fa6a6dc75f56bf11332c382ba0adc7213"
+  },
+  "Specific/AI/ElevenLabsAPI.list": {
+   "sha256": "a9f2417d047b6f985f810e00f8ebd50b22573627f101862f11393dc0fb53c98b"
+  },
+  "Specific/AI/HuggingFaceCDN.list": {
+   "sha256": "74f25188e81c1989b357d99ac265cf8186ec9c43b844f73e6a08314bb1ab6d87"
+  },
+  "Specific/AI/OpenAIAPI.list": {
+   "sha256": "6b0c1606604a3bf2ea6fb36a3b6d6dddd5d32009a0a8e96eeee5cfde2a64b2e8"
+  },
+  "Specific/AI/OpenAIPlatform.list": {
+   "sha256": "6baad531bafc906904c4061af52af62ff50b265a3399a27ee2b08a7cc3b5e0db"
+  },
+  "Specific/Apple/APNsPush.list": {
+   "sha256": "cddc5c3386e4fa7f4276fc600bf742a49a2aab179a89802a391ac60ad8655b0d"
+  },
+  "Specific/Apple/AccountLogin.list": {
+   "sha256": "58f9cc3505a1c3cce5b4a453ff01fd32e76d2f3646d18c2ff48158f694beb0ed"
+  },
+  "Specific/Apple/AppStoreDownload.list": {
+   "sha256": "00cae4dc83b05064608617d53ada9e70a9dc7dc7f842907681db6f5563276207"
+  },
+  "Specific/Apple/AppVerification.list": {
+   "sha256": "c5ca38d793bb896146b8147c0c8fe785c800a30352aef51264544f41fa08bfbd"
+  },
+  "Specific/Apple/AppleNews.list": {
+   "sha256": "e409a356ec6a43fbcfe459ae6fc9e4687177302748c6f78136286b0576ef16fa"
+  },
+  "Specific/Apple/ApplePay.list": {
+   "sha256": "0b7d3b6dd2bfb7ef0c65c10f99e6ebbf510aad68c301664e9fe9e7f37417df6c"
+  },
+  "Specific/Apple/Books.list": {
+   "sha256": "5831a2b3d0e670bb2cebfd63bf3a9075cf8bf90d9964069dc1bf7ca943c3416b"
+  },
+  "Specific/Apple/FindMy.list": {
+   "sha256": "d5f387997339d14d466b934dba5a2a0976d65285d5cbad082924a7dffe386253"
+  },
+  "Specific/Apple/OCSP.list": {
+   "sha256": "6c0cff890ef597aba9a578285263194f9d76472fc7606e4ca9c141eaa917f3e3"
+  },
+  "Specific/Apple/Podcasts.list": {
+   "sha256": "74e43a33278aec0a3d16f18ecf1308f5cd0fd54fcd703a783558b40e57c18f73"
+  },
+  "Specific/Apple/PrivateRelay.list": {
+   "sha256": "d2985a5f5bf31c3e22143fd3eed77736d4150bdbff6965dbffd820e01c2afb49"
+  },
+  "Specific/Apple/SiriAndSearch.list": {
+   "sha256": "3b55205effe318921a939771c87843254a762517fc4234c7d76c8727184355f3"
+  },
+  "Specific/Apple/TestFlight.list": {
+   "sha256": "0c7f5425d7946d98f5aa76146bf5bfcccf9972e42819fbe88ee31346593660bb"
+  },
+  "Specific/Apple/UpdateCatalog.list": {
+   "sha256": "605e9d7c83dc33b223d6f8bbe4e0eb1bea8364c76d177c14c1837780f55d5348"
+  },
+  "Specific/Apple/UpdateDownload.list": {
+   "sha256": "fa503f2fb779c3062d41fefc98a34f280528f4438677e4fc976a01f7853fae12"
+  },
+  "Specific/Cloud/AWSBedrockRuntime.list": {
+   "sha256": "3e93255caee825a7e7eedfc15b1bb7974e34de4f8dd9673d49f075cec929d10a"
+  },
+  "Specific/Cloud/AWSCompute.list": {
+   "sha256": "a77eb7d90fde0756fb6b07fae0ee7ccbb950cabec31bb60bf5a2914be3a1fe61"
+  },
+  "Specific/Cloud/AWSCredentials.list": {
+   "sha256": "95b0e7d8ecc92db0062c7de29aa3a69e31a6fa01c0e148661e2e44a77c48d8f9"
+  },
+  "Specific/Cloud/AWSECR.list": {
+   "sha256": "8c6f1764b329caa21ef25698d4f3611b3a7ab2b17616d1f46ae6269e6f8f79fc"
+  },
+  "Specific/Cloud/AWSS3.list": {
+   "sha256": "2d34f1445294c528462e3bf5187a1bfeecd22d3793ceaee139824df85c947a68"
+  },
+  "Specific/Cloud/AliyunOSS.list": {
+   "sha256": "b0ea99a7bef199fa8da44a2858d5ebbfd5dfd266a7448f42787337ee9bbd3926"
+  },
+  "Specific/Developer/GitHubAPI.list": {
+   "sha256": "ba633cca433b268e2dc0efb057ba30bf3736081855758fafaf5001406af8678f"
+  },
+  "Specific/Developer/GitHubActions.list": {
+   "sha256": "7efc84f717bcae77807819d9433f967a9d3d0d799d1cf3ee17413f3e206ea1c0"
+  },
+  "Specific/Developer/GitHubDownloads.list": {
+   "sha256": "ae4cc427b95b6d99c7cc7abaa4e0b4282ebe60b98f52b93b98b7e5102f1e48f3"
+  },
+  "Specific/Developer/GitHubPackages.list": {
+   "sha256": "f2d09400b5beedeed94a7a3a8fa00a6096a410ab8c65ef19c844a8ea00af155a"
+  },
+  "Specific/Game/BlizzardDownload.list": {
+   "sha256": "3d018fbf8203acbe7acb474602dcf040f94838c39da0eacc7e0556d27c382b66"
+  },
+  "Specific/Game/MinecraftDownload.list": {
+   "sha256": "b05e4043358a06080ff5284906768b11065b9270d8d242135c148ebc5b520644"
+  },
+  "Specific/Game/NintendoStore.list": {
+   "sha256": "f26a1eb92f94c67321589530ba4b07ea334352faad84c6448dd1c9f043e4ee0a"
+  },
+  "Specific/Game/PlayStationStore.list": {
+   "sha256": "3da8fb5f401f4b517101dc91661eeed1ac53e88f5d2c48a5da63498da0583a2a"
+  },
+  "Specific/Game/RobloxGameplay.list": {
+   "sha256": "8b1fb803996332602df344dbb1a87b6ba3cf2fc6e7b6b88f8ad518feda7f4cc9"
+  },
+  "Specific/Game/XboxLive.list": {
+   "sha256": "06dd1e1dccf073e8db80a4c83a0a0c77069a4c9a65b9353605ebebcdd2474446"
+  },
+  "Specific/Google/AndroidOTA.list": {
+   "sha256": "4b6584486574f995a6cd36fd302aa782d1178bd2e04b99f6b5f2126c174508a3"
+  },
+  "Specific/Google/DriveDownload.list": {
+   "sha256": "904a574a71afea7eae78d0ee21dd91fe83d04b6ce8756f44095d139ab94e26e4"
+  },
+  "Specific/Google/FCMDelivery.list": {
+   "sha256": "41f75a4681b77b3e340c0ff63495c39ce7d4ca50ed6d2e003afaa48b18795e93"
+  },
+  "Specific/Google/MeetMedia.list": {
+   "sha256": "38102e753c57e227e148ed0c0648658191d20c60bab373db5a904f7d2fd8d35e"
+  },
+  "Specific/Google/PlayDownload.list": {
+   "sha256": "0d121e2f73cbd7c6890c6d5bf7c0c48186d9d3c69a2cb0cbe6fae7b0e2b51b57"
+  },
+  "Specific/Google/WorkspaceEditors.list": {
+   "sha256": "8f17c85fae8e51ece1d8053bd83782c977b210c01b96d6d999a1b8e6532041fd"
+  },
+  "Specific/Media/BilibiliCDN.list": {
+   "sha256": "75c60d0de65c9a3acac1f2cd9e7c501ba658c3e2b23078d2ad825f2de685bc28"
+  },
+  "Specific/Media/NetEaseMusicCDN.list": {
+   "sha256": "6cdf5d5415321c7cfcbf0e49bb3ff0b3e5cd8491caf9522fdf17189c3337724a"
+  },
+  "Specific/Media/SpotifyAuth.list": {
+   "sha256": "345f99dc645cf2cca2380cbded0aa42becafe4811e13980dff3d905808d0e56a"
+  },
+  "Specific/Media/SpotifyCDN.list": {
+   "sha256": "6b2d13a3796b74752700a16cbc24e97ecac3831557d67fabe221389d87b7a584"
+  },
+  "Specific/Media/TwitchChat.list": {
+   "sha256": "1d05054e66e08ff735fd98ec6e0bea6d66da96a2b454b12c6ac8528774ed3a90"
+  },
+  "Specific/Media/TwitchPlayback.list": {
+   "sha256": "5a7e45c930111781b9f93ffa1d52eddd50aff681e4e6f3083631d4ef546014e4"
+  },
+  "Specific/Media/YouTubeUpload.list": {
+   "sha256": "23f28ab867919c209bb09afb3044db3a493cc114c7ae28e269b1968fe8e8480d"
+  },
+  "Specific/Media/YouTubeVideoCDN.list": {
+   "sha256": "1169219bb2998034cc647df6283c7d747b5a1e8e3bbe9a77b8f584d70534bb29"
+  },
+  "Specific/Microsoft/EdgeDelivery.list": {
+   "sha256": "8d7f38325ef9caff75baef2a85b89992e9c90f88240c4c1667a2fe67fe7abf60"
+  },
+  "Specific/Microsoft/EntraSignIn.list": {
+   "sha256": "e5a22c291bfe6a649be5da9cf393493e139f766b6d1c8d6e91e949dc9c1c64da"
+  },
+  "Specific/Microsoft/ExchangeOnline.list": {
+   "sha256": "205972d5c5ff870317368617b2abaa0e7cae87d53930a7e17f17c549f74b514e"
+  },
+  "Specific/Microsoft/OutlookPersonal.list": {
+   "sha256": "870e8a06a0b30445a57b3039fb8cd95e7a15729a0e5f17dbf31ea2e594280d68"
+  },
+  "Specific/Microsoft/PersonalAccount.list": {
+   "sha256": "ad2b12d2dd405a4b9c812c04f6ae345a3590a8aa65f7ca2712476e2a40c87540"
+  },
+  "Specific/Social/DiscordMedia.list": {
+   "sha256": "c8b8f52aa640d98c028118af413b53cf36696db4d9c83ca1a6dd80f81c9154e2"
+  },
+  "Specific/Social/DiscordVoice.list": {
+   "sha256": "316cd827f97a55a49c9eedf2475b78d76bbfce28e241d2bf6605bda4e26dddb7"
+  },
+  "Specific/Social/TelegramBotAPI.list": {
+   "sha256": "2b8b269e225b4a9f5181883d71cc54f8536626426d43c2a6912a8da8cd56045f"
+  },
+  "Specific/Social/TelegramDownload.list": {
+   "sha256": "6a331d676418d2c7ad912d6770770de815bdc3392bb7130bc06afe83ee31c20f"
+  },
+  "Specific/Social/WeChatPay.list": {
+   "sha256": "17e6e58e2cae517a664c4b57e85fdf1576aa9dc2217eb9c2491e36a2f382a757"
+  },
+  "Specific/Social/WeChatWork.list": {
+   "sha256": "186e1295b15e718d21c709d5fc36f22bcdb6d2991ddf63484e9321c98e9229fc"
+  },
+  "Bundles/DomainSet/AI-CN.list": {
+   "sha256": "c2b8ed7bb514b787f22144efb69f1f05763e961cd2cce5c5b504092edb3946d6"
+  },
+  "Bundles/DomainSet/AI-Global.list": {
+   "sha256": "56fec058e694d02ef2871b851fd4d4b01efa44733455d40145c7b5092ca62d22"
+  },
+  "Bundles/DomainSet/AI.list": {
+   "sha256": "279ae9f639464e1c74c39b2b18d8cb61bf0b09f75f92aebff28fd2958fa2e446"
+  },
+  "Bundles/DomainSet/Alibaba.list": {
+   "sha256": "5446dce0e281df0c3c36c8f2653338065f38086c7359fc8573afd36e7889eedd"
+  },
+  "Bundles/DomainSet/Apple-CDN.list": {
+   "sha256": "9a579f6809e53dcf81b89a207c54e7e4f40c6eac0652b13afcd0ef363e7130d1"
+  },
+  "Bundles/DomainSet/China-Direct.list": {
+   "sha256": "23aa913f4019da827847d24e43d6c50471ce0464fa52531678e8c5ef89e7f78f"
+  },
+  "Bundles/DomainSet/Claude.list": {
+   "sha256": "21d5383d4bd3ff21a7f699db5d9a3dc7ad7cac4aa71986edc375a2f481cc4871"
+  },
+  "Bundles/DomainSet/Cloud-Global.list": {
+   "sha256": "23d4e21e1949af865dc0261252acef9b78ae8abcd36389143c56c7bbae190176"
+  },
+  "Bundles/DomainSet/Developer-Scoped.list": {
+   "sha256": "688dab145ba4646290fc90d5db0add03f10b52d49d27b03ce266b970549c2252"
+  },
+  "Bundles/DomainSet/Developer.list": {
+   "sha256": "e78b39e00771db6ca2344b788cc7ed2ddd2d93b10039f3cf46fada559898e430"
+  },
+  "Bundles/DomainSet/Disney.list": {
+   "sha256": "f57a5849466f217339fd3a735d0e906ec38b744bb0334444a340057f2efb7d61"
+  },
+  "Bundles/DomainSet/Finance-Global.list": {
+   "sha256": "8d08ab7ce1e42dfc7ba28378ffa3e05dcf3f9500d727958be802c8d4d88c5935"
+  },
+  "Bundles/DomainSet/Game-CN.list": {
+   "sha256": "867d86161299eed31a40e6e0983045656d6f8d46ec7cf82e458b118e73d40a31"
+  },
+  "Bundles/DomainSet/Game-Global.list": {
+   "sha256": "92165340418d0340fac95bfefa3815ed8057cc21a18b55e5def4fcab69267fe5"
+  },
+  "Bundles/DomainSet/Gemini.list": {
+   "sha256": "a8cec03085b2f0dee27d13ac7b5a076888d2ae8d90b4c8c24e5e2ff8b3ef385b"
+  },
+  "Bundles/DomainSet/GitHub-Scoped.list": {
+   "sha256": "e1ebfecd85529492a60e370743a8b3fa8e762099ea2cac5ab15c4a39e6a5b193"
+  },
+  "Bundles/DomainSet/GitHub.list": {
+   "sha256": "28a4b13a6664041f7cef25038e9c621d1ca0ce6fd0f0f5b9feded40249f31335"
+  },
+  "Bundles/DomainSet/Google-Scoped.list": {
+   "sha256": "0fa5c5cff7e179c9d8eda83bd39756152b9113e7d35b985c92b063f876c3bcd7"
+  },
+  "Bundles/DomainSet/Google.list": {
+   "sha256": "2291748d2d8c69d47ff972e3b95ede4612a74ded33a050b5f09e69611b52c30a"
+  },
+  "Bundles/DomainSet/Hulu.list": {
+   "sha256": "12a83ccbb35597b3424b47c0d4d024f580f13d6ea44f60d2b8742a902773b40d"
+  },
+  "Bundles/DomainSet/Knowledge.list": {
+   "sha256": "5ac54d9617532e3eeb59ba5b93d4b96aa2337ea85762b123b8c219b69398fa27"
+  },
+  "Bundles/DomainSet/Life-Global.list": {
+   "sha256": "19b072e175b82508db36f37780b355e190b4898fac32d56534f2af7f3740d8c5"
+  },
+  "Bundles/DomainSet/Microsoft-Scoped.list": {
+   "sha256": "f9c5dfa1d95a08c946d33833c712a082b70cad993a0f12cae8052bcdcef2fe25"
+  },
+  "Bundles/DomainSet/Microsoft.list": {
+   "sha256": "e68ecfad9f91f1954fe787ffaef81e5aae8b88d58439cf86f7dbbd650ec648d0"
+  },
+  "Bundles/DomainSet/OpenAI.list": {
+   "sha256": "f2475ad7d5e2a7e69ce9cac5f97c52819439501b1f868236e5eb3334a2244a3d"
+  },
+  "Bundles/DomainSet/Productivity-Global.list": {
+   "sha256": "476271d1e24365ea15827352980e8990e988473e4efcf606deae04d845fe8b4c"
+  },
+  "Bundles/DomainSet/Shopping-Global.list": {
+   "sha256": "52d8ad55a3cfbd3f576ce9d5941c81be6fc9ba04785a17f009e2beca3bae4572"
+  },
+  "Bundles/DomainSet/SpeedTest.list": {
+   "sha256": "c714b34627923361b33bbb818b6381e4c53e060e8e153fdb72f90ee07df537bd"
+  },
+  "Bundles/DomainSet/Steam.list": {
+   "sha256": "b09d1c0791f8c4e7bc79ef946bbe118423aebd719e3d3cb385576d7f66d94bf6"
+  },
+  "Bundles/DomainSet/Streaming-CN.list": {
+   "sha256": "6844cb65c02fdec1cf139c94f072b5e209565c12e70d67f0222d9246b44f10a7"
+  },
+  "Bundles/DomainSet/Streaming-Global.list": {
+   "sha256": "f3039abd48fd0a61fb36608c384d355d7485065f04110262a4b7644fb697eff2"
+  },
+  "Bundles/DomainSet/WeChat.list": {
+   "sha256": "b69034070d0ba7ceb42769e467acb7b404ec4dc5f540fcc933464c6a9703bc32"
+  },
+  "Bundles/DomainSet/YouTube.list": {
+   "sha256": "57c3dd3d979cd4ef2b57dbeb5ba39e973ae23728f20f59c98a90b532bd2a03ae"
+  },
+  "Bundles/RuleSet/AI-CN.list": {
+   "sha256": "42377a02808877521a4603e3ca3326164efec30e7ccc35349be17bdff1621820"
+  },
+  "Bundles/RuleSet/AI-Global.list": {
+   "sha256": "9ec46e175736a15e37fb90eaa3256d4b5e67694847bb5cea5520d22f586d9182"
+  },
+  "Bundles/RuleSet/AI.list": {
+   "sha256": "53c34fcfd15d1462b10cda6de5393324cfe92f8946733dabf80f51d5232fbfa1"
+  },
+  "Bundles/RuleSet/APNs-IP.list": {
+   "sha256": "81ae85fa9e8f6d078db60317459bfc93485b7d80df21b98c184548fa560ecbd0"
+  },
+  "Bundles/RuleSet/Alibaba.list": {
+   "sha256": "3dedce559506223d38d11f0e269566e105d0736812721856e355d52c62f5e898"
+  },
+  "Bundles/RuleSet/Apple-CDN.list": {
+   "sha256": "524893facb4115f8c05dc3687f34360c2ccb65e9e3c6b5799e04212c08ba5565"
+  },
+  "Bundles/RuleSet/Apple-Scoped.list": {
+   "sha256": "f4f047ae7c1e0fe4a036a5bcfd2e190ae9123c65cba857683a45241fd30114df"
+  },
+  "Bundles/RuleSet/Apple.list": {
+   "sha256": "61005aa34fc0f3beb9264935fcc5f22eed438eb4ad2495aaa2d465c078c24c20"
+  },
+  "Bundles/RuleSet/ChatGPT-Voice-IP.list": {
+   "feed": true,
+   "domains": "5e61cd52eba459c298cf4d2a8e5f47eac8c96795f130b6904828014f8a157828"
+  },
+  "Bundles/RuleSet/China-Direct.list": {
+   "sha256": "caaf4b72954089b20696cbc9bc2920cadf30b5ebca3a629e3f3874159b9e2c01"
+  },
+  "Bundles/RuleSet/Claude.list": {
+   "sha256": "fa1579c08d69b3c9d0963127688bcab96779cf6f5228188bc56cd123ef2c2b02"
+  },
+  "Bundles/RuleSet/Cloud-Global.list": {
+   "sha256": "d5eeff25c1f195709d85b696ab9004d65be388f387993abdb43924ff4c430f02"
+  },
+  "Bundles/RuleSet/Developer-Scoped.list": {
+   "sha256": "4310949f069dd90709c3a4e00c7a6e85560524e4908e2b0a798bac52f383abf9"
+  },
+  "Bundles/RuleSet/Developer.list": {
+   "sha256": "3d7024f28f8c9a169f6bae454d08862d3e16ab30545911a912411241a95c80d4"
+  },
+  "Bundles/RuleSet/Disney.list": {
+   "sha256": "c67c214ae93ede44f43d38ae015ccad5c8de67f50508c148e77ea1129d5a3b38"
+  },
+  "Bundles/RuleSet/Finance-Global.list": {
+   "sha256": "095efa7aa3b8e242d05bab4d0fc1960e47877047aab7a8b5680954a087329420"
+  },
+  "Bundles/RuleSet/Game-CN.list": {
+   "sha256": "a01c9915f15fb39fe57a7188ee1f419380cf6448d7a9c67935b0966ab0c93258"
+  },
+  "Bundles/RuleSet/Game-Global.list": {
+   "sha256": "06f2e700c2cc3b56da6d5890087922849b11b37303b747ae78aac17149033b2b"
+  },
+  "Bundles/RuleSet/Gemini.list": {
+   "sha256": "cedf63d405ec1e76c0969f237db024fe1e8d1f2deaf59f9098db2add824dfbc3"
+  },
+  "Bundles/RuleSet/GitHub-Scoped.list": {
+   "sha256": "2570b6c84e166658614f1a18b1fc9e522720227c4832f9e7b2f892da71c6bc97"
+  },
+  "Bundles/RuleSet/GitHub.list": {
+   "sha256": "23292c503b52d8c8782e10b5c881e80f3562ce436f9d33b23c2a713c7f113201"
+  },
+  "Bundles/RuleSet/Google-IP.list": {
+   "feed": true,
+   "domains": "12a43530cc7fc2d41f02554752378796d95988d5e5f8675a8df5057f828a6fd0"
+  },
+  "Bundles/RuleSet/Google-Scoped.list": {
+   "sha256": "ffc1ea96e73863c7e051a0f78f422f55fc0050d1a617ddc4a0883f862d354ffe"
+  },
+  "Bundles/RuleSet/Google.list": {
+   "sha256": "116b5d4378256d42ce5b49f8d6178becd8b230f76e02ab0a3c9289b6957af0d1"
+  },
+  "Bundles/RuleSet/Hulu.list": {
+   "sha256": "4b9d4710ca4df9a6b58de88f3f52a8265809793c690510fa8c2079c4ad2982c5"
+  },
+  "Bundles/RuleSet/Knowledge.list": {
+   "sha256": "4f4c3544907a8906180e25a686ef626cc751844cee2141a6eadcbf90dcb7db2d"
+  },
+  "Bundles/RuleSet/Life-Global.list": {
+   "sha256": "d23d47b0a73334b0a13bdba6f270d7d52084618c3b8385871505b7a55f879a5a"
+  },
+  "Bundles/RuleSet/Microsoft-Scoped.list": {
+   "sha256": "f067fc9e9c3c177c1712a5cc387b35fa09634ded0ea3cdbab042c40d0a6ef75a"
+  },
+  "Bundles/RuleSet/Microsoft.list": {
+   "sha256": "0980d1920e5af642d190cd55da8e51334cb576be1e6aeedf76a7a9fa56546b01"
+  },
+  "Bundles/RuleSet/Network-DNS.list": {
+   "sha256": "0cf9c7455f62a195fd6aec07f98c987a43885dc842db6bbce50331e85a494e89"
+  },
+  "Bundles/RuleSet/OpenAI.list": {
+   "sha256": "46275eec2bc25ae297afb68fda3578dbaefdfd749ef3235568dd11350058c6b5"
+  },
+  "Bundles/RuleSet/Productivity-Global.list": {
+   "sha256": "4e20ec47e160143d2e852767eee95160731dffc7793d7ef76d00fc61573bb8fb"
+  },
+  "Bundles/RuleSet/Shopping-Global.list": {
+   "sha256": "1eee93ff31a2bf3b1ac56052fa620105059f6307b5eee52fdb6d17cdbb538a2e"
+  },
+  "Bundles/RuleSet/Social-Global.list": {
+   "feed": true,
+   "domains": "3fa62be2c014e8b5ddbedaf4693dbc8345dd903cf358f01ac259ddf52253cc67"
+  },
+  "Bundles/RuleSet/SpeedTest.list": {
+   "sha256": "561f7f00e07857143b5791d6923cb1be6e3748a06198afa28f016a38b2d89c0b"
+  },
+  "Bundles/RuleSet/Steam.list": {
+   "sha256": "27a232fafff9862cb33b69ebb04d61223d460bdd5638cebe015dfa8a962f871f"
+  },
+  "Bundles/RuleSet/Streaming-CN.list": {
+   "sha256": "0f9414d001e87c445f423504c58b4e526e2350cef4f0b926164c8cad8deaa2a3"
+  },
+  "Bundles/RuleSet/Streaming-Global.list": {
+   "sha256": "fe4b9d5bfa66d065f74b7818594d4ab990aa47f7ddc1e7419bb30f745d84e185"
+  },
+  "Bundles/RuleSet/Telegram-IP.list": {
+   "feed": true,
+   "domains": "142e09d6812b8e5bea2809747752b160eb208a130f7bccf197aaeab5727e1764"
+  },
+  "Bundles/RuleSet/Telegram.list": {
+   "feed": true,
+   "domains": "91da366d70738b5e52b8a56c50de3724682748f3ff30e96bf89d790323150d69"
+  },
+  "Bundles/RuleSet/WeChat.list": {
+   "sha256": "bdad193e1d2acb5961e7b32229a5e550802e149a40b3c03b387e6e59b95d4c47"
+  },
+  "Bundles/RuleSet/YouTube.list": {
+   "sha256": "a806e60acb13649475c01698979674b080ffceb067f8bc86d440b88a9b94d336"
+  },
+  "Regions/APNIC/AU-IPv4.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/AU-IPv6.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/AU.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/CN-IPv4.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/CN-IPv6.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/CN.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/HK-IPv4.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/HK-IPv6.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/HK.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/JP-IPv4.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/JP-IPv6.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/JP.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/KR-IPv4.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/KR-IPv6.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/KR.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/MO-IPv4.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/MO-IPv6.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/MO.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/SG-IPv4.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/SG-IPv6.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/SG.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/TW-IPv4.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/TW-IPv6.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "Regions/APNIC/TW.list": {
+   "feed": true,
+   "domains": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+ }
+}

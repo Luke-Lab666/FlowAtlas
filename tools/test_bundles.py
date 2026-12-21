@@ -173,15 +173,15 @@ class BundleTests(unittest.TestCase):
         # Promote guardrails: reject forbidden multi-tenant roots and undocumented suffixes.
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            (root / "tools").mkdir()
-            (root / "tools/bundles.json").write_text(json.dumps([{
+            (root / "sources/compat").mkdir(parents=True)
+            (root / "sources/compat/bundles.json").write_text(json.dumps([{
                 "name": "Bad", "group": "ecosystem", "title": "Bad", "description": "Bad",
                 "includes": ["Surge/A.list"], "promote_suffixes": ["windows.net"],
             }]), encoding="utf-8")
             with self.assertRaises(ValueError):
                 bundles.load_manifest(root=root)
 
-            (root / "tools/bundles.json").write_text(json.dumps([{
+            (root / "sources/compat/bundles.json").write_text(json.dumps([{
                 "name": "Undoc", "group": "ecosystem", "title": "Undoc", "description": "Undoc",
                 "includes": ["Surge/A.list"], "promote_suffixes": ["other.example"],
             }]), encoding="utf-8")
