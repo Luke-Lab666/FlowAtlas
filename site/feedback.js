@@ -99,11 +99,42 @@ const FlowFeedback = (() => {
   }
 
   function ip4(s) { return s.split('.').reduce((a, n) => a * 256 + +n, 0); }
+  function ip6(s) {
+    if (!s.includes(':')) return null;
+    let addr = s.toLowerCase();
+    if (addr.includes('.')) {
+      const idx = addr.lastIndexOf(':');
+      const v4 = addr.slice(idx + 1);
+      if (!isIPv4(v4)) return null;
+      const n = ip4(v4);
+      addr = addr.slice(0, idx + 1) + ((n >>> 16) & 0xffff).toString(16) + ':' + (n & 0xffff).toString(16);
+    }
+    const halves = addr.split('::');
+    if (halves.length > 2) return null;
+    const left = halves[0] ? halves[0].split(':') : [];
+    const right = halves.length === 2 && halves[1] ? halves[1].split(':') : [];
+    const missing = 8 - left.length - right.length;
+    if ((halves.length === 1 && missing !== 0) || missing < 0) return null;
+    const parts = [...left, ...Array(missing).fill('0'), ...right];
+    if (parts.length !== 8 || parts.some(p => !/^[0-9a-f]{1,4}$/.test(p))) return null;
+    return parts.reduce((acc, p) => (acc << 16n) | BigInt(parseInt(p, 16)), 0n);
+  }
   function inNet(addr, cidr) {
-    const [base, bits] = cidr.split('/');
-    if (!isIPv4(addr) || !isIPv4(base)) return false;
-    const size = 2 ** (32 - +bits);
-    return Math.floor(ip4(addr) / size) === Math.floor(ip4(base) / size);
+    const [base, bitsStr] = cidr.split('/');
+    const bits = +bitsStr;
+    if (isIPv4(addr) && isIPv4(base)) {
+      if (bits < 0 || bits > 32) return false;
+      const size = 2 ** (32 - bits);
+      return Math.floor(ip4(addr) / size) === Math.floor(ip4(base) / size);
+    }
+    if (addr.includes(':') && base.includes(':')) {
+      if (bits < 0 || bits > 128) return false;
+      const a = ip6(addr), b = ip6(base);
+      if (a === null || b === null) return false;
+      const shift = BigInt(128 - bits);
+      return (a >> shift) === (b >> shift);
+    }
+    return false;
   }
 
   function match(lib, target) {
