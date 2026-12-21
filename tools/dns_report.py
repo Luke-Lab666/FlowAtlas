@@ -87,13 +87,19 @@ def lookup(item):
     return path, kind, host, result
 
 
-def query_rules(rules):
+def query_rules(rules, *, promoted=False):
     """Query shared domain rules once and keep the base file in the report."""
     documented = check_sources(rules)
     details = check_specific(rules, documented)
     domain_base = {h: v for h, v in rules.items() if v[0] in check.DOMAIN_KINDS}
     domain_details = {h: v for h, v in details.items() if v[0] in check.DOMAIN_KINDS}
-    return domain_details | domain_base
+    targets = domain_details | domain_base
+    if promoted:
+        import bundles
+        for spec in bundles.load_manifest():
+            for host in spec.get("promote_suffixes", []):
+                targets.setdefault(host, ("DOMAIN-SUFFIX", "Bundles/RuleSet/" + spec["name"] + ".list"))
+    return targets
 
 
 def observe(rules, samples, *, doh=None, timeout=8):
@@ -104,10 +110,39 @@ def observe(rules, samples, *, doh=None, timeout=8):
     worker = (lambda item: lookup_doh(item, provider=doh, timeout=timeout)) if doh else lookup
     with ThreadPoolExecutor(max_workers=8 if doh else 6) as pool:
         answers = {row[2]: row for row in pool.map(worker, sorted(queries.items()))}
+    if doh:
+        transient = [h for h, result in answers.items() if result[-1] == "解析异常"]
+        if transient:
+            with ThreadPoolExecutor(max_workers=3) as pool:
+                answers.update({r[2]:r for r in pool.map(worker, [(h, queries[h]) for h in transient])})
     rows = [answers[host] for host in sorted(rules)]
     probes = [(suffix, answers[suffix][-1], host, answers[host][-1])
               for suffix, host in sorted(samples.items())]
     return rows, probes
+
+
+def confirm(rows, probes, primary, *, timeout=8):
+    """Recheck unresolved observations independently. Do not treat disagreement as removal."""
+    secondary = "cloudflare" if primary == "google" else "google"
+    targets = {host:(kind, path) for path,kind,host,status in rows
+               if status not in ("已解析", "根域无记录(活区)")}
+    targets.update({host:("DOMAIN", suffix) for suffix, _, host, status in probes if status != "已解析"})
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        answers = {r[2]:r[-1] for r in pool.map(
+            lambda row:lookup_doh(row, provider=secondary, timeout=timeout), targets.items())}
+
+    def decision(host, status):
+        other = answers.get(host, status)
+        if other == status:
+            return status
+        if "解析异常" in (status, other):
+            return "解析异常"
+        return "解析器结果不一致"
+
+    reviewed = [(path,kind,host,decision(host,status)) for path,kind,host,status in rows]
+    samples = [(suffix,decision(suffix,apex),host,decision(host,status))
+               for suffix,apex,host,status in probes]
+    return reviewed, samples, answers
 
 
 def main():
@@ -117,11 +152,17 @@ def main():
     parser.add_argument("--doh", choices=sorted(DOH_ENDPOINTS),
                         help="Query via DNS-over-HTTPS instead of local OS resolver")
     parser.add_argument("--timeout", type=int, default=8, help="Per-request timeout for DoH mode")
+    parser.add_argument("--confirm", action="store_true", help="用第二家 DoH 复查异常并覆盖升格域名")
     args = parser.parse_args()
+    if args.confirm and not args.doh:
+        parser.error("--confirm 需要 --doh")
     stamp = datetime.now(timezone.utc).isoformat(timespec="seconds")
     rules = load_rules()
     samples = load_samples(rules)
-    rows, probes = observe(query_rules(rules), samples, doh=args.doh, timeout=args.timeout)
+    rows, probes = observe(query_rules(rules, promoted=args.confirm), samples, doh=args.doh, timeout=args.timeout)
+    if args.confirm:
+        rows, probes, answers = confirm(rows, probes, args.doh, timeout=args.timeout)
+        print(f"独立解析器复查 {len(answers)} 个目标")
     if args.csv:
         with open(args.csv, "w", encoding="utf-8-sig", newline="") as stream:
             writer = csv.writer(stream)

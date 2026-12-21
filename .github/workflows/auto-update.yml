@@ -39,13 +39,19 @@ jobs:
       - name: Sync official Telegram DC CIDR rules and SOURCES
         run: python3 -B tools/service_ips.py --service telegram --latest --write
 
+      - name: Refresh optional Google service ranges
+        run: python3 -B tools/google_ip.py --write
+
+      - name: Refresh optional ChatGPT voice addresses
+        run: python3 -B tools/voice_ip.py --write
+
       - name: Refresh catalogs, validate, and push if changed
         id: commit
         run: |
           set -euo pipefail
           if git diff --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "APNIC 与 Telegram 官方网段均无变化，跳过提交。"
+            echo "IP 数据源无变化，跳过提交。"
             exit 0
           fi
 
@@ -64,6 +70,12 @@ jobs:
           fi
           if ! git diff --quiet Surge/Social/Telegram.list; then
             parts+=("Telegram CIDR")
+          fi
+          if ! git diff --quiet tools/google_ip.json; then
+            parts+=("Google-IP")
+          fi
+          if ! git diff --quiet tools/voice_ip.json; then
+            parts+=("ChatGPT-Voice-IP")
           fi
           summary=$(IFS=' + '; echo "${parts[*]:-official feeds}")
 
@@ -89,7 +101,7 @@ jobs:
     needs: update
     if: always() && !cancelled()
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 35
     permissions:
       contents: read
       issues: write

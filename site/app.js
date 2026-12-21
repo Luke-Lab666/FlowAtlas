@@ -423,9 +423,10 @@
       badges.push(`<span class="badge badge-view">${escapeHtml(VIEW_LABELS[item.view])}</span>`);
     }
     badges.push(`<span class="badge">${escapeHtml(item.categoryLabel)}</span>`);
+    if (item.shared?.length) badges.push('<span class="badge badge-warn">共享后缀</span>');
     if (item.hasIp && item.view !== 'regions') badges.push('<span class="badge badge-accent">含官方 IP</span>');
     if (item.staleHosts && item.staleHosts.length) {
-      badges.push(`<span class="badge badge-warn">暂未解析 ${item.staleHosts.length}</span>`);
+      badges.push(`<span class="badge badge-warn">DNS 复查 ${item.staleHosts.length}</span>`);
     }
     const matchHtml = matchedRule
       ? `<div class="row-match">${ruleMatcher.isTarget(state.query) ? '命中' : '包含文本'}：${escapeHtml(matchedRule)}</div>`
@@ -621,7 +622,7 @@
           <div class="line-left">
             <span class="line-no">${idx + 1}</span>
             <code class="line-code">${escapeHtml(line)}</code>
-            ${isStale ? '<span class="badge badge-warn">DNS 暂未解析</span>' : ''}
+            ${isStale ? '<span class="badge badge-warn">DNS 复查</span>' : ''}
           </div>
           <button type="button" class="line-copy" data-copy-line="${escapeHtml(line)}">复制</button>
         </li>
@@ -712,6 +713,9 @@
         return `${isA ? pair.b : pair.a}（该包排在前面时覆盖本包 ${isA ? pair.aCovered : pair.bCovered}/${item.count} 条）`;
       }) : [];
     $('detailScenario').textContent = item.scenario + (shared.length ? ' 匹配交集涉及 ' + shared.join('、') + '。' : '');
+    if (item.shared?.length) {
+      $('detailScenario').textContent += ' ' + item.shared.map(h => h+' · '+state.primary.summary.sharedReview[h]).join(' ');
+    }
     if (item.matchSample) {
       $('detailSample').hidden = false;
       $('detailSample').innerHTML = `典型命中示例：<code>${escapeHtml(item.matchSample)}</code>`;
@@ -1107,6 +1111,9 @@
         summary: state.primary.summary, escapeHtml, copyText, showToast });
       $('openPlan').disabled = false;
       $('openPlan').onclick = () => planner.open();
+      for (const link of document.querySelectorAll('[data-open]')) {
+        link.onclick = () => planner.open(null, link.dataset.open);
+      }
       document.addEventListener('click', event => {
         const button = event.target.closest('[data-plan]');
         if (!button) return;
@@ -1114,7 +1121,7 @@
         planner.open(button.dataset.plan);
       });
       await applyUrlState();
-      if (location.hash === '#planner') planner.open();
+      if (['#planner','#trace','#migrate','#versions'].includes(location.hash)) planner.open();
     } catch (err) {
       $('resultsSummary').textContent = `索引加载失败：${err.message}`;
     }

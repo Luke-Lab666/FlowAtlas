@@ -5,6 +5,7 @@ import ipaddress as ip
 from collections import Counter
 from pathlib import Path
 
+import boundaries
 import bundles
 import check
 
@@ -79,6 +80,7 @@ def verify_bundles(main, docs):
 
 
 def review():
+    boundaries.check_scope()
     main = check.load_rules()
     docs = check.check_sources(main)
     check.check_pending(main, docs)

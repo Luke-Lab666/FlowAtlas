@@ -818,5 +818,25 @@
     "includes": [
       "Surge/Network/*"
     ]
+  },
+  {
+    "name": "APNs-IP",
+    "group": "ecosystem",
+    "title": "Apple 推送 IP",
+    "description": "只取Apple 推送的官方网段，不含域名。搭配完整服务包时按需提前指定其他策略",
+    "includes": [
+      "Surge/Apple/Push.list"
+    ],
+    "ip_only": true
+  },
+  {
+    "name": "Telegram-IP",
+    "group": "ecosystem",
+    "title": "Telegram 数据中心 IP",
+    "description": "只取Telegram 数据中心的官方网段，不含域名。搭配完整服务包时按需提前指定其他策略",
+    "includes": [
+      "Surge/Social/Telegram.list"
+    ],
+    "ip_only": true
   }
 ]

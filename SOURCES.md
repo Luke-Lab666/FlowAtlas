@@ -2180,3 +2180,11 @@ Apple 的设备设置、更新与支付可能使用相同的主机。gs.apple.co
 | [Apple/AppStore](Surge/Apple/AppStore.list) | `beta.itunes.apple.com` | [Apple](https://beta.itunes.apple.com/) | Apple 官方 TestFlight 入口，HTTPS 页面标题及描述明确标注 TestFlight。 |
 | [Apple/iCloud](Surge/Apple/iCloud.list) | `findmy.apple.com` | [Apple](https://findmy.apple.com/) | 查找服务主机。Apple 域名、双 DoH 与 HTTPS 验证，根路径返回 400。 |
 | [Apple/AppleAccount](Surge/Apple/AppleAccount.list) | `apple-pay-gateway.apple.com`、`cn-apple-pay-gateway.apple.com` | [Apple](https://developer.apple.com/documentation/applepayontheweb/requesting-an-apple-pay-payment-session) | Apple Pay 官方支付会话网关，区分全球与中国大陆入口。 |
+
+## 独立服务 IP 数据源
+
+[Google 官方说明](https://docs.cloud.google.com/vpc/docs/configure-private-google-access) 定义了 [goog.json](https://www.gstatic.com/ipranges/goog.json) 与 [cloud.json](https://www.gstatic.com/ipranges/cloud.json) 的关系。Google-IP 使用同批次的两个集合做 IPv4 和 IPv6 地址差集，排除 Google Cloud 客户可用地址。原始覆盖范围经无损合并后保存在 [Google 地址快照](tools/google_ip.json)。它可能覆盖不同 Google 产品及公共 DNS。
+
+OpenAI [官方网络说明](https://help.openai.com/en/articles/9247338) 列出的 [ChatGPT 语音地址](https://openai.com/chatgpt-voice.json) 经单地址检查写入 [语音快照](tools/voice_ip.json)。地址订阅匹配所有端口。APNs-IP 与 Telegram-IP 直接从已核验的 [Apple 推送](Surge/Apple/Push.list) 和 [Telegram](Surge/Social/Telegram.list) 主库提取，压缩相邻网段后地址集合不变。
+
+[公共后缀表](https://publicsuffix.org/list/) 只用于提示域名边界，未将其作为分流数据导入。Google 搜索范围另与 [官方地区清单](https://www.google.com/supported_domains) 比较，保留 google.cn 不整体升格的约定。

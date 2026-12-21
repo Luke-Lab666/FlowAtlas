@@ -69,8 +69,8 @@ const planRules = (() => {
     return {conflicts, index};
   }
 
-  // Stable, conservative ordering suggestion. Only recommend moving an item if
-  // its entire scope is contained, or it is covered by a broader promoted suffix.
+  // Stable topological order. Prefer strict subsets or one-way partial coverage.
+  // If both directions have unique collisions the user keeps the tie-break.
   function suggest(rows) {
     const indexes = rows.map(({item}) => {
       const index = coverage();
@@ -81,13 +81,20 @@ const planRules = (() => {
     for (let i = 0; i < rows.length; i++) {
       for (let j = i + 1; j < rows.length; j++) {
         const a = rows[i].item, b = rows[j].item;
-        if (a.view === 'regions' || b.view === 'regions') continue;
+        if ((a.view === 'regions') !== (b.view === 'regions')) continue;
+        if (a.view === 'regions' && a.category !== b.category) continue;
         const ae = entries(a), be = entries(b);
         const x = ae.filter(r => indexes[j].owner(r) === 0).length;
         const y = be.filter(r => indexes[i].owner(r) === 0).length;
         if (x === ae.length && y === be.length) continue;
-        if (x === ae.length || (x && !y && (b.promoted?.length || a.name === 'Apple-CDN'))) parents[j].add(i);
-        else if (y === be.length || (y && !x && (a.promoted?.length || b.name === 'Apple-CDN'))) parents[i].add(j);
+        if (x === ae.length) parents[j].add(i);
+        else if (y === be.length) parents[i].add(j);
+        else if (x || y) {
+          if (a.name === 'Apple-CDN' || (x && !y)) parents[j].add(i);
+          else if (b.name === 'Apple-CDN' || (y && !x)) parents[i].add(j);
+          else if (a.view === 'specific' && b.view !== 'specific') parents[j].add(i);
+          else if (b.view === 'specific' && a.view !== 'specific') parents[i].add(j);
+        }
       }
     }
     const left = new Set(rows.map((_,i) => i)), ordered = [];
@@ -114,7 +121,7 @@ const planRules = (() => {
       url = url.replace('/main/', '/' + commit + '/');
     }
     const parts = [domain ? 'DOMAIN-SET' : 'RULE-SET', url, name];
-    if (item.view === 'regions') parts.push('no-resolve');
+    if (item.view === 'regions' || item.ipOnly) parts.push('no-resolve');
     else if (extended) parts.push('extended-matching');
     return parts.join(',');
   }
@@ -164,9 +171,13 @@ function createPlanner({ensureExtra, items, summary, escapeHtml: esc, copyText, 
      [bundle('Apple-CDN'),'DIRECT'],[apple('AppleMusic'),'AppleMusic'],[apple('AppleTV'),'Apple海外'],[apple('AppStore'),'App Store'],
      [bundle('Apple'),'DIRECT']],
     [['Surge/AI/GitHubCopilot.list','AI'],[bundle('GitHub'),'开发'],[bundle('Microsoft'),'办公'],[bundle('Developer'),'开发']],
-    [[bundle('Network-DNS'),'DNS'],[bundle('Google'),'Google'],['Regions/APNIC/CN.list','DIRECT']]
+    [[bundle('Network-DNS'),'DNS'],[bundle('Google'),'Google'],['Regions/APNIC/CN.list','DIRECT']],
+    [[bundle('Network-DNS'),'DNS'],[bundle('APNs-IP'),'APNs'],[bundle('Telegram-IP'),'Telegram'],
+     [bundle('ChatGPT-Voice-IP'),'AI'],[bundle('Google-IP'),'Google']]
   ];
-  let library = [], rows = [], byId, limit = 15, evaluated, timer;
+  let library = [], rows = [], byId, limit = 15, evaluated, timer, previousOrder;
+  const bench = createWorkbench({summary, library:() => byId, notify: notice, escapeHtml:esc,
+    selection: () => rows, output: () => $('planOutput').value});
   const selected = id => rows.find(r => r.item.id === id);
   const title = item => `<div class="plan-title"><strong>${esc(item.title)}</strong><code>${esc(item.subtitle)}</code></div>`;
   function notice(message) {
@@ -177,6 +188,7 @@ function createPlanner({ensureExtra, items, summary, escapeHtml: esc, copyText, 
   }
   function add(id, policy = '') {
     if (selected(id) || !byId.has(id)) return;
+    previousOrder = null;
     rows.push({ item: byId.get(id), policy });
   }
   function renderLibrary() {
@@ -211,6 +223,12 @@ function createPlanner({ensureExtra, items, summary, escapeHtml: esc, copyText, 
         notes.push(`<div class="plan-note">${esc(item.name)} 与完整版共用主库。一般只需保留其中一个。</div>`);
       }
     }
+    const shared = new Set(rows.flatMap(r => r.item.shared || []));
+    if (shared.size) notes.push(`<details class="plan-note quiet"><summary>共享平台与用户内容 · ${shared.size} 个范围</summary>${
+      [...shared].map(h=>`<p><b>${esc(h)}</b>　${esc(summary.sharedReview[h])}</p>`).join('')
+    }</details>`);
+    if (selected(bundle('Google-IP'))) notes.push('<div class="plan-note quiet">Google-IP 也匹配公共 DNS 地址，建议将独立 DNS 规则放在前面。Google-IP 不会主动解析域名。</div>');
+    if (selected(bundle('ChatGPT-Voice-IP'))) notes.push('<div class="plan-note quiet">ChatGPT 语音主要使用 UDP 3478。此包匹配地址，不单独限制端口。</div>');
     if (rows.some(r => r.item.view === 'regions')) notes.push('<div class="plan-note quiet">地区 IP 默认不触发 DNS，请放在服务规则之后。</div>');
     $('orderingNotes').innerHTML = notes.join('');
   }
@@ -236,6 +254,7 @@ function createPlanner({ensureExtra, items, summary, escapeHtml: esc, copyText, 
     $('planCount').textContent = rows.length || '';
     $('emptyPlan').disabled = !rows.length;
     $('suggestOrder').disabled = rows.length < 2;
+    $('undoOrder').hidden = !previousOrder;
     $('selectedRules').innerHTML = rows.map(({item,policy}, i) =>
       `<div class="plan-entry edit"><span class="plan-index">${i+1}</span>${title(item)}
        <input aria-label="第 ${i+1} 项策略" data-policy="${i}" placeholder="策略名称" maxlength="100" autocomplete="off" value="${esc(policy)}">
@@ -274,6 +293,7 @@ function createPlanner({ensureExtra, items, summary, escapeHtml: esc, copyText, 
       $('selectedRules').querySelector('[data-policy="' + (rows.length - 1) + '"]')?.focus();
     } else if (d.move !== undefined) {
       const i = Number(d.at), move = Number(d.move);
+      previousOrder = null;
       const [row] = rows.splice(i, 1);
       if (move) rows.splice(i+move, 0, row);
       render();
@@ -285,11 +305,15 @@ function createPlanner({ensureExtra, items, summary, escapeHtml: esc, copyText, 
   });
   $('planSearch').oninput = () => { limit = 15; renderLibrary(); $('planLibrary').scrollTop = 0; };
   $('morePlan').onclick = () => { limit += 25; renderLibrary(); };
-  $('emptyPlan').onclick = () => { rows = []; $('planHost').value = ''; render(); };
+  $('emptyPlan').onclick = () => { previousOrder = null; rows = []; $('planHost').value = ''; render(); };
+  $('undoOrder').onclick = () => {
+    if (previousOrder) { rows = previousOrder; previousOrder = null; render(); }
+  };
   $('suggestOrder').onclick = () => {
     const ordered = planRules.suggest(rows);
     if (!ordered) { notice('存在相互覆盖，请手动调整。'); return; }
     const changed = ordered.some((row,i) => row !== rows[i]);
+    if (changed) previousOrder = rows;
     rows = ordered; render(); notice(changed ? '已优先排列细分规则，请复核重叠项。' : '暂无可自动调整的顺序。');
   };
   $('legacyClear').onclick = () => { $('legacyInput').value = ''; $('legacyReport').textContent = ''; };
@@ -320,16 +344,18 @@ function createPlanner({ensureExtra, items, summary, escapeHtml: esc, copyText, 
     $('legacyClear').click();
     $('planHost').value = '';
     $('planResult').textContent = '';
-    if (location.hash === '#planner') history.replaceState(null, '', location.pathname + location.search);
+    bench.clear();
+    if (['#planner','#trace','#versions','#migrate'].includes(location.hash)) history.replaceState(null, '', location.pathname + location.search);
   });
   dialog.querySelector('option[value=pin]').disabled = !summary.commit;
-  return { async open(id) {
+  return { async open(id, mode) {
     if (dialog.open) return;
     try { await ensureExtra(); } catch { showToast('目录未加载完整，请刷新页面后重试。'); return; }
     if (!byId) {
       library = items();
       byId = new Map(library.map(x => [x.id,x]));
     }
+    bench.start(id ? 'build' : mode || location.hash.slice(1));
     if (id) { add(id); $('planHost').value = byId.get(id)?.matchSample || ''; }
     render();
     if (!dialog.open) dialog.showModal();

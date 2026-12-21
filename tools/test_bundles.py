@@ -86,6 +86,9 @@ class BundleTests(unittest.TestCase):
         for item in compiled:
             if not item["has_ip"]:
                 continue
+            if item.get("feed"):
+                self.assertIn(item["spec"]["name"], {"Google-IP", "ChatGPT-Voice-IP"})
+                continue  # dedicated partition tests in test_upgrade.py
             src_entries = [e for path in item["sources"] for e in by_file[path]]
             src_v4 = [ip.IPv4Network(v) for k, v in src_entries if k == "IP-CIDR"]
             src_v6 = [ip.IPv6Network(v) for k, v in src_entries if k == "IP-CIDR6"]

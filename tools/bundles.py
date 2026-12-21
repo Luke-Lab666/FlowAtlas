@@ -8,6 +8,8 @@ from collections import Counter, defaultdict
 from urllib.parse import quote
 
 import check
+import google_ip
+import voice_ip
 
 NAME_PATTERN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9-]*$")
 LABEL_RE = re.compile(r"^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$")
@@ -187,6 +189,10 @@ def compile_bundles(rules, documented, *, root=None):
     for spec in specs:
         sources = resolve_files(spec, available)
         entries = [item for path in sources for item in by_file[path]]
+        if spec.get("ip_only"):
+            entries = [(k,v) for k,v in entries if k in check.IP_KINDS]
+            if not entries or spec.get("promote_suffixes") or spec.get("select_domains"):
+                raise ValueError(f"IP 专用包来源异常 {spec['name']}")
         if "select_domains" in spec:
             # Cross-service views can only reuse an existing, documented scope.
             selected = spec["select_domains"]
@@ -219,6 +225,32 @@ def compile_bundles(rules, documented, *, root=None):
             "ruleset": rs_path,
             "domainset": ds_path,
         })
+    # The Google feed is an optional IP-only view. No other bundle inherits it.
+    base = root if root is not None else check.ROOT
+    if (base / 'tools/google_ip.json').exists():
+        data = google_ip.read(base)
+        ordered = google_ip.calculate(data)
+        spec = {"name": "Google-IP", "group": "ecosystem", "title": "Google 服务 IP",
+                "description": "Google 官方 goog.json 减去 cloud.json。涵盖多个产品和公共 DNS，不能判断具体服务。请放在专用服务和 DNS 之后"}
+        path = "Bundles/RuleSet/Google-IP.list"
+        if path in outputs:
+            raise ValueError("Google-IP 名称由官方地址生成器保留")
+        outputs[path] = render_ruleset("Google-IP", ordered, 2).replace(
+            "# Sources: 2 files", "# Sources: www.gstatic.com/ipranges/goog.json minus cloud.json")
+        results.append(dict(spec=spec, sources=[], ordered=ordered, has_ip=True,
+                            ruleset=path, domainset=None, feed=data["time"]))
+    if (base / 'tools/voice_ip.json').exists():
+        stamp, voice = voice_ip.load(base)
+        ordered = deduplicate_and_sort(voice)
+        spec = {"name": "ChatGPT-Voice-IP", "group": "ecosystem", "title": "ChatGPT 语音 IP",
+                "description": "来自 OpenAI 官方语音地址。主要用于 UDP 3478，单独订阅按地址匹配所有端口，无法仅凭 IP 确认产品"}
+        path = "Bundles/RuleSet/ChatGPT-Voice-IP.list"
+        if path in outputs:
+            raise ValueError("ChatGPT-Voice-IP 为保留名称")
+        outputs[path] = render_ruleset(spec["name"], ordered, 1).replace(
+            "# Sources: 1 file", "# Sources: " + voice_ip.URL)
+        results.append(dict(spec=spec, sources=[], ordered=ordered, has_ip=True,
+                            ruleset=path, domainset=None, feed=stamp))
     return results, outputs
 
 
@@ -238,6 +270,8 @@ def _covers(index, rule):
     if value in kinds[kind]:
         return True
     if kind in check.IP_KINDS:
+        if not nets:
+            return False
         net = ip.ip_network(value)
         return any(n.version == net.version and net.subnet_of(n) for n in nets)
     labels = value.split(".")
@@ -269,13 +303,14 @@ def catalog(compiled):
     lines = [
         "# 聚合规则目录",
         "",
-        f"由 [聚合清单](tools/bundles.json) 从已补证主库自动编译，包含 **{rs_count} 份 `RULE-SET`** 与 **{ds_count} 份纯域名 `DOMAIN-SET`**。"
+        f"根据 [聚合清单](tools/bundles.json) 和 [官方 IP 数据](tools/google_ip.json) 自动编译，包含 **{rs_count} 份 `RULE-SET`** 与 **{ds_count} 份纯域名 `DOMAIN-SET`**。"
         "同一聚合包内自动去重、吸收被后缀覆盖的冗余主机并按类型稳定排序。",
         "",
         "- 纯域名聚合包同时提供 `RULE-SET` 与更省内存的 Surge 原生 `DOMAIN-SET`（精确域写 `host`，后缀写 `.suffix`）。",
         "- 生态全家桶（如 `Google`、`Apple`、`Microsoft`、`OpenAI`、`Claude`、`Steam`、`GitHub`）在编译时会将拆散在多个主库文件中的自有第一方根域自动升格为完整 `DOMAIN-SUFFIX`（可能覆盖共享服务），避免遗漏子域；如需把 `YouTube`、`Gemini` 等拆出单独策略，在 Surge `[Rule]` 中排在 `Google` 之前即可。",
+        "- `Google-IP`、`ChatGPT-Voice-IP`、`APNs-IP`、`Telegram-IP` 可独立选择。地址覆盖多种业务，建议先匹配服务域名、专用 DNS 和推送，再按需加入地址规则。",
         "- 名称带 `-Scoped` 的精细版只合并已有主库规则，不额外扩展根后缀。请与完整版二选一。",
-        "- 包含官方服务 IP 的聚合包（如 `Apple`、`Telegram`、`Social-Global`、`Network-DNS`）仅提供 `RULE-SET`，并统一在 IP 行附加 `no-resolve`，避免误用 `DOMAIN-SET` 导致丢规则或触发多余 DNS 解析。",
+        "- 包含官方服务 IP 的聚合包（包括 `Apple`、`Telegram`、`Social-Global`、`Network-DNS` 和独立 IP 包）仅提供 `RULE-SET`，并统一在 IP 行附加 `no-resolve`，避免误用 `DOMAIN-SET` 导致丢规则或触发多余 DNS 解析。",
         "",
         " · ".join(f"[{title}](#{title})" for _, title, _ in GROUPS),
     ]
@@ -301,8 +336,9 @@ def catalog(compiled):
                 ds_cell = f"[{spec['name']}]({ds}) · [原文]({check.RAW}{ds})"
             else:
                 ds_cell = "含 IP，请用 RULE-SET"
+            source_count = "官方地址表" if item.get("feed") else str(len(item["sources"]))
             lines.append(
-                f"| **{spec['title']}**（{spec['description']}） | {len(item['sources'])} | "
+                f"| **{spec['title']}**（{spec['description']}） | {source_count} | "
                 f"{len(item['ordered'])} | {kind_label} | {rs_cell} | {ds_cell} |"
             )
     pairs = list(overlaps(compiled))

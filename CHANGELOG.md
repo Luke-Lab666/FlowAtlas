@@ -1,5 +1,13 @@
 # 变更记录
 
+## v3.0.0 · 规则迁移、流量回放与版本差异
+
+- 新增浏览器本地[规则迁移](https://luke-lab666.github.io/FlowAtlas/#migrate)、[流量回放](https://luke-lab666.github.io/FlowAtlas/#trace)和[版本差异](https://luke-lab666.github.io/FlowAtlas/#versions)。迁移保留策略名、顺序和注释。未知规则标记为无法模拟，第三方订阅地址不会被读取。
+- 回放支持 Surge 请求 JSON、JSONL、CSV、文本及命令行输出，按首个命中规则对比新旧出口，提供本地 JSON 报告。命令行和网页共用匹配代码。
+- 新增 APNs-IP、Telegram-IP、Google-IP 与 ChatGPT-Voice-IP 四份可选 RULE-SET。现有服务包和 884 条订阅路径保持原范围。生成器支持独立 IP 示例、共享域名提示、细分优先与撤销排序。
+- 定期核对 Google 搜索清单与公共后缀。对 DNS 异常先重试，再由另一家解析服务复查，保留既有规则等待核验。
+- 对照基线为 v2.2.0 和 v2.1.1，详见[验证记录](docs/audits/AUDIT-18.md)。此版本没有自动修改用户策略、移除服务或替换私人订阅。
+
 ## v2.2.0 · Surge 规则试排与精细分流
 
 - 在线目录增加[配置生成器](https://luke-lab666.github.io/FlowAtlas/#planner)。从目录添加服务，试验顺序、查找覆盖关系、对照旧列表，导出 Pages、Raw main 或固定提交的规则片段。仅在当前页面处理输入。

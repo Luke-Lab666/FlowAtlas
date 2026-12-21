@@ -11,12 +11,14 @@ from pathlib import Path
 from urllib.parse import quote, unquote
 
 import bundles
+import boundaries
+import history
 import check
 import regions
 
 REPO_BLOB = "https://github.com/Luke-Lab666/FlowAtlas/blob/main/"
 PAGES_LISTS_BASE = "https://luke-lab666.github.io/FlowAtlas/lists/"
-SITE_ASSETS = ("index.html", "styles.css", "app.js", "networks.js", "planner.js", "planner.css", "favicon.svg", "og.png")
+SITE_ASSETS = ("index.html", "styles.css", "app.js", "networks.js", "planner.js", "planner.css", "replay.js", "workbench.js", "workbench.css", "favicon.svg", "og.png")
 VERSION_RE = re.compile(r"^v\d+\.\d+\.\d+$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 RECOMMENDED_BUNDLES = (
@@ -378,6 +380,10 @@ def build_data(root=check.ROOT):
             if item["has_ip"]
             else f"合并 {len(item['sources'])} 份主库文件，自动去重并吸收冗余主机。"
         )
+        if item.get("feed"):
+            compile_desc = f"官方源时间 {item['feed'][:10]}。地址规则均带 no-resolve。"
+        if spec.get("ip_only"):
+            compile_desc = "仅保留 IP 子规则，使用 no-resolve。"
         if spec.get("select_domains"):
             compile_desc = f"从 {len(item['sources'])} 份主库中选取已核验的部分规则。"
         bundle_items.append({
@@ -398,7 +404,8 @@ def build_data(root=check.ROOT):
             "count": len(lines),
             "breakdown": counts,
             "rules": lines,
-            "sourceCount": len(item["sources"]),
+            "sourceCount": (2 if spec['name'] == 'Google-IP' else 1) if item.get("feed") else len(item["sources"]),
+            "ipOnly": bool(item.get("feed") or spec.get("ip_only")),
             "variantOf": spec.get("variant_of"),
             "promoted": spec.get("promote_suffixes", []),
             "domainSetMirrorUrl": ds_mirror,
@@ -584,13 +591,12 @@ def build_data(root=check.ROOT):
         list_mirrors[rel] = (root / rel).read_bytes()
 
     all_items = bundle_items + surge_items + region_items + specific_items
-    for item in bundle_items + surge_items:
-        shared = [suffix for suffix in ("hf.space", "bitbucket.io", "notion.site", "oraclecloud.com", "atlassian.net",
-                                        "googleapis.com", "azure.com", "githubusercontent.com", "blogspot.com",
-                                        "figma.site", "oaiusercontent.com", "claudeusercontent.com", "translate.goog")
-                  if f"DOMAIN-SUFFIX,{suffix}" in item["rules"]]
+    reviews = boundaries.review_map(root)
+    for item in bundle_items + surge_items + specific_items:
+        shared = {line.split(",")[1] for line in item["rules"] if line.startswith("DOMAIN-SUFFIX,")} & reviews.keys()
+        item["shared"] = sorted(shared)
         if shared:
-            item["scenario"] += " " + "、".join(shared) + " 也覆盖租户或用户自建站点。"
+            item["scenario"] += " 共享范围包括 " + "、".join(sorted(shared)) + "。"
     assert_format_invariants(all_items, list_mirrors)
 
     commit = revision(root)
@@ -614,6 +620,7 @@ def build_data(root=check.ROOT):
         "listMirrorBase": PAGES_LISTS_BASE,
         "recommendedIds": recommended_ids,
         "staleHosts": stale_hosts,
+        "sharedReview": reviews,
     }
 
     primary = {
@@ -715,6 +722,10 @@ def write_site(out, root):
         encoding="utf-8",
     )
 
+    versions = history.site_history(root, list_mirrors)
+    (data_dir / "history.json").write_text(json.dumps({
+        "commit": commit, "versions": versions,
+    }, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     for rel, raw_bytes in list_mirrors.items():
         dest = out / "lists" / rel
         dest.parent.mkdir(parents=True, exist_ok=True)

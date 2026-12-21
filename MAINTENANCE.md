@@ -165,3 +165,11 @@ python3 tools/surge_trace.py /path/to/recent.json --top 30 --csv dist/missed.csv
 - 新增根后缀前应解释服务边界、举出正反样本，并检查在 BUNDLES.md 中新增的交叉覆盖。禁止直接把多租户平台的根域视作某一租户的独占资源。优先用具体主机或选择精细版。
 - tools/test_planner.py 通过 Node 运行网站匹配与生成代码，遍历当前主库、细分与聚合条目。检查不同顺序、域名边界、CIDR、策略名及 URL 格式。变更 UI 时另在桌面与移动端试用四个组合，使用 Surge Mac 的 --check 验证片段所在配置的语法，并独立核查列表内容。
 - 网站内的旧规则对照只读取可识别的精确域名、后缀、CIDR 及纯域名行，不请求远程订阅。按单条完整包含判断，无法将多个碎片拼为更大的网段。请保留未被确认覆盖的现有规则和其他类型规则。
+
+## v3 版本对照与本地回放
+
+- tools/history.py 读取本地 Git 树，按有效行做集合差异。完整检出提供 v2.2.0 的 APNIC 更新快照与 v2.1.1 两个网站基线。源码压缩包或浅克隆缺失历史时，网站保留当前目录，不生成虚构的差异。增加对照版本时更新 BASELINES 并核实完整提交。
+- 在本机运行 `python3 tools/surge_trace.py recent.json --before a.conf --after b.conf --report local.json` 对比片段。指定 `--base` 可让旧规则使用本地 Git 历史。省略 --before 时比较日志的策略字段，实际节点名不一定等于策略组名。报告文件需为新文件，包含目标主机及策略，请勿提交。
+- 每日流程从官方数据生成 Google 与 ChatGPT 语音的可选地址包。只有地址变化才更新快照。当两份 Google 清单不同批、地址不完整、语音地址变为网段或数量异常时停止自动写入。手动刷新可运行 `python3 tools/google_ip.py --write`、`python3 tools/voice_ip.py --write` 和 `python3 tools/build.py --refresh`。主库和纯域名包均不继承这些地址。
+- 定期检查用 `python3 tools/boundaries.py --online` 比对官方 Google 搜索后缀和公共后缀。复核名单及边界说明在 tools/shared_domains.json。定期运行 `python3 tools/dns_report.py --doh google --confirm`，覆盖额外升格域名，异常时由 Cloudflare 复核。解析结果不一致不会自动删除规则。
+- 生成器、命令行使用同一套模拟逻辑。支持域名、关键词、后缀、CIDR、已知 FlowAtlas 文件和普通 FINAL。未启用远程配置执行。缺少的自定义规则和附加条件只能作为未知项处理。尚未提供同一机器在网络、进程、脚本和策略组状态改变时的完整仿真。

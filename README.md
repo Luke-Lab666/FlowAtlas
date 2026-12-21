@@ -21,12 +21,20 @@
 
 ## 快速使用
 
+[选包与导出](https://luke-lab666.github.io/FlowAtlas/#planner) · [迁移规则](https://luke-lab666.github.io/FlowAtlas/#migrate) · [流量回放](https://luke-lab666.github.io/FlowAtlas/#trace) · [版本差异](https://luke-lab666.github.io/FlowAtlas/#versions)
+
+**第一次配置**　从组合示例起步，填写自己的策略名。把 DNS、推送和需要独立分流的服务放在大范围包前面。点击「窄范围优先」后复核实际目标，必要时撤销排序。
+
+**已有配置**　先在迁移页粘贴 [Rule] 正文。工具只替换可识别的 FlowAtlas 地址，不请求私人订阅，不移除未知行。预览后点「用结果回放」并导入本机的请求样本。对同一组规则还可以选择旧目录，单独对照版本变化。未知前置规则可能影响策略时，结果显示「无法确定」。请勿粘贴密钥、节点或完整配置。
+
+**查看变化**　打开版本差异，查看相对旧快照的新增、修改和移除文件。需要锁定部署范围时在生成器中选择完整提交 SHA。两套目录的行数不代表实际请求命中比例，建议结合回放结果决定是否迁移。
+
 **[打开 Surge 配置生成器](https://luke-lab666.github.io/FlowAtlas/#planner)** · 选择服务，填写本机已有的策略名，输入域名或目标 IP 检查先匹配哪一条。可复制完整规则行、下载片段，或在本机粘贴旧规则正文比较覆盖。试算只覆盖已选条目，无法模拟 SNI、HTTP Host、进程、模块和 DNS 查询。不要粘贴含密钥或节点的完整配置。
 
 - **统一出口**　直接订阅完整版。需要让 Gemini 和 YouTube 走不同策略时，把它们放在 Google 之前，避免 Google 的共享根后缀先命中。
 - **精细分流**　Apple、Google、Microsoft、GitHub、Developer 可用下表的 `-Scoped` 版本。这些文件保留主库原有的精确域名和后缀，省略额外的根后缀扩展。精细版的规则行可能更多，覆盖范围反而更小。通常与完整版二选一。
 - **Apple 下载与服务分开**　把 TestFlight、AppleNews、Podcasts 与 Apple-CDN 放在 AppStore、AppleCore、AppleMusic 和 Apple 聚合包之前。Apple-CDN 仅覆盖三组静态资源，避免接管账户认证和系统更新。完整示例见生成器的「Apple 服务」。
-- **稳定订阅**　Pages 和 Raw main 随仓库更新，也可在生成器中选择固定提交。导出不附加 [Rule] 标题与 FINAL，粘贴到现有规则区时保留自己的个人例外和兜底。审计方法见[匹配与迁移记录](docs/audits/AUDIT-17.md)。
+- **稳定订阅**　Pages 和 Raw main 随仓库更新，也可在生成器中选择固定提交。导出不附加 [Rule] 标题与 FINAL，粘贴到现有规则区时保留自己的个人例外和兜底。审计方法见[回放与验证记录](docs/audits/AUDIT-18.md)。
 
 1. **检索与获取地址**：打开 [FlowAtlas 在线目录](https://luke-lab666.github.io/FlowAtlas/) 可跨全部视图搜索服务名、域名、网段或单个 IP 地址，一键复制对应格式的订阅 URL。
 2. **区分规则格式（不可混用）**：
@@ -52,18 +60,31 @@ RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Regions/APNIC/CN.list,<�
 
 ## 聚合规则包
 
-由 [tools/bundles.json](tools/bundles.json) 从已补证主库自动编译，自动去重、吸收冗余主机并折叠相邻 IP 网段。聚合包共 38 份 `RULE-SET`、33 份纯域名 `DOMAIN-SET`（100% 覆盖全部主库服务），完整清单与实际匹配交集见 [BUNDLES.md](BUNDLES.md)。
+由 [tools/bundles.json](tools/bundles.json) 及独立官方 IP 源自动编译，自动去重、吸收冗余主机并折叠相邻 IP 网段。聚合包共 42 份 `RULE-SET`、33 份纯域名 `DOMAIN-SET`（100% 覆盖全部主库服务），完整清单与实际匹配交集见 [BUNDLES.md](BUNDLES.md)。
 
 | 分组 | 聚合包（点击查看 `RULE-SET`，纯域名包同时提供同名 `DOMAIN-SET`） |
 | --- | --- |
 | **生态全家桶（14）** | [OpenAI](Bundles/RuleSet/OpenAI.list) · [Claude](Bundles/RuleSet/Claude.list) · [Gemini](Bundles/RuleSet/Gemini.list) · [Apple](Bundles/RuleSet/Apple.list)（含 IP） · [Google](Bundles/RuleSet/Google.list) · [Microsoft](Bundles/RuleSet/Microsoft.list) · [GitHub](Bundles/RuleSet/GitHub.list) · [Steam](Bundles/RuleSet/Steam.list) · [Telegram](Bundles/RuleSet/Telegram.list)（含 IP） · [Disney](Bundles/RuleSet/Disney.list) · [Hulu](Bundles/RuleSet/Hulu.list) · [YouTube](Bundles/RuleSet/YouTube.list) · [WeChat](Bundles/RuleSet/WeChat.list) · [Alibaba](Bundles/RuleSet/Alibaba.list) |
+| **独立服务 IP（4）** | [APNs-IP](Bundles/RuleSet/APNs-IP.list) · [Telegram-IP](Bundles/RuleSet/Telegram-IP.list) · [Google-IP](Bundles/RuleSet/Google-IP.list) · [ChatGPT-Voice-IP](Bundles/RuleSet/ChatGPT-Voice-IP.list) |
 | **精细范围与共享资源（6）** | [Apple-CDN](Bundles/RuleSet/Apple-CDN.list) · [Apple-Scoped](Bundles/RuleSet/Apple-Scoped.list) · [Google-Scoped](Bundles/RuleSet/Google-Scoped.list) · [Microsoft-Scoped](Bundles/RuleSet/Microsoft-Scoped.list) · [GitHub-Scoped](Bundles/RuleSet/GitHub-Scoped.list) · [Developer-Scoped](Bundles/RuleSet/Developer-Scoped.list) |
 | **业务聚合 · 海外与通用（14）** | [AI](Bundles/RuleSet/AI.list) · [AI-Global](Bundles/RuleSet/AI-Global.list) · [Streaming-Global](Bundles/RuleSet/Streaming-Global.list) · [Social-Global](Bundles/RuleSet/Social-Global.list)（含 IP） · [Developer](Bundles/RuleSet/Developer.list) · [Game-Global](Bundles/RuleSet/Game-Global.list) · [Cloud-Global](Bundles/RuleSet/Cloud-Global.list) · [Productivity-Global](Bundles/RuleSet/Productivity-Global.list) · [Knowledge](Bundles/RuleSet/Knowledge.list) · [Finance-Global](Bundles/RuleSet/Finance-Global.list) · [Shopping-Global](Bundles/RuleSet/Shopping-Global.list) · [SpeedTest](Bundles/RuleSet/SpeedTest.list) · [Life-Global](Bundles/RuleSet/Life-Global.list) · [Network-DNS](Bundles/RuleSet/Network-DNS.list)（含 IP） |
 | **业务聚合 · 国内（4）** | [China-Direct](Bundles/RuleSet/China-Direct.list)（汇总国内服务，沿用历史文件名，不指定策略） · [AI-CN](Bundles/RuleSet/AI-CN.list) · [Streaming-CN](Bundles/RuleSet/Streaming-CN.list) · [Game-CN](Bundles/RuleSet/Game-CN.list) |
 
-> `Apple`、`Apple-Scoped`、`Telegram`、`Social-Global`、`Network-DNS` 含官方服务 IP，仅提供 `RULE-SET`。其他聚合包同时提供独立的 `Bundles/DomainSet/*.list`。
+> 四个独立服务 IP 包与 `Apple`、`Apple-Scoped`、`Telegram`、`Social-Global`、`Network-DNS` 含官方服务 IP，仅提供 `RULE-SET`。其他聚合包同时提供独立的 `Bundles/DomainSet/*.list`。
 
 ---
+
+### 独立 IP 怎么用
+
+已有 Apple 或 Telegram 完整包的用户通常无需重复订阅对应的 IP 包。Google-IP 不会自动加入 Google。若启用，请把 DNS 服务放在它前面，否则地址可能优先命中 Google。ChatGPT-Voice-IP 仅判断目的地址，无法单独判断端口、应用或业务。所有独立 IP 规则均带 no-resolve，应用在地址直连请求或之前已得到 IP 的场景。
+
+```ini
+RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/RuleSet/Network-DNS.list,<DNS策略>
+RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/RuleSet/APNs-IP.list,<推送策略>,no-resolve
+RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/RuleSet/Telegram-IP.list,<Telegram策略>,no-resolve
+RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/RuleSet/ChatGPT-Voice-IP.list,<语音策略>,no-resolve
+RULE-SET,https://luke-lab666.github.io/FlowAtlas/lists/Bundles/RuleSet/Google-IP.list,<Google策略>,no-resolve
+```
 
 ## 主库服务分类
 
@@ -159,9 +180,15 @@ Apple 可独立订阅 [TestFlight](Specific/Apple/TestFlight.list) · [AppleNews
 - **生态拆分说明**：多业务共享域独立归档（例如 `disney-plus.net` 归入 [DisneyShared](Surge/Media/DisneyShared.list)，由 [Disney](Bundles/RuleSet/Disney.list) 与 [Hulu](Bundles/RuleSet/Hulu.list) 共同引用；ChatGPT / Auth / API 合并于 [OpenAI](Bundles/RuleSet/OpenAI.list)）。国内/海外双域服务已拆分为独立文件，避免误入 `*-Global` 聚合包。
 - **零第三方溯源**：主库当前 4251 条规则有[来源记录](SOURCES.md)（0 条待补证），历次调整与历史审计归档见 [REVIEW.md](REVIEW.md) 与 [docs/audits/](docs/audits/)。[v1.0.0 起已通过 Surge 官方解析器语法检查](docs/audits/AUDIT-12.md)，本轮复查有 13 个既有精确主机在核对环境中未取得公网地址，详见[全库复查记录](docs/audits/AUDIT-14.md)和[逐服务对照表](docs/audits/AUDIT-14-services.csv)。
 
-### 本地工具（仅依赖 Python 标准库）
+### 本地工具
+
+基础检查使用 Python 标准库。策略对比额外使用 Node.js，版本差异读取本地 Git 历史。
 
 ```sh
+python3 tools/history.py v2.1.1 HEAD > changes.json
+python3 tools/surge_trace.py requests.json --before old.conf --after new.conf --report local-diff.json
+python3 tools/surge_trace.py requests.json --before rules.txt --after rules.txt --base v2.2.0
+python3 tools/boundaries.py --online
 python3 tools/check.py                       # 离线校验格式、重复项、父域/IP 重叠与来源一致性
 python3 tools/audit.py                       # 全视图边界与归属审计
 python3 tools/build.py --refresh             # 从主库重新编译聚合包并刷新全部索引

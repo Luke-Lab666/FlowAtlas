@@ -12,6 +12,7 @@ import time
 import urllib.request
 from pathlib import Path
 
+import boundaries
 import build_pages
 import check
 import dns_report
@@ -149,7 +150,10 @@ def check_dns_anomalies(*, root=None, provider="google"):
     rules = check.load_rules(root=base)
     samples = check.load_samples(rules, root=base)
     stale = set(build_pages.load_stale_dns_hosts(base))
-    rows, probes = dns_report.observe(dns_report.query_rules(rules), samples, doh=provider)
+    rows, probes = dns_report.observe(dns_report.query_rules(rules, promoted=True), samples, doh=provider)
+    if not any(row[-1] == "已解析" for row in rows):
+        raise ValueError("未取得有效的 DNS 响应")
+    rows, probes, _ = dns_report.confirm(rows, probes, provider)
     # A partial observation cannot prove that existing alerts have cleared.
     unknown = sum(row[-1] == "解析异常" for row in rows + probes)
     if not rows or unknown or not any(row[-1] == "已解析" for row in rows):
@@ -157,7 +161,7 @@ def check_dns_anomalies(*, root=None, provider="google"):
     new_nx = sorted(
         f"`{host}`（{path} · {status}）"
         for path, _, host, status in rows
-        if status in ("主机NXDOMAIN", "后缀NXDOMAIN") and host not in stale
+        if status in ("主机NXDOMAIN", "后缀NXDOMAIN", "主机无记录", "解析器结果不一致") and host not in stale
     )
     bad_samples = sorted(
         f"`{host}`（后缀 `{suffix}` · {result}）"
@@ -213,17 +217,21 @@ def main():
 
     if args.dns:
         try:
+            boundaries.check_scope(suffix_text=boundaries.fetch(boundaries.PSL))
+            new_search = boundaries.supported(boundaries.fetch(boundaries.GOOGLE))
+            if new_search:
+                sections.append("### Google 官方搜索后缀待核验\n" + "、".join(new_search))
             new_nx, bad_samples = check_dns_anomalies()
             if new_nx or bad_samples:
                 lines = ["### 全库 DoH 解析异常（排除已知未解析主机）", ""]
                 if new_nx:
-                    lines.append(f"- **新增 NXDOMAIN（{len(new_nx)}）**：" + "、".join(new_nx[:30]) + (" 等" if len(new_nx) > 30 else ""))
+                    lines.append(f"- **新增待核验目标（{len(new_nx)}）**：" + "、".join(new_nx[:30]) + (" 等" if len(new_nx) > 30 else ""))
                 if bad_samples:
                     lines.append(f"- **子域样本异常（{len(bad_samples)}）**：" + "、".join(bad_samples[:30]) + (" 等" if len(bad_samples) > 30 else ""))
                 sections.append("\n".join(lines))
-                print(f"[DRIFT] DoH: nx={len(new_nx)}, bad_samples={len(bad_samples)}")
+                print(f"[DRIFT] DoH: review={len(new_nx)}, bad_samples={len(bad_samples)}")
             else:
-                print("[OK] 全库 DoH 解析观测无新增 NXDOMAIN")
+                print("[OK] 两家 DoH 复查无新增待核验目标")
         except (OSError, ValueError) as exc:
             warnings.append(f"- DoH 观测：{exc}")
             print(f"[WARN] DoH 观测: {exc}")
