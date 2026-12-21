@@ -120,9 +120,14 @@ def update_service_source(root, spec, ip_lines):
         for item in doc.get("rules", []):
             if id(item) in position:
                 _, i = position[id(item)]
-                item["legacy"] = [t for t in item.get("legacy", []) if not t.startswith(spec["target"] + ":")]
-                item["legacy"].append(f"{spec['target']}:{i}")
-                touched.add(file)
+                tag = f"{spec['target']}:{i}"
+                tags = item.get("legacy", [])
+                spot = next((k for k, t in enumerate(tags) if t.startswith(spec["target"] + ":")), None)
+                updated = [t for t in tags if not t.startswith(spec["target"] + ":")]
+                updated.insert(len(updated) if spot is None else spot, tag)
+                if updated != tags:
+                    item["legacy"] = updated
+                    touched.add(file)
     for file in touched:
         if file.parent.name == "compat":
             continue

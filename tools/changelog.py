@@ -32,6 +32,21 @@ def rule_delta(path):
     return len(b - a), len(a - b)
 
 
+def content_changed(path):
+    """忽略只影响旧地址行号（legacy）的改动。"""
+    def strip(text):
+        data = json.loads(text) if text else {}
+        for r in data.get("rules", []):
+            r.pop("legacy", None)
+        return data
+    try:
+        old = git("show", f"HEAD:{path}")
+    except subprocess.CalledProcessError:
+        old = ""
+    new = (ROOT / path).read_text(encoding="utf-8") if (ROOT / path).exists() else ""
+    return strip(old) != strip(new)
+
+
 def summary(files):
     parts = []
     if any(f.startswith("Regions/APNIC/") for f in files):
@@ -47,7 +62,8 @@ def summary(files):
     if "docs/coverage/coverage.json" in files:
         cov = json.loads((ROOT / "docs/coverage/coverage.json").read_text())["upstreams"]
         parts.append("覆盖矩阵（" + "、".join(f"{k} {v['revision'].split()[0]}" for k, v in cov.items()) + "）")
-    other = [f for f in files if f.startswith("sources/services/") and f != "sources/services/Social/Telegram.json"]
+    other = [f for f in files if f.startswith(("sources/services/", "sources/shared/"))
+             and f != "sources/services/Social/Telegram.json" and content_changed(f)]
     if other:
         parts.append(f"服务源文件 {len(other)} 份")
     return parts
