@@ -44,12 +44,13 @@ class MaintenanceTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     build_pages.check_destination(unsafe, check.ROOT)
 
-    def test_source_archive_version(self):
+    def test_release_meta(self):
         with tempfile.TemporaryDirectory() as tmp:
             shutil.copy(check.ROOT / "CHANGELOG.md", tmp)
-            serial = "20261220"
-            self.assertEqual(build_pages.detect_release_meta(Path(tmp), serial)[0],
-                             build_pages.detect_release_meta(check.ROOT, serial)[0])
+            (Path(tmp) / "Regions/APNIC").mkdir(parents=True)
+            shutil.copy(check.ROOT / "Regions/APNIC/manifest.json", Path(tmp) / "Regions/APNIC")
+            version, date, commit = build_pages.release_meta(Path(tmp))
+            self.assertEqual((version[:2], len(date), commit), ("v4", 10, None))
 
     def test_bundle_overlap(self):
         rules = check.load_rules()
@@ -111,41 +112,19 @@ class MaintenanceTests(unittest.TestCase):
         self.assertIsNone(verify_links.NoRedirect().redirect_request())
 
     @unittest.skipUnless(shutil.which("node"), "Node.js unavailable")
-    def test_web_ip_search(self):
-        script = (check.ROOT / "site/networks.js").read_text()
+    def test_web_feedback_matches_cli(self):
+        script = (check.ROOT / "site/feedback.js").read_text()
         subprocess.run(["node", "-e", script + """
 const assert = require('node:assert/strict');
-const ipv4 = 'IP-CIDR,223.255.252.0/23';
-const ipv6 = 'IP-CIDR6,240e::/18';
-assert(ruleMatcher('223.255.252.0/23')(ipv4));
-assert(ruleMatcher('223.255.253.255')(ipv4));
-assert(!ruleMatcher('223.255.254.0')(ipv4));
-assert(ruleMatcher('240e:3fff::20')(ipv6));
-assert(ruleMatcher('240e:0000:0000:0:0:0:1:1')(ipv6));
-assert(!ruleMatcher('240e:4000::20')(ipv6));
-assert(!ruleMatcher('240e::20')(ipv4));
-assert(ruleMatcher('1.1.1.1')('IP-CIDR,1.1.1.1/32,no-resolve'));
-assert(!ruleMatcher('1.1.1.1')('IP-CIDR,11.1.1.1/32'));
-// Subdomain-to-DOMAIN-SUFFIX and URL / port / trailing-dot normalization
-assert(ruleMatcher('m.youtube.com')('DOMAIN-SUFFIX,youtube.com'));
-assert(ruleMatcher('12-courier.push.apple.com')('DOMAIN-SUFFIX,push.apple.com'));
-assert(ruleMatcher('https://m.youtube.com/watch?v=1')('DOMAIN-SUFFIX,youtube.com'));
-assert(ruleMatcher('M.YOUTUBE.COM.')('DOMAIN-SUFFIX,youtube.com'));
-assert(!ruleMatcher('notyoutube.com')('DOMAIN-SUFFIX,youtube.com'));
-assert(ruleMatcher('149.154.167.50:443')('IP-CIDR,149.154.160.0/20,no-resolve'));
-assert(ruleMatcher('[240e:3fff::20]:443')(ipv6));
-assert.equal(ruleMatcher.normalize('https://API.OpenAI.com:443/v1/models'), 'api.openai.com');
-assert.equal(ruleMatcher.normalize('github.com:443/path?a=1'), 'github.com');
-assert(ruleMatcher('https://[240e:3fff::20]:443/path')(ipv6));
-assert.equal(ruleMatcher.shareable('https://name:pass@example.com/foo?ref=DEMO#x'), 'example.com');
-assert.equal(ruleMatcher.shareable('token=DEMO'), '');
-assert.equal(ruleMatcher.shareable('240e::/18'), '240e::/18');
-assert(!ruleMatcher('apple.com')('DOMAIN,account.apple.com'));
-assert(!ruleMatcher('apple.com')('DOMAIN,appldnld.apple.com.edgesuite.net'));
-assert(!ruleMatcher('chat.com')('DOMAIN-SUFFIX,snapchat.com'));
-assert(!ruleMatcher('apple.com')('DOMAIN-SUFFIX,apps.apple.com'));
-assert(ruleMatcher('abc.apple.com')('DOMAIN-SUFFIX,apple.com'));
-assert(ruleMatcher('apple.com')('DOMAIN-SUFFIX,apple.com'));
-assert(ruleMatcher('apple')('DOMAIN,account.apple.com'));
-assert(!ruleMatcher('com.cn')('DOMAIN-SUFFIX,apple.com.cn'));
+const lib = FlowFeedback.library([{id:'A/X', name:'X', rules:[['DOMAIN-SUFFIX,x.test','入口'],['IP-CIDR,1.1.1.0/24,no-resolve','服务 IP']]}], []);
+assert.equal(FlowFeedback.match(lib, 'a.x.test'), 'A/X');
+assert.equal(FlowFeedback.match(lib, '1.1.1.9'), 'A/X');
+assert.equal(FlowFeedback.match(lib, 'x.test.evil'), null);
+const recs = FlowFeedback.parse(JSON.stringify({requests:[
+  {remoteHost:'new.x.test:443', rule:'FINAL'}, {remoteHost:'new.x.test:443', rule:'FINAL'},
+  {remoteHost:'d1.cloudfront.net', rule:'FINAL'}, {remoteHost:'a.x.test', rule:'DOMAIN-SUFFIX'}]}));
+const r = FlowFeedback.analyse(recs, lib);
+assert.equal(r.rows[0].host, 'new.x.test'); assert.equal(r.rows[0].count, 2);
+assert.equal(r.rows[1].kind, '第三方');
+assert.match(FlowFeedback.markdown(r, 't'), /new\.x\.test/);
 """], check=True)

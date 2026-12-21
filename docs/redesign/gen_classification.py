@@ -16,7 +16,6 @@ ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(OUT))
-import build_pages  # noqa: E402
 import decisions as D  # noqa: E402
 
 
@@ -49,7 +48,16 @@ def members(spec):
 
 china_direct = members(next(b for b in bundles if b["name"] == "China-Direct"))
 cn_files = china_direct | D.EXTRA_CN
-labels = build_pages.load_service_labels(ROOT)
+def _labels(root):
+    """旧 SOURCES.md 中「服务 · 文件名」标题；迁移完成后 SOURCES.md 只作历史依据。"""
+    import re as _re
+    out = {}
+    for label, path in _re.findall(r"^\| \[([^\]]+ · [^\]]+)\]\((Surge/[^)]+\.list)\)", (root / "SOURCES.md").read_text(encoding="utf-8"), _re.M):
+        out[path] = label
+    return out
+
+
+labels = _labels(ROOT)
 
 
 def file_id(f):

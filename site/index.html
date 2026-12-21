@@ -2,370 +2,123 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark" id="colorSchemeMeta">
-  <meta name="darkreader-lock">
-  <title>FlowAtlas — Surge 分流规则检索与引用目录</title>
-  <meta name="description" content="独立整理、零第三方规则导入的 Surge 分流规则库：跨全库全局检索，区分 DOMAIN-SET 与 RULE-SET，按格式复制订阅地址。">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>FlowAtlas — Surge 分流规则检索与引用</title>
+  <meta name="description" content="按服务整理的 Surge 分流规则：搜索服务或域名，复制 RULE-SET / DOMAIN-SET 引用，新手推荐组合一键抄全套。">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="FlowAtlas — Surge 分流规则检索与引用目录">
-  <meta property="og:description" content="全第一方来源核对、零第三方导入。提供纯域名 DOMAIN-SET 聚合包、含官方 IP 的 RULE-SET、23 类主库与 APNIC 地区 IP。">
+  <meta property="og:title" content="FlowAtlas — Surge 分流规则检索与引用">
+  <meta property="og:description" content="1060 份按服务划分的主库、固定场景聚合与 APNIC 地区 IP；每条域名标注作用与来源。">
   <meta property="og:url" content="https://luke-lab666.github.io/FlowAtlas/">
   <meta property="og:image" content="https://luke-lab666.github.io/FlowAtlas/og.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="FlowAtlas — Surge 分流规则检索与引用目录">
-  <meta name="twitter:description" content="全第一方来源核对、零第三方导入。支持全局检索、URL 分享直达与一键复制 DOMAIN-SET / RULE-SET 地址。">
-  <meta name="twitter:image" content="https://luke-lab666.github.io/FlowAtlas/og.png">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <script>
-    (() => {
-      try {
-        const saved = localStorage.getItem('flowatlas-theme');
-        const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-        const theme = saved === 'light' || saved === 'dark' ? saved : (prefersDark ? 'dark' : 'light');
-        document.documentElement.dataset.theme = theme;
-        const meta = document.getElementById('colorSchemeMeta');
-        if (meta) meta.content = theme === 'dark' ? 'dark' : 'only light';
-      } catch (_) {}
-    })();
-  </script>
   <link rel="stylesheet" href="./styles.css">
-  <link rel="stylesheet" href="./planner.css">
-  <link rel="stylesheet" href="./workbench.css">
 </head>
 <body>
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <div class="brand">
-        <a href="./" class="brand-name">FlowAtlas</a>
-        <span class="brand-meta" id="versionTag">加载中…</span>
-      </div>
-      <nav class="topbar-actions" aria-label="站点导航">
-        <button class="btn btn-primary btn-sm" id="openPlan" type="button" disabled>配置生成器 <span id="planCount"></span></button>
-        <a class="text-link hide-xs" href="https://github.com/Luke-Lab666/FlowAtlas" target="_blank" rel="noopener">GitHub</a>
-        <a class="text-link hide-xs" href="https://github.com/Luke-Lab666/FlowAtlas/releases" target="_blank" rel="noopener">Releases</a>
-        <button type="button" class="theme-btn" id="themeToggle" aria-label="切换浅色或深色主题">
-          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
-          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-          <span class="theme-label" id="themeLabel">深色</span>
-        </button>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#" aria-label="FlowAtlas 首页"><img src="./favicon.svg" alt="" width="28" height="28"><span>FlowAtlas</span></a>
+      <p class="release" id="release" aria-live="polite">加载中…</p>
+    </div>
+    <div class="wrap">
+      <label class="search" for="q">
+        <span class="sr-only">搜索服务或域名</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" autofocus
+               placeholder="搜索服务或域名，例如 ChatGPT、哔哩哔哩、www.netflix.com">
+      </label>
+      <nav class="tabs" aria-label="页面">
+        <a href="#search" data-tab="search">搜索</a>
+        <a href="#starter" data-tab="starter">新手推荐</a>
+        <a href="#scenes" data-tab="scenes">场景聚合</a>
+        <a href="#regions" data-tab="regions">地区 IP</a>
+        <a href="#feedback" data-tab="feedback">反馈</a>
+        <a href="#help" data-tab="help">说明</a>
       </nav>
     </div>
   </header>
 
-  <main class="container page">
-    <section class="intro" aria-label="工具说明">
-      <div class="intro-head">
-        <h1>Surge 分流规则检索</h1>
-        <div class="metrics-inline" id="metricsBar" aria-label="规则库统计">
-          <span>聚合 <strong id="mBundles">--</strong></span>
-          <span>服务 <strong id="mSurge">--</strong></span>
-          <span>规则 <strong id="mRules">--</strong></span>
-          <span>地区 <strong id="mRegions">--</strong></span>
-        </div>
+  <main class="wrap">
+    <section id="tab-search" class="tab" aria-labelledby="searchTitle">
+      <div class="policy-bar">
+        <h1 id="searchTitle" class="sr-only">搜索</h1>
+        <label>代理策略名 <input id="policyProxy" value="Proxy" maxlength="40" spellcheck="false"></label>
+        <label>直连策略名 <input id="policyDirect" value="DIRECT" maxlength="40" spellcheck="false"></label>
+        <span class="hint">复制的引用行会带上这里的策略名；国内服务默认用直连。</span>
       </div>
-      <p class="intro-lead">按服务名、域名或 IP 检索。可用配置生成器迁移订阅、回放请求、对照版本差异。</p>
-      <nav class="bench-links" aria-label="本地工具">
-        <button type="button" data-open="migrate">迁移规则</button>
-        <button type="button" data-open="trace">流量回放</button>
-        <button type="button" data-open="versions">版本差异</button>
-      </nav>
+      <p class="count" id="resultInfo"></p>
+      <div id="results" class="results"></div>
     </section>
 
-    <section class="search-sticky" id="stickySearch" aria-label="全局搜索">
-      <div class="search-row">
-        <label class="search-box" for="searchInput">
-          <svg class="icon search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <input id="searchInput" type="search" autocomplete="off" spellcheck="false" placeholder="搜索服务、域名、IP 或网段">
-          <kbd class="kbd-hint hide-xs" id="searchKbd" aria-hidden="true">/</kbd>
-          <button type="button" class="clear-btn" id="clearSearch" aria-label="清空搜索" hidden>清空</button>
-        </label>
-
-        <div class="filter-group" role="group" aria-label="快捷筛选">
-          <button type="button" class="filter-btn is-active" data-filter="all">全部</button>
-          <button type="button" class="filter-btn" data-filter="ip">含官方 IP</button>
-          <button type="button" class="filter-btn" data-filter="stale">状态标注</button>
-        </div>
-      </div>
+    <section id="tab-starter" class="tab" hidden aria-labelledby="starterTitle">
+      <h1 id="starterTitle">新手推荐组合</h1>
+      <p>整段复制后粘进 Surge 配置的 <code>[Rule]</code>。顺序就是推荐引用顺序：先窄后宽，国内直连在后，地区 IP 带 <code>no-resolve</code> 放在末尾，最后是 FINAL。把 <code>Proxy</code> 换成你自己的代理策略名（上面搜索页可改）。</p>
+      <div class="codebox"><pre id="starterCode"></pre><button class="btn primary" data-copy-target="starterCode">复制全套</button></div>
+      <ul class="plain" id="starterNotes"></ul>
     </section>
 
-    <section class="recommended" id="recommendedSection" aria-label="常用聚合包">
-      <div class="rec-header">
-        <div class="rec-title-row">
-          <h2>常用聚合包</h2>
-          <span class="rec-count" id="recCount"></span>
-        </div>
-        <p class="usage-note">复制按钮仅复制对应格式的 URL。两种格式的文件内容不同。</p>
-      </div>
-      <div class="rec-grid" id="recommendedGrid"></div>
-      <details class="combo-guide" id="comboGuide">
-        <summary class="combo-summary">
-          <span class="combo-summary-main">
-            <strong>聚合包的包含关系与重叠范围</strong>
-            <span class="combo-summary-hint"><span id="overlapCount"></span> · 展开查看覆盖数量、实例和共同来源。</span>
-          </span>
-          <span class="combo-toggle-text"></span>
-        </summary>
-        <div class="combo-body">
-          <p class="usage-note">按编译后的域名和网段计算。覆盖比例按规则条目统计，不能换算为流量比例。完整包与同名精细版建议二选一。</p>
-          <ul class="combo-rules" id="overlapList"></ul>
-        </div>
+    <section id="tab-scenes" class="tab" hidden aria-labelledby="scenesTitle">
+      <h1 id="scenesTitle">场景聚合</h1>
+      <p>每份主库只归一个场景，场景之间不重叠，聚合内容等于其主库的并集。含 IP 的场景只提供 RULE-SET。</p>
+      <div id="sceneList" class="cards"></div>
+    </section>
+
+    <section id="tab-regions" class="tab" hidden aria-labelledby="regionsTitle">
+      <h1 id="regionsTitle">地区 IP</h1>
+      <p>按 APNIC 官方分配报告生成，单独成类，不与域名规则混在一份。引用时加 <code>no-resolve</code>，放在 <code>[Rule]</code> 末尾、FINAL 之前。登记地区不代表服务器实际位置。</p>
+      <div id="regionList" class="cards"></div>
+    </section>
+
+    <section id="tab-feedback" class="tab" hidden aria-labelledby="feedbackTitle">
+      <h1 id="feedbackTitle">反馈：找出没被命中的域名</h1>
+      <p>把 Surge 的请求记录拖进下面的框，或直接粘贴。页面找出规则为 <code>FINAL</code> 的请求（记录里没有规则列时，改为找出没被 FlowAtlas 任何规则命中的主机），按次数排序，并按分类标准给出归属建议。<strong>全部在本机浏览器里处理，不联网、不上传。</strong></p>
+      <details class="howto"><summary>怎么拿到请求记录</summary>
+        <ul>
+          <li>Surge Mac：打开「最近请求」，全选后复制，粘贴到下面。</li>
+          <li>或者用 HTTP API：<code>curl -H "X-Key: 你的密钥" http://127.0.0.1:6171/v1/requests/recent &gt; requests.json</code>，再把文件拖进来。</li>
+          <li>也支持 CSV（含 Host/URL 与 Rule 列）、JSONL，以及每行一个主机名的文本。</li>
+          <li>命令行版本：<code>python3 tools/feedback.py requests.json --out 缺失清单.md</code></li>
+        </ul>
       </details>
+      <label class="drop" id="drop">
+        <textarea id="traceInput" rows="7" placeholder="粘贴请求记录，或把文件拖到这里"></textarea>
+        <input type="file" id="traceFile" accept=".json,.jsonl,.csv,.txt,.log">
+      </label>
+      <div class="row">
+        <button class="btn primary" id="analyse">分析</button>
+        <button class="btn" id="copyMissing" disabled>一键生成缺失清单</button>
+        <button class="btn" id="clearTrace">清空</button>
+      </div>
+      <p class="count" id="feedbackInfo"></p>
+      <div class="table-wrap"><table id="feedbackTable" hidden>
+        <thead><tr><th>次数</th><th>主机</th><th>判断</th><th>建议归属</th><th>说明</th></tr></thead><tbody></tbody>
+      </table></div>
     </section>
 
-    <section class="browse" id="browseSection" aria-label="分类浏览与全部规则">
-      <div class="browse-head">
-        <div class="scroll-fade-wrap" id="tabsWrap">
-          <div class="view-tabs" role="tablist" id="viewTabs">
-            <button type="button" class="tab" role="tab" aria-selected="false" data-view="all" id="tabAll" hidden>全库结果 <span class="tab-count" data-count="all"></span></button>
-            <button type="button" class="tab is-active" role="tab" aria-selected="true" data-view="bundles">聚合包 <span class="tab-count" data-count="bundles"></span></button>
-            <button type="button" class="tab" role="tab" aria-selected="false" data-view="surge">主库服务 <span class="tab-count" data-count="surge"></span></button>
-            <button type="button" class="tab" role="tab" aria-selected="false" data-view="specific">业务细分 <span class="tab-count" data-count="specific"></span></button>
-            <button type="button" class="tab" role="tab" aria-selected="false" data-view="regions">地区 IP <span class="tab-count" data-count="regions"></span></button>
-          </div>
-        </div>
-        <p class="view-note" id="viewNote"></p>
-      </div>
-
-      <div class="workspace">
-        <aside class="sidebar" aria-label="分类导航">
-          <div class="sidebar-title">按用途分类</div>
-          <div class="scroll-fade-wrap cat-scroll-wrap" id="catWrap">
-            <ul class="cat-list" id="categoryList"></ul>
-          </div>
-        </aside>
-
-        <section class="results" aria-label="规则列表">
-          <div class="results-bar">
-            <span class="results-summary" id="resultsSummary">正在加载规则索引…</span>
-            <span class="results-hint">点击任意条目查看规则正文、订阅地址与分享链接</span>
-          </div>
-          <div class="rule-table-wrap">
-            <table class="rule-table" id="ruleTable">
-              <thead>
-                <tr>
-                  <th class="col-title">规则集与匹配范围</th>
-                  <th class="col-format">类型</th>
-                  <th class="col-count">条目</th>
-                  <th class="col-actions">操作</th>
-                </tr>
-              </thead>
-              <tbody id="ruleTbody"></tbody>
-            </table>
-          </div>
-          <div class="load-more-bar" id="loadMoreBar" hidden>
-            <span class="load-more-info" id="loadMoreInfo"></span>
-            <div class="load-more-actions">
-              <button type="button" class="btn" id="loadMoreBtn">加载更多</button>
-              <button type="button" class="btn" id="showAllBtn">展开全部</button>
-            </div>
-          </div>
-          <div class="empty-state" id="emptyState" hidden>
-            <p class="empty-title" id="emptyTitle">当前条件下没有匹配的规则</p>
-            <p class="empty-desc" id="emptyDesc">尝试缩短关键词、切换到其他视图，或清空筛选条件。</p>
-            <div class="other-views" id="otherViewHits" hidden></div>
-            <button type="button" class="btn" id="resetFilters">重置筛选</button>
-          </div>
-        </section>
-      </div>
+    <section id="tab-help" class="tab" hidden aria-labelledby="helpTitle">
+      <h1 id="helpTitle">说明</h1>
+      <h2>两种格式</h2>
+      <ul class="plain">
+        <li><span class="tag ds">DOMAIN-SET</span> 纯域名，一行一条，<code>.</code> 开头表示包含子域。更省内存。只在不含 IP 时提供。</li>
+        <li><span class="tag rs">RULE-SET</span> 规则行（<code>DOMAIN</code>、<code>DOMAIN-SUFFIX</code>、带 <code>no-resolve</code> 的 <code>IP-CIDR</code>）。含 IP 的只能用这种。</li>
+        <li>两种格式是不同的 URL，引用类型必须和 URL 对应，不能混用。本站只提供复制引用，不做一键导入或模块。</li>
+      </ul>
+      <h2>怎么划分</h2>
+      <ul class="plain">
+        <li>一份主库 = 一个能独立打开使用的 App 或网站；同一公司的不同产品各一份。</li>
+        <li>每条域名全库只归一份。多个服务共用的公共域名放在共享源，被不同场景共用的共享源不进场景聚合，需要时单独引用。</li>
+        <li>每条域名都标注作用（入口、接口、静态资源、第三方 CDN 等）与收录依据。</li>
+        <li>细分只在满足全部条件时才拆（目前有 Amazon S3 与阿里云 OSS），细分是主库的子集，需排在主库前面。</li>
+      </ul>
+      <h2>旧地址</h2>
+      <p id="legacyNote"></p>
+      <p>源码与依据：<a href="https://github.com/Luke-Lab666/FlowAtlas">GitHub</a> · <a href="https://github.com/Luke-Lab666/FlowAtlas/blob/main/docs/redesign/CLASSIFICATION.md">分类表</a> · <a href="https://github.com/Luke-Lab666/FlowAtlas/blob/main/docs/coverage/MATRIX.md">覆盖矩阵</a> · <a href="https://github.com/Luke-Lab666/FlowAtlas/blob/main/CHANGELOG.md">变更日志</a></p>
     </section>
   </main>
 
-  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
-  <dialog id="planner" aria-labelledby="plannerTitle">
-    <div class="plan-top">
-      <div><h2 id="plannerTitle">Surge 配置生成器</h2><p>选包、迁移与回放均在本机进行。关闭窗口即清除导入的规则和请求。</p></div>
-      <button type="button" class="btn btn-sm" id="closePlan">返回目录</button>
-    </div>
-    <nav class="bench-tabs" aria-label="配置工具">
-      <button type="button" data-work="build" aria-pressed="true">选包与导出</button>
-      <button type="button" data-work="migrate" aria-pressed="false">迁移规则</button>
-      <button type="button" data-work="trace" aria-pressed="false">流量回放</button>
-      <button type="button" data-work="versions" aria-pressed="false">版本差异</button>
-    </nav>
-    <div id="bench" hidden>
-      <div class="bench-bar">
-        <label>旧规则所用目录 <select id="historyBase"><option value="">当前目录</option></select></label>
-        <span id="historyStatus" role="status">正在读取版本信息</span>
-        <button class="btn btn-sm" id="forgetInputs">清除输入</button>
-      </div>
-      <div id="historyPanel" hidden>
-        <div class="bench-title"><div><h3>订阅变化</h3><p>对照所选版本和当前版本。仅统计有效规则行，纯域名与标准格式按文件分别统计。</p></div>
-          <button class="btn btn-sm" id="historyDownload">下载差异 JSON</button></div>
-        <div id="historyStats" class="bench-stats"></div>
-        <input type="search" id="historyFilter" placeholder="按名称或文件路径筛选" aria-label="筛选版本差异" autocomplete="off">
-        <div id="historyList" class="bench-scroll"></div>
-        <p>条目变少也可能源于后缀合并。可在流量回放中保持策略和顺序不变，检查版本变化对实际请求的影响。</p>
-      </div>
-      <div id="sourcePanel">
-        <div class="bench-title"><div><h3>原有规则</h3><p>仅粘贴 [Rule] 片段。请勿粘贴完整配置、节点或密钥。外部订阅不会被下载。</p></div>
-          <button class="btn btn-sm" id="useSelected">使用已选片段</button></div>
-        <textarea id="sourceText" rows="6" autocomplete="off" spellcheck="false" placeholder="粘贴旧规则，或先在选包与导出中添加条目" aria-label="原有规则"></textarea>
-      </div>
-      <div id="migratePanel" hidden>
-        <div class="bench-title"><div><h3>保留顺序和策略，只更新订阅来源</h3><p>只转换识别出的 FlowAtlas 链接。保留列表格式、未知行、注释及选项。默认保留固定版本的链接。</p></div></div>
-        <div class="bench-bar">
-          <select aria-label="迁移目标" id="migrationOrigin"><option value="pages">Pages · 自动更新</option><option value="raw">Raw · 跟随 main</option><option value="pin">Raw · 固定当前提交</option></select>
-          <label><input type="checkbox" id="upgradePinned"> 同时更新已识别的固定版本</label>
-          <button class="btn btn-primary" id="previewMigration">检查并预览</button>
-        </div>
-        <div id="migrationDetails" role="status"></div>
-        <textarea id="migratedText" readonly spellcheck="false" rows="6" placeholder="预览仅包含 [Rule] 节正文" aria-label="迁移结果"></textarea>
-        <div class="bench-bar"><button class="btn" id="saveMigration" disabled>下载规则片段</button><button class="btn" id="simulateMigration" disabled>用结果回放</button></div>
-        <p>未识别的私人链接会原样保留在结果内。只在本机妥善保管，切勿公开分享。只有列表正文时，请用「选包与导出」里的「对照旧规则」。</p>
-      </div>
-      <div id="tracePanel" hidden>
-        <div class="bench-bar">
-          <label>对照方案 <select id="traceMode">
-            <option value="selected">原有规则 → 已选片段</option>
-            <option value="version">同一规则，旧目录 → 当前目录</option>
-            <option value="manual">原有规则 → 自定义片段</option>
-            <option value="observed">日志中的策略 → 已选片段</option>
-          </select></label>
-          <button class="btn btn-sm" id="traceDemo">载入示例</button>
-        </div>
-        <textarea id="customRules" hidden rows="4" spellcheck="false" autocomplete="off" placeholder="粘贴新 [Rule] 片段" aria-label="自定义新规则"></textarea>
-        <div class="bench-title"><div><h3>请求样本</h3><p>每行一个域名、URL 或 IP。可读取 Surge 请求 JSON、JSONL、带 host 列的 CSV，或 CLI 的 recent、traffic-stat-host 输出。最多 5 MB、20,000 条。所有输入留在当前页面。</p></div></div>
-        <textarea id="requestText" rows="5" spellcheck="false" autocomplete="off" placeholder="可用示例体验。比较已选片段时不会自动追加 FINAL。" aria-label="请求样本"></textarea>
-        <div class="bench-bar"><input id="requestFile" type="file" accept=".json,.jsonl,.csv,.txt" aria-label="打开请求文件"><button id="playTrace" class="btn btn-primary">开始回放</button></div>
-        <p>按目标域名和已知 IP 模拟首个匹配。无法还原 SNI、HTTP Host、进程、协议、模块或实际节点。未知前置规则会使结论不确定。日志中的最终节点可能与策略组名不同。</p>
-        <div id="traceStatus" role="status"></div>
-        <div id="traceStats" class="bench-stats"></div>
-        <div class="bench-bar" id="traceActions" hidden>
-          <label>显示 <select id="traceFilter"><option value="important">变化与待核对</option><option value="all">全部目标</option><option value="changed">策略改变</option><option value="added">新增命中</option><option value="lost">不再命中</option><option value="unknown">无法确定</option><option value="same">策略相同</option><option value="miss">均未命中</option></select></label>
-          <button class="btn btn-sm" id="downloadTrace">下载包含主机名的本地报告</button>
-        </div>
-        <div id="traceTable" class="bench-scroll"></div>
-      </div>
-    </div>
-    <div class="plan-body" id="buildPanel">
-      <div class="plan-presets" id="recipes">
-        <strong>组合示例</strong>
-        <button class="btn btn-sm" data-recipe="0">Google 与 AI</button>
-        <button class="btn btn-sm" data-recipe="1">Apple 服务</button>
-        <button class="btn btn-sm" data-recipe="2">Copilot 与开发</button>
-        <button class="btn btn-sm" data-recipe="3">DNS 与地区 IP</button>
-        <button class="btn btn-sm" data-recipe="4">独立服务 IP</button>
-      </div>
-      <div class="plan-grid">
-        <div>
-          <section>
-            <div class="plan-bar"><h3>规则顺序 <span id="selectionSize"></span></h3>
-              <button class="btn btn-sm" id="undoOrder" hidden>撤销排序</button>
-              <button class="btn btn-sm" id="suggestOrder">窄范围优先</button>
-              <button class="btn btn-sm" id="emptyPlan">清空</button>
-            </div>
-            <p>可逐项修改策略、上下移动。组合示例只追加未选中的项目。</p>
-            <div id="selectedRules"></div>
-            <div id="orderingNotes" aria-live="polite"></div>
-          </section>
-          <section>
-            <div class="plan-bar"><h3>添加规则</h3><span id="planTotal"></span></div>
-            <input id="planSearch" type="search" aria-label="查找要添加的规则" placeholder="输入服务名或文件名" autocomplete="off" spellcheck="false">
-            <div id="planLibrary"></div>
-            <button type="button" class="btn btn-sm" id="morePlan">显示更多</button>
-          </section>
-        </div>
-        <div>
-          <section>
-            <h3>测试命中</h3>
-            <div class="plan-bar"><input id="planHost" type="text" placeholder="域名、URL 或目标 IP" aria-label="测试请求目标" autocomplete="off" spellcheck="false"><button id="probePlan" class="btn">检查</button></div>
-            <div id="planExamples"></div>
-            <div id="planResult" role="status"></div>
-            <p>仅模拟已选列表，不解析 DNS，不含 SNI、HTTP Host、模块与现有本地规则。地区表示登记地。</p>
-          </section>
-          <section>
-            <div class="plan-bar"><h3>导出规则行</h3><button class="btn btn-sm" id="savePlan">下载</button><button class="btn btn-sm btn-primary" id="copyPlan">复制片段</button></div>
-            <div class="plan-options">
-              <select id="planOrigin" aria-label="规则订阅来源"><option value="pages">Pages · 自动更新</option><option value="raw">Raw · 跟随 main</option><option value="pin">Raw · 固定当前提交</option></select>
-              <label><input id="planExtended" type="checkbox"> extended-matching</label>
-            </div>
-            <textarea rows="6" id="planOutput" readonly spellcheck="false" aria-label="生成的 Surge 规则片段"></textarea>
-            <p id="planStatus" role="status"></p>
-            <p>策略名称需在本机配置中存在。粘贴到 [Rule] 中，保留原有个人例外和 FINAL。地区规则加 no-resolve，混合包保留服务 IP。</p>
-          </section>
-          <section>
-            <details id="compareBox"><summary>对照旧规则</summary>
-              <p>粘贴旧列表正文。支持精确域名、后缀和 CIDR。不会请求订阅地址，不要粘贴完整配置或密钥。重叠时按首个完整覆盖的条目粗略比较范围。</p>
-              <textarea id="legacyInput" rows="5" aria-label="旧规则列表" autocomplete="off" spellcheck="false" placeholder="每行一条规则或域名"></textarea>
-              <div class="plan-bar"><button class="btn btn-sm" id="legacyClear">清除输入</button><button class="btn btn-sm btn-primary" id="legacyRun">检查覆盖</button></div>
-              <div id="legacyReport" role="status"></div>
-            </details>
-          </section>
-        </div>
-      </div>
-    </div>
-    <div id="planNotice" role="status" hidden></div>
-  </dialog>
-
-  <aside class="drawer" id="detailDrawer" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="detailTitle">
-    <div class="drawer-header">
-      <div class="drawer-heading">
-        <div class="drawer-meta" id="detailMeta"></div>
-        <h2 id="detailTitle">规则详情</h2>
-        <p class="drawer-path" id="detailPath"></p>
-      </div>
-      <button type="button" class="icon-btn" id="closeDrawer" aria-label="关闭详情">
-        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
-      </button>
-    </div>
-
-    <div class="drawer-actions-bar">
-      <div class="detail-actions" id="detailActions"></div>
-      <p class="drawer-usage-note" id="drawerUsageNote"></p>
-    </div>
-
-    <div class="drawer-body" id="drawerBody">
-      <section class="detail-section">
-        <h3>匹配范围</h3>
-        <p class="detail-text" id="detailScenario"></p>
-        <p class="detail-sample" id="detailSample" hidden></p>
-        <div class="stale-box" id="detailStale" hidden></div>
-      </section>
-
-      <section class="detail-section">
-        <div class="section-head">
-          <h3>文件类型与订阅地址</h3>
-          <button type="button" class="btn btn-sm" id="copyExampleBtn">复制地址清单</button>
-        </div>
-        <pre class="code-block"><code id="detailExample"></code></pre>
-      </section>
-
-      <section class="detail-section">
-        <div class="section-head">
-          <h3 id="detailRulesHeading">规则正文</h3>
-          <div class="section-tools">
-            <input type="search" id="inFileFilter" class="inline-search" placeholder="在当前文件内筛选…" hidden>
-            <button type="button" class="btn btn-sm btn-primary" id="copyFilteredRulesBtn" hidden>复制筛选结果</button>
-            <button type="button" class="btn btn-sm" id="copyAllRulesBtn">复制全部规则</button>
-          </div>
-        </div>
-        <p class="truncate-note" id="detailTruncateNote" hidden></p>
-        <ol class="lines-list" id="detailLines"></ol>
-      </section>
-    </div>
-  </aside>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>FlowAtlas · 独立整理的 Surge 分流规则库 · MIT License</span>
-      <span class="footer-links">
-        <a href="https://github.com/Luke-Lab666/FlowAtlas/blob/main/SOURCES.md" target="_blank" rel="noopener">来源索引</a>
-        <a href="https://github.com/Luke-Lab666/FlowAtlas/blob/main/MAINTENANCE.md" target="_blank" rel="noopener">维护与校验</a>
-        <a id="latestAuditLink" href="https://github.com/Luke-Lab666/FlowAtlas/tree/main/docs/audits" target="_blank" rel="noopener">最新核验</a>
-        <a href="https://github.com/Luke-Lab666/FlowAtlas/blob/main/LICENSE" target="_blank" rel="noopener">LICENSE</a>
-      </span>
-    </div>
-  </footer>
-
-  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-
-  <script src="./networks.js" defer></script>
-  <script src="./planner.js" defer></script>
-  <script src="./replay.js" defer></script>
-  <script src="./workbench.js" defer></script>
-  <script src="./app.js" defer></script>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="./feedback.js" defer></script>
+  <script src="./app.js" defer data-src="./data/atlas.json"></script>
 </body>
 </html>

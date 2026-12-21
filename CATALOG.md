@@ -1,6 +1,6 @@
-# 规则文件目录
+# 旧版规则文件目录（v3.0.0 兼容）
 
-文件名链接到仓库内的内容，原文链接指向 main 分支的纯文本文件。待补证数量来自[复核清单](REVIEW.md#待补证)。
+这些地址永久保留、命中内容与 v3.0.0 一致，由 sources/ 自动生成。新配置请用 [RULES.md](RULES.md)。文件名链接到仓库内的内容，原文链接指向 main 分支的纯文本文件。待补证数量来自[复核清单](REVIEW.md#待补证)。
 
 [AI](#ai) · [Apple](#apple) · [Google](#google) · [Microsoft](#microsoft) · [流媒体](#media) · [音乐与音频](#music) · [社交](#social) · [开发](#developer) · [游戏](#game) · [办公](#productivity) · [知识与教育](#knowledge) · [国内服务](#china) · [金融与支付](#finance) · [购物](#shopping) · [云计算](#cloud) · [网络测速](#speedtest) · [DNS 与时间服务](#network) · [公共交通与用车](#transit) · [航空与航班](#airlines) · [旅行与住宿](#travel) · [餐饮与外卖](#food) · [快递与物流](#logistics) · [政务与公共服务](#publicservice) · [地区 IP](#apnic) · [聚合规则](BUNDLES.md) · [可选细分规则](SPECIFIC.md)
 

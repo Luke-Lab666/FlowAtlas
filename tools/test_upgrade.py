@@ -1,4 +1,4 @@
-"""Versioned policy replay, feed integrity and DNS review tests. No network access."""
+"""Trace parsing, feed integrity and DNS review tests. No network access."""
 import ipaddress as ip
 import json
 import subprocess
@@ -8,11 +8,9 @@ from pathlib import Path
 from unittest.mock import patch
 
 import boundaries
-import build_pages
 import check
 import dns_report
 import google_ip
-import history
 import surge_trace
 import voice_ip
 
@@ -74,17 +72,6 @@ class FeedTests(unittest.TestCase):
 
 
 class ReplayTests(unittest.TestCase):
-    def test_history_ignores_comments_and_preserves_removals(self):
-        a={'a.list':b'# old\nabc.com\n','b.list':b'a.test\n','c.list':b'old.test\n'}
-        b={'a.list':b'# new\nabc.com\n','b.list':b'.a.test\n','d.list':b'x.test\n'}
-        delta=history.changes(a,b)
-        self.assertNotIn('a.list',delta)
-        self.assertEqual(delta['b.list']['minus'],['a.test'])
-        self.assertEqual(delta['c.list']['status'],'removed')
-        self.assertEqual(delta['d.list']['status'],'added')
-        with self.assertRaises(ValueError):
-            history.read_version(check.ROOT,'--help')
-
     def test_surge_rendered(self):
         with tempfile.TemporaryDirectory() as folder:
             path=Path(folder)/'hosts.txt'
@@ -93,14 +80,3 @@ class ReplayTests(unittest.TestCase):
             path.write_text('Requests\n#10 [x] <OK> HTTPS demo.test:443 (foo)\n')
             self.assertEqual(surge_trace.load_trace(path)[0][0],'demo.test')
 
-    def test_browser_and_replay_semantics(self):
-        subprocess.run(['node',str(check.ROOT/'tools/test_replay.cjs')],check=True)
-
-    def test_replay_cli_comparison(self):
-        requests=[('gemini.google.com','Browser','',''),('example.test','','','')]
-        old='DOMAIN-SUFFIX,google.com,Proxy\nFINAL,DIRECT'
-        new='DOMAIN,gemini.google.com,AI\nFINAL,DIRECT'
-        report=surge_trace.replay_policies(requests,old,new)
-        self.assertEqual(report['counts']['changed'],1)
-        self.assertEqual(report['counts']['same'],1)
-        self.assertEqual(report['rows'][0]['after']['winner']['policy'],'AI')

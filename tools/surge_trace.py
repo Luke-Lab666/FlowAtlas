@@ -11,8 +11,6 @@ import csv
 import ipaddress as ip
 import json
 import re
-import subprocess
-import shutil
 from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -222,35 +220,6 @@ def analyze(records, rules, *, include_regions=True, region_root=regions.ROOT):
     }
 
 
-def replay_policies(records, before, after, *, base=None):
-    """Use the browser's matcher. No credentials, requests or URLs are sent to a service."""
-    import build_pages
-    import history
-    node = shutil.which("node")
-    if not node:
-        raise ValueError("策略对比需要 Node.js")
-    primary, extra, mirrors = build_pages.build_data()
-    for item in primary["regions"]:
-        item["fullRules"] = mirrors[item["id"]].decode("ascii").splitlines()
-    versions = history.site_history(check.ROOT, mirrors)
-    if base and not any(base in (v["version"], v["commit"]) for v in versions):
-        try:
-            sha, files = history.read_version(check.ROOT, base)
-        except subprocess.CalledProcessError as error:
-            raise ValueError("本地仓库缺少指定的旧版本") from error
-        versions.append(dict(commit=sha,version=base,changes=history.changes(files,mirrors)))
-    payload = {
-        "commit": primary["summary"]["commit"], "history": versions, "base": base,
-        "items": primary["surge"] + primary["bundles"] + primary["regions"] + extra["specific"],
-        "log": [[host,policy] for host, _, _, policy in records], "before":before, "after":after,
-    }
-    proc = subprocess.run([node, str(check.ROOT / "tools/replay.cjs")], text=True,
-                          input=json.dumps(payload), capture_output=True, timeout=120)
-    if proc.returncode:
-        raise ValueError("策略回放失败，请检查规则格式和本地版本")
-    return json.loads(proc.stdout)
-
-
 def main():
     parser = argparse.ArgumentParser(description="Replay local Surge request logs against FlowAtlas rules.")
     parser.add_argument("log", type=Path, help="Exported Surge log file (JSON / JSONL / CSV / TXT)")
@@ -260,29 +229,7 @@ def main():
     parser.add_argument("--top", type=int, default=30, help="Number of top missed hosts / hit files to display")
     parser.add_argument("--unused", action="store_true", help="Print rule files with zero hits in this trace")
     parser.add_argument("--csv", type=Path, help="Export missed hosts summary to CSV")
-    parser.add_argument("--before", type=Path, help="旧 [Rule]，省略时比较日志中的 policy 字段")
-    parser.add_argument("--after", type=Path, help="新 [Rule] 或生成器片段，启用本地策略回放")
-    parser.add_argument("--base", help="旧版本 Git 引用，对 --before 生效")
-    parser.add_argument("--report", type=Path, help="写入本地对比明细 JSON，包含主机和策略名")
     args = parser.parse_args()
-    if args.after:
-        if args.base and not args.before:
-            parser.error("--base 需要 --before")
-        try:
-            report = replay_policies(load_trace(args.log),
-                args.before.read_text(encoding="utf-8-sig") if args.before else None,
-                args.after.read_text(encoding="utf-8-sig"), base=args.base)
-        except (ValueError, subprocess.TimeoutExpired) as error:
-            parser.error(str(error))
-        print(f"请求 {report['total']}，不同目标 {report['distinct']}，无法读取 {report['unreadable']}")
-        print(json.dumps(report["counts"], ensure_ascii=False))
-        print("未模拟的规则行数", {k:len(v) for k,v in report["unmodeled"].items()})
-        if args.report:
-            with args.report.open("x", encoding="utf-8") as f:
-                json.dump(report, f, ensure_ascii=False, indent=2)
-        return
-    if args.base or args.before or args.report:
-        parser.error("策略对比参数需要 --after")
 
     rules = check.load_rules(args.folder)
     records = load_trace(args.log)

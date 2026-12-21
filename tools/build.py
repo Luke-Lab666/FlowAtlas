@@ -22,69 +22,54 @@ def replace_once(pattern, repl, text):
     return updated
 
 
-def refresh(text, rules, documented, meta, details, compiled_bundles=None):
-    categories = defaultdict(set)
-    counts = defaultdict(int)
-    for _, name in rules.values():
-        category = name.split("/")[1]
-        categories[category].add(name)
-        counts[category] += 1
-    total = sum(map(len, categories.values()))
-    detail_files = len({name for _, name in details.values()})
-    text = replace_once(r"细分目录共 \d+ 份文件、\d+ 条规则",
-                        f"细分目录共 {detail_files} 份文件、{len(details)} 条规则", text)
-    # Keep the original Chinese section links in SPECIFIC.md.
-    aliases = {"云服务": "cloud", "游戏": "game", "流媒体与音乐": "media", "社交通讯": "social"}
-    groups = defaultdict(list)
-    for _, name in details.values():
-        groups[name.split("/")[1].lower()].append(name)
-    anchors = re.findall(r"\(SPECIFIC.md#(\w+)\) \| \d+ \| \d+ \|", text)
-    if sorted(aliases.get(key, key) for key in anchors) != sorted(groups):
-        raise ValueError("README 细分目录与规则文件不一致")
-    for key in anchors:
-        files = groups[aliases.get(key, key)]
-        text = replace_once(rf"\(SPECIFIC.md#{key}\) \| \d+ \| \d+ \|",
-                            f"(SPECIFIC.md#{key}) | {len(set(files))} | {len(files)} |", text)
-    text = replace_once(r"\*\*\d+ 份文件 · \d+ 条规则\*\*", f"**{total} 份文件 · {len(rules)} 条规则**", text)
-    text = replace_once(r"当前 \d+ 条规则有", f"当前 {len(documented)} 条规则有", text)
-    rows = re.findall(r"\(Surge/(\w+)\) \| \d+ \| \d+ \|", text)
-    if sorted(rows) != sorted(categories):
-        raise ValueError("README 分类目录与规则文件不一致")
-    for key in rows:
-        text = replace_once(rf"\(Surge/{key}\) \| \d+ \| \d+ \|",
-                            f"(Surge/{key}) | {len(categories[key])} | {counts[key]} |", text)
+LEGACY_CATEGORIES = [
+    ("AI", "AI"), ("Apple", "Apple"), ("Google", "Google"), ("Microsoft", "Microsoft"), ("流媒体", "Media"),
+    ("音乐与音频", "Music"), ("社交", "Social"), ("开发", "Developer"), ("游戏", "Game"), ("办公", "Productivity"),
+    ("知识与教育", "Knowledge"), ("国内服务", "China"), ("金融与支付", "Finance"), ("购物", "Shopping"),
+    ("云计算", "Cloud"), ("网络测速", "SpeedTest"), ("DNS 与时间服务", "Network"), ("公共交通与用车", "Transit"),
+    ("航空与航班", "Airlines"), ("旅行与住宿", "Travel"), ("餐饮与外卖", "Food"), ("快递与物流", "Logistics"),
+    ("政务与公共服务", "PublicService"),
+]
 
-    if compiled_bundles is not None:
-        rs_count = len(compiled_bundles)
-        ds_count = sum(item["domainset"] is not None for item in compiled_bundles)
-        text = replace_once(
-            r"聚合包共 \d+ 份 `RULE-SET`、\d+ 份纯域名 `DOMAIN-SET`",
-            f"聚合包共 {rs_count} 份 `RULE-SET`、{ds_count} 份纯域名 `DOMAIN-SET`",
-            text,
-        )
 
+def _section(text, name, body):
+    start, end = f"<!-- {name} -->", f"<!-- /{name} -->"
+    if text.count(start) != 1 or text.count(end) != 1:
+        raise ValueError(f"README 缺少 {start} 标记")
+    left, tail = text.split(start)
+    _, right = tail.split(end)
+    return left + start + "\n" + body + "\n" + end + right
+
+
+def refresh(text, a, meta):
+    """README 中的数量与表格全部由源数据生成，标记之外的说明文字由人维护。"""
+    rows = ["| 场景 | 主库 | 规则 | RULE-SET | DOMAIN-SET |", "| --- | ---: | ---: | --- | --- |"]
+    files = a.outputs()
+    for scene, slug in atlas.SCENES:
+        if scene in ("广告拦截", "地区 IP"):
+            continue
+        ids, _ = a.scene_members(scene)
+        rs, ds = f"Scenes/RuleSet/{slug}.list", f"Scenes/DomainSet/{slug}.list"
+        rows.append(f"| {scene} | {len(ids)} | {len(files[rs].splitlines())} | [{slug}]({rs}) | "
+                    + (f"[{slug}]({ds})" if ds in files else "含 IP，只提供 RULE-SET") + " |")
+    no_scene = sum(1 for d in a.services.values() if d.get("scene") is None)
+    stats = (f"**{len(a.services)} 份主库 · {len(a.shared)} 份共享源 · {len(a.owner)} 条规则**。"
+             f"其中 {no_scene} 份（DNS、NTP、测速、VPN）不进任何场景，只提供主库文件；广告拦截暂不提供。")
+    text = _section(text, "atlas", stats + "\n\n" + "\n".join(rows))
     table = [f'数据来自 [APNIC 分配报告 {meta["serial"]}]({meta["source"]})。'
-             '代码表示登记分配地区，不能据此确定服务器位置。仅统计 APNIC 这份报告所列地址。', '',
+             '代码表示登记分配地区，不能据此确定服务器位置。', '',
              '| 地区代码 | IPv4 网段 | IPv6 网段 | 合并版（v4+v6） |',
              '| --- | ---: | ---: | ---: |']
     totals = [0, 0, 0]
     for cc in regions.CODES:
         cells = []
-        for i, v in enumerate((4, 6)):
-            name = f"{cc}-IPv{v}.list"
+        for i, name in enumerate((f"{cc}-IPv4.list", f"{cc}-IPv6.list", f"{cc}.list")):
             count = meta["files"][name]["prefixes"]
             totals[i] += count
             cells.append(f"[{count:,}](Regions/APNIC/{name})")
-        comb_name = f"{cc}.list"
-        comb_count = meta["files"][comb_name]["prefixes"]
-        totals[2] += comb_count
-        cells.append(f"[{comb_count:,}](Regions/APNIC/{comb_name})")
-        table.append(f"| {cc} | {cells[0]} | {cells[1]} | {cells[2]} |")
+        table.append(f"| {cc} | " + " | ".join(cells) + " |")
     table.append(f"| 合计 | {totals[0]:,} | {totals[1]:,} | {totals[2]:,} |")
-    start, end = "<!-- regions -->", "<!-- /regions -->"
-    left, tail = text.split(start)
-    _, right = tail.split(end)
-    return left + start + "\n" + "\n".join(table) + "\n" + end + right
+    return _section(text, "regions", "\n".join(table))
 
 
 def catalog(readme, rules, documented, meta):
@@ -92,7 +77,7 @@ def catalog(readme, rules, documented, meta):
     raw = RAW
     counts = Counter(name for _, name in rules.values())
     pending = Counter(name for host, (_, name) in rules.items() if host not in documented)
-    categories = re.findall(r"\[([^\]]+)\]\(Surge/(\w+)\) \|", readme)
+    categories = LEGACY_CATEGORIES
     if {key for _, key in categories} != {name.split("/")[1] for name in counts}:
         raise ValueError("目录缺少分类")
     labels = {}
@@ -101,7 +86,8 @@ def catalog(readme, rules, documented, meta):
         if not label.endswith(" · " + Path(path).stem) or labels.get(path, label) != label:
             raise ValueError(f"来源索引的服务名与文件不一致 {path}")
         labels[path] = label
-    lines = ["# 规则文件目录", "",
+    lines = ["# 旧版规则文件目录（v3.0.0 兼容）", "",
+             "这些地址永久保留、命中内容与 v3.0.0 一致，由 sources/ 自动生成。新配置请用 [RULES.md](RULES.md)。"
              "文件名链接到仓库内的内容，原文链接指向 main 分支的纯文本文件。"
              "待补证数量来自[复核清单](REVIEW.md#待补证)。", "",
              " · ".join([f"[{title}](#{key.lower()})" for title, key in categories]
@@ -168,7 +154,8 @@ def main():
     parser.add_argument("--output", type=Path, help="Directory for ZIPs and SHA256SUMS")
     args = parser.parse_args()
     # 第 7 条：先从 sources/ 生成主库、场景与旧 Surge/Specific 兼容产物，再编译旧聚合包
-    _, changed, stale = atlas.Atlas().build(check=not args.refresh)
+    a = atlas.Atlas()
+    _, changed, stale = a.build(check=not args.refresh)
     if not args.refresh and (changed or stale):
         raise ValueError(f"生成物与 sources/ 不一致（{len(changed) + len(stale)} 个），请执行 python3 tools/build.py --refresh")
     rules = load_rules()
@@ -185,7 +172,7 @@ def main():
     print(f"聚合包 {len(compiled_bundles)} 份 RULE-SET，{ds_count} 份 DOMAIN-SET")
     readme = ROOT / "README.md"
     text = readme.read_text(encoding="utf-8")
-    updated = refresh(text, rules, docs, meta, details, compiled_bundles=compiled_bundles)
+    updated = refresh(text, a, meta)
     outputs = {
         readme: updated,
         ROOT / "CATALOG.md": catalog(updated, rules, docs, meta),

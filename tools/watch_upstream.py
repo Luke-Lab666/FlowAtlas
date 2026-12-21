@@ -13,7 +13,6 @@ import urllib.request
 from pathlib import Path
 
 import boundaries
-import build_pages
 import check
 import dns_report
 
@@ -34,6 +33,46 @@ ANTIGRAVITY_HOST_RE = re.compile(
     r")\b",
     re.I,
 )
+
+
+
+def load_stale_dns_hosts(root):
+    """Parse DNS-unresolvable official hosts directly from docs/audits/AUDIT-11.md."""
+    audit_path = root / "docs/audits/AUDIT-11.md"
+    if not audit_path.exists():
+        raise ValueError(f"缺少未解析主机审计文件 {audit_path}")
+    in_section = False
+    found_section = False
+    stale = {}
+    for line in audit_path.read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            in_section = "未解析主机" in line
+            if in_section:
+                found_section = True
+            continue
+        if not in_section or not line.startswith("| "):
+            continue
+        cells = [c.strip() for c in line.strip("|").split("|")]
+        if len(cells) != 3 or cells[0] in ("主机", "---") or set(cells[0]) <= {"-", " "}:
+            continue
+        note = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", cells[2]).strip()
+        if not note:
+            raise ValueError(f"AUDIT-11 未解析主机缺少依据说明: {line}")
+        for host in re.split(r"[、,\s]+", cells[0]):
+            host = host.strip("` ")
+            if host:
+                stale[host] = f"{note}（复核时 DNS 暂未返回地址，按官方资料保留。）"
+    if not found_section or not stale:
+        raise ValueError("未能从 docs/audits/AUDIT-11.md 解析出未解析主机记录")
+    # The historical audit remains immutable. New observations stay separate.
+    recent = root / "tools" / "dns_review.json"
+    if recent.exists():
+        for host, note in json.loads(recent.read_text(encoding="utf-8")).items():
+            if not check.RULE.fullmatch("DOMAIN," + host) or not isinstance(note, str) or not note.strip():
+                raise ValueError(f"DNS 复查标记无效 {host}")
+            stale[host] = note
+    return stale
+
 
 
 def fetch_text(url, *, headers=None, timeout=20):
@@ -149,7 +188,7 @@ def check_dns_anomalies(*, root=None, provider="google"):
     base = check.ROOT if root is None else root
     rules = check.load_rules(root=base)
     samples = check.load_samples(rules, root=base)
-    stale = set(build_pages.load_stale_dns_hosts(base))
+    stale = set(load_stale_dns_hosts(base))
     rows, probes = dns_report.observe(dns_report.query_rules(rules, promoted=True), samples, doh=provider)
     if not any(row[-1] == "已解析" for row in rows):
         raise ValueError("未取得有效的 DNS 响应")

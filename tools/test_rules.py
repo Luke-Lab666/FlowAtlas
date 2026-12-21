@@ -371,19 +371,15 @@ class DomainTests(unittest.TestCase):
         catalog = (check.ROOT / "CATALOG.md").read_text(encoding="utf-8")
         self.assertIn("[京东物流 · JDL](Surge/Logistics/JDL.list)", catalog)
 
-    def test_specific_category_totals(self):
-        rules = check.load_rules()
-        docs = check.check_sources(rules)
-        details = check.check_specific(rules, docs)
+    def test_readme_generated_sections(self):
+        import atlas
         meta = regions.check()
         readme = (check.ROOT / "README.md").read_text(encoding="utf-8")
-        row = next(line for line in readme.splitlines() if "(SPECIFIC.md#游戏) |" in line)
-        stale = re.sub(r"\| \d+ \| \d+ \|", "| 0 | 0 |", row)
-        self.assertNotEqual(row, stale)
-        self.assertEqual(build.refresh(readme.replace(row, stale), rules, docs, meta, details), readme)
-        for replacement in ("", row + "\n" + row):
-            with self.assertRaises(ValueError):
-                build.refresh(readme.replace(row, replacement), rules, docs, meta, details)
+        a = atlas.Atlas()
+        stale = re.sub(r"(<!-- atlas -->).*?(<!-- /atlas -->)", r"\1\n\2", readme, flags=re.S)
+        self.assertEqual(build.refresh(stale, a, meta), readme)
+        with self.assertRaises(ValueError):
+            build.refresh(readme.replace("<!-- atlas -->", ""), a, meta)
 
     def test_catalog_links(self):
         text = (check.ROOT / "CATALOG.md").read_text(encoding="utf-8")

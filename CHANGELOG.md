@@ -1,5 +1,15 @@
 # 变更记录
 
+## v4.0.0 · 按服务重做：结构化源文件、场景聚合、覆盖矩阵与反馈
+
+- 按 13 条固定标准重做分类：726 份文件重排为 1060 份产品级主库与 22 份共享源，4251 条规则每条只归一份。分类表与例外清单经批准后执行，见[分类表](docs/redesign/CLASSIFICATION.md)。
+- 新增 [sources/](sources/) 结构化源文件：每个服务一份，每条规则标注作用、来源与依据链接。所有 .list 与 Pages 数据由 `tools/atlas.py` 自动生成。
+- 新增 `Rules/`（主库、细分、共享源，RULE-SET 与 DOMAIN-SET 两种格式）和 `Scenes/`（7 个固定场景聚合，互不重叠，等于主库并集）。目录见 [RULES.md](RULES.md)。
+- 旧版 888 个地址全部保留，内容与 v3.0.0 逐字节一致，由 `tools/compat.py` 在测试中核对。
+- 新增[覆盖矩阵](docs/coverage/MATRIX.md)：对照 blackmatrix7、Loyalsoldier、ACL4SSR，只比较覆盖范围，补缺逐条留据。
+- 新增反馈工具：Pages「反馈」页与 `tools/feedback.py`，本地分析 Surge 请求记录，找出走 FINAL 的域名并按标准给出归属。
+- Pages 重做：打开即搜索服务和域名，复制引用并标注 RULE-SET / DOMAIN-SET，新手推荐组合整段复制，每服务显示作用与更新时间。移除配置生成器、规则迁移与策略回放。
+
 ## v3.0.0 · 规则迁移、流量回放与版本差异
 
 - 新增浏览器本地[规则迁移](https://luke-lab666.github.io/FlowAtlas/#migrate)、[流量回放](https://luke-lab666.github.io/FlowAtlas/#trace)和[版本差异](https://luke-lab666.github.io/FlowAtlas/#versions)。迁移保留策略名、顺序和注释。未知规则标记为无法模拟，第三方订阅地址不会被读取。
