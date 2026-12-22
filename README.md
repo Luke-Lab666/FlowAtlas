@@ -58,19 +58,19 @@ FINAL,Proxy,dns-failed
 按 APNIC 官方分配报告每日生成，单独成类，不与域名规则混在一份。
 
 <!-- regions -->
-数据来自 [APNIC 分配报告 20261221](https://ftp.apnic.net/stats/apnic/delegated-apnic-20261221)。代码表示登记分配地区，不能据此确定服务器位置。
+数据来自 [APNIC 分配报告 20261222](https://ftp.apnic.net/stats/apnic/delegated-apnic-20261222)。代码表示登记分配地区，不能据此确定服务器位置。
 
 | 地区代码 | IPv4 网段 | IPv6 网段 | 合并版（v4+v6） |
 | --- | ---: | ---: | ---: |
 | CN | [5,497](Regions/APNIC/CN-IPv4.list) | [2,016](Regions/APNIC/CN-IPv6.list) | [7,513](Regions/APNIC/CN.list) |
-| HK | [2,513](Regions/APNIC/HK-IPv4.list) | [719](Regions/APNIC/HK-IPv6.list) | [3,232](Regions/APNIC/HK.list) |
+| HK | [2,514](Regions/APNIC/HK-IPv4.list) | [719](Regions/APNIC/HK-IPv6.list) | [3,233](Regions/APNIC/HK.list) |
 | MO | [30](Regions/APNIC/MO-IPv4.list) | [11](Regions/APNIC/MO-IPv6.list) | [41](Regions/APNIC/MO.list) |
-| TW | [731](Regions/APNIC/TW-IPv4.list) | [312](Regions/APNIC/TW-IPv6.list) | [1,043](Regions/APNIC/TW.list) |
+| TW | [730](Regions/APNIC/TW-IPv4.list) | [311](Regions/APNIC/TW-IPv6.list) | [1,041](Regions/APNIC/TW.list) |
 | JP | [3,149](Regions/APNIC/JP-IPv4.list) | [647](Regions/APNIC/JP-IPv6.list) | [3,796](Regions/APNIC/JP.list) |
 | KR | [992](Regions/APNIC/KR-IPv4.list) | [137](Regions/APNIC/KR-IPv6.list) | [1,129](Regions/APNIC/KR.list) |
 | SG | [1,642](Regions/APNIC/SG-IPv4.list) | [443](Regions/APNIC/SG-IPv6.list) | [2,085](Regions/APNIC/SG.list) |
-| AU | [5,591](Regions/APNIC/AU-IPv4.list) | [1,656](Regions/APNIC/AU-IPv6.list) | [7,247](Regions/APNIC/AU.list) |
-| 合计 | 20,145 | 5,941 | 26,086 |
+| AU | [5,590](Regions/APNIC/AU-IPv4.list) | [1,656](Regions/APNIC/AU-IPv6.list) | [7,246](Regions/APNIC/AU.list) |
+| 合计 | 20,144 | 5,940 | 26,084 |
 <!-- /regions -->
 
 ## 旧地址
