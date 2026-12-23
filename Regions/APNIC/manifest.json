@@ -1,7 +1,7 @@
 {
-  "serial": "20261222",
-  "source": "https://ftp.apnic.net/stats/apnic/delegated-apnic-20261222",
-  "source_sha256": "ac8870428ea21a4a2266ce03b17559e3d2befb75e42f3073d58013b75698a0ca",
+  "serial": "20261223",
+  "source": "https://ftp.apnic.net/stats/apnic/delegated-apnic-20261223",
+  "source_sha256": "3ba1d9d2a484037436a2aa09d3f1591eb97939bcebffa0c9a7b51b7be036fe94",
   "files": {
     "CN-IPv4.list": {
       "prefixes": 5497,
@@ -9,11 +9,11 @@
     },
     "CN-IPv6.list": {
       "prefixes": 2016,
-      "sha256": "ec82ea96a5d3e5dadeb2b58a7edf43c804e2488ea75fb49fde5a5874d291082d"
+      "sha256": "62edc83c9a6b5f4460bd86fbb737ca64d5489e08afc1732a965a44e0b203c6ee"
     },
     "CN.list": {
       "prefixes": 7513,
-      "sha256": "ed3afe9b7ea69ba65a6a34c6ec6326b9bca592d0cc625d9a4c07f63d9317e8d2"
+      "sha256": "ee3ef2cc30019490578d7800f93b7afb3863c7f81c21a17c772ae99ddf9a189d"
     },
     "HK-IPv4.list": {
       "prefixes": 2514,
@@ -53,7 +53,7 @@
     },
     "JP-IPv4.list": {
       "prefixes": 3149,
-      "sha256": "1f21559e1203452bee0be8339ac9293814ef3724ef8e3a9a0a3e00ca839021a5"
+      "sha256": "d5c9536b2c6d3f2ea8fe779dc1787167ea9362378f0c2c55e4325fa640fa6ef5"
     },
     "JP-IPv6.list": {
       "prefixes": 647,
@@ -61,7 +61,7 @@
     },
     "JP.list": {
       "prefixes": 3796,
-      "sha256": "4a5891e794f81339cb0b78d53720dbe994bfeaa3c2eafd47cd8da957bbcb5ec5"
+      "sha256": "ae49d9df84a0ecd53bee0daeb26fc040fd954e0fe6291034ea571ebb33483c13"
     },
     "KR-IPv4.list": {
       "prefixes": 992,
@@ -88,16 +88,16 @@
       "sha256": "1a99c9d2ff03537769c3d0444a5ea9b36fcc4e81fbb1003f97a082a2699aeaa7"
     },
     "AU-IPv4.list": {
-      "prefixes": 5590,
-      "sha256": "197f2d739946ec58860fe6dd49b5a62f1106ca8f78a376cf00bbc36f4571ddfc"
+      "prefixes": 5589,
+      "sha256": "b8a53d9b4e80b27ba58f775bdd334f7744059866edaaffeea011e6ae934da60c"
     },
     "AU-IPv6.list": {
       "prefixes": 1656,
       "sha256": "e71aa58d9887b0c14a72435ac5bc62ab2b03848f7b747dfa77e0339f57ad3d03"
     },
     "AU.list": {
-      "prefixes": 7246,
-      "sha256": "d6d206ec237517012ce9b8b7cd12241172a7b491417c7f0e346c952af56e0e83"
+      "prefixes": 7245,
+      "sha256": "a1c9f948fe22f800edcdacfb70fbddb91f3896966a7f59710f7cd8343ad113b8"
     }
   }
 }
