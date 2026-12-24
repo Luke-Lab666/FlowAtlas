@@ -860,9 +860,9 @@
 | [MO-IPv4.list](Regions/APNIC/MO-IPv4.list) | 30 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/MO-IPv4.list) |
 | [MO-IPv6.list](Regions/APNIC/MO-IPv6.list) | 11 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/MO-IPv6.list) |
 | [MO.list](Regions/APNIC/MO.list) | 41 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/MO.list) |
-| [TW-IPv4.list](Regions/APNIC/TW-IPv4.list) | 730 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/TW-IPv4.list) |
+| [TW-IPv4.list](Regions/APNIC/TW-IPv4.list) | 729 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/TW-IPv4.list) |
 | [TW-IPv6.list](Regions/APNIC/TW-IPv6.list) | 311 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/TW-IPv6.list) |
-| [TW.list](Regions/APNIC/TW.list) | 1041 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/TW.list) |
+| [TW.list](Regions/APNIC/TW.list) | 1040 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/TW.list) |
 | [JP-IPv4.list](Regions/APNIC/JP-IPv4.list) | 3149 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/JP-IPv4.list) |
 | [JP-IPv6.list](Regions/APNIC/JP-IPv6.list) | 647 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/JP-IPv6.list) |
 | [JP.list](Regions/APNIC/JP.list) | 3796 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/JP.list) |
@@ -873,5 +873,5 @@
 | [SG-IPv6.list](Regions/APNIC/SG-IPv6.list) | 443 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/SG-IPv6.list) |
 | [SG.list](Regions/APNIC/SG.list) | 2085 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/SG.list) |
 | [AU-IPv4.list](Regions/APNIC/AU-IPv4.list) | 5589 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/AU-IPv4.list) |
-| [AU-IPv6.list](Regions/APNIC/AU-IPv6.list) | 1656 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/AU-IPv6.list) |
-| [AU.list](Regions/APNIC/AU.list) | 7245 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/AU.list) |
+| [AU-IPv6.list](Regions/APNIC/AU-IPv6.list) | 1655 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/AU-IPv6.list) |
+| [AU.list](Regions/APNIC/AU.list) | 7244 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/AU.list) |

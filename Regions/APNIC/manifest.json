@@ -1,7 +1,7 @@
 {
-  "serial": "20261223",
-  "source": "https://ftp.apnic.net/stats/apnic/delegated-apnic-20261223",
-  "source_sha256": "3ba1d9d2a484037436a2aa09d3f1591eb97939bcebffa0c9a7b51b7be036fe94",
+  "serial": "20261224",
+  "source": "https://ftp.apnic.net/stats/apnic/delegated-apnic-20261224",
+  "source_sha256": "3ff7c78a47afe324643359254318220656b1f466ea7bb984ae93a8c8387caa53",
   "files": {
     "CN-IPv4.list": {
       "prefixes": 5497,
@@ -40,20 +40,20 @@
       "sha256": "33595a7739219ef0f76cdd60c98e125d9372511e623ae899318b83a4f4feefb4"
     },
     "TW-IPv4.list": {
-      "prefixes": 730,
-      "sha256": "33ecb2855356e10e185d996c7b33ea4aa6669fc7ae69808a495ede12fa198a18"
+      "prefixes": 729,
+      "sha256": "930701e98ec321690b902a34d9bffb76295d5880245e36bfc4d38f2b50f0ad53"
     },
     "TW-IPv6.list": {
       "prefixes": 311,
       "sha256": "0c51371dd4f9ac7d248c7869663d1a5a391ffe37c5891015958e229c2d98bc64"
     },
     "TW.list": {
-      "prefixes": 1041,
-      "sha256": "419f2226ea2bff871c42e511fa5990349ab3746b2fb777224c78501d316d7ef2"
+      "prefixes": 1040,
+      "sha256": "98da0651f34db9a6da2b7f49e3fcfa0113bcfa6ab82cefc96514e8d9136d7255"
     },
     "JP-IPv4.list": {
       "prefixes": 3149,
-      "sha256": "d5c9536b2c6d3f2ea8fe779dc1787167ea9362378f0c2c55e4325fa640fa6ef5"
+      "sha256": "775ee01338cc330a8e72a9f6df7ffe75fb045f37005c6696bb1cac5c6734aab2"
     },
     "JP-IPv6.list": {
       "prefixes": 647,
@@ -61,7 +61,7 @@
     },
     "JP.list": {
       "prefixes": 3796,
-      "sha256": "ae49d9df84a0ecd53bee0daeb26fc040fd954e0fe6291034ea571ebb33483c13"
+      "sha256": "9fa0c090f3ddf1c986359b4b080953d45ea0183690fa2caad3916961c7a1014d"
     },
     "KR-IPv4.list": {
       "prefixes": 992,
@@ -77,7 +77,7 @@
     },
     "SG-IPv4.list": {
       "prefixes": 1642,
-      "sha256": "ec46766967d95b6b250892d25ee9b0df775b68a9110a8b415a0194f6dfb8a80f"
+      "sha256": "519f4a8f3680663fafd933838d0648bad138129a944e2dc0d7967d7fea122e7d"
     },
     "SG-IPv6.list": {
       "prefixes": 443,
@@ -85,19 +85,19 @@
     },
     "SG.list": {
       "prefixes": 2085,
-      "sha256": "1a99c9d2ff03537769c3d0444a5ea9b36fcc4e81fbb1003f97a082a2699aeaa7"
+      "sha256": "14218eb526296c7740ee6a77937942d76de61122eed79d08b276b022ce34bbf9"
     },
     "AU-IPv4.list": {
       "prefixes": 5589,
       "sha256": "b8a53d9b4e80b27ba58f775bdd334f7744059866edaaffeea011e6ae934da60c"
     },
     "AU-IPv6.list": {
-      "prefixes": 1656,
-      "sha256": "e71aa58d9887b0c14a72435ac5bc62ab2b03848f7b747dfa77e0339f57ad3d03"
+      "prefixes": 1655,
+      "sha256": "ed549cec979af750b43442588835022ac1be38be690d687a7e4a10284f919876"
     },
     "AU.list": {
-      "prefixes": 7245,
-      "sha256": "a1c9f948fe22f800edcdacfb70fbddb91f3896966a7f59710f7cd8343ad113b8"
+      "prefixes": 7244,
+      "sha256": "245e778ccb02f3343bfb2796666e0f32ac32ef46f16d298dbdafb563eadfe08c"
     }
   }
 }

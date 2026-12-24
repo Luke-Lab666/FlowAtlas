@@ -1,6 +1,6 @@
 # 覆盖矩阵
 
-对照上游：[blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Surge)（GPL-2.0，0b6897d 2026-10-27）、[ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR/tree/master/Clash)（CC-BY-SA-4.0，5ff7653 2026-12-19）、[Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules/tree/release)（GPL-3.0，1a3557f 2026-12-22）。只比较覆盖范围，上游条目不写入本库；补缺须在 `sources/` 逐条写明依据。
+对照上游：[blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Surge)（GPL-2.0，0b6897d 2026-10-27）、[ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR/tree/master/Clash)（CC-BY-SA-4.0，5ff7653 2026-12-19）、[Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules/tree/release)（GPL-3.0，417f78f 2026-12-23）。只比较覆盖范围，上游条目不写入本库；补缺须在 `sources/` 逐条写明依据。
 
 **覆盖率**＝上游可比较条目（DOMAIN / DOMAIN-SUFFIX）中已被本库任一主库或共享源命中的比例。DOMAIN-KEYWORD、进程名、IP 等无法逐条比较，单列为「不可比」。
 
