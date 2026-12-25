@@ -12,6 +12,7 @@ import bundles
 import check
 from check import RAW, ROOT, load_rules, load_samples, check_sources, check_pending, check_specific
 import regions
+import routes
 import verify_links
 
 
@@ -157,7 +158,7 @@ def main():
     args = parser.parse_args()
     # 第 7 条：先从 sources/ 生成主库、场景与旧 Surge/Specific 兼容产物，再编译旧聚合包
     a = atlas.Atlas()
-    _, changed, stale = a.build(check=not args.refresh)
+    files, changed, stale = a.build(check=not args.refresh)
     if not args.refresh and (changed or stale):
         raise ValueError(f"生成物与 sources/ 不一致（{len(changed) + len(stale)} 个），请执行 python3 tools/build.py --refresh")
     rules = load_rules()
@@ -186,6 +187,8 @@ def main():
     if stale_bundles:
         raise ValueError(f"请核对不再生成的聚合文件 {sorted(stale_bundles)}")
     outputs.update(generated_bundles)
+    routes_out = routes.compile_routes({**files, **bundle_outputs})
+    outputs.update({ROOT / rel: text for rel, text in routes_out.items()})
     for path, content in outputs.items():
         if not path.exists() or path.read_text(encoding="utf-8") != content:
             if not args.refresh:

@@ -2,7 +2,7 @@
 
 按服务整理的 **Surge 分流规则**。一份主库对应一个能独立打开使用的 App 或网站，每条域名只归一份，并标注作用与收录依据。规则只提供复制引用，不做一键导入或模块。
 
-[在线搜索与复制（Pages）](https://luke-lab666.github.io/FlowAtlas/) · [规则目录](RULES.md) · [分类表](docs/redesign/CLASSIFICATION.md) · [覆盖矩阵](docs/coverage/MATRIX.md) · [源文件说明](sources/README.md) · [维护](MAINTENANCE.md) · [变更记录](CHANGELOG.md)
+[在线搜索与复制（Pages）](https://luke-lab666.github.io/FlowAtlas/) · [规则目录](RULES.md) · [组合订阅](ROUTES.md) · [分类表](docs/redesign/CLASSIFICATION.md) · [覆盖矩阵](docs/coverage/MATRIX.md) · [源文件说明](sources/README.md) · [维护](MAINTENANCE.md) · [变更记录](CHANGELOG.md)
 
 ---
 

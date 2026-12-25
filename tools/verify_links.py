@@ -15,6 +15,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener, getproxie
 from check import ROOT, RAW
 
 CATALOGS = {
+    "ROUTES.md": ("Routes",),
     "RULES.md": ("Rules", "Scenes"),
     "CATALOG.md": ("Surge", "Regions"),
     "SPECIFIC.md": ("Specific",),

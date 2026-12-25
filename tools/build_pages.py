@@ -19,7 +19,7 @@ import atlas
 ROOT = atlas.ROOT
 PAGES_LISTS_BASE = "https://luke-lab666.github.io/FlowAtlas/lists/"
 SITE_ASSETS = ("index.html", "styles.css", "app.js", "feedback.js", "favicon.svg", "og.png")
-MIRROR_DIRS = ("Rules", "Scenes", "Surge", "Specific", "Bundles", "Regions/APNIC")
+MIRROR_DIRS = ("Routes", "Rules", "Scenes", "Surge", "Specific", "Bundles", "Regions/APNIC")
 VERSION_RE = re.compile(r"^v\d+\.\d+\.\d+$")
 REGION_NAMES = {"CN": "中国大陆", "HK": "中国香港", "MO": "中国澳门", "TW": "中国台湾", "JP": "日本", "KR": "韩国",
                 "SG": "新加坡", "AU": "澳大利亚"}

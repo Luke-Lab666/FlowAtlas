@@ -1,0 +1,32 @@
+{
+  "Apple-Store": {
+    "description": "App Store 与学校作业。TestFlight 仍可独立分流。",
+    "include": ["Rules/RuleSet/Apple/AppStore.list", "Rules/RuleSet/Apple/Schoolwork.list"]
+  },
+  "Apple-TV-News": {
+    "description": "Apple TV 与 Apple News，不含音乐专表。",
+    "include": ["Rules/RuleSet/Apple/AppleTV.list", "Rules/RuleSet/Apple/AppleNews.list"]
+  },
+  "Apple-Services": {
+    "description": "Apple 精细表、Beats 及四个 DigiCert 证书检查主机。DigiCert 也服务其他厂商。请先匹配推送、商店和媒体专表。",
+    "include": ["Bundles/RuleSet/Apple-Scoped.list", "Rules/RuleSet/Apple/Beats.list"],
+    "extra": ["DOMAIN,crl3.digicert.com", "DOMAIN,crl4.digicert.com", "DOMAIN,ocsp.digicert.cn", "DOMAIN,ocsp.digicert.com"]
+  },
+  "Apple-Fallback": {
+    "description": "仅覆盖 apple.com 和 cdn-apple.com 两个后缀，放在专用规则之后。",
+    "select": {"Bundles/RuleSet/Apple.list": ["DOMAIN-SUFFIX,apple.com", "DOMAIN-SUFFIX,cdn-apple.com"]}
+  },
+  "Google-YouTube": {
+    "description": "Google、YouTube、Google DNS、Go、TensorFlow 和 Google Fiber 的 .net 后缀，另含两个指定 IPv4 网段。会匹配公共 DNS 地址。",
+    "include": ["Rules/RuleSet/Network/GoogleDNS.list", "Bundles/RuleSet/YouTube.list", "Bundles/RuleSet/Google.list", "Rules/RuleSet/Developer/Go.list", "Rules/RuleSet/Developer/TensorFlow.list"],
+    "select": {
+      "Rules/RuleSet/Google/GoogleFiber.list": ["DOMAIN-SUFFIX,googlefiber.net"],
+      "Bundles/RuleSet/Google-IP.list": ["IP-CIDR,173.194.0.0/16,no-resolve", "IP-CIDR,74.125.0.0/16,no-resolve"]
+    }
+  },
+  "Telegram-Extra": {
+    "description": "Telegram 官方 IP 与 contest.com、stel.com 两个后缀。搭配独立的 Telegram 域名表使用。",
+    "include": ["Bundles/RuleSet/Telegram-IP.list"],
+    "select": {"Rules/RuleSet/Social/Telegram.list": ["DOMAIN-SUFFIX,contest.com", "DOMAIN-SUFFIX,stel.com"]}
+  }
+}

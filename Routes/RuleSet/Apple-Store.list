@@ -1,0 +1,17 @@
+DOMAIN,bag.itunes.apple.com
+DOMAIN,buy.itunes.apple.com
+DOMAIN,client-api.itunes.apple.com
+DOMAIN,cls-ingest.itunes.apple.com
+DOMAIN,cls-iosclient.itunes.apple.com
+DOMAIN,init.itunes.apple.com
+DOMAIN,iosapps.itunes.apple.com
+DOMAIN,ns.itunes.apple.com
+DOMAIN,osxapps.itunes.apple.com
+DOMAIN,sandbox.itunes.apple.com
+DOMAIN,se.itunes.apple.com
+DOMAIN,search.itunes.apple.com
+DOMAIN,sp.itunes.apple.com
+DOMAIN,su.itunes.apple.com
+DOMAIN-SUFFIX,apps-marketplace.apple.com
+DOMAIN-SUFFIX,apps.apple.com
+DOMAIN-SUFFIX,appstore.com

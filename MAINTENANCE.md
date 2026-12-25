@@ -50,3 +50,7 @@ watcher（`tools/watch_upstream.py`）从 `sources/` 读取监测对象：Apple 
 ## 反馈
 
 `python3 tools/feedback.py requests.json --out 缺失清单.md`，或用 Pages 的「反馈」页。两者判断规则相同，全部本地处理。
+
+## 可选组合订阅
+
+在 `sources/routes.json` 中用 `include` 引用整张规则表，用 `select` 指定原表中必须存在的规则。选定条目消失时构建会停止，需先核对来源。仅用于组合的精确补充可放入 `extra`。运行 `python3 tools/build.py --refresh` 重建 Routes 与 ROUTES.md。Pages 通过 `lists/Routes/RuleSet/` 发布，已有主库和旧聚合包独立生成。
