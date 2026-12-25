@@ -58,7 +58,7 @@ FINAL,Proxy,dns-failed
 按 APNIC 官方分配报告每日生成，单独成类，不与域名规则混在一份。
 
 <!-- regions -->
-数据来自 [APNIC 分配报告 20261224](https://ftp.apnic.net/stats/apnic/delegated-apnic-20261224)。代码表示登记分配地区，不能据此确定服务器位置。
+数据来自 [APNIC 分配报告 20261225](https://ftp.apnic.net/stats/apnic/delegated-apnic-20261225)。代码表示登记分配地区，不能据此确定服务器位置。
 
 | 地区代码 | IPv4 网段 | IPv6 网段 | 合并版（v4+v6） |
 | --- | ---: | ---: | ---: |
@@ -69,8 +69,8 @@ FINAL,Proxy,dns-failed
 | JP | [3,149](Regions/APNIC/JP-IPv4.list) | [647](Regions/APNIC/JP-IPv6.list) | [3,796](Regions/APNIC/JP.list) |
 | KR | [992](Regions/APNIC/KR-IPv4.list) | [137](Regions/APNIC/KR-IPv6.list) | [1,129](Regions/APNIC/KR.list) |
 | SG | [1,642](Regions/APNIC/SG-IPv4.list) | [443](Regions/APNIC/SG-IPv6.list) | [2,085](Regions/APNIC/SG.list) |
-| AU | [5,589](Regions/APNIC/AU-IPv4.list) | [1,655](Regions/APNIC/AU-IPv6.list) | [7,244](Regions/APNIC/AU.list) |
-| 合计 | 20,142 | 5,939 | 26,081 |
+| AU | [5,590](Regions/APNIC/AU-IPv4.list) | [1,653](Regions/APNIC/AU-IPv6.list) | [7,243](Regions/APNIC/AU.list) |
+| 合计 | 20,143 | 5,937 | 26,080 |
 <!-- /regions -->
 
 ## 旧地址
