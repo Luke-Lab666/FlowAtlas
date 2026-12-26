@@ -58,7 +58,7 @@ FINAL,Proxy,dns-failed
 按 APNIC 官方分配报告每日生成，单独成类，不与域名规则混在一份。
 
 <!-- regions -->
-数据来自 [APNIC 分配报告 20261225](https://ftp.apnic.net/stats/apnic/delegated-apnic-20261225)。代码表示登记分配地区，不能据此确定服务器位置。
+数据来自 [APNIC 分配报告 20261226](https://ftp.apnic.net/stats/apnic/delegated-apnic-20261226)。代码表示登记分配地区，不能据此确定服务器位置。
 
 | 地区代码 | IPv4 网段 | IPv6 网段 | 合并版（v4+v6） |
 | --- | ---: | ---: | ---: |

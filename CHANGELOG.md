@@ -5,6 +5,7 @@
 每日同步官方 IP 数据与上游覆盖对照，有变化才发布。
 
 <!-- auto -->
+- 2026-12-26：APNIC 20261226；覆盖矩阵（blackmatrix7 0b6897d、ACL4SSR 5ff7653、Loyalsoldier ce43c18）
 - 2026-12-25：APNIC 20261225；覆盖矩阵（blackmatrix7 0b6897d、ACL4SSR 5ff7653、Loyalsoldier 1b17ffb）
 - 2026-12-24：APNIC 20261224；覆盖矩阵（blackmatrix7 0b6897d、ACL4SSR 5ff7653、Loyalsoldier 417f78f）
 - 2026-12-23：APNIC 20261223；覆盖矩阵（blackmatrix7 0b6897d、ACL4SSR 5ff7653、Loyalsoldier 1a3557f）

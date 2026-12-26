@@ -1,6 +1,6 @@
 # 覆盖矩阵
 
-对照上游：[blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Surge)（GPL-2.0，0b6897d 2026-10-27）、[ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR/tree/master/Clash)（CC-BY-SA-4.0，5ff7653 2026-12-19）、[Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules/tree/release)（GPL-3.0，1b17ffb 2026-12-24）。只比较覆盖范围，上游条目不写入本库；补缺须在 `sources/` 逐条写明依据。
+对照上游：[blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Surge)（GPL-2.0，0b6897d 2026-10-27）、[ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR/tree/master/Clash)（CC-BY-SA-4.0，5ff7653 2026-12-19）、[Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules/tree/release)（GPL-3.0，ce43c18 2026-12-25）。只比较覆盖范围，上游条目不写入本库；补缺须在 `sources/` 逐条写明依据。
 
 **覆盖率**＝上游可比较条目（DOMAIN / DOMAIN-SUFFIX）中已被本库任一主库或共享源命中的比例。DOMAIN-KEYWORD、进程名、IP 等无法逐条比较，单列为「不可比」。
 
@@ -10,7 +10,7 @@
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | blackmatrix7 | 665 | 187 | 22035 | 2604 | 19431 | 60164 |
 | ACL4SSR | 173 | 82 | 99544 | 2754 | 96790 | 13026 |
-| Loyalsoldier | 7 | 0 | 139658 | 2474 | 137184 | 178 |
+| Loyalsoldier | 7 | 0 | 139660 | 2474 | 137186 | 181 |
 
 ## 二、Loyalsoldier 分类级对照
 
@@ -20,9 +20,9 @@
 | icloud.txt | iCloud | 53 | 6 | 11.3% | Apple/iCloud（4）、Apple/iCloud-CN（2） |
 | google.txt | Google 家族 | 112 | 27 | 24.1% | @Google-Shared（21）、Google/Flights（2）、Cloud/Firebase（2） |
 | telegramcidr.txt | Telegram IP | 0 | 0 | — |  |
-| proxy.txt | 代理（海外） | 26791 | 1370 | 5.1% | Google/Search（187）、Media/Disney（45）、Shopping/eBay（24） |
+| proxy.txt | 代理（海外） | 26792 | 1370 | 5.1% | Google/Search（187）、Media/Disney（45）、Shopping/eBay（24） |
 | direct.txt | 直连（国内） | 108045 | 536 | 0.5% | @ByteDance-CN-Shared（21）、Media/IQIYI（13）、China/Kuaishou（11） |
-| gfw.txt | GFW 列表 | 4492 | 476 | 10.6% | Google/Search（184）、Social/Pinterest（18）、@Google-Shared（12） |
+| gfw.txt | GFW 列表 | 4493 | 476 | 10.6% | Google/Search（184）、Social/Pinterest（18）、@Google-Shared（12） |
 
 `direct.txt`、`proxy.txt`、`gfw.txt` 是数万条的整体名单，本库按服务收录，不追求整包覆盖，只作参考。
 
