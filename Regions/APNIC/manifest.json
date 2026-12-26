@@ -1,7 +1,7 @@
 {
-  "serial": "20261226",
-  "source": "https://ftp.apnic.net/stats/apnic/delegated-apnic-20261226",
-  "source_sha256": "69b3ae25438301fa331eaefca93cb35a2db59586023072a293026ad051fb8dd2",
+  "serial": "20261227",
+  "source": "https://ftp.apnic.net/stats/apnic/delegated-apnic-20261227",
+  "source_sha256": "c2be34558f612bb462b6bd44a79f2ed6c7a2e7c578a8777a77d6f819eb9ff873",
   "files": {
     "CN-IPv4.list": {
       "prefixes": 5497,
