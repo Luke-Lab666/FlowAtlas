@@ -10,13 +10,13 @@
    "title": "ACL4SSR/ACL4SSR",
    "license": "CC-BY-SA-4.0",
    "web": "https://github.com/ACL4SSR/ACL4SSR/tree/master/Clash",
-   "revision": "c694e7b 2026-12-26"
+   "revision": "a901ebd 2026-12-27"
   },
   "Loyalsoldier": {
    "title": "Loyalsoldier/surge-rules",
    "license": "GPL-3.0",
    "web": "https://github.com/Loyalsoldier/surge-rules/tree/release",
-   "revision": "4b4c66d 2026-12-26"
+   "revision": "da2ff54 2026-12-27"
   }
  },
  "services": {

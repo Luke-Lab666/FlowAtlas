@@ -1,6 +1,6 @@
 # 覆盖矩阵
 
-对照上游：[blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Surge)（GPL-2.0，0b6897d 2026-10-27）、[ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR/tree/master/Clash)（CC-BY-SA-4.0，c694e7b 2026-12-26）、[Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules/tree/release)（GPL-3.0，4b4c66d 2026-12-26）。只比较覆盖范围，上游条目不写入本库；补缺须在 `sources/` 逐条写明依据。
+对照上游：[blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Surge)（GPL-2.0，0b6897d 2026-10-27）、[ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR/tree/master/Clash)（CC-BY-SA-4.0，a901ebd 2026-12-27）、[Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules/tree/release)（GPL-3.0，da2ff54 2026-12-27）。只比较覆盖范围，上游条目不写入本库；补缺须在 `sources/` 逐条写明依据。
 
 **覆盖率**＝上游可比较条目（DOMAIN / DOMAIN-SUFFIX）中已被本库任一主库或共享源命中的比例。DOMAIN-KEYWORD、进程名、IP 等无法逐条比较，单列为「不可比」。
 
@@ -9,7 +9,7 @@
 | 上游 | 清单数 | 已映射到本库服务 | 可比条目 | 已覆盖 | 未覆盖 | 不可比 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | blackmatrix7 | 665 | 187 | 22035 | 2604 | 19431 | 60164 |
-| ACL4SSR | 173 | 82 | 99545 | 2754 | 96791 | 13026 |
+| ACL4SSR | 173 | 82 | 99585 | 2754 | 96831 | 13026 |
 | Loyalsoldier | 7 | 0 | 139736 | 2474 | 137262 | 181 |
 
 ## 二、Loyalsoldier 分类级对照
@@ -391,7 +391,7 @@
 | ACL4SSR:Pornhub | 4 | 0 | 0.0% |
 | ACL4SSR:PPTVPPLive | 2 | 0 | 0.0% |
 | ACL4SSR:PrivateTracker | 119 | 0 | 0.0% |
-| ACL4SSR:ProxyGFWlist | 4416 | 473 | 10.7% |
+| ACL4SSR:ProxyGFWlist | 4456 | 473 | 10.6% |
 | ACL4SSR:ProxyLite | 377 | 152 | 40.3% |
 | ACL4SSR:ProxyMedia | 267 | 113 | 42.3% |
 | ACL4SSR:PublicDirectCDN | 5 | 0 | 0.0% |
