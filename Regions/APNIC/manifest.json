@@ -1,7 +1,7 @@
 {
-  "serial": "20261229",
-  "source": "https://ftp.apnic.net/stats/apnic/delegated-apnic-20261229",
-  "source_sha256": "ae3e0d20753badb7795017f88d1c3d909cc7c9a0da3c9674ba0435773f8205ba",
+  "serial": "20261230",
+  "source": "https://ftp.apnic.net/stats/apnic/delegated-apnic-20261230",
+  "source_sha256": "c02c639faefc50cf253579c2236d36d291107fd4d6ba6a113c586b2a575d5cb2",
   "files": {
     "CN-IPv4.list": {
       "prefixes": 5497,
@@ -16,16 +16,16 @@
       "sha256": "ee3ef2cc30019490578d7800f93b7afb3863c7f81c21a17c772ae99ddf9a189d"
     },
     "HK-IPv4.list": {
-      "prefixes": 2514,
-      "sha256": "2eef0812079a5c770072d3ff74507540202e5d8044fe551921be716ea493c344"
+      "prefixes": 2513,
+      "sha256": "725d765ecbcd5dc815038ab222eff1936784f4dcd37ce92c5626010d1f311c0e"
     },
     "HK-IPv6.list": {
-      "prefixes": 719,
-      "sha256": "6d0ca6ad2ef372321abf1bb5750118b27cbe73feeff2f50684a00baaf78474ce"
+      "prefixes": 718,
+      "sha256": "021e6cf8c003d46c9d4d8baf681706ca397cc972214cdabe72b05b25edf88287"
     },
     "HK.list": {
-      "prefixes": 3233,
-      "sha256": "b5ee31947330fce7d87454e895120d00f461be4e0a65109cd8f671c6a783237f"
+      "prefixes": 3231,
+      "sha256": "0bb039b843ac1fcadeff303ab6351a207cee50d2200840faf87e90627395b3db"
     },
     "MO-IPv4.list": {
       "prefixes": 30,
@@ -76,16 +76,16 @@
       "sha256": "84b21ec390b2d9d29b9f7b5235cc7ac53173a06cde0208a2995c16343ae09690"
     },
     "SG-IPv4.list": {
-      "prefixes": 1642,
-      "sha256": "519f4a8f3680663fafd933838d0648bad138129a944e2dc0d7967d7fea122e7d"
+      "prefixes": 1639,
+      "sha256": "a574559c76ba1f9e362d9c8ddfea47e74217a7304f38704b6189732baf9ec278"
     },
     "SG-IPv6.list": {
       "prefixes": 443,
       "sha256": "a54892d4f0feb7e8c08a40c1c7c8cf67b21eeb8957d913ce0c053191d09c8111"
     },
     "SG.list": {
-      "prefixes": 2085,
-      "sha256": "14218eb526296c7740ee6a77937942d76de61122eed79d08b276b022ce34bbf9"
+      "prefixes": 2082,
+      "sha256": "b4f4b53dfa3b36494feb62768d9c9bcc70371c10e8c7c63d5ec34bebc54fb7a5"
     },
     "AU-IPv4.list": {
       "prefixes": 5590,
