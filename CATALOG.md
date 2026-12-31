@@ -869,9 +869,9 @@
 | [KR-IPv4.list](Regions/APNIC/KR-IPv4.list) | 992 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/KR-IPv4.list) |
 | [KR-IPv6.list](Regions/APNIC/KR-IPv6.list) | 137 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/KR-IPv6.list) |
 | [KR.list](Regions/APNIC/KR.list) | 1129 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/KR.list) |
-| [SG-IPv4.list](Regions/APNIC/SG-IPv4.list) | 1639 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/SG-IPv4.list) |
-| [SG-IPv6.list](Regions/APNIC/SG-IPv6.list) | 443 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/SG-IPv6.list) |
-| [SG.list](Regions/APNIC/SG.list) | 2082 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/SG.list) |
-| [AU-IPv4.list](Regions/APNIC/AU-IPv4.list) | 5590 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/AU-IPv4.list) |
+| [SG-IPv4.list](Regions/APNIC/SG-IPv4.list) | 1640 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/SG-IPv4.list) |
+| [SG-IPv6.list](Regions/APNIC/SG-IPv6.list) | 444 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/SG-IPv6.list) |
+| [SG.list](Regions/APNIC/SG.list) | 2084 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/SG.list) |
+| [AU-IPv4.list](Regions/APNIC/AU-IPv4.list) | 5589 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/AU-IPv4.list) |
 | [AU-IPv6.list](Regions/APNIC/AU-IPv6.list) | 1653 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/AU-IPv6.list) |
-| [AU.list](Regions/APNIC/AU.list) | 7243 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/AU.list) |
+| [AU.list](Regions/APNIC/AU.list) | 7242 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/AU.list) |

@@ -1,7 +1,7 @@
 {
-  "serial": "20261230",
-  "source": "https://ftp.apnic.net/stats/apnic/delegated-apnic-20261230",
-  "source_sha256": "c02c639faefc50cf253579c2236d36d291107fd4d6ba6a113c586b2a575d5cb2",
+  "serial": "20261231",
+  "source": "https://ftp.apnic.net/stats/apnic/delegated-apnic-20261231",
+  "source_sha256": "f9cc217ca1010f04f5f7d62f68ef3b4e0ab2b0bf28406f9db0f3f365c7bec16f",
   "files": {
     "CN-IPv4.list": {
       "prefixes": 5497,
@@ -76,28 +76,28 @@
       "sha256": "84b21ec390b2d9d29b9f7b5235cc7ac53173a06cde0208a2995c16343ae09690"
     },
     "SG-IPv4.list": {
-      "prefixes": 1639,
-      "sha256": "a574559c76ba1f9e362d9c8ddfea47e74217a7304f38704b6189732baf9ec278"
+      "prefixes": 1640,
+      "sha256": "4558f8739a17c11d368d1916170fbc462b05918e275eed6660f40933c641fac3"
     },
     "SG-IPv6.list": {
-      "prefixes": 443,
-      "sha256": "a54892d4f0feb7e8c08a40c1c7c8cf67b21eeb8957d913ce0c053191d09c8111"
+      "prefixes": 444,
+      "sha256": "45b7c83fc6084794cc4191b658660d34fe3c4a52c1331f6098f35c574c6008f5"
     },
     "SG.list": {
-      "prefixes": 2082,
-      "sha256": "b4f4b53dfa3b36494feb62768d9c9bcc70371c10e8c7c63d5ec34bebc54fb7a5"
+      "prefixes": 2084,
+      "sha256": "891624adfac08b47bcc48cfcf865d4f59c28cd5afbc50f0e8bf5a1729e47344a"
     },
     "AU-IPv4.list": {
-      "prefixes": 5590,
-      "sha256": "5fbd93e50951e781f2d69509fd1a9e5db791192d4781835ba2b2f7e009c41c0d"
+      "prefixes": 5589,
+      "sha256": "af4a46976d0427d9c7f0cf6a9e106c02963723c2067110a09ca0d9b6e5d4814f"
     },
     "AU-IPv6.list": {
       "prefixes": 1653,
       "sha256": "83c8aebc4915f6da745fa944258a3f17dc820d02d1c23341da692c62bd6d84d2"
     },
     "AU.list": {
-      "prefixes": 7243,
-      "sha256": "3d25328fea1231698073565d41b8e09cbd7c45459f8684c69306482a3dc2b90c"
+      "prefixes": 7242,
+      "sha256": "13d0ab329045540496a3fc283dff503efc6c2e85ef863c505a96802de7d12a9f"
     }
   }
 }
