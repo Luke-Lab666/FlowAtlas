@@ -1,7 +1,7 @@
 {
-  "serial": "20270101",
-  "source": "https://ftp.apnic.net/stats/apnic/delegated-apnic-20270101",
-  "source_sha256": "fc06d8b97c17c05e05de362e634061dfcbdd5cc2cbf683475bdc45bc1072b3d0",
+  "serial": "20270102",
+  "source": "https://ftp.apnic.net/stats/apnic/delegated-apnic-20270102",
+  "source_sha256": "8617e407647ddb36c9274ccb0c75123c4c57e3a162fc536635c0e8146f838fab",
   "files": {
     "CN-IPv4.list": {
       "prefixes": 5497,
@@ -16,16 +16,16 @@
       "sha256": "ee3ef2cc30019490578d7800f93b7afb3863c7f81c21a17c772ae99ddf9a189d"
     },
     "HK-IPv4.list": {
-      "prefixes": 2514,
-      "sha256": "17841605c1cf70e59350e1f63827f6ef15d236b1725aa6c9b35011c11aabbe95"
+      "prefixes": 2515,
+      "sha256": "f728adfb4864a18835343cb0ded5e6e14afba667ebd0f6ca51584c926ec5f16b"
     },
     "HK-IPv6.list": {
-      "prefixes": 718,
-      "sha256": "021e6cf8c003d46c9d4d8baf681706ca397cc972214cdabe72b05b25edf88287"
+      "prefixes": 719,
+      "sha256": "5e4e6f65ad610e7f3a5eb88d5025ad0b2f5d5f0624ead819bdbf1e4332fefc00"
     },
     "HK.list": {
-      "prefixes": 3232,
-      "sha256": "965ffe3a2ecb598ee19078fd1d365baef8812472f5c3707a4e86ec4eea233fbb"
+      "prefixes": 3234,
+      "sha256": "ca8b1e6f01d6b76fe13c647d68846eae1208cb2a4c4155d0965960bdb7fb5929"
     },
     "MO-IPv4.list": {
       "prefixes": 30,

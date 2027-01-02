@@ -854,9 +854,9 @@
 | [CN-IPv4.list](Regions/APNIC/CN-IPv4.list) | 5497 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/CN-IPv4.list) |
 | [CN-IPv6.list](Regions/APNIC/CN-IPv6.list) | 2016 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/CN-IPv6.list) |
 | [CN.list](Regions/APNIC/CN.list) | 7513 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/CN.list) |
-| [HK-IPv4.list](Regions/APNIC/HK-IPv4.list) | 2514 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/HK-IPv4.list) |
-| [HK-IPv6.list](Regions/APNIC/HK-IPv6.list) | 718 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/HK-IPv6.list) |
-| [HK.list](Regions/APNIC/HK.list) | 3232 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/HK.list) |
+| [HK-IPv4.list](Regions/APNIC/HK-IPv4.list) | 2515 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/HK-IPv4.list) |
+| [HK-IPv6.list](Regions/APNIC/HK-IPv6.list) | 719 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/HK-IPv6.list) |
+| [HK.list](Regions/APNIC/HK.list) | 3234 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/HK.list) |
 | [MO-IPv4.list](Regions/APNIC/MO-IPv4.list) | 30 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/MO-IPv4.list) |
 | [MO-IPv6.list](Regions/APNIC/MO-IPv6.list) | 11 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/MO-IPv6.list) |
 | [MO.list](Regions/APNIC/MO.list) | 41 | [原文](https://raw.githubusercontent.com/Luke-Lab666/FlowAtlas/main/Regions/APNIC/MO.list) |
